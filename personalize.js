@@ -183,7 +183,9 @@
     var old = view.querySelector(".chs-start"), s = CS.read(), hero = view.querySelector(".h-entries") || view.querySelector(".h-lead") || view.querySelector(".h-hero");
     if (s.style !== "discovery" || !hero) { if (old) old.remove(); return; }
     if (old) return;
-    var wk = view.querySelector(".h-week h2 a[href*='parsha'], .h-week h2 a[href*='biurim'], .pc.is-week h3 a"), wkName = wk ? wk.textContent.trim() : "", wkHref = wk ? wk.getAttribute("href") : "#/biurim";
+    var wk = view.querySelector("a.h-week[href*='parsha'], a.h-week[href*='daily'], .h-week h2 a[href*='parsha'], .h-week h2 a[href*='biurim'], .pc.is-week h3 a");
+    var nameEl = view.querySelector(".h-week-t");
+    var wkName = nameEl ? nameEl.textContent.trim() : (wk ? wk.textContent.trim() : ""), wkHref = wk ? wk.getAttribute("href") : "#/biurim";
     var box = el("section", { class: "chs-start no-print", "aria-labelledby": "chs-start-h" });
     box.innerHTML = '<h2 id="chs-start-h">מאיפה מתחילים?</h2><div class="chs-start-grid">' +
       '<a class="chs-go" href="#/daily"><span><b>יש לי 5 דקות</b><small>לימוד יומי: תניא, תורה אור ולקוטי תורה</small></span><i aria-hidden="true">←</i></a>' +

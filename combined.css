@@ -139,50 +139,82 @@ html body #view:is(.home, .lib-home) :is(p, li) { text-align: start; text-align-
 .h-resume:hover .h-resume-t, .h-resume:focus-visible .h-resume-t { color: var(--accent); }
 .h-resume:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-.h-lead { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto 1fr; column-gap: var(--col-gap); row-gap: 0; align-items: start; margin: 0 0 var(--sec-gap); }
-.h-intro { grid-column: 1 / span 8; grid-row: 1; min-width: 0; padding-top: 8px; }
-.h-week { grid-column: 9 / span 4; grid-row: 1 / span 2; min-width: 0; }
-.h-lead > .h-quick { grid-column: 1 / span 8; grid-row: 2; }
-@media (max-width: 900px) {
-  .h-lead { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; row-gap: 20px; }
-  .h-intro, .h-week, .h-lead > .h-quick { grid-column: auto; grid-row: auto; }
-  .h-lead > .h-quick { margin-top: 0; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
-@media (max-width: 720px) {
-  .main.home .h-kicker { margin-bottom: .6rem; }
-  .main.home .h-purpose { margin-top: .9rem; }
-  .main.home .h-search { margin-top: 1rem; }
+
+/* --- שורת חיפוש + משבצת פרשת השבוע --- */
+.h-lead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px 16px;
+  margin: 0 0 1.15rem;
 }
-.main.home .h-kicker { display: flex; align-items: center; gap: .75rem; margin: 0 0 1rem; font: 600 .95rem/1.4 var(--f-ui); color: var(--accent); }
-.main.home .h-kicker::before { content: ""; width: 2rem; height: 0; border-top: 1px solid currentColor; flex: none; }
-.main.home .h-title { margin: 0; font: 700 clamp(2.6rem, 1.4rem + 3.6vw, 4.4rem)/1.12 var(--f-head); color: var(--ink); text-align: start; text-wrap: balance; }
-.main.home .h-purpose { margin: 1.25rem 0 0; max-width: 34rem; font: 400 clamp(1.05rem, 1rem + .3vw, 1.2rem)/1.8 var(--f-body); color: var(--ink-2); }
-.main.home .h-search { display: block; max-width: 40rem; margin: 1.15rem 0 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.main.home .h-search {
+  display: block;
+  flex: 1 1 16rem;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
 .main.home .h-search:focus-within { box-shadow: none; }
-.h-search-l { display: block; margin: 0 0 .5rem; font: 600 .9rem/1.4 var(--f-ui); color: var(--ink-2); }
+.h-search-l { display: block; margin: 0 0 .4rem; font: 600 .9rem/1.4 var(--f-ui); color: var(--ink-2); }
 .h-search-row { display: flex; align-items: stretch; min-height: 52px; border: 1px solid var(--rule); border-radius: var(--r-card); background: var(--card); overflow: hidden; }
 .h-search-row:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .h-search-row > svg { align-self: center; width: 1.15rem; height: 1.15rem; margin-inline: 1rem .5rem; color: var(--ink-3); flex: none; }
 .main.home .h-search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--ink); font: 400 1.02rem var(--f-ui); padding: 0 .25rem; }
 .main.home .h-search input::placeholder { color: var(--ink-3); }
 .main.home .h-search .btn { border-radius: 0; padding: 0 1.4rem; font: 700 .95rem var(--f-ui); }
-.h-quick { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin: .85rem 0 0; font: 400 .9rem/1.5 var(--f-ui); color: var(--ink-3); }
-.h-quick a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .3em; }
-.h-quick a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
-/* --- פרשת השבוע: המשטח המודגש היחיד במסך --- */
-.h-week { display: flex; flex-direction: column; gap: .75rem; padding: 24px 24px 20px; border: 1px solid var(--rule); border-top: 3px solid var(--accent); border-radius: var(--r-card); background: color-mix(in srgb, var(--accent-soft) 55%, var(--card)); }
-@media (min-width: 901px) { .h-week { align-self: stretch; } }
-.h-week-k { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; margin: 0; font: 600 .85rem/1.4 var(--f-ui); color: var(--accent); }
-.h-week-k span + span { color: var(--ink-3); font-weight: 400; }
-.main.home .h-week-t { margin: .25rem 0 0; font: 700 clamp(2.4rem, 1.8rem + 1.6vw, 3.4rem)/1.1 var(--f-head); }
-.h-week-t a { color: var(--ink); text-decoration: none; }
-.h-week-t a:hover { color: var(--accent); }
-.h-week-d { margin: 0; font: 400 1rem/1.75 var(--f-body); color: var(--ink-2); }
-.h-week-m { margin: 0; font: 400 .85rem/1.5 var(--f-ui); color: var(--ink-3); }
-.h-week-go { margin: auto 0 0; padding-top: .9rem; border-top: 1px solid var(--rule); font: 700 .95rem var(--f-ui); }
-.h-week-go a { text-decoration: none; }
-.h-week-go a:hover { text-decoration: underline; }
+/* משבצת-כפתור קומפקטית לפרשת השבוע: שם + תאריך, בלי מוני מקורות */
+a.h-week {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 1 auto;
+  min-height: 52px;
+  min-width: 48px;
+  max-width: 100%;
+  margin: 0;
+  padding: 6px 14px 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--card));
+  color: var(--ink);
+  text-decoration: none;
+  box-sizing: border-box;
+}
+a.h-week:hover .h-week-t, a.h-week:focus-visible .h-week-t { color: var(--accent); }
+a.h-week:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.h-week-sq {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--paper);
+}
+.h-week-sq svg { width: 18px; height: 18px; }
+.h-week-txt { display: flex; flex-direction: column; justify-content: center; gap: 0; min-width: 0; }
+.h-week-k { margin: 0; font: 600 .68rem/1.2 var(--f-ui); color: var(--accent); letter-spacing: 0; }
+.main.home .h-week-t { margin: 0; font: 700 1.05rem/1.2 var(--f-head); color: var(--ink); letter-spacing: 0; }
+.h-week-d { margin: 0; font: 400 .75rem/1.25 var(--f-ui); color: var(--ink-3); }
 
 /* --- שורה משנית: המשך קריאה והזמנה להתאמה, קומפקטיות --- */
 .h-after { display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px var(--col-gap); margin: calc(var(--sec-gap) * -.5) 0 var(--sec-gap); }
@@ -238,16 +270,12 @@ html body #view:is(.home, .lib-home) :is(p, li) { text-align: start; text-align-
   .h-card:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
-  .main.home .h-title { font-size: clamp(2.35rem, 1.55rem + 6.5vw, 3.05rem); line-height: 1.08; }
-  :root[data-style="editorial"] .main.home .h-title { font-size: clamp(2.45rem, 1.6rem + 6.8vw, 3.2rem); }
-  .h-lead { margin-bottom: 1.15rem; row-gap: 14px; }
-  .h-intro { padding-top: 0; }
-  .h-search-l { margin-bottom: .35rem; font-size: .82rem; }
+  .h-lead { margin-bottom: 1rem; gap: 10px; }
+  .h-search-l { margin-bottom: .3rem; font-size: .82rem; }
   .h-search-row { min-height: 48px; }
   .h-search-row > svg { margin-inline: .85rem .35rem; }
   .h-search-row .btn { min-height: 48px; min-width: 4.75rem; padding-inline: 1rem; }
-  .h-week { padding: 16px 16px 14px; gap: .5rem; }
-  .h-week-go { padding-top: .7rem; }
+  a.h-week { width: auto; max-width: 100%; align-self: start; min-height: 48px; padding: 6px 12px 6px 8px; }
   .h-cards { gap: 10px; }
   .h-card { padding: 16px 14px 14px; gap: .4rem; min-height: 7.1rem; }
   .h-card-n { top: 14px; inset-inline-end: 12px; }
@@ -372,8 +400,8 @@ html body #view:is(.home, .lib-home) :is(p, li) { text-align: start; text-align-
    אווירה לפי סגנון — צבע ומשטח בלבד; הצורה, הרשת והגופנים משותפים
    ===================================================================== */
 /* מגזין: קווים שחורים חדים, בלי משטחים צבעוניים */
-:root[data-style="editorial"] .main.home .h-title { font-size: clamp(2.8rem, 1.4rem + 4vw, 4.8rem); line-height: 1.08; }
-:root[data-style="editorial"] .h-week { background: var(--paper-2); border-color: transparent; border-top: 3px solid var(--ink); }
+:root[data-style="editorial"] a.h-week { background: var(--paper-2); border-color: var(--ink); }
+:root[data-style="editorial"] .h-week-sq { background: var(--ink); color: var(--paper); }
 :root[data-style="editorial"] .h-card { border-color: var(--ink); }
 :root[data-style="editorial"] .h-card:hover { box-shadow: 4px 4px 0 var(--ink); }
 :root[data-style="editorial"] .h-row, :root[data-style="editorial"] .main.lib-home .ft-gen, :root[data-style="editorial"] .lib-tabs[role="tablist"] { border-color: var(--ink); }
@@ -381,18 +409,16 @@ html body #view:is(.home, .lib-home) :is(p, li) { text-align: start; text-align-
 :root[data-style="editorial"] .h-search-row { border-color: var(--ink); }
 
 /* אור ועומק: זכוכית כהה וזוהר זהוב */
-:root[data-style="depth"] .main.home .h-title { color: transparent; font-weight: 700; filter: drop-shadow(0 0 22px rgba(255,180,90,.25)); padding-bottom: .08em; }
-:root[data-style="depth"] .h-week { position: relative; overflow: hidden; background: linear-gradient(160deg, rgba(255,196,107,.16), rgba(255,140,60,.04)); border-color: var(--accent-line); border-top-color: var(--accent); box-shadow: var(--shadow); }
-:root[data-style="depth"] .h-week::after { content: ""; position: absolute; inset-block-end: -30%; inset-inline-end: -20%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,186,90,.18), transparent); pointer-events: none; }
-:root[data-style="depth"] .h-week > * { position: relative; z-index: 1; }
+:root[data-style="depth"] a.h-week { background: linear-gradient(160deg, rgba(255,196,107,.16), rgba(255,140,60,.04)); border-color: var(--accent-line); }
 :root[data-style="depth"] .h-card { background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); box-shadow: var(--shadow); }
 :root[data-style="depth"] .h-card:hover { transform: translateY(-2px); border-color: var(--accent-line); box-shadow: 0 20px 50px -22px rgba(255,170,80,.45); }
 :root[data-style="depth"] .h-search-row, :root[data-style="depth"] .main.lib-home .lib-filter { background: rgba(255,255,255,.04); }
 :root[data-style="depth"] .main.lib-home .ft-gen h2 .dot { box-shadow: 0 0 0 3px var(--paper), 0 0 10px var(--glow); }
 
 /* גילוי: משטחים פסטליים בכרטיסים, צבע מלא לפרשת השבוע */
-:root[data-style="discovery"] .h-week { background: var(--lemon); border-color: transparent; border-top-color: var(--accent); color: var(--on-fill); }
-:root[data-style="discovery"] .h-week :is(.h-week-t a, .h-week-d) { color: var(--on-fill); }
+:root[data-style="discovery"] a.h-week { background: var(--lemon); border-color: transparent; color: var(--on-fill); }
+:root[data-style="discovery"] a.h-week :is(.h-week-k, .h-week-t, .h-week-d) { color: var(--on-fill); }
+:root[data-style="discovery"] .h-week-sq { background: var(--ink); color: var(--paper); }
 :root[data-style="discovery"] .h-card { border-color: transparent; background: var(--sky); }
 :root[data-style="discovery"] .h-card:nth-child(2) { background: var(--mint); }
 :root[data-style="discovery"] .h-card:nth-child(3) { background: var(--peach); }
@@ -401,8 +427,6 @@ html body #view:is(.home, .lib-home) :is(p, li) { text-align: start; text-align-
 /* ניגודיות: טקסט קטן על משטח צבוע מקבל צבע טקסט סמנטי; צבע ההדגשה האישי נשאר בקווים ובמסגרות.
    (נמדד: צבע אישי זהוב/כחול ירד ל־3.5–4.0 על לימון/פסטל ועל נייר־2 במגזין) */
 :root[data-style="discovery"] .h-card :is(.h-card-n, .h-card-go),
-:root[data-style="discovery"] .h-week :is(.h-week-k span, .h-week-go a) { color: var(--on-fill); }
-:root[data-style="editorial"] .h-week :is(.h-week-k span:first-child, .h-week-go a) { color: var(--ink); }
 :root[data-style="discovery"] .main.home .h-search .btn.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 :root[data-style="discovery"] .h-search-row { border-width: 2px; border-color: var(--ink); }
 

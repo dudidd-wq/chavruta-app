@@ -5318,7 +5318,7 @@ VIEWS.home = async function (rest, q, ctx) {
   Aside.detach?.();
   const main = $("#view"); main.className = "main home"; main.textContent = "";
   document.title = "חברותא · לימוד במאמרי חסידות";
-  const site = S.core.site || {}, ps = S.core.parshiyot || [];
+  const site = S.core.site || {};
   const today = new Date(), wk = weekParsha(today), wks = weekParshas(today), hd = hebDate(today);
   const [ft, freshFeed] = await Promise.all([
     loadChunk("text/index").catch(() => null),
@@ -5332,8 +5332,8 @@ VIEWS.home = async function (rest, q, ctx) {
   const N = { generated: (freshFeed?.generated || "").slice(0, 10), n: newsItems.length, sources: freshFeed?.sources || 0, top: newsItems };
   const T = site.tree || {};
 
-  /* שער mobile-first: המשך לימוד בראש אם יש, אחר כך פתיח+חיפוש+פרשה, ואז המדורים.
-     הזמנות ההתאמה יורדות לסוף העמוד כדי שלא ידחקו את הכניסות המרכזיות. הספירות מגיעות מהנתונים החיים, בלי מספרים קשיחים. */
+  /* שער mobile-first: בלי כותרת גדולה ובלי קיצורי ספרים. חיפוש + משבצת פרשת השבוע, ואז המדורים.
+     הזמנות ההתאמה בסוף העמוד. הספירות מגיעות מהנתונים החיים, בלי מספרים קשיחים. */
   const bestResume = studyRecent(S.core.docs, readPos, Date.now(), 1)[0];
   const resume = bestResume ? h("a", { class: "h-resume", href: studyHref(bestResume) },
     h("span", { class: "h-resume-k" }, "המשך לימוד"),
@@ -5343,32 +5343,37 @@ VIEWS.home = async function (rest, q, ctx) {
 
   const sin = h("input", { type: "search", name: "q", id: "h-q", placeholder: "ספר, ביאור, מושג או ד״ה…", autocomplete: "off" });
   const search = q => go(mkHash(["search"], q ? { q } : {}));
-  const intro = h("div", { class: "h-intro" },
-    h("h1", { class: "h-title", id: "h-title" }, "לפתוח ספר.", h("br"), "להעמיק יחד."),
-    h("form", { class: "h-search", role: "search", "aria-label": "חיפוש באתר", onsubmit: e => { e.preventDefault(); search(sin.value.trim()); } },
-      h("label", { class: "h-search-l", for: "h-q" }, "חיפוש בספרים ובביאורים"),
-      h("div", { class: "h-search-row" }, icon("i-search"), sin, h("button", { class: "btn primary", type: "submit" }, "חיפוש"))));
-  /* קיצורי החיפוש באים אחרי פרשת השבוע ב־DOM: בנייד הכרטיס צמוד לטופס החיפוש, ובדסקטופ ה־CSS מחזיר אותם לעמודת הפתיח */
-  const quick = h("p", { class: "h-quick" },
-    ...["תניא", "לקוטי תורה", "המשך תער״ב"].map(t => h("a", { href: mkHash(["search"], { q: t }) }, t)));
+  const searchForm = h("form", { class: "h-search", role: "search", "aria-label": "חיפוש באתר", onsubmit: e => { e.preventDefault(); search(sin.value.trim()); } },
+    h("label", { class: "h-search-l", for: "h-q" }, "חיפוש בספרים ובביאורים"),
+    h("div", { class: "h-search-row" }, icon("i-search"), sin, h("button", { class: "btn primary", type: "submit" }, "חיפוש")));
 
-  const weekCard = (() => {
-    if (!wk) return h("aside", { class: "h-week", "aria-labelledby": "h-week" },
-      h("p", { class: "h-week-k" }, h("span", null, "לימוד יומי"), hd ? h("span", null, hd) : null),
-      h("h2", { id: "h-week", class: "h-week-t" }, h("a", { href: mkHash(["daily"]) }, "תניא, תורה אור ולקוטי תורה")),
-      h("p", { class: "h-week-d" }, "אין פרשה רגילה השבוע."),
-      h("p", { class: "h-week-go" }, h("a", { href: mkHash(["daily"]) }, "ללימוד היומי ←")));
-    const P = parshaInfo(wk), href = parshaHrefOf(wk);
+  const weekSq = () => h("span", { class: "h-week-sq", "aria-hidden": "true" }, icon("n-daily"));
+  const weekTile = (() => {
+    if (!wk) {
+      const href = mkHash(["daily"]);
+      const aria = "לימוד יומי" + (hd ? ", " + hd : "");
+      return h("a", { class: "h-week", href, "aria-label": aria },
+        weekSq(),
+        h("span", { class: "h-week-txt" },
+          h("span", { class: "h-week-k" }, "לימוד יומי"),
+          h("span", { id: "h-week", class: "h-week-t" }, "תניא וליקוטי תורה"),
+          hd ? h("span", { class: "h-week-d" }, hd) : null));
+    }
+    const href = parshaHrefOf(wk);
     const extra = wks.length > 1 ? wks.slice(1).map(x => "–" + x).join("") : "";
-    const meta = [P.chains.length ? `${fmt(P.chains.length)} שרשראות` : "", P.src ? `${fmt(P.src)} מקורות` : ""].filter(Boolean).join(" · ");
-    return h("aside", { class: "h-week", "aria-labelledby": "h-week" },
-      h("p", { class: "h-week-k" }, h("span", null, "פרשת השבוע"), h("span", null, hd || "ספר " + P.book)),
-      h("h2", { id: "h-week", class: "h-week-t" }, h("a", { href }, wk + extra)),
-      h("p", { class: "h-week-d" }, STAGE_LABEL[P.stage]),
-      meta ? h("p", { class: "h-week-m" }, meta) : null,
-      h("p", { class: "h-week-go" }, h("a", { href }, "ללימוד הפרשה ←")));
+    const name = wk + extra;
+    const aria = "פרשת השבוע: " + name + (hd ? ", " + hd : "");
+    return h("a", { class: "h-week", href, "aria-label": aria },
+      weekSq(),
+      h("span", { class: "h-week-txt" },
+        h("span", { class: "h-week-k" }, "פרשת השבוע"),
+        h("span", { id: "h-week", class: "h-week-t" }, name),
+        hd ? h("span", { class: "h-week-d" }, hd) : null));
   })();
-  const lead = h("section", { class: "h-lead", "aria-labelledby": "h-title" }, intro, weekCard, quick);
+
+  const lead = h("section", { class: "h-lead", "aria-labelledby": "h-title" },
+    h("h1", { class: "sr-only", id: "h-title" }, "חברותא"),
+    searchForm, weekTile);
 
   const card = (ord, href, title, desc, go) => h("li", { class: "h-card" },
     h("p", { class: "h-card-n", "aria-hidden": "true" }, ord),
