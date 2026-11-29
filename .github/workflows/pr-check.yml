@@ -31,6 +31,9 @@ jobs:
       - name: Validate HTML, JSON, and content guard
         run: python tools/ci/pr_check.py
 
+      - name: Shared content counts stay consistent across sections
+        run: python tools/app/content_counts.py --app-root . --check
+
       - name: Syntax-check JavaScript
         run: |
           node --check status.js
@@ -39,6 +42,7 @@ jobs:
           node --check daily-anchors.js
           node --check data/cite-resolutions.js
           node --check data/text/index.js
+          node --check data/content-counts.js
           node --check data/text/map.js
           node --check sw.js
 

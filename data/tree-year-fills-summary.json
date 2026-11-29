@@ -1,0 +1,15 @@
+{
+  "built": "2026-11-29",
+  "before_dated": 28336,
+  "filled": 8924,
+  "after_dated": 37260,
+  "after_undated": 39070,
+  "methods": {
+    "title": 2220,
+    "book": 298,
+    "subtitle": 6406
+  },
+  "version": "6e59f1ad30a8b78c",
+  "confidence": "מדויק",
+  "n_items": 8924
+}
