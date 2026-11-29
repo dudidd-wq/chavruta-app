@@ -953,6 +953,108 @@ body:has(.tts) { padding-bottom: 7rem; }
 .tree-col{columns:2 14rem;column-gap:1.5rem;margin:.25rem 0 .75rem;padding-inline-start:1.1rem;font-size:.9rem}
 .tree-col li{break-inside:avoid;margin:.1rem 0}
 
+/* ציר זמן בעץ וזמן — סיכום דורות, פתיחה לפי דרישה */
+.tree-time { margin: .45rem 0 1rem; }
+.tree-time-slot { margin: 0 0 .55rem; }
+.tree-time .sec-h { margin: 0 0 .15rem; }
+.tree-time .sec-h h2 { font-size: 1.12rem; margin: 0; }
+.tree-time-note { max-width: 46rem; margin: 0 0 .45rem; font-size: .86rem; }
+.tree-time-gens {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--r2);
+  background: var(--card);
+  overflow: hidden;
+}
+.tree-time-gen + .tree-time-gen,
+.tree-time-list > li + li,
+.tree-time-book + .tree-time-book,
+.tree-time-sub .tree-time-gen + .tree-time-gen { border-top: 1px solid var(--rule); }
+.tree-time-all {
+  margin-top: .5rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--r2);
+  background: var(--card);
+}
+.tree-time-row,
+.tree-time-all-sum {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  grid-template-areas:
+    "chv dot name years"
+    "chv dot meta bar";
+  column-gap: .45rem;
+  row-gap: .12rem;
+  align-items: center;
+  padding: .42rem .65rem .42rem .5rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+}
+.tree-time-row::-webkit-details-marker,
+.tree-time-all-sum::-webkit-details-marker { display: none; }
+.tree-time-row::before,
+.tree-time-all-sum::before {
+  content: "▸";
+  grid-area: chv;
+  color: var(--ink-3);
+  font-size: .72em;
+  line-height: 1;
+}
+.tree-time-gen[open] > .tree-time-row::before,
+.tree-time-dec[open] > .tree-time-row::before,
+.tree-time-book[open] > .tree-time-row::before,
+.tree-time-all[open] > .tree-time-all-sum::before { content: "▾"; }
+.tree-time-row:hover,
+.tree-time-all-sum:hover { background: color-mix(in srgb, var(--accent-soft, var(--rule)) 55%, transparent); }
+.tree-time-row .dot { grid-area: dot; }
+.tree-time-name { grid-area: name; font-size: .95rem; line-height: 1.25; font-weight: 650; min-width: 0; }
+.tree-time-yrs { grid-area: years; font-size: .75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tree-time-meta { grid-area: meta; font-size: .75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; min-width: 0; }
+.tree-time-scale {
+  grid-area: bar;
+  display: block;
+  height: .34rem;
+  background: var(--rule);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: .08rem;
+}
+.tree-time-scale i {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  background: var(--accent, currentColor);
+  border-radius: 99px;
+}
+.tree-time-all-sum {
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "chv name years";
+  font-weight: 650;
+}
+.tree-time-all-sum small { grid-area: years; font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tree-time-panel { padding: .4rem .65rem .65rem; background: color-mix(in srgb, var(--paper) 72%, var(--card)); }
+.tree-time-sub { margin: .15rem 0 .2rem; }
+.tree-time-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: var(--r1, 6px); overflow: hidden; background: var(--card); }
+.tree-time-list + .tree-time-list { border-top: 0; border-radius: 0 0 var(--r1, 6px) var(--r1, 6px); }
+.tree-time-chips { display: flex; flex-wrap: wrap; gap: .35rem; max-height: 9rem; overflow: auto; }
+.tree-time-clip { max-height: min(40vh, 16rem); overflow: auto; }
+.tree-time-ulist { list-style: none; margin: 0; padding: 0; }
+.tree-time-ulist li { padding: .35rem 0; border-bottom: 1px dotted var(--rule); }
+.tree-time-ulist li:last-child { border-bottom: 0; }
+.tree-time-links { margin: .45rem 0 0; }
+.tree-time-more { margin: .4rem 0 0; font-size: .86rem; }
+@media (min-width: 640px) {
+  .tree-time-row {
+    grid-template-columns: auto auto minmax(7rem, 13rem) auto 1fr minmax(6rem, 9rem);
+    grid-template-areas: "chv dot name years meta bar";
+    padding: .4rem .8rem;
+  }
+  .tree-time-scale { margin-top: 0; height: .4rem; }
+  .tree-time-name { font-size: 1rem; }
+}
 
 /* ===== עמוד פרשה ושער האתר (רכיבי הכרטיסים עצמם — ב־tools/site/design.css) ===== */
 .main.parsha { max-width: 56rem; }
