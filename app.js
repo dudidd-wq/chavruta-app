@@ -132,7 +132,7 @@ function loadChunk(name) {
     if (name === "sheets") query.set("v", document.querySelector('meta[name="chavruta-sheets-version"]')?.content || "sheets");
     if (name === "learning") query.set("v", document.querySelector('meta[name="chavruta-learning-version"]')?.content || "learning");
     if (name === "new") query.set("v", newsVersion + "-" + Math.floor(Date.now() / 300000));
-    if (name === "core" || name === "content-counts" || name === "tree" || name === "book-catalog" || /^tree-(?:u[0-9]+|t)$/.test(name)) query.set("v", document.querySelector('meta[name="chavruta-tree-version"]')?.content || "tree");
+    if (name === "core" || name === "content-counts" || name === "tree" || name === "book-catalog" || /^tree-(?:u[0-9]+|t|years)$/.test(name)) query.set("v", document.querySelector('meta[name="chavruta-tree-version"]')?.content || "tree");
     if (name === "core" || name === "content-counts" || name === "links" || name === "search" || name === "parsha" || name.startsWith("topics") || name.startsWith("b:")) query.set("v", document.querySelector('meta[name="chavruta-corpus-version"]')?.content || document.querySelector('meta[name="chavruta-tree-version"]')?.content || "corpus");
     if (name === "cite-resolutions" || name.startsWith("cite-text-") || name === "kab-citers" || name === "kabbalah" || name === "corr-links" || name === "cite-backlinks") query.set("v", document.querySelector('script[src^="app.js?v="]')?.getAttribute("src")?.split("?v=")[1] || "cite");
     if (name.startsWith("text/")) query.set("v", typeof ftVersion === "function" ? ftVersion(name) : "text");
@@ -4110,16 +4110,111 @@ VIEWS.tree = async function (rest, q, ctx) {
   if (kind === "r") return treeRebbe(main, T, +id, q);
   if (kind === "b") return treeBook(main, T, +id, q, ctx);
   if (kind === "p") { go(mkHash(["parsha", decodeURIComponent(id || "")]), true); return; }   // כתובת ישנה → עמוד הפרשה
-  return treeHome(main, T, q);
+  if (kind === "y") return treeYear(main, T, id, q, ctx);
+  return treeHome(main, T, q, ctx);
 };
 
-function treeHome(main, T, q) {
+/* שנות חיים ונשיאות המקובלות, לציר הדורות. שנות היחידות (כשיש) מופיעות בהיסטוגרמה בנפרד, מ־data/tree-years.js. */
+const TREE_REBBE_SPAN = [[5458, 5520], [5460, 5533], [5505, 5573], [5534, 5588], [5549, 5626], [5594, 5643], [5621, 5680], [5640, 5710], [5662, 5754]];
+const treeYearLabel = y => (typeof hebYear === "function" ? hebYear(y) : String(y));
+const treeDecade = y => Math.floor(Number(y) / 10) * 10;
+
+function treeTimeSection(T, Y) {
+  const gens = h("ol", { class: "tree-time-gens", "aria-label": "דורות משלשלת החסידות" });
+  for (let r = 0; r < 9; r++) {
+    const name = T.rebbeim[r]; if (!name) continue;
+    const span = TREE_REBBE_SPAN[r];
+    const n = (T.rcount[r] || {}).n || 0;
+    gens.append(h("li", null, h("a", { class: "tree-time-st", href: mkHash(["tree", "r", r]) },
+      treeDot(r),
+      h("b", null, name),
+      span ? h("small", null, treeYearLabel(span[0]) + "–" + treeYearLabel(span[1])) : null,
+      h("span", null, n.toLocaleString("he") + " יחידות"))));
+  }
+  const wrap = h("section", { class: "tree-time", "aria-label": "ציר זמן" },
+    h("div", { class: "sec-h" }, h("h2", null, "ציר הזמן")),
+    h("p", { class: "muted" }, "בחרו דור, או עשור שיש לו תאריך ביחידות הקטלוג."),
+    gens);
+  if (Y && Y.rows && Y.rows.length) {
+    wrap.append(treeYearBars(Y), h("p", { class: "muted tree-time-note" },
+      `${Number(Y.dated || 0).toLocaleString("he")} יחידות עם שנה ידועה, מ${treeYearLabel(Y.ymin)} עד ${treeYearLabel(Y.ymax)}. ${Number(Y.undated || 0).toLocaleString("he")} יחידות בלי שנה מופיעות בדפי הספרים.`));
+  }
+  return wrap;
+}
+
+function treeYearBars(Y) {
+  const bins = new Map();
+  let max = 1;
+  for (const row of Y.rows) {
+    const y = row[0], tot = row.slice(1).reduce((a, b) => a + (b || 0), 0);
+    const d = treeDecade(y);
+    const bin = bins.get(d) || { n: 0 };
+    bin.n += tot;
+    bins.set(d, bin);
+    if (bin.n > max) max = bin.n;
+  }
+  const ol = h("ol", { class: "tree-time-years", "aria-label": "יחידות לפי עשור" });
+  for (const d of [...bins.keys()].sort((a, b) => a - b)) {
+    const n = bins.get(d).n, ht = Math.max(4, Math.round(52 * n / max));
+    const label = treeYearLabel(d) + "–" + treeYearLabel(d + 9);
+    ol.append(h("li", null, h("a", {
+      class: "tree-time-bar",
+      href: mkHash(["tree", "y", d + "-" + (d + 9)]),
+      title: label + " · " + n.toLocaleString("he") + " יחידות",
+      "aria-label": label + ", " + n.toLocaleString("he") + " יחידות",
+      style: { "--h": ht + "px" }
+    }, h("span", { class: "tree-time-col", "aria-hidden": "true" }), h("small", null, treeYearLabel(d)))));
+  }
+  return ol;
+}
+
+async function treeYear(main, T, range, q, ctx) {
+  const raw = decodeURIComponent(range || "");
+  const m = /^(\d{4})(?:-(\d{4}))?$/.exec(raw);
+  if (!m) { main.append(h("div", { class: "empty" }, "לא נמצא")); return; }
+  const y1 = +m[1], y2 = m[2] ? +m[2] : y1;
+  const title = y1 === y2 ? treeYearLabel(y1) : treeYearLabel(y1) + "–" + treeYearLabel(y2);
+  document.title = title + " · עץ וזמן · חברותא";
+  treeHead(main, title, [[title, null]], `${title} · יחידות בעץ שיש להן שנה בקטלוג.`);
+  const wait = h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען יחידות לפי שנה…");
+  main.append(wait);
+  let Y;
+  try { Y = await loadChunk("tree-years"); } catch (e) { wait.replaceWith(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את ציר הזמן"), String(e.message || e))); return; }
+  if (ctx && !ctx.alive()) return;
+  const ids = [];
+  const yearChips = [];
+  for (let y = y1; y <= y2; y++) {
+    const list = (Y.ids && Y.ids[String(y)]) || [];
+    if (list.length) { ids.push(...list); yearChips.push([y, list.length]); }
+  }
+  try { await treeEnsure(T, ids); } catch (e) { wait.replaceWith(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את היחידות"), String(e.message || e))); return; }
+  if (ctx && !ctx.alive()) return;
+  wait.remove();
+  if (yearChips.length > 1) {
+    main.append(h("div", { class: "chips" }, yearChips.map(([y, n]) => h("a", { class: "fchip", href: mkHash(["tree", "y", y]) }, treeYearLabel(y), h("small", null, n.toLocaleString("he"))))));
+  }
+  const box = h("div");
+  let page = 0;
+  const draw = () => {
+    const shown = ids.slice(0, (page + 1) * TREE_PAGE);
+    box.replaceChildren(h("p", { class: "muted" }, `${ids.length.toLocaleString("he")} יחידות`), treeTable(T, shown, true));
+    if (shown.length < ids.length) box.append(h("p", null, h("button", { class: "btn", type: "button", onclick: () => { page++; draw(); } }, "עוד יחידות")));
+  };
+  draw();
+  main.append(box);
+  window.scrollTo(0, 0);
+}
+
+async function treeHome(main, T, q, ctx) {
   document.title = "עץ וזמן · חברותא";
   treeHead(main, "עץ וזמן", [], `${T.nunits.toLocaleString("he")} יחידות · ${T.series.length} סדרות, מהבעש״ט עד הרבי.`);
   main.append(pageInfo(
     `קטלוג המיקום של תורת רבותינו נשיאינו: לכל יחידה — ספר, כרך, עמוד ושנה, וקישור למקום שבו היא נמצאת ברשת. העץ נבנה מספריית חב״ד, ממפתחות הכרכים בהיברובוקס, מ־maamarim.com ומקונטרסי קה״ת; רשימת הסדרות והכרכים הושלמה מחב״דפדיה.`,
     `עדכון אחרון: ${T.built.split("-").reverse().join(".")}. מוצגים רישומי הקטלוג והמקורות שנאספו. רישום כרך או קישור לעותק אינם אישור להשלמת המיפוי או הטקסט.`,
-    h("p", null, "הספרים שלמטה מסודרים מהבעש״ט עד הרבי. ציר זמן מפורט יתווסף כאן בשלב הבא. ", h("a", { href: mkHash(["learn"]) }, "לשערי הלימוד ←"))));
+    h("p", null, "הספרים שלמטה מסודרים מהבעש״ט עד הרבי. ", h("a", { href: mkHash(["learn"]) }, "לשערי הלימוד ←"))));
+  let kabCounts;
+  const timeSlot = h("div", { class: "tree-time-slot" }, h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען את ציר הזמן…"));
+  main.append(timeSlot);
   // חיפוש בכותרות
   const inp = h("input", { type: "search", class: "tree-q", placeholder: "חיפוש ד״ה או כותרת בכל העץ…", value: q.get("q") || "", "aria-label": "חיפוש בעץ הידע" });
   const res = h("div", { class: "tree-res" });
@@ -4139,6 +4234,7 @@ function treeHome(main, T, q) {
   // הרבנים
   const grid = h("div", { class: "tree-grid" });
   T.rebbeim.forEach((name, r) => {
+    if (r >= 9 || name === "קבלה") return;
     const { n, g: cnt } = T.rcount[r] || { n: 0, g: {} };
     const ser = T.series.filter(s => s.r === r);
     const vols = ser.reduce((a, s) => a + (typeof s.nv === "number" ? s.nv : 0), 0);
@@ -4150,7 +4246,9 @@ function treeHome(main, T, q) {
   main.append(h("div", { class: "sec-h" }, h("h2", null, "ספרי רבותינו נשיאינו")), grid);
   main.append(h("div", { class: "sec-h" }, h("h2", null, "ספרי הקבלה — מקורות קודמים")),
     h("a", { class: "tree-card", href: mkHash(["tree", "k"]) }, h("div", { class: "tc-h" }, h("b", null, "עץ הקבלה")),
-      h("div", { class: "tc-n" }, h("span", null, "זהר · תקו״ז · ע״ח · פע״ח · פרדס · של״ה · שער הכוונות · שער הפסוקים · ספר יצירה · ועוד"))));
+      (kabCounts = h("div", { class: "tc-n" }, h("span", null, "זהר · תקו״ז · ע״ח · פע״ח · פרדס · של״ה · שער הכוונות · שער הפסוקים · ספר יצירה · ועוד")))));
+  let kabShelf = T.series.some(s => s.r === 9) ? h("p", { class: "muted" }, h("a", { href: mkHash(["tree", "r", 9]) }, "ספרי קבלה לקריאה ←")) : null;
+  if (kabShelf) main.append(kabShelf);
   // הפרשות — לפי ספר
   const ps = Object.keys(T.pcount || {});
   if (ps.length) {
@@ -4170,6 +4268,18 @@ function treeHome(main, T, q) {
     h("a", { class: "tree-card", href: mkHash(["tree", "m"]) }, h("div", { class: "tc-h" }, h("b", null, "מועדים · נ״ך · תחומים")),
       h("div", { class: "tc-n" }, h("span", null, "ראש השנה · סוכות · חנוכה · פורים · פסח · שבועות · י״ט כסלו · י״ב תמוז · תהלים · ישעיה · שיר השירים · מאמרי חז״ל · ועוד"))));
   if (q.get("q")) doSearch();
+  (async () => {
+    let Y = null, K = null;
+    try { [Y, K] = await Promise.all([loadChunk("tree-years").catch(() => null), loadChunk("kabbalah").catch(() => null)]); } catch (_) {}
+    if (ctx && !ctx.alive()) return;
+    timeSlot.replaceChildren(treeTimeSection(T, Y));
+    if (K && kabCounts) {
+      kabCounts.replaceChildren(
+        h("span", null, h("strong", null, Number(K.nunits || 0).toLocaleString("he")), " יחידות רשומות"),
+        h("span", null, h("strong", null, (K.works || []).length.toLocaleString("he")), " ספרים"),
+        h("span", null, h("strong", null, Number(K.total || 0).toLocaleString("he")), " הפניות"));
+    }
+  })();
 }
 
 function treeRebbe(main, T, r, q) {

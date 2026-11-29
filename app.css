@@ -953,6 +953,76 @@ body:has(.tts) { padding-bottom: 7rem; }
 .tree-col{columns:2 14rem;column-gap:1.5rem;margin:.25rem 0 .75rem;padding-inline-start:1.1rem;font-size:.9rem}
 .tree-col li{break-inside:avoid;margin:.1rem 0}
 
+/* ציר זמן בעץ וזמן */
+.tree-time { margin: 1.1rem 0 1.5rem; }
+.tree-time-slot { margin: 0 0 .4rem; }
+.tree-time-gens {
+  display: flex;
+  gap: .55rem;
+  overflow-x: auto;
+  list-style: none;
+  margin: .2rem 0 0;
+  padding: .15rem .1rem .55rem;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+.tree-time-gens li { flex: 0 0 auto; scroll-snap-align: start; }
+.tree-time-st {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .15rem;
+  box-sizing: border-box;
+  min-width: 8.4rem;
+  min-height: 48px;
+  padding: .7rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--r2);
+  background: var(--card);
+  color: var(--ink);
+  text-decoration: none;
+}
+.tree-time-st:hover { border-color: var(--accent-line); }
+.tree-time-st b { font-size: 1rem; line-height: 1.25; }
+.tree-time-st small, .tree-time-st span { font-size: .82rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tree-time-years {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  overflow-x: auto;
+  list-style: none;
+  margin: 1rem 0 .25rem;
+  padding: 0 .1rem .35rem;
+  min-height: 5rem;
+}
+.tree-time-years li { flex: 1 0 1.7rem; min-width: 1.7rem; }
+.tree-time-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .2rem;
+  width: 100%;
+  min-height: 48px;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+.tree-time-col {
+  display: block;
+  width: 70%;
+  min-width: 8px;
+  height: var(--h, 8px);
+  border-radius: 3px 3px 0 0;
+  background: var(--accent, currentColor);
+  opacity: .8;
+}
+.tree-time-bar small { font-size: .68rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.tree-time-note { max-width: 46rem; }
+@media (max-width: 600px) {
+  .tree-time-st { min-width: 7.6rem; padding: .65rem .7rem; }
+  .tree-time-years li { flex-basis: 1.85rem; min-width: 1.85rem; }
+}
+
 
 /* ===== עמוד פרשה ושער האתר (רכיבי הכרטיסים עצמם — ב־tools/site/design.css) ===== */
 .main.parsha { max-width: 56rem; }
