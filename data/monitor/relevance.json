@@ -2301,5 +2301,42 @@
     "why": "חדשות/אירועים: רשימת התוועדויות י״ט כסלו בקהילות. הדף חסום (Cloudflare) גם מהמחשב; נבדק לפי תיאור ה־RSS.",
     "source_url": "https://anash.org/yud-tes-kislev-farbrengens-in-crown-heights-and-beyond/",
     "checked_at": "2026-11-27T13:20:00+00:00"
+  },
+  "fb0835109cd0c7a8": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחת וישב מלקוטי שיחות חלק ג׳ במסגרת SIE Weekly; אומת בשער ה־PDF.",
+    "source_url": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "53c3b69130e3f10b": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כוישב לקוטי שיחות חלק ג׳, ונשמר כרשומה המזוהה fb0835109cd0c7a8.",
+    "duplicate_of": "fb0835109cd0c7a8",
+    "checked_at": "2026-11-29T13:10:00+00:00",
+    "source_url": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view"
+  },
+  "8a9b8b9c7385a586": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) למאמר ד״ה פדה בשלום נפשי שנאמר בי״ט כסלו תשכ״ו, מתוך קונטרס י״ט כסלו. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־3-), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/11/28/17-kuntres-19-kislev-the-power-of-chassidim-3/",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "985b55b8ea6a410f": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת היסטוריה על שלושה בתי כנסת חסידיים בטבריה; אינה פרסום מקור או ביאור של מאמר, שיחה או מכתב מסוימים. הדף נפתח.",
+    "source_url": "https://www.chabad.org/article.asp?aid=7632435",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "71df1301afd75474": {
+    "cls": "גיליון",
+    "why": "קובץ הערות התמימים ואנ״ש 770, גיליון ז (תריד), וישלח תשפ״ז: קטע דבר מלכות ש״פ וישלח תשנ״ב והערות, כולל הערה בחסידות על המשך תרס״ו; בלי פרסום ראשון. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28334.htm",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "65a632d87e02a04c": {
+    "cls": "לא רלוונטי",
+    "why": "ידיעה על העלאת מהדורת ״תניא השלם״, שיצאה בדפוס בשנה שעברה, לאתר לה״ק ול־Chabad.ai; זמינות מקוונת של ספר קיים (כלי/מאגר) ולא פרסום כתוב חדש. הכתבה נפתחה.",
+    "source_url": "https://anash.org/after-selling-out-80000-copies-tanya-hasholeim-goes-online/",
+    "checked_at": "2026-11-29T13:10:00+00:00"
   }
 }
