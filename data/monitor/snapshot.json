@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:23:10+00:00",
+ "generated_at": "2026-11-29T13:30:48+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T13:21:50+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:50+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T13:21:50+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T13:21:50+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:50+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-11-29T13:21:50+00:00"
+   "last_success_at": "2026-11-29T13:29:36+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T13:21:51+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:51+00:00",
+   "checked_at": "2026-11-29T13:29:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-11-29T13:21:51+00:00"
+   "last_success_at": "2026-11-29T13:29:36+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:52+00:00",
+   "checked_at": "2026-11-29T13:29:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-11-29T13:21:52+00:00"
+   "last_success_at": "2026-11-29T13:29:37+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:53+00:00",
+   "checked_at": "2026-11-29T13:29:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:21:53+00:00"
+   "last_success_at": "2026-11-29T13:29:39+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:55+00:00",
+   "checked_at": "2026-11-29T13:29:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:21:55+00:00"
+   "last_success_at": "2026-11-29T13:29:41+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:57+00:00",
+   "checked_at": "2026-11-29T13:29:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:21:57+00:00"
+   "last_success_at": "2026-11-29T13:29:43+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:21:58+00:00",
+   "checked_at": "2026-11-29T13:29:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -650,7 +650,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-11-29T13:21:58+00:00"
+   "last_success_at": "2026-11-29T13:29:44+00:00"
   },
   {
    "id": "chabadzoom",
@@ -664,7 +664,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:00+00:00",
+   "checked_at": "2026-11-29T13:29:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -859,7 +859,7 @@
     }
    ],
    "total": 568,
-   "last_success_at": "2026-11-29T13:22:00+00:00"
+   "last_success_at": "2026-11-29T13:29:46+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -873,7 +873,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:07+00:00",
+   "checked_at": "2026-11-29T13:29:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -886,7 +886,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-29T13:22:07+00:00"
+   "last_success_at": "2026-11-29T13:29:49+00:00"
   },
   {
    "id": "avita",
@@ -900,7 +900,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:09+00:00",
+   "checked_at": "2026-11-29T13:29:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -918,7 +918,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:09+00:00",
+   "checked_at": "2026-11-29T13:29:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -940,7 +940,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-11-29T13:22:09+00:00"
+   "last_success_at": "2026-11-29T13:29:51+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -954,7 +954,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:10+00:00",
+   "checked_at": "2026-11-29T13:29:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1128,7 +1128,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:22:10+00:00"
+   "last_success_at": "2026-11-29T13:29:53+00:00"
   },
   {
    "id": "soulwords",
@@ -1142,7 +1142,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:12+00:00",
+   "checked_at": "2026-11-29T13:29:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1212,7 +1212,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-11-29T13:22:12+00:00"
+   "last_success_at": "2026-11-29T13:29:54+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1226,7 +1226,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:13+00:00",
+   "checked_at": "2026-11-29T13:29:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1323,7 +1323,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-11-29T13:22:13+00:00"
+   "last_success_at": "2026-11-29T13:29:55+00:00"
   },
   {
    "id": "pls",
@@ -1337,7 +1337,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:15+00:00",
+   "checked_at": "2026-11-29T13:29:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1535,7 +1535,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-11-29T13:22:15+00:00"
+   "last_success_at": "2026-11-29T13:29:56+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1549,7 +1549,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:16+00:00",
+   "checked_at": "2026-11-29T13:29:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1583,7 +1583,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-11-29T13:22:16+00:00"
+   "last_success_at": "2026-11-29T13:29:58+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1597,7 +1597,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:17+00:00",
+   "checked_at": "2026-11-29T13:29:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1680,7 +1680,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-11-29T13:22:17+00:00"
+   "last_success_at": "2026-11-29T13:29:59+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1694,7 +1694,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:18+00:00",
+   "checked_at": "2026-11-29T13:30:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1916,7 +1916,7 @@
     }
    ],
    "total": 1563,
-   "last_success_at": "2026-11-29T13:22:18+00:00"
+   "last_success_at": "2026-11-29T13:30:00+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1930,7 +1930,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:22+00:00",
+   "checked_at": "2026-11-29T13:30:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2352,7 +2352,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-11-29T13:22:22+00:00"
+   "last_success_at": "2026-11-29T13:30:03+00:00"
   },
   {
    "id": "neirot",
@@ -2366,7 +2366,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:22+00:00",
+   "checked_at": "2026-11-29T13:30:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2428,7 +2428,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:22:22+00:00"
+   "last_success_at": "2026-11-29T13:30:03+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2442,7 +2442,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:24+00:00",
+   "checked_at": "2026-11-29T13:30:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2536,7 +2536,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-11-29T13:22:24+00:00"
+   "last_success_at": "2026-11-29T13:30:06+00:00"
   },
   {
    "id": "melukat",
@@ -2550,7 +2550,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:26+00:00",
+   "checked_at": "2026-11-29T13:30:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2612,7 +2612,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-11-29T13:22:26+00:00"
+   "last_success_at": "2026-11-29T13:30:07+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2626,7 +2626,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:27+00:00",
+   "checked_at": "2026-11-29T13:30:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2960,7 +2960,7 @@
     }
    ],
    "total": 376,
-   "last_success_at": "2026-11-29T13:22:27+00:00"
+   "last_success_at": "2026-11-29T13:30:08+00:00"
   },
   {
    "id": "wellsprings",
@@ -2974,7 +2974,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:28+00:00",
+   "checked_at": "2026-11-29T13:30:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3020,7 +3020,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-11-29T13:22:28+00:00"
+   "last_success_at": "2026-11-29T13:30:10+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3034,7 +3034,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:29+00:00",
+   "checked_at": "2026-11-29T13:30:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3368,7 +3368,7 @@
     }
    ],
    "total": 1440,
-   "last_success_at": "2026-11-29T13:22:29+00:00"
+   "last_success_at": "2026-11-29T13:30:11+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3382,7 +3382,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:35+00:00",
+   "checked_at": "2026-11-29T13:30:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3394,8 +3394,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-11-29T13:22:35+00:00"
+   "total": 1,
+   "last_success_at": "2026-11-29T13:30:16+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3409,7 +3409,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:36+00:00",
+   "checked_at": "2026-11-29T13:30:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3436,7 +3436,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-11-29T13:22:36+00:00"
+   "last_success_at": "2026-11-29T13:30:16+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3449,7 +3449,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:37+00:00",
+   "checked_at": "2026-11-29T13:30:17+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3466,7 +3466,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:37+00:00",
+   "checked_at": "2026-11-29T13:30:17+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3483,7 +3483,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:37+00:00",
+   "checked_at": "2026-11-29T13:30:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3510,7 +3510,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-11-29T13:22:37+00:00"
+   "last_success_at": "2026-11-29T13:30:17+00:00"
   },
   {
    "id": "lchaim",
@@ -3523,7 +3523,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:38+00:00",
+   "checked_at": "2026-11-29T13:30:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3599,7 +3599,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:22:38+00:00"
+   "last_success_at": "2026-11-29T13:30:18+00:00"
   },
   {
    "id": "one_point",
@@ -3612,7 +3612,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:40+00:00",
+   "checked_at": "2026-11-29T13:30:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3653,7 +3653,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:22:40+00:00"
+   "last_success_at": "2026-11-29T13:30:19+00:00"
   },
   {
    "id": "derher",
@@ -3666,7 +3666,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:41+00:00",
+   "checked_at": "2026-11-29T13:30:21+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3683,7 +3683,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:41+00:00",
+   "checked_at": "2026-11-29T13:30:21+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3700,7 +3700,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:41+00:00",
+   "checked_at": "2026-11-29T13:30:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3804,7 +3804,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-11-29T13:22:41+00:00"
+   "last_success_at": "2026-11-29T13:30:21+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3817,7 +3817,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:43+00:00",
+   "checked_at": "2026-11-29T13:30:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3834,7 +3834,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:43+00:00",
+   "checked_at": "2026-11-29T13:30:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3896,7 +3896,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-29T13:22:43+00:00"
+   "last_success_at": "2026-11-29T13:30:23+00:00"
   },
   {
    "id": "anash",
@@ -3909,18 +3909,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:44+00:00",
+   "checked_at": "2026-11-29T13:30:24+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=734201",
-     "title": "Today: Kolel Farbrengen with Harav Heller",
-     "url": "https://anash.org/today-kolel-farbrengen-with-harav-heller-2/",
-     "date": "Sun, 29 Nov 2026 13:10:16 +0000",
-     "blurb": "The annual Yud Tes Kislev seuda and farbrengen with Harav Yosef Heller will take place this afternoon in the Crown Heights Kolel and is open to all Kolel alumni.",
-     "first_seen": "2026-11-29T13:22:44+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=734201",
@@ -4508,7 +4499,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-11-29T13:22:44+00:00"
+   "last_success_at": "2026-11-29T13:30:24+00:00"
   },
   {
    "id": "collive",
@@ -4521,7 +4512,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:45+00:00",
+   "checked_at": "2026-11-29T13:30:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4538,7 +4529,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:45+00:00",
+   "checked_at": "2026-11-29T13:30:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4555,7 +4546,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:45+00:00",
+   "checked_at": "2026-11-29T13:30:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4624,7 +4615,7 @@
     }
    ],
    "total": 18,
-   "last_success_at": "2026-11-29T13:22:45+00:00"
+   "last_success_at": "2026-11-29T13:30:25+00:00"
   },
   {
    "id": "abc770",
@@ -4637,7 +4628,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:47+00:00",
+   "checked_at": "2026-11-29T13:30:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4683,7 +4674,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T13:22:47+00:00"
+   "last_success_at": "2026-11-29T13:30:27+00:00"
   },
   {
    "id": "kehot",
@@ -4696,7 +4687,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T13:22:52+00:00",
+   "checked_at": "2026-11-29T13:30:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5406,7 +5397,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-11-29T13:22:52+00:00"
+   "last_success_at": "2026-11-29T13:30:29+00:00"
   }
  ],
  "browser_checks": {
