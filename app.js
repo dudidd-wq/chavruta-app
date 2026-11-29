@@ -4114,58 +4114,254 @@ VIEWS.tree = async function (rest, q, ctx) {
   return treeHome(main, T, q, ctx);
 };
 
-/* שנות חיים ונשיאות המקובלות, לציר הדורות. שנות היחידות (כשיש) מופיעות בהיסטוגרמה בנפרד, מ־data/tree-years.js. */
+/* שנות חיים ונשיאות המקובלות, לציר הדורות. שנות היחידות (כשיש) נפתחות לפי דרישה מ־data/tree-years.js. */
 const TREE_REBBE_SPAN = [[5458, 5520], [5460, 5533], [5505, 5573], [5534, 5588], [5549, 5626], [5594, 5643], [5621, 5680], [5640, 5710], [5662, 5754]];
+const TREE_TIME_PREVIEW = 8;
+const TREE_TIME_DECADE_PREVIEW = 10;
 const treeYearLabel = y => (typeof hebYear === "function" ? hebYear(y) : String(y));
 const treeDecade = y => Math.floor(Number(y) / 10) * 10;
+const treeTimeFmt = n => Number(n || 0).toLocaleString("he");
+const treeTimeBooks = (T, r) => T.series.filter(s => s.r === r).length;
+const treeTimeYearTotal = row => row.slice(1).reduce((a, b) => a + (b || 0), 0);
 
-function treeTimeSection(T, Y) {
-  const gens = h("ol", { class: "tree-time-gens", "aria-label": "דורות משלשלת החסידות" });
-  for (let r = 0; r < 9; r++) {
-    const name = T.rebbeim[r]; if (!name) continue;
-    const span = TREE_REBBE_SPAN[r];
-    const n = (T.rcount[r] || {}).n || 0;
-    gens.append(h("li", null, h("a", { class: "tree-time-st", href: mkHash(["tree", "r", r]) },
-      treeDot(r),
-      h("b", null, name),
-      span ? h("small", null, treeYearLabel(span[0]) + "–" + treeYearLabel(span[1])) : null,
-      h("span", null, n.toLocaleString("he") + " יחידות"))));
+function treeTimeBins(Y, rebbe) {
+  const bins = new Map();
+  for (const row of Y.rows || []) {
+    const n = rebbe == null ? treeTimeYearTotal(row) : (row[rebbe + 1] || 0);
+    if (!n) continue;
+    const d = treeDecade(row[0]);
+    bins.set(d, (bins.get(d) || 0) + n);
   }
-  const wrap = h("section", { class: "tree-time", "aria-label": "ציר זמן" },
-    h("div", { class: "sec-h" }, h("h2", null, "ציר הזמן")),
-    h("p", { class: "muted" }, "בחרו דור, או עשור שיש לו תאריך ביחידות הקטלוג."),
-    gens);
-  if (Y && Y.rows && Y.rows.length) {
-    wrap.append(treeYearBars(Y), h("p", { class: "muted tree-time-note" },
-      `${Number(Y.dated || 0).toLocaleString("he")} יחידות עם שנה ידועה, מ${treeYearLabel(Y.ymin)} עד ${treeYearLabel(Y.ymax)}. ${Number(Y.undated || 0).toLocaleString("he")} יחידות בלי שנה מופיעות בדפי הספרים.`));
+  return [...bins.entries()].sort((a, b) => a[0] - b[0]);
+}
+
+function treeTimeScale(n, max) {
+  const pct = max > 0 ? Math.max(n > 0 ? 6 : 0, Math.round(100 * n / max)) : 0;
+  return h("span", { class: "tree-time-scale", "aria-hidden": "true" }, h("i", { style: { width: pct + "%" } }));
+}
+
+function treeTimeSummary({ dot, name, years, units, books, scale }) {
+  const meta = [];
+  if (units != null) meta.push(treeTimeFmt(units) + " יחידות");
+  if (books != null) meta.push(treeTimeFmt(books) + " ספרים");
+  return h("summary", { class: "tree-time-row" },
+    dot || null,
+    h("b", { class: "tree-time-name" }, name),
+    years ? h("small", { class: "tree-time-yrs" }, years) : null,
+    h("span", { class: "tree-time-meta" }, meta.join(" · ")),
+    scale || null);
+}
+
+function treeTimeExclusive(root, sel) {
+  root.addEventListener("toggle", ev => {
+    const t = ev.target;
+    if (t === root || !t.open || !t.matches(sel)) return;
+    root.querySelectorAll(sel + "[open]").forEach(d => { if (d !== t) d.open = false; });
+  }, true);
+}
+
+function treeTimeMore(rest, label) {
+  const box = h("div", { hidden: true });
+  for (const node of rest) box.append(node);
+  const btn = h("button", { class: "btn tree-time-more", type: "button" }, label);
+  btn.addEventListener("click", () => { box.hidden = false; btn.remove(); });
+  return [box, btn];
+}
+
+function treeTimeDecadeList(Y, bins, max, opts) {
+  const limit = (opts && opts.limit != null) ? opts.limit : TREE_TIME_DECADE_PREVIEW;
+  const wrap = h("div", { class: "tree-time-sub" });
+  const item = (d, n) => {
+    const label = treeYearLabel(d) + "–" + treeYearLabel(d + 9);
+    const det = h("details", { class: "tree-time-dec" });
+    det.append(treeTimeSummary({ name: label, units: n, scale: treeTimeScale(n, max) }));
+    const panel = h("div", { class: "tree-time-panel" });
+    det.append(panel);
+    det.addEventListener("toggle", () => {
+      if (!det.open || panel.dataset.ready) return;
+      panel.dataset.ready = "1";
+      const years = [];
+      for (const row of Y.rows || []) {
+        if (treeDecade(row[0]) !== d) continue;
+        const nY = (opts && opts.rebbe != null) ? (row[opts.rebbe + 1] || 0) : treeTimeYearTotal(row);
+        if (nY) years.push([row[0], nY]);
+      }
+      if (!years.length) { panel.append(h("p", { class: "muted" }, "אין יחידות עם שנה בעשור זה.")); return; }
+      const chips = h("div", { class: "tree-time-chips" });
+      for (const [y, nY] of years) {
+        chips.append(h("a", { class: "fchip", href: mkHash(["tree", "y", y]) }, treeYearLabel(y), h("small", null, treeTimeFmt(nY))));
+      }
+      panel.append(chips, h("p", { class: "tree-time-links" }, h("a", { href: mkHash(["tree", "y", d + "-" + (d + 9)]) }, "לסיכום העשור ←")));
+    });
+    return h("li", null, det);
+  };
+  const ol = h("ol", { class: "tree-time-list", "aria-label": "עשורים" });
+  for (const [d, n] of bins.slice(0, limit)) ol.append(item(d, n));
+  wrap.append(ol);
+  const rest = bins.slice(limit);
+  if (rest.length) {
+    const more = h("ol", { class: "tree-time-list", hidden: true, "aria-label": "עשורים נוספים" });
+    for (const [d, n] of rest) more.append(item(d, n));
+    const btn = h("button", { class: "btn tree-time-more", type: "button" }, "הצג עוד " + treeTimeFmt(rest.length) + " עשורים");
+    btn.addEventListener("click", () => { more.hidden = false; btn.remove(); });
+    wrap.append(more, btn);
   }
   return wrap;
 }
 
-function treeYearBars(Y) {
-  const bins = new Map();
-  let max = 1;
-  for (const row of Y.rows) {
-    const y = row[0], tot = row.slice(1).reduce((a, b) => a + (b || 0), 0);
-    const d = treeDecade(y);
-    const bin = bins.get(d) || { n: 0 };
-    bin.n += tot;
-    bins.set(d, bin);
-    if (bin.n > max) max = bin.n;
+function treeTimeSection(T, Y) {
+  const dated = Y && Y.rows && Y.rows.length;
+  const wrap = h("section", { class: "tree-time", "aria-label": "ציר זמן" },
+    h("div", { class: "sec-h" }, h("h2", null, "ציר הזמן")),
+    h("p", { class: "muted tree-time-note" },
+      dated
+        ? `${treeTimeFmt(Y.dated)} יחידות עם שנה ידועה, מ${treeYearLabel(Y.ymin)} עד ${treeYearLabel(Y.ymax)}. פתחו דור כדי לראות עשורים.`
+        : "פתחו דור כדי לראות את העשורים שלו."));
+  const list = h("div", { class: "tree-time-gens" });
+  const units = [];
+  for (let r = 0; r < 9; r++) units.push((T.rcount[r] || {}).n || 0);
+  const maxU = Math.max(1, ...units);
+  for (let r = 0; r < 9; r++) {
+    const name = T.rebbeim[r]; if (!name) continue;
+    const span = TREE_REBBE_SPAN[r];
+    const nDated = dated ? Y.rows.reduce((a, row) => a + (row[r + 1] || 0), 0) : 0;
+    const det = h("details", { class: "tree-time-gen" });
+    det.append(treeTimeSummary({
+      dot: treeDot(r),
+      name,
+      years: span ? treeYearLabel(span[0]) + "–" + treeYearLabel(span[1]) : "",
+      units: units[r],
+      books: treeTimeBooks(T, r),
+      scale: treeTimeScale(units[r], maxU)
+    }));
+    const panel = h("div", { class: "tree-time-panel" });
+    det.append(panel);
+    det.addEventListener("toggle", () => {
+      if (!det.open || panel.dataset.ready) return;
+      panel.dataset.ready = "1";
+      const bins = dated ? treeTimeBins(Y, r) : [];
+      if (nDated && nDated < units[r]) {
+        panel.append(h("p", { class: "muted" }, treeTimeFmt(nDated) + " יחידות עם שנה בקטלוג. השאר מופיעות בדפי הספרים בלי שנה."));
+      } else if (!nDated) {
+        panel.append(h("p", { class: "muted" }, "אין שנה בקטלוג לרוב היחידות של הדור הזה. אפשר לפתוח את דף הספרים."));
+      }
+      if (bins.length) panel.append(treeTimeDecadeList(Y, bins, Math.max(1, ...bins.map(x => x[1])), { rebbe: r }));
+      panel.append(h("p", { class: "tree-time-links" }, h("a", { href: mkHash(["tree", "r", r]) }, "לדף " + name + " ←")));
+    });
+    list.append(det);
   }
-  const ol = h("ol", { class: "tree-time-years", "aria-label": "יחידות לפי עשור" });
-  for (const d of [...bins.keys()].sort((a, b) => a - b)) {
-    const n = bins.get(d).n, ht = Math.max(4, Math.round(52 * n / max));
-    const label = treeYearLabel(d) + "–" + treeYearLabel(d + 9);
-    ol.append(h("li", null, h("a", {
-      class: "tree-time-bar",
-      href: mkHash(["tree", "y", d + "-" + (d + 9)]),
-      title: label + " · " + n.toLocaleString("he") + " יחידות",
-      "aria-label": label + ", " + n.toLocaleString("he") + " יחידות",
-      style: { "--h": ht + "px" }
-    }, h("span", { class: "tree-time-col", "aria-hidden": "true" }), h("small", null, treeYearLabel(d)))));
+  treeTimeExclusive(list, "details.tree-time-gen");
+  wrap.append(list);
+  if (dated) {
+    const all = treeTimeBins(Y, null);
+    const allDet = h("details", { class: "tree-time-all" });
+    allDet.append(h("summary", { class: "tree-time-all-sum" }, "כל העשורים", h("small", null, treeTimeFmt(all.length) + " עשורים")));
+    const allPanel = h("div", { class: "tree-time-panel" });
+    allDet.append(allPanel);
+    allDet.addEventListener("toggle", () => {
+      if (!allDet.open || allPanel.dataset.ready) return;
+      allPanel.dataset.ready = "1";
+      allPanel.append(treeTimeDecadeList(Y, all, Math.max(1, ...all.map(x => x[1])), {}));
+    });
+    wrap.append(allDet);
+    if (Y.undated) wrap.append(h("p", { class: "muted tree-time-note" }, treeTimeFmt(Y.undated) + " יחידות בלי שנה מופיעות בדפי הספרים."));
   }
-  return ol;
+  return wrap;
+}
+
+function treeTimeGroupUnits(T, ids) {
+  const groups = new Map();
+  for (const i of ids) {
+    const u = treeRow(T, i); if (!u) continue;
+    const bk = T.books[u[0]];
+    const r = typeof booksAuthor === "function" ? booksAuthor(T, u[0]) : (bk && bk[0]);
+    let byBook = groups.get(r);
+    if (!byBook) { byBook = new Map(); groups.set(r, byBook); }
+    let list = byBook.get(u[0]);
+    if (!list) { list = []; byBook.set(u[0], list); }
+    list.push(i);
+  }
+  return groups;
+}
+
+function treeTimeUnitList(T, ids) {
+  const box = h("div", { class: "tree-time-units" });
+  let page = 0;
+  const draw = () => {
+    const shown = ids.slice(0, (page + 1) * TREE_TIME_PREVIEW);
+    const ol = h("ol", { class: "tree-time-ulist" });
+    for (const i of shown) {
+      const u = treeRow(T, i); if (!u) continue;
+      const bk = T.books[u[0]];
+      ol.append(h("li", null,
+        treeSourceLink(u[2] || "(ללא כותרת)", u[8], { author: T.rebbeim[bk[0]], book: bk[1], page: u[4], text: u[9] }),
+        h("div", { class: "muted sm" }, [bk && bk[1], u[5], u[4] ? "עמ׳ " + u[4] : ""].filter(Boolean).join(" · "))));
+    }
+    box.replaceChildren(ol);
+    if (shown.length < ids.length) {
+      box.append(h("p", null, h("button", { class: "btn tree-time-more", type: "button", onclick: () => { page++; draw(); } },
+        "הצג עוד (" + treeTimeFmt(ids.length - shown.length) + ")")));
+    }
+  };
+  draw();
+  return box;
+}
+
+function treeTimeBookAccordions(T, groups) {
+  const wrap = h("div", { class: "tree-time-sub" });
+  const rebbes = [...groups.keys()].sort((a, b) => (a ?? 99) - (b ?? 99));
+  const addBooks = (parent, byBook) => {
+    const books = [...byBook.entries()].sort((a, b) => b[1].length - a[1].length);
+    const node = (b, list) => {
+      const name = (T.books[b] || [])[1] || ("ספר " + b);
+      const det = h("details", { class: "tree-time-book" });
+      det.append(treeTimeSummary({ name, units: list.length }));
+      const panel = h("div", { class: "tree-time-panel tree-time-clip" });
+      det.append(panel);
+      det.addEventListener("toggle", () => {
+        if (!det.open || panel.dataset.ready) return;
+        panel.dataset.ready = "1";
+        panel.append(treeTimeUnitList(T, list), h("p", { class: "tree-time-links" }, h("a", { href: mkHash(["tree", "b", b]) }, "לדף הספר ←")));
+      });
+      return det;
+    };
+    const first = books.slice(0, TREE_TIME_PREVIEW);
+    for (const [b, list] of first) parent.append(node(b, list));
+    const rest = books.slice(TREE_TIME_PREVIEW);
+    if (rest.length) parent.append(...treeTimeMore(rest.map(([b, list]) => node(b, list)), "הצג עוד " + treeTimeFmt(rest.length) + " ספרים"));
+  };
+  if (rebbes.length <= 1) { addBooks(wrap, groups.get(rebbes[0]) || new Map()); return wrap; }
+  for (const r of rebbes) {
+    const byBook = groups.get(r);
+    const n = [...byBook.values()].reduce((a, l) => a + l.length, 0);
+    const det = h("details", { class: "tree-time-gen" });
+    det.append(treeTimeSummary({ dot: treeDot(r), name: T.rebbeim[r] || "לא ידוע", units: n, books: byBook.size }));
+    const panel = h("div", { class: "tree-time-panel" });
+    det.append(panel);
+    det.addEventListener("toggle", () => {
+      if (!det.open || panel.dataset.ready) return;
+      panel.dataset.ready = "1";
+      addBooks(panel, byBook);
+    });
+    wrap.append(det);
+  }
+  treeTimeExclusive(wrap, ":scope > details.tree-time-gen");
+  return wrap;
+}
+
+async function treeYearFillPanel(panel, T, Y, y1, y2, ctx) {
+  const ids = [];
+  for (let y = y1; y <= y2; y++) {
+    const list = (Y.ids && Y.ids[String(y)]) || [];
+    if (list.length) ids.push(...list);
+  }
+  if (!ids.length) { panel.append(h("p", { class: "muted" }, "אין יחידות עם שנה בטווח הזה.")); return; }
+  try { await treeEnsure(T, ids); } catch (e) {
+    panel.append(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את היחידות"), String(e.message || e)));
+    return;
+  }
+  if (ctx && !ctx.alive()) return;
+  panel.append(treeTimeBookAccordions(T, treeTimeGroupUnits(T, ids)));
 }
 
 async function treeYear(main, T, range, q, ctx) {
@@ -4176,45 +4372,63 @@ async function treeYear(main, T, range, q, ctx) {
   const title = y1 === y2 ? treeYearLabel(y1) : treeYearLabel(y1) + "–" + treeYearLabel(y2);
   document.title = title + " · עץ וזמן · חברותא";
   treeHead(main, title, [[title, null]], `${title} · יחידות בעץ שיש להן שנה בקטלוג.`);
-  const wait = h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען יחידות לפי שנה…");
+  const wait = h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען סיכום לפי שנה…");
   main.append(wait);
   let Y;
-  try { Y = await loadChunk("tree-years"); } catch (e) { wait.replaceWith(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את ציר הזמן"), String(e.message || e))); return; }
+  try { Y = await loadChunk("tree-years"); } catch (e) {
+    wait.replaceWith(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את ציר הזמן"), String(e.message || e)));
+    return;
+  }
   if (ctx && !ctx.alive()) return;
-  const ids = [];
-  const yearChips = [];
+  const yearRows = [];
+  let total = 0;
   for (let y = y1; y <= y2; y++) {
-    const list = (Y.ids && Y.ids[String(y)]) || [];
-    if (list.length) { ids.push(...list); yearChips.push([y, list.length]); }
+    const n = ((Y.ids && Y.ids[String(y)]) || []).length;
+    if (n) { yearRows.push([y, n]); total += n; }
   }
-  try { await treeEnsure(T, ids); } catch (e) { wait.replaceWith(h("div", { class: "empty" }, h("b", null, "לא ניתן לטעון את היחידות"), String(e.message || e))); return; }
-  if (ctx && !ctx.alive()) return;
   wait.remove();
-  if (yearChips.length > 1) {
-    main.append(h("div", { class: "chips" }, yearChips.map(([y, n]) => h("a", { class: "fchip", href: mkHash(["tree", "y", y]) }, treeYearLabel(y), h("small", null, n.toLocaleString("he"))))));
+  main.append(h("p", { class: "muted tree-time-note" }, treeTimeFmt(total) + " יחידות. פתחו שנה או ספר כדי לראות כותרות."));
+  if (y1 === y2) {
+    const panel = h("div", { class: "tree-time" });
+    const loading = h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען יחידות…");
+    panel.append(loading);
+    main.append(panel);
+    await treeYearFillPanel(panel, T, Y, y1, y2, ctx);
+    loading.remove();
+    window.scrollTo(0, 0);
+    return;
   }
-  const box = h("div");
-  let page = 0;
-  const draw = () => {
-    const shown = ids.slice(0, (page + 1) * TREE_PAGE);
-    box.replaceChildren(h("p", { class: "muted" }, `${ids.length.toLocaleString("he")} יחידות`), treeTable(T, shown, true));
-    if (shown.length < ids.length) box.append(h("p", null, h("button", { class: "btn", type: "button", onclick: () => { page++; draw(); } }, "עוד יחידות")));
-  };
-  draw();
-  main.append(box);
+  const max = Math.max(1, ...yearRows.map(x => x[1]));
+  const list = h("div", { class: "tree-time-gens" });
+  for (const [y, n] of yearRows) {
+    const det = h("details", { class: "tree-time-gen" });
+    det.append(treeTimeSummary({ name: treeYearLabel(y), units: n, scale: treeTimeScale(n, max) }));
+    const panel = h("div", { class: "tree-time-panel" });
+    det.append(panel);
+    det.addEventListener("toggle", async () => {
+      if (!det.open || panel.dataset.ready) return;
+      panel.dataset.ready = "1";
+      panel.append(h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען יחידות…"));
+      await treeYearFillPanel(panel, T, Y, y, y, ctx);
+      panel.querySelector(".loading")?.remove();
+    });
+    list.append(det);
+  }
+  treeTimeExclusive(list, "details.tree-time-gen");
+  main.append(list);
   window.scrollTo(0, 0);
 }
 
 async function treeHome(main, T, q, ctx) {
   document.title = "עץ וזמן · חברותא";
   treeHead(main, "עץ וזמן", [], `${T.nunits.toLocaleString("he")} יחידות · ${T.series.length} סדרות, מהבעש״ט עד הרבי.`);
+  let kabCounts;
+  const timeSlot = h("div", { class: "tree-time-slot" }, h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען את ציר הזמן…"));
+  main.append(timeSlot);
   main.append(pageInfo(
     `קטלוג המיקום של תורת רבותינו נשיאינו: לכל יחידה — ספר, כרך, עמוד ושנה, וקישור למקום שבו היא נמצאת ברשת. העץ נבנה מספריית חב״ד, ממפתחות הכרכים בהיברובוקס, מ־maamarim.com ומקונטרסי קה״ת; רשימת הסדרות והכרכים הושלמה מחב״דפדיה.`,
     `עדכון אחרון: ${T.built.split("-").reverse().join(".")}. מוצגים רישומי הקטלוג והמקורות שנאספו. רישום כרך או קישור לעותק אינם אישור להשלמת המיפוי או הטקסט.`,
     h("p", null, "הספרים שלמטה מסודרים מהבעש״ט עד הרבי. ", h("a", { href: mkHash(["learn"]) }, "לשערי הלימוד ←"))));
-  let kabCounts;
-  const timeSlot = h("div", { class: "tree-time-slot" }, h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען את ציר הזמן…"));
-  main.append(timeSlot);
   // חיפוש בכותרות
   const inp = h("input", { type: "search", class: "tree-q", placeholder: "חיפוש ד״ה או כותרת בכל העץ…", value: q.get("q") || "", "aria-label": "חיפוש בעץ הידע" });
   const res = h("div", { class: "tree-res" });
