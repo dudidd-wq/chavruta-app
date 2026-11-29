@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:00:11+00:00",
+ "generated_at": "2026-11-29T13:08:29+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T12:59:00+00:00",
+   "checked_at": "2026-11-29T13:07:15+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:00+00:00",
+   "checked_at": "2026-11-29T13:07:15+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T12:59:00+00:00",
+   "checked_at": "2026-11-29T13:07:15+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T12:59:00+00:00",
+   "checked_at": "2026-11-29T13:07:15+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:00+00:00",
+   "checked_at": "2026-11-29T13:07:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-11-29T12:59:00+00:00"
+   "last_success_at": "2026-11-29T13:07:15+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-29T12:59:01+00:00",
+   "checked_at": "2026-11-29T13:07:16+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:01+00:00",
+   "checked_at": "2026-11-29T13:07:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-11-29T12:59:01+00:00"
+   "last_success_at": "2026-11-29T13:07:16+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:02+00:00",
+   "checked_at": "2026-11-29T13:07:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-11-29T12:59:02+00:00"
+   "last_success_at": "2026-11-29T13:07:17+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:03+00:00",
+   "checked_at": "2026-11-29T13:07:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:03+00:00"
+   "last_success_at": "2026-11-29T13:07:18+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:05+00:00",
+   "checked_at": "2026-11-29T13:07:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:05+00:00"
+   "last_success_at": "2026-11-29T13:07:20+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:07+00:00",
+   "checked_at": "2026-11-29T13:07:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:07+00:00"
+   "last_success_at": "2026-11-29T13:07:22+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:08+00:00",
+   "checked_at": "2026-11-29T13:07:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -650,7 +650,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-11-29T12:59:08+00:00"
+   "last_success_at": "2026-11-29T13:07:23+00:00"
   },
   {
    "id": "chabadzoom",
@@ -664,7 +664,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:10+00:00",
+   "checked_at": "2026-11-29T13:07:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -859,7 +859,7 @@
     }
    ],
    "total": 568,
-   "last_success_at": "2026-11-29T12:59:10+00:00"
+   "last_success_at": "2026-11-29T13:07:25+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -873,7 +873,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:13+00:00",
+   "checked_at": "2026-11-29T13:07:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -886,7 +886,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-29T12:59:13+00:00"
+   "last_success_at": "2026-11-29T13:07:27+00:00"
   },
   {
    "id": "avita",
@@ -900,7 +900,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:15+00:00",
+   "checked_at": "2026-11-29T13:07:30+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -918,7 +918,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:15+00:00",
+   "checked_at": "2026-11-29T13:07:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -940,7 +940,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-11-29T12:59:15+00:00"
+   "last_success_at": "2026-11-29T13:07:30+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -954,18 +954,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:16+00:00",
+   "checked_at": "2026-11-29T13:07:31+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "http://dvarmalchus770.org/?p=5717",
-     "title": "17) Kuntres 19 Kislev: The Power of Chassidim",
-     "url": "https://dvarmalchus770.org/2026/11/28/17-kuntres-19-kislev-the-power-of-chassidim-3/",
-     "date": "Sat, 28 Nov 2026 23:09:00 +0000",
-     "blurb": "This maamor, originally spoken on Yud Tes Kislev 5726, is based on the familiar posuk “Podah v’sholom nafshi“, but it provides a completely different perspective than the maamor released a week earlier (for 10-14 Kislev, 5752). Here, the Rebbe explains according to the words of our Sages that Hashem states: “whoever labors in Torah and […]",
-     "first_seen": "2026-11-29T12:59:16+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "http://dvarmalchus770.org/?p=5717",
@@ -1137,7 +1128,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:16+00:00"
+   "last_success_at": "2026-11-29T13:07:31+00:00"
   },
   {
    "id": "soulwords",
@@ -1151,7 +1142,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:18+00:00",
+   "checked_at": "2026-11-29T13:07:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1221,7 +1212,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-11-29T12:59:18+00:00"
+   "last_success_at": "2026-11-29T13:07:32+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1235,17 +1226,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:19+00:00",
+   "checked_at": "2026-11-29T13:07:34+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
-     "title": "Download",
-     "url": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
-     "date": "",
-     "first_seen": "2026-11-29T12:59:19+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
@@ -1340,7 +1323,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-11-29T12:59:19+00:00"
+   "last_success_at": "2026-11-29T13:07:34+00:00"
   },
   {
    "id": "pls",
@@ -1354,7 +1337,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:20+00:00",
+   "checked_at": "2026-11-29T13:07:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1552,7 +1535,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-11-29T12:59:20+00:00"
+   "last_success_at": "2026-11-29T13:07:35+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1566,7 +1549,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:21+00:00",
+   "checked_at": "2026-11-29T13:07:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1599,8 +1582,8 @@
      "first_seen": "2026-10-18T04:51:52+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-11-29T12:59:21+00:00"
+   "total": 2,
+   "last_success_at": "2026-11-29T13:07:37+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1614,7 +1597,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:21+00:00",
+   "checked_at": "2026-11-29T13:07:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1697,7 +1680,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-11-29T12:59:21+00:00"
+   "last_success_at": "2026-11-29T13:07:38+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1711,7 +1694,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:22+00:00",
+   "checked_at": "2026-11-29T13:07:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1933,7 +1916,7 @@
     }
    ],
    "total": 1563,
-   "last_success_at": "2026-11-29T12:59:22+00:00"
+   "last_success_at": "2026-11-29T13:07:39+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1947,7 +1930,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:25+00:00",
+   "checked_at": "2026-11-29T13:07:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2369,7 +2352,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-11-29T12:59:25+00:00"
+   "last_success_at": "2026-11-29T13:07:42+00:00"
   },
   {
    "id": "neirot",
@@ -2383,7 +2366,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:25+00:00",
+   "checked_at": "2026-11-29T13:07:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2445,7 +2428,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:25+00:00"
+   "last_success_at": "2026-11-29T13:07:42+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2459,7 +2442,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:28+00:00",
+   "checked_at": "2026-11-29T13:07:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2553,7 +2536,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-11-29T12:59:28+00:00"
+   "last_success_at": "2026-11-29T13:07:46+00:00"
   },
   {
    "id": "melukat",
@@ -2567,7 +2550,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:29+00:00",
+   "checked_at": "2026-11-29T13:07:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2629,7 +2612,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-11-29T12:59:29+00:00"
+   "last_success_at": "2026-11-29T13:07:47+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2643,7 +2626,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:30+00:00",
+   "checked_at": "2026-11-29T13:07:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2977,7 +2960,7 @@
     }
    ],
    "total": 376,
-   "last_success_at": "2026-11-29T12:59:30+00:00"
+   "last_success_at": "2026-11-29T13:07:49+00:00"
   },
   {
    "id": "wellsprings",
@@ -2991,7 +2974,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:32+00:00",
+   "checked_at": "2026-11-29T13:07:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3037,7 +3020,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-11-29T12:59:32+00:00"
+   "last_success_at": "2026-11-29T13:07:50+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3051,18 +3034,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:32+00:00",
+   "checked_at": "2026-11-29T13:07:51+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.11.29",
-     "title": "יום א' פ' וישב חג הגאולה י\"ט כסלו – ראש השנה לחסידות, ה'תשפ\"ז",
-     "url": "",
-     "date": "Sun, 29 Nov 2026 12:00:00 GMT",
-     "blurb": "התוכן בפסוק \"פדה בשלום נפשי .. כי ברבים היו עמדי\" (שכשאמר זה נתבשר אדה\"ז על הגאולה) ב' פירושים: 1) אע\"פ ש\"ברבים היו עמדי \" – כנגדי , ומ\"מ \"פדה בשלום נפשי\". 2) מכיון ש\"ברבים היו עמדי \", ש\"רבים צריכים לו\", ולכן \"פדה בשלום נפשי\". הקשר בין הפירושים בשייכות לגאולת אדה\"ז: אצל אדה\"ז היתה הפדי' בשלימות , \" בשלום \", כפי רצונו בלי שום הגבלות וכו', מכיון ש\"רבים היו עמדי\" – \" רבים צריכים לו \", עד שגם ה\"רבים\" שנלחמו נגדו (פירוש הא' ב\"עמדי\"), כלולים ב\" רבים צריכים לו \" (פירוש הב' ב\"עמדי\") שהפדי' שלו תהי' \" בשלום \". בדוגמת מעלת הבעלי-תשובה על הצדיקים. וההוראה : יש להפיץ המעיינות גם בין אלו שעדיין לא יודעים אודות ההכרח של לימוד החסידות, כי גם הם בתוך הכלל ש\" צריכים לו \", ולפעול עליהם שיגיעו ל\" חילא יתיר \" בדוגמת בעלי-תשובה וכו'. וזוהי הוראת רבותינו נשיאינו להפיץ המעיינות חוצה בכל חוג וחוג . א' השיחות דהתוועדות י\"ט כסלו ה'תשכ\"ד ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=29-11-2026 Synopsis There are two interpretations of the verse, “He redeemed my soul in peace... for there were many with me”: (1) Although “there were many with me ” (meaning against me ), nevertheless , “He redeemed my soul in peace.” (2) Because “there were many with me ” (meaning that many need him ), therefore “He redeemed my soul in peace .” The connection between these two interpretations: The Alter Rebbe’s liberation was complete (“ in peace ”) without any limitations etc., because even the “many” who fought against him (the first interpretation of “with me”) were among those who needed him",
-     "first_seen": "2026-11-29T12:59:32+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.11.29",
@@ -3394,7 +3368,7 @@
     }
    ],
    "total": 1440,
-   "last_success_at": "2026-11-29T12:59:32+00:00"
+   "last_success_at": "2026-11-29T13:07:51+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3408,7 +3382,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:37+00:00",
+   "checked_at": "2026-11-29T13:07:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3421,7 +3395,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-11-29T12:59:37+00:00"
+   "last_success_at": "2026-11-29T13:07:55+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3435,7 +3409,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:37+00:00",
+   "checked_at": "2026-11-29T13:07:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3462,7 +3436,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-11-29T12:59:37+00:00"
+   "last_success_at": "2026-11-29T13:07:55+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3475,7 +3449,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:39+00:00",
+   "checked_at": "2026-11-29T13:07:57+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3492,7 +3466,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:39+00:00",
+   "checked_at": "2026-11-29T13:07:57+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3509,7 +3483,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:39+00:00",
+   "checked_at": "2026-11-29T13:07:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3536,7 +3510,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-11-29T12:59:39+00:00"
+   "last_success_at": "2026-11-29T13:07:57+00:00"
   },
   {
    "id": "lchaim",
@@ -3549,7 +3523,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:39+00:00",
+   "checked_at": "2026-11-29T13:07:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3625,7 +3599,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:39+00:00"
+   "last_success_at": "2026-11-29T13:07:58+00:00"
   },
   {
    "id": "one_point",
@@ -3638,7 +3612,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:40+00:00",
+   "checked_at": "2026-11-29T13:07:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3679,7 +3653,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:40+00:00"
+   "last_success_at": "2026-11-29T13:07:59+00:00"
   },
   {
    "id": "derher",
@@ -3692,7 +3666,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:42+00:00",
+   "checked_at": "2026-11-29T13:08:00+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3709,7 +3683,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:42+00:00",
+   "checked_at": "2026-11-29T13:08:00+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3726,7 +3700,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:42+00:00",
+   "checked_at": "2026-11-29T13:08:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3830,7 +3804,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-11-29T12:59:42+00:00"
+   "last_success_at": "2026-11-29T13:08:00+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3843,7 +3817,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:42+00:00",
+   "checked_at": "2026-11-29T13:08:04+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3860,18 +3834,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:42+00:00",
+   "checked_at": "2026-11-29T13:08:04+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.chabad.org/article.asp?aid=7632435",
-     "title": "History: 3 Historic Chassidic Synagogues of Tiberias and Their Stories By Yehudis Litvak",
-     "url": "https://www.chabad.org/article.asp?aid=7632435",
-     "date": "Sat, 28 Nov 2026 12:00:00 EST",
-     "blurb": "Despite many challenges the Jewish community in Tiberias persevered and continued to grow.",
-     "first_seen": "2026-11-29T12:59:42+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.chabad.org/article.asp?aid=7632435",
@@ -3931,7 +3896,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-29T12:59:42+00:00"
+   "last_success_at": "2026-11-29T13:08:04+00:00"
   },
   {
    "id": "anash",
@@ -3944,7 +3909,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:43+00:00",
+   "checked_at": "2026-11-29T13:08:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4526,7 +4491,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-11-29T12:59:43+00:00"
+   "last_success_at": "2026-11-29T13:08:05+00:00"
   },
   {
    "id": "collive",
@@ -4539,7 +4504,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:44+00:00",
+   "checked_at": "2026-11-29T13:08:06+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4556,7 +4521,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:44+00:00",
+   "checked_at": "2026-11-29T13:08:06+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4573,7 +4538,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:44+00:00",
+   "checked_at": "2026-11-29T13:08:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4642,7 +4607,7 @@
     }
    ],
    "total": 18,
-   "last_success_at": "2026-11-29T12:59:44+00:00"
+   "last_success_at": "2026-11-29T13:08:06+00:00"
   },
   {
    "id": "abc770",
@@ -4655,7 +4620,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:45+00:00",
+   "checked_at": "2026-11-29T13:08:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4701,7 +4666,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-29T12:59:45+00:00"
+   "last_success_at": "2026-11-29T13:08:08+00:00"
   },
   {
    "id": "kehot",
@@ -4714,7 +4679,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-29T12:59:48+00:00",
+   "checked_at": "2026-11-29T13:08:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5424,7 +5389,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-11-29T12:59:48+00:00"
+   "last_success_at": "2026-11-29T13:08:11+00:00"
   }
  ],
  "browser_checks": {
