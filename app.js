@@ -132,8 +132,8 @@ function loadChunk(name) {
     if (name === "sheets") query.set("v", document.querySelector('meta[name="chavruta-sheets-version"]')?.content || "sheets");
     if (name === "learning") query.set("v", document.querySelector('meta[name="chavruta-learning-version"]')?.content || "learning");
     if (name === "new") query.set("v", newsVersion + "-" + Math.floor(Date.now() / 300000));
-    if (name === "core" || name === "tree" || name === "book-catalog" || /^tree-(?:u[0-9]+|t)$/.test(name)) query.set("v", document.querySelector('meta[name="chavruta-tree-version"]')?.content || "tree");
-    if (name === "core" || name === "links" || name === "search" || name === "parsha" || name.startsWith("topics") || name.startsWith("b:")) query.set("v", document.querySelector('meta[name="chavruta-corpus-version"]')?.content || document.querySelector('meta[name="chavruta-tree-version"]')?.content || "corpus");
+    if (name === "core" || name === "content-counts" || name === "tree" || name === "book-catalog" || /^tree-(?:u[0-9]+|t)$/.test(name)) query.set("v", document.querySelector('meta[name="chavruta-tree-version"]')?.content || "tree");
+    if (name === "core" || name === "content-counts" || name === "links" || name === "search" || name === "parsha" || name.startsWith("topics") || name.startsWith("b:")) query.set("v", document.querySelector('meta[name="chavruta-corpus-version"]')?.content || document.querySelector('meta[name="chavruta-tree-version"]')?.content || "corpus");
     if (name === "cite-resolutions" || name.startsWith("cite-text-") || name === "kab-citers" || name === "kabbalah" || name === "corr-links" || name === "cite-backlinks") query.set("v", document.querySelector('script[src^="app.js?v="]')?.getAttribute("src")?.split("?v=")[1] || "cite");
     if (name.startsWith("text/")) query.set("v", typeof ftVersion === "function" ? ftVersion(name) : "text");
     if (attempt) query.set("retry", String(attempt));
@@ -161,6 +161,15 @@ const GS = { 0: "בעש״ט והמגיד", 1: "אדה״ז", 2: "האמצעי", 3
 const GEN_IDS = [0, 1, 2, 3, 4, 5, 6, 7];
 const TYPES = ["מאמר", "הנחה", "שיחה", "מכתב", "הגהות ורשימות"];
 const CATS = ["covered", "mentioned", "excluded", "notext"];
+
+/** Overlay the shared build-time counts onto core.site so every section reads the same numbers. */
+function applyContentCounts(core, counts) {
+  if (!core || !counts) return;
+  core.site = core.site || {};
+  core.site.tree = { units: counts.tree_units, series: counts.tree_series, rebbeim: counts.tree_rebbeim, built: counts.tree_built };
+  if (counts.mapped_sources) core.site.sources = counts.mapped_sources;
+  S.contentCounts = counts;
+}
 
 function initCore(core) {
   S.core = core;
@@ -7232,6 +7241,7 @@ function exportItems(nodes, title) { window.chavrutaExport.printItems(nodes, tit
   } catch (e) { fail("לא ניתן לפתוח את הממשק כרגע", e); return; }
   let core;
   try { core = await loadChunk("core"); } catch (e) { fail("לא ניתן לטעון את נתוני הפרשה", e); return; }
+  try { applyContentCounts(core, await loadChunk("content-counts")); } catch (_) { /* core.site stays as published; CI should have kept it in sync */ }
   initCore(core);
   buildParshaSel();
   window.addEventListener("hashchange", () => route().catch(e => fail("שגיאה בתצוגה", e)));
