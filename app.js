@@ -5332,7 +5332,15 @@ VIEWS.home = async function (rest, q, ctx) {
   const N = { generated: (freshFeed?.generated || "").slice(0, 10), n: newsItems.length, sources: freshFeed?.sources || 0, top: newsItems };
   const T = site.tree || {};
 
-  /* עיצוב משולב: פתיח על 8 עמודות ופרשת השבוע על 4 (.h-lead), ואחריהם כניסות בשורות שלמות — 3 כרטיסים ואז 2 שורות. */
+  /* שער mobile-first: המשך לימוד בראש אם יש, אחר כך פתיח+חיפוש+פרשה, ואז המדורים.
+     הזמנות ההתאמה יורדות לסוף העמוד כדי שלא ידחקו את הכניסות המרכזיות. הספירות מגיעות מהנתונים החיים, בלי מספרים קשיחים. */
+  const bestResume = studyRecent(S.core.docs, readPos, Date.now(), 1)[0];
+  const resume = bestResume ? h("a", { class: "h-resume", href: studyHref(bestResume) },
+    h("span", { class: "h-resume-k" }, "המשך לימוד"),
+    h("span", { class: "h-resume-t" }, bestResume.d.title),
+    h("span", { class: "h-resume-m" }, "מקום קריאה נשמר" + (bestResume.p?.t ? " · " + studyDate(bestResume.p.t) : "")),
+    h("span", { class: "h-resume-go", "aria-hidden": "true" }, "להמשיך ←")) : null;
+
   const sin = h("input", { type: "search", name: "q", id: "h-q", placeholder: "ספר, ביאור, מושג או ד״ה…", autocomplete: "off" });
   const search = q => go(mkHash(["search"], q ? { q } : {}));
   const intro = h("div", { class: "h-intro" },
@@ -5352,7 +5360,6 @@ VIEWS.home = async function (rest, q, ctx) {
       h("p", { class: "h-week-go" }, h("a", { href: mkHash(["daily"]) }, "ללימוד היומי ←")));
     const P = parshaInfo(wk), href = parshaHrefOf(wk);
     const extra = wks.length > 1 ? wks.slice(1).map(x => "–" + x).join("") : "";
-    /* המצב כבר מתואר ב־.h-week-d; כאן רק הכמויות */
     const meta = [P.chains.length ? `${fmt(P.chains.length)} שרשראות` : "", P.src ? `${fmt(P.src)} מקורות` : ""].filter(Boolean).join(" · ");
     return h("aside", { class: "h-week", "aria-labelledby": "h-week" },
       h("p", { class: "h-week-k" }, h("span", null, "פרשת השבוע"), h("span", null, hd || "ספר " + P.book)),
@@ -5363,8 +5370,6 @@ VIEWS.home = async function (rest, q, ctx) {
   })();
   const lead = h("section", { class: "h-lead", "aria-labelledby": "h-title" }, intro, weekCard, quick);
 
-  const after = [continueLink(), readingSetupInvite()].filter(Boolean);
-
   const card = (ord, href, title, desc, go) => h("li", { class: "h-card" },
     h("p", { class: "h-card-n", "aria-hidden": "true" }, ord),
     h("h3", null, h("a", { href }, title)),
@@ -5374,12 +5379,13 @@ VIEWS.home = async function (rest, q, ctx) {
   const entries = h("section", { class: "h-entries", "aria-labelledby": "h-entries-t" },
     h("header", { class: "h-sec-row" }, h("h2", { id: "h-entries-t" }, "המדורים")),
     h("ul", { class: "h-cards" },
-      card("01", mkHash(["read"]), "ספרייה", nSeries ? `${fmt(nSeries)} סדרות · ${fmt(nPages)} עמודים` : "", "אל הספרים"),
+      card("01", mkHash(["read"]), "ספרייה", nSeries ? `${fmt(nSeries)} סדרות · ${fmt(nPages)}\u00a0עמודים` : "", "אל הספרים"),
       card("02", mkHash(["learn"]), "ביאורים", `${fmt(nBiurim)} ביאורים`, "אל שערי הלימוד"),
       card("03", mkHash(["tree"]), "עץ וזמן", `${fmt(T.units || 0)} יחידות · ${T.series || 0} סדרות`, "לעץ")),
     h("ul", { class: "h-rows" },
       h("li", { class: "h-row" },
         h("h3", null, h("a", { href: mkHash(["topics"]) }, "מפתח")),
+        h("p", null, "מושגי החסידות, האישים, הזמנים והדימויים."),
         h("span", { class: "h-row-go", "aria-hidden": "true" }, "←")),
       h("li", { class: "h-row h-row-news" },
         h("h3", null, h("a", { href: mkHash(["new"]) }, "מה חדש"), newsDate ? h("small", null, newsDate) : null),
@@ -5387,11 +5393,12 @@ VIEWS.home = async function (rest, q, ctx) {
           : null,
         h("a", { class: "h-row-more", href: mkHash(["new"]) }, N.n ? `כל ${fmt(N.n)} הפריטים ←` : "לכל הפריטים ←"))));
 
-  main.append(...[lead, after.length ? h("div", { class: "h-after" }, ...after) : null, entries, studyShelf()].filter(Boolean));
+  const invites = h("div", { class: "h-after" }, ...[readingSetupInvite()].filter(Boolean));
+
+  main.append(...[resume, lead, entries, studyShelf(), invites].filter(Boolean));
   if (!ctx.keep) window.scrollTo(0, 0);
 };
 
-/* חברותא · אודות ושיטת העבודה (#/about): מה יש באתר, איך נבנה כל ביאור, מה לא נעשה, המקורות והרישיונות */
 
 VIEWS.about = async function (rest, q, ctx) {
   Aside.detach?.();
