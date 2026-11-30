@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-rashab/c073",{"schema":1,"slug":"maamarei-rashab","chunk":"c073","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tanakh:Song of Songs:2:8"],"rows":[[9100231160,-1,"","",748,758,0,0,2,3,1,-1,0,-1,"שה\"ש ב' ח'"]]});

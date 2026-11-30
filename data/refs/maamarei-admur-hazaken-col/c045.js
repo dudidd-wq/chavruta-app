@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-hazaken-col/c045",{"schema":1,"slug":"maamarei-admur-hazaken-col","chunk":"c045","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:1:3a"],"rows":[[9410091318,-1,"","",1995,2011,6,0,3,2,0,102,9520011006,-1,"בזהר בראשית דאבא"]]});

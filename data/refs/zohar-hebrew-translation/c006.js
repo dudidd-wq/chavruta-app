@@ -1,0 +1,1 @@
+window.__D("refs/zohar-hebrew-translation/c006",{"schema":1,"slug":"zohar-hebrew-translation","chunk":"c006","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tanakh:Genesis:8:6"],"rows":[[9522011284,-1,"","",1002,1012,0,0,3,3,1,-1,0,-1,"בראשית ח ו"]]});

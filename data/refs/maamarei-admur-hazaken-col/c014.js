@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-hazaken-col/c014",{"schema":1,"slug":"maamarei-admur-hazaken-col","chunk":"c014","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["dh:כנ ל"],"rows":[[9410041116,-1,"","",511,519,12,0,1,4,2,-1,0,-1,"ד\"ה כנ\"ל"]]});

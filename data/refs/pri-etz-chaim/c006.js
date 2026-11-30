@@ -1,0 +1,1 @@
+window.__D("refs/pri-etz-chaim/c006",{"schema":1,"slug":"pri-etz-chaim","chunk":"c006","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["lt_arizal:חקת"],"rows":[[9512011216,-1,"","",3996,4015,7,0,3,2,1,-1,0,-1,"טעמי המצות פרשת חקת"]]});

@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-hazaken-col/c025",{"schema":1,"slug":"maamarei-admur-hazaken-col","chunk":"c025","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["shm:5627::p12"],"rows":[[9410061228,-1,"","",1624,1647,12,0,3,3,1,-1,0,-1,"ספר המאמרים תרכ\"ז ע' יב"]]});

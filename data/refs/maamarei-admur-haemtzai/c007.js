@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-haemtzai/c007",{"schema":1,"slug":"maamarei-admur-haemtzai","chunk":"c007","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:1:181a"],"rows":[[1900640313,8676,"","",20,38,6,0,3,2,0,102,9520011373,-1,"זוהר וישב קפ\"א ע\"א"]]});
