@@ -1679,6 +1679,29 @@ body.source-reader-docked { overflow: auto; }
 .ft-corr-item { line-height: 1.55; }
 .ft-corr-tag { display: inline-block; margin-inline-start: .45em; padding: 0 .4em; border-radius: 4px; font: 600 11px/1.6 var(--sans); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); vertical-align: middle; }
 .ft-corr-tag-hyp { background: color-mix(in srgb, var(--ink-2, #666) 12%, transparent); color: var(--ink-2, #555); font-weight: 500; }
+/* מקורות וקשרים v2 — חלקים מתויגים, תג השערה, הצג עוד, נגישות ונייד */
+.ft-sources > summary { display: block; min-height: 44px; padding: 8px 0; box-sizing: border-box; border-radius: 4px; }
+.ft-sources > summary:focus-visible, .ft-src-more:focus-visible, .ft-src-item a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.ft-src-sec { margin: 0 0 1.2em; min-width: 0; }
+.ft-src-sec .ft-corr-h { margin-top: .6em; }
+.ft-src-count { font: 500 .85rem/1 var(--sans); color: var(--ink-2); }
+.ft-src-item { overflow-wrap: anywhere; line-height: 1.6; }
+.ft-src-item a { display: inline-block; min-height: 40px; line-height: 40px; padding-block: 0; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ft-src-item a:hover { text-decoration-thickness: 2px; }
+.ft-src-item small.muted { color: var(--ink-3); }
+.ft-src-ext { color: var(--ink-2); }
+.ft-src-empty { font-size: .9rem; color: var(--ink-3); }
+.ft-src-badge-row { display: flex; flex-wrap: wrap; gap: .4em; align-items: baseline; }
+.ft-src-badge { display: inline-block; padding: 0 .55em; border: 1px solid currentColor; border-radius: 999px; font: 700 12px/1.7 var(--sans); background: var(--warn-soft); color: var(--warn); }
+.ft-src-hyp .ft-corr-tag-hyp { font-size: 12px; color: var(--ink-2); }
+.ft-src-more { min-height: 40px; min-width: 40px; margin-top: .3em; }
+.ft-src-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 480px) {
+  .ft-related { margin-inline: 0; }
+  .ft-related-list { padding-inline-start: 1em; }
+  .ft-src-more { width: 100%; }
+}
+@media (forced-colors: active) { .ft-src-badge { border: 1px solid CanvasText; background: Canvas; color: CanvasText; } }
 .ft-he-layer .ft-he-body { margin-top: 10px; }
 .ft-he-layer .ft-he-text { margin: 0 0 12px; font: var(--reading-weight, 400) var(--fs-body, 19px)/var(--lh, 1.85) var(--serif); color: var(--ink); text-align: justify; text-justify: inter-word; text-align-last: start; }
 .ft-he-layer .ft-he-text p { margin: 0 0 .85em; }
