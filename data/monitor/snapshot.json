@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:07:46+00:00",
+ "generated_at": "2026-11-30T15:25:54+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-30T13:06:30+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:30+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-30T13:06:30+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-30T13:06:30+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:30+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-11-30T13:06:30+00:00"
+   "last_success_at": "2026-11-30T15:24:42+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-11-30T13:06:31+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:31+00:00",
+   "checked_at": "2026-11-30T15:24:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-11-30T13:06:31+00:00"
+   "last_success_at": "2026-11-30T15:24:42+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:32+00:00",
+   "checked_at": "2026-11-30T15:24:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-11-30T13:06:32+00:00"
+   "last_success_at": "2026-11-30T15:24:43+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:33+00:00",
+   "checked_at": "2026-11-30T15:24:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:06:33+00:00"
+   "last_success_at": "2026-11-30T15:24:45+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:35+00:00",
+   "checked_at": "2026-11-30T15:24:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:06:35+00:00"
+   "last_success_at": "2026-11-30T15:24:47+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:37+00:00",
+   "checked_at": "2026-11-30T15:24:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:06:37+00:00"
+   "last_success_at": "2026-11-30T15:24:48+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:38+00:00",
+   "checked_at": "2026-11-30T15:24:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -650,7 +650,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-11-30T13:06:38+00:00"
+   "last_success_at": "2026-11-30T15:24:50+00:00"
   },
   {
    "id": "chabadzoom",
@@ -664,7 +664,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:43+00:00",
+   "checked_at": "2026-11-30T15:24:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -880,7 +880,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-11-30T13:06:43+00:00"
+   "last_success_at": "2026-11-30T15:24:52+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -894,7 +894,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:45+00:00",
+   "checked_at": "2026-11-30T15:24:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -907,7 +907,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-30T13:06:45+00:00"
+   "last_success_at": "2026-11-30T15:24:55+00:00"
   },
   {
    "id": "avita",
@@ -921,7 +921,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:48+00:00",
+   "checked_at": "2026-11-30T15:24:57+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -939,7 +939,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:48+00:00",
+   "checked_at": "2026-11-30T15:24:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -961,7 +961,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-11-30T13:06:48+00:00"
+   "last_success_at": "2026-11-30T15:24:57+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -975,7 +975,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:49+00:00",
+   "checked_at": "2026-11-30T15:24:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1149,7 +1149,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:06:49+00:00"
+   "last_success_at": "2026-11-30T15:24:59+00:00"
   },
   {
    "id": "soulwords",
@@ -1163,7 +1163,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:50+00:00",
+   "checked_at": "2026-11-30T15:25:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1233,7 +1233,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-11-30T13:06:50+00:00"
+   "last_success_at": "2026-11-30T15:25:00+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1247,7 +1247,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:52+00:00",
+   "checked_at": "2026-11-30T15:25:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1344,7 +1344,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-11-30T13:06:52+00:00"
+   "last_success_at": "2026-11-30T15:25:02+00:00"
   },
   {
    "id": "pls",
@@ -1358,7 +1358,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:53+00:00",
+   "checked_at": "2026-11-30T15:25:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1556,7 +1556,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-11-30T13:06:53+00:00"
+   "last_success_at": "2026-11-30T15:25:03+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1570,7 +1570,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:56+00:00",
+   "checked_at": "2026-11-30T15:25:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1604,7 +1604,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-11-30T13:06:56+00:00"
+   "last_success_at": "2026-11-30T15:25:05+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1618,7 +1618,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:58+00:00",
+   "checked_at": "2026-11-30T15:25:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1701,7 +1701,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-11-30T13:06:58+00:00"
+   "last_success_at": "2026-11-30T15:25:06+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1715,7 +1715,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:06:59+00:00",
+   "checked_at": "2026-11-30T15:25:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1945,7 +1945,7 @@
     }
    ],
    "total": 1564,
-   "last_success_at": "2026-11-30T13:06:59+00:00"
+   "last_success_at": "2026-11-30T15:25:07+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1959,10 +1959,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:02+00:00",
+   "checked_at": "2026-11-30T15:25:11+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:68y2mbV19Sc",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=68y2mbV19Sc",
+     "date": "2026-11-30T14:44:40+00:00",
+     "blurb": "",
+     "first_seen": "2026-11-30T15:25:11+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:68y2mbV19Sc",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=68y2mbV19Sc",
+     "date": "2026-11-30T14:44:40+00:00",
+     "blurb": "",
+     "first_seen": "2026-11-30T15:25:11+00:00"
+    },
     {
      "id": "yt:video:3O0AWsuHrKg",
      "title": "Samach Vav Part 257:",
@@ -2397,7 +2414,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-11-30T13:07:02+00:00"
+   "last_success_at": "2026-11-30T15:25:11+00:00"
   },
   {
    "id": "neirot",
@@ -2411,7 +2428,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:02+00:00",
+   "checked_at": "2026-11-30T15:25:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2473,7 +2490,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:07:02+00:00"
+   "last_success_at": "2026-11-30T15:25:11+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2487,7 +2504,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:05+00:00",
+   "checked_at": "2026-11-30T15:25:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2581,7 +2598,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-11-30T13:07:05+00:00"
+   "last_success_at": "2026-11-30T15:25:14+00:00"
   },
   {
    "id": "melukat",
@@ -2595,7 +2612,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:06+00:00",
+   "checked_at": "2026-11-30T15:25:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2657,7 +2674,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-11-30T13:07:06+00:00"
+   "last_success_at": "2026-11-30T15:25:15+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2671,10 +2688,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:07+00:00",
+   "checked_at": "2026-11-30T15:25:16+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "699892df-aa09-4f61-b855-25482000c9d7",
+     "title": "Motzaei Sh”p Vayeitze 9/Ohr l’yud Kislev 5738 (B’Chedroi), Maamorim Melukatim Vol. 2– Episode 13",
+     "url": "https://share.transistor.fm/s/d4b48c6e",
+     "date": "Mon, 30 Nov 2026 09:23:49 -0500",
+     "blurb": "This episode covers from Chapter 25 through the end of the Maamar. The marching orders: We can live on a level of Yemos HaMoshiach to an extent, by focusing on Teshuvah.",
+     "first_seen": "2026-11-30T15:25:16+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "699892df-aa09-4f61-b855-25482000c9d7",
+     "title": "Motzaei Sh”p Vayeitze 9/Ohr l’yud Kislev 5738 (B’Chedroi), Maamorim Melukatim Vol. 2– Episode 13",
+     "url": "https://share.transistor.fm/s/d4b48c6e",
+     "date": "Mon, 30 Nov 2026 09:23:49 -0500",
+     "blurb": "This episode covers from Chapter 25 through the end of the Maamar. The marching orders: We can live on a level of Yemos HaMoshiach to an extent, by focusing on Teshuvah.",
+     "first_seen": "2026-11-30T15:25:16+00:00"
+    },
     {
      "id": "1778db00-e55f-46fb-a5fa-cc1de548f7c2",
      "title": "Motzaei Sh”p Vayeitze 9/Ohr l’yud Kislev 5738 (B’Chedroi), Maamorim Melukatim Vol. 2– Episode 12",
@@ -3012,8 +3046,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 377,
-   "last_success_at": "2026-11-30T13:07:07+00:00"
+   "total": 378,
+   "last_success_at": "2026-11-30T15:25:16+00:00"
   },
   {
    "id": "wellsprings",
@@ -3027,7 +3061,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:08+00:00",
+   "checked_at": "2026-11-30T15:25:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3073,7 +3107,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-11-30T13:07:08+00:00"
+   "last_success_at": "2026-11-30T15:25:17+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3087,7 +3121,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:09+00:00",
+   "checked_at": "2026-11-30T15:25:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3429,7 +3463,7 @@
     }
    ],
    "total": 1441,
-   "last_success_at": "2026-11-30T13:07:09+00:00"
+   "last_success_at": "2026-11-30T15:25:18+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3443,7 +3477,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:14+00:00",
+   "checked_at": "2026-11-30T15:25:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3456,7 +3490,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-11-30T13:07:14+00:00"
+   "last_success_at": "2026-11-30T15:25:23+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3470,7 +3504,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:15+00:00",
+   "checked_at": "2026-11-30T15:25:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3497,7 +3531,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-11-30T13:07:15+00:00"
+   "last_success_at": "2026-11-30T15:25:24+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3510,7 +3544,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:16+00:00",
+   "checked_at": "2026-11-30T15:25:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3527,7 +3561,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:16+00:00",
+   "checked_at": "2026-11-30T15:25:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3544,7 +3578,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:16+00:00",
+   "checked_at": "2026-11-30T15:25:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3571,7 +3605,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-11-30T13:07:16+00:00"
+   "last_success_at": "2026-11-30T15:25:25+00:00"
   },
   {
    "id": "lchaim",
@@ -3584,7 +3618,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:17+00:00",
+   "checked_at": "2026-11-30T15:25:26+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3660,7 +3694,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:07:17+00:00"
+   "last_success_at": "2026-11-30T15:25:26+00:00"
   },
   {
    "id": "one_point",
@@ -3673,7 +3707,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:19+00:00",
+   "checked_at": "2026-11-30T15:25:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3714,7 +3748,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:07:19+00:00"
+   "last_success_at": "2026-11-30T15:25:27+00:00"
   },
   {
    "id": "derher",
@@ -3727,7 +3761,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:20+00:00",
+   "checked_at": "2026-11-30T15:25:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3744,7 +3778,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:20+00:00",
+   "checked_at": "2026-11-30T15:25:29+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3761,7 +3795,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:20+00:00",
+   "checked_at": "2026-11-30T15:25:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3865,7 +3899,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-11-30T13:07:20+00:00"
+   "last_success_at": "2026-11-30T15:25:29+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3878,7 +3912,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:22+00:00",
+   "checked_at": "2026-11-30T15:25:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3895,7 +3929,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:22+00:00",
+   "checked_at": "2026-11-30T15:25:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3957,7 +3991,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-11-30T13:07:22+00:00"
+   "last_success_at": "2026-11-30T15:25:31+00:00"
   },
   {
    "id": "anash",
@@ -3970,10 +4004,43 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:23+00:00",
+   "checked_at": "2026-11-30T15:25:32+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1140390",
+     "title": "Yud Tes Kislev Miracle After a Year of Teaching Tanya",
+     "url": "https://anash.org/yud-tes-kislev-miracle-after-a-year-of-teaching-tanya/",
+     "date": "Mon, 30 Nov 2026 14:03:00 +0000",
+     "blurb": "An Anash couple shares the remarkable miracle they were zoche to see after the hachlata they took exactly one year ago, on Yud Tes Kislev 5786, to begin a weekly Tanya chavrusa, after many years of waiting for children.",
+     "first_seen": "2026-11-30T15:25:32+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1140424",
+     "title": "Are You a Bit Fatigued When Learning Tanya?",
+     "url": "https://anash.org/are-you-a-bit-fatigued-when-learning-tanya/",
+     "date": "Mon, 30 Nov 2026 14:00:00 +0000",
+     "blurb": "Thousands of people learn Tanya every day as part of Chitas. But a few lines a day, often read quickly between other obligations, is not the same as learning it. Tanya Life , a podcast by Rabbi Shlomie Naparstek , was built for them.",
+     "first_seen": "2026-11-30T15:25:32+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1140390",
+     "title": "Yud Tes Kislev Miracle After a Year of Teaching Tanya",
+     "url": "https://anash.org/yud-tes-kislev-miracle-after-a-year-of-teaching-tanya/",
+     "date": "Mon, 30 Nov 2026 14:03:00 +0000",
+     "blurb": "An Anash couple shares the remarkable miracle they were zoche to see after the hachlata they took exactly one year ago, on Yud Tes Kislev 5786, to begin a weekly Tanya chavrusa, after many years of waiting for children.",
+     "first_seen": "2026-11-30T15:25:32+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1140424",
+     "title": "Are You a Bit Fatigued When Learning Tanya?",
+     "url": "https://anash.org/are-you-a-bit-fatigued-when-learning-tanya/",
+     "date": "Mon, 30 Nov 2026 14:00:00 +0000",
+     "blurb": "Thousands of people learn Tanya every day as part of Chitas. But a few lines a day, often read quickly between other obligations, is not the same as learning it. Tanya Life , a podcast by Rabbi Shlomie Naparstek , was built for them.",
+     "first_seen": "2026-11-30T15:25:32+00:00"
+    },
     {
      "id": "https://anash.org/?p=1140355",
      "title": "Chassidus Podcast Marks One Year with Conversation on the Alter Rebbe",
@@ -4591,8 +4658,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 8,
-   "last_success_at": "2026-11-30T13:07:23+00:00"
+   "total": 9,
+   "last_success_at": "2026-11-30T15:25:32+00:00"
   },
   {
    "id": "collive",
@@ -4605,7 +4672,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:25+00:00",
+   "checked_at": "2026-11-30T15:25:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4622,7 +4689,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:25+00:00",
+   "checked_at": "2026-11-30T15:25:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4639,7 +4706,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:25+00:00",
+   "checked_at": "2026-11-30T15:25:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4708,7 +4775,7 @@
     }
    ],
    "total": 18,
-   "last_success_at": "2026-11-30T13:07:25+00:00"
+   "last_success_at": "2026-11-30T15:25:33+00:00"
   },
   {
    "id": "abc770",
@@ -4721,7 +4788,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:26+00:00",
+   "checked_at": "2026-11-30T15:25:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4767,7 +4834,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-11-30T13:07:26+00:00"
+   "last_success_at": "2026-11-30T15:25:35+00:00"
   },
   {
    "id": "kehot",
@@ -4780,7 +4847,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-11-30T13:07:29+00:00",
+   "checked_at": "2026-11-30T15:25:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5490,7 +5557,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-11-30T13:07:29+00:00"
+   "last_success_at": "2026-11-30T15:25:38+00:00"
   }
  ],
  "browser_checks": {
