@@ -1,0 +1,1 @@
+window.__D("refs/shaar-hapesukim/c003",{"schema":1,"slug":"shaar-hapesukim","chunk":"c003","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tz:117b"],"rows":[[9516012926,-1,"","",401,421,6,0,3,2,0,89,9500010117,-1,"בתיקונים דף קי\"ז ע\"ב"]]});

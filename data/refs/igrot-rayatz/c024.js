@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c024",{"schema":1,"slug":"igrot-rayatz","chunk":"c024","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["shas:Sotah:46a"],"rows":[[9100702075,26824,"","",3916,3928,1,0,3,3,1,-1,0,-1,"סוטה מ\"ו ע\"א"]]});

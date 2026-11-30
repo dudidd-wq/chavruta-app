@@ -1,0 +1,1 @@
+window.__D("refs/mikdash-melekh/c004",{"schema":1,"slug":"mikdash-melekh","chunk":"c004","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:1:221a"],"rows":[[9503011360,-1,"","",556,582,6,0,3,2,0,102,9520011449,-1,"זוהר פרשת ויחי דף רכ\"א ע\"א"]]});

@@ -1,0 +1,1 @@
+window.__D("refs/piskei-dinim-mitteler/c000",{"schema":1,"slug":"piskei-dinim-mitteler","chunk":"c000","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["dh:דלא כמ ה והב ח ות"],"rows":[[8158990039,57641,"","",175,200,12,0,1,4,5,-1,0,-1,"בבד\"ה דלא כמ\"ה והב\"ח ות\"ח"]]});

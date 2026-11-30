@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c009",{"schema":1,"slug":"igrot-rayatz","chunk":"c009","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tanakh:Exodus:16:8"],"rows":[[9100200640,25389,"","",6008,6019,0,0,3,3,1,-1,0,-1,"שמות ט\"ז ח'"]]});

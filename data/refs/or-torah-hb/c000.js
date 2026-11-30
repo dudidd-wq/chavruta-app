@@ -1,0 +1,1 @@
+window.__D("refs/or-torah-hb/c000",{"schema":1,"slug":"or-torah-hb","chunk":"c000","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["dh:משכני אחריך נרוצה"],"rows":[[8160620008,-1,"","",459,480,12,0,1,4,2,-1,0,-1,"ד\"ה משכני אחריך נרוצה"]]});

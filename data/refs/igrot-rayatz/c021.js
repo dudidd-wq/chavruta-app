@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c021",{"schema":1,"slug":"igrot-rayatz","chunk":"c021","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:3:71a"],"rows":[[9100601769,26518,"","",8564,8573,6,0,3,2,0,102,9520012146,-1,"ותים — .ר"]]});

@@ -1,0 +1,1 @@
+window.__D("refs/piskei-dinim-tzemach-tzedek/c001",{"schema":1,"slug":"piskei-dinim-tzemach-tzedek","chunk":"c001","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["dh:מ ש הח צ מ"],"rows":[[8304990139,65651,"","",1183,1198,12,0,1,4,5,-1,0,-1,"ד\"ה מ\"ש הח\"צ מ'"]]});

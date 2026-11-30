@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c035",{"schema":1,"slug":"igrot-rayatz","chunk":"c035","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["shelah:דף קי, א"],"rows":[[9101003402,28151,"","",249,259,7,0,1,2,5,-1,0,-1," בשל\"ה ממל"]]});
