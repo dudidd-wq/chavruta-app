@@ -1,0 +1,1 @@
+window.__D("refs/shaarei-teshuva/c000",{"schema":1,"slug":"shaarei-teshuva","chunk":"c000","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:2:17a"],"rows":[[2500660137,8493,"","",1108,1127,6,0,3,2,0,102,9520011544,-1,"בזוהר פ' פקודי והוא"]]});

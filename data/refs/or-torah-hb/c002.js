@@ -1,0 +1,1 @@
+window.__D("refs/or-torah-hb/c002",{"schema":1,"slug":"or-torah-hb","chunk":"c002","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tz:30b"],"rows":[[8160620261,-1,"","",821,835,6,0,3,2,0,89,9500010030,-1,"ו בתיקונים כ\"י"]]});

@@ -1,0 +1,1 @@
+window.__D("refs/torat-chaim/c011",{"schema":1,"slug":"torat-chaim","chunk":"c011","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["shas:Shabbat:11a"],"rows":[[2300680088,8527,"","",912,921,1,0,3,3,1,-1,0,-1,"שבת יא, א"]]});

@@ -1,0 +1,1 @@
+window.__D("refs/zohar-hebrew-translation/c037",{"schema":1,"slug":"zohar-hebrew-translation","chunk":"c037","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["mishna:Avot:2"],"rows":[[9522012651,-1,"","",2121,2129,3,0,2,3,1,-1,0,-1,"אבות פ\"ב"]]});

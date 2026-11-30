@@ -1,0 +1,1 @@
+window.__D("refs/imrei-bina/c007",{"schema":1,"slug":"imrei-bina","chunk":"c007","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["zohar:2:4a"],"rows":[[1700400006,-1,"","",538,552,6,0,3,2,0,102,9520011513,-1,"בזהר תרומה דדא"]]});

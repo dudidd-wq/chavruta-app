@@ -1,0 +1,1 @@
+window.__D("refs/pri-etz-chaim/c001",{"schema":1,"slug":"pri-etz-chaim","chunk":"c001","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tz:133b"],"rows":[[9512011082,-1,"","",3007,3027,6,0,3,2,0,89,9500010133,-1,"בתיקונים דף קל\"ג ע\"ב"]]});

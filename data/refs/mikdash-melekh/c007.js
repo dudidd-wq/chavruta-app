@@ -1,0 +1,1 @@
+window.__D("refs/mikdash-melekh/c007",{"schema":1,"slug":"mikdash-melekh","chunk":"c007","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["pardes:17:4"],"rows":[[9503021286,-1,"","",1558,1580,7,0,3,2,0,45,9502170004,-1,"בפרדס שער ירך יעקב פ\"ד"]]});

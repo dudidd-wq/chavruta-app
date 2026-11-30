@@ -1,0 +1,1 @@
+window.__D("refs/etz-chaim/c001",{"schema":1,"slug":"etz-chaim","chunk":"c001","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["tz:31a"],"rows":[[9501101004,-1,"","",3062,3074,6,0,3,2,0,89,9500010031,-1,"בתיקונים אלא"]]});

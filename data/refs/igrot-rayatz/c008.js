@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c008",{"schema":1,"slug":"igrot-rayatz","chunk":"c008","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label"],"keys":["mishna:Avot:3:9"],"rows":[[9100200611,25360,"","",4607,4619,3,0,3,3,1,-1,0,-1,"אבות פ\"ג מ\"ט"]]});
