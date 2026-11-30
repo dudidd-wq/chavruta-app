@@ -1,69 +1,110 @@
 #!/usr/bin/env node
 "use strict";
+// Unit tests for references-adapter.js against fixtures in the REAL row format (docs/references/README.md).
 const assert = require("assert");
 const R = require("../references-adapter.js");
 const eq = (a, b, m) => assert.deepStrictEqual(a, b, m);
 
-// --- malformed input never throws and yields an empty result ---
-for (const bad of [null, undefined, 0, "x", [], {}, { byUnit: null }, { byUnit: [] }, { byUnit: { "tanya/1": 5 } }, { byUnit: { "bad key": { out: [{ label: "a" }] } } }]) {
-  eq(Object.keys(R.normalizeReferences(bad).byUnit), [], "malformed → empty: " + JSON.stringify(bad));
-}
-eq(R.lookup(null, "tanya", ["1"]), { out: [], in: [], related: [] });
-eq(R.lookup(R.normalizeReferences(null), "tanya", ["1"]), { out: [], in: [], related: [] });
+// ---- crc32 / shard calculation: known zlib values (python: zlib.crc32(k.encode()) % 64) ----
+eq(R.crc32("123456789"), 0xCBF43926, "standard crc32 check value");
+eq(R.crc32(""), 0);
+eq(R.crc32("k:זוהר:ש"), 4136746246, "utf-8 bytes, not utf-16 units");
+for (const [k, shard] of [["u:2754", 10], ["n:tanya:3401310008", 50], ["k:tanakh:Job:38:7", 5]]) eq(R.shardOf(k, 64), shard, k);
+eq(R.chunkName(7), "c007");
 
-// --- missing file / 404 / bad JSON / network error → empty, no throw ---
-(async () => {
-  eq(Object.keys((await R.loadReferences(async () => ({ ok: false, status: 404 }))).byUnit), []);
-  eq(Object.keys((await R.loadReferences(async () => ({ ok: true, json: async () => { throw new Error("bad json"); } }))).byUnit), []);
-  eq(Object.keys((await R.loadReferences(async () => { throw new TypeError("network"); })).byUnit), []);
+// ---- fixtures: index + chunk exactly as built by tools/refs (trimmed) ----
+const COLS = ["src_nid", "src_unit", "note_id", "note_label", "start", "end", "type", "key", "conf", "method", "status", "t_slug", "t_nid", "t_unit", "label"];
+const rawIndex = {
+  schema: 1, cols: COLS, shards: 64,
+  chunks: { tanya: ["c000", "c001"], "bad slug!": ["c000"] },
+  types: ["tanakh", "shas", "yerushalmi", "mishna", "tosefta", "midrash", "zohar", "kabbalah", "rambam", "halacha", "tanya", "chassidus", "maamar", "igrot", "sichot", "other"],
+  statuses: ["ok", "canonical", "ambiguous", "volume_only", "missing", "unresolved"],
+  slugs: ["etz-chaim", "likkutei-torah", "tanya"], src_slugs: ["etz-chaim", "likkutei-torah", "tanya"]
+};
+const idx = R.normalizeIndex(rawIndex);
+assert.ok(idx && idx.shards === 64 && idx.chunks.tanya.has("c001") && !idx.chunks["bad slug!"]);
+eq(R.normalizeIndex(null), null); eq(R.normalizeIndex({}), null); eq(R.normalizeIndex({ cols: "x" }), null);
 
-  // --- valid file ---
-  const raw = {
-    version: 1,
-    byUnit: {
-      "tanya/3401310008": {
-        out: [
-          { label: "ספר הליקוטים", target: { series: "likkutei-torah", id: "4001381156" }, kind: "note", note: "5" },
-          { label: "זוהר", target: null, url: "https://www.sefaria.org/Zohar", kind: "marei-makom" },
-          { label: "javascript", url: "javascript:alert(1)", kind: "bogus" },
-          { label: "", target: null, url: null },
-          "junk",
-        ],
-        in: [{ label: "לקוטי שיחות", target: "likkutei-sichot/1301410067", note: "21" }],
-        related: [{ label: "אותו ענין", target: { series: "tanya", id: "3401310006" }, reason: "נושא משותף", score: 7 }],
-      },
-      "3901370512": { out: [{ label: "x", target: { series: "Bad Slug!", id: "1" } }] },
-    },
-  };
-  const n = R.normalizeReferences(raw);
-  const u = R.lookup(n, "tanya", ["3401310008"]);
-  eq(u.out.length, 3, "junk and empty items dropped");
-  eq(u.out[0].target, { series: "likkutei-torah", id: "4001381156" });
-  eq(u.out[1].url, "https://www.sefaria.org/Zohar");
-  eq(u.out[1].kind, "marei-makom");
-  eq(u.out[2].url, null, "javascript: URL stripped");
-  eq(u.out[2].kind, "cite", "unknown kind → default");
-  eq(u.in[0].target, { series: "likkutei-sichot", id: "1301410067" }, "string target form");
-  eq(u.in[0].kind, "backlink");
-  eq(u.related[0].score, 1, "score clamped to 0..1");
-  // bare-id key works for any series; invalid target dropped but label kept
-  const bare = R.lookup(n, "torah-or", ["3901370512"]);
-  eq(bare.out.length, 1);
-  eq(bare.out[0].target, null);
+const rawChunk = {
+  schema: 1, slug: "tanya", chunk: "c000", cols: COLS,
+  keys: ["tanakh:Psalms:119:92", "node:etz-chaim:9501500002", "shas:Yoma:76a", "rambam:תשובה:3:4", "ec:50:2", "midrash:Tanchuma:1:2"],
+  rows: [
+    [3401310006, 2754, "e12", "12", 10, 20, 0, 0, 3, 0, 1, -1, 0, -1, "תהלים קיט, צב"],           // canonical, note → Sefaria
+    [3401310006, 2754, "", "", 30, 40, 7, 1, 3, 2, 0, 0, 9501500002, -1, "בע\"ח שער נ' פ\"ב"],      // body, resolved → reader
+    [3401310006, 2754, "e5", "5", 50, 60, 1, 2, 1, 3, 1, -1, 0, -1, "יומא עו"],                       // low confidence
+    [3401310010, 2758, "e1", "1)", 5, 9, 8, 3, 2, 3, 1, -1, 0, -1, "רמב\"ם הל' תשובה"],              // rambam: no external link
+    [3401310010, 2758, "", "", 5, 9, 7, 4, 2, 3, 5, -1, 0, -1, "בע\"ח"],                              // unresolved kabbalah key
+    [3401310010, 2758, "e1", "1", 5, 9, 5, 5, 1, 3, 1, -1, 0, -1, "תנחומא"],                          // midrash w/o Sefaria mapping
+    [3401310011, 2759, "e2", "2", 5, 9, 0, 0, 3, 0, 1, -1, 0, -1, "תהלים קיט, צב"],                  // other paragraph, same key
+    "junk", [1], [3401310012, 1, "", "", 1, 2, 0, 99, 3, 0, 1, -1, 0, -1, "bad key index"]
+  ]
+};
+const rows = R.parseChunk(rawChunk, idx);
+eq(rows.length, 7, "junk and bad key rows dropped");
+eq(rows[0], { srcNid: 3401310006, srcUnit: 2754, noteId: "e12", noteLabel: "12", type: "tanakh", key: "tanakh:Psalms:119:92", conf: 3, status: "canonical", tSlug: null, tNid: 0, label: "תהלים קיט, צב" });
+eq(rows[1].tSlug, "etz-chaim"); eq(rows[1].tNid, 9501500002); eq(rows[1].status, "ok");
+eq(R.parseChunk(null, idx), []); eq(R.parseChunk({ rows: "x" }, idx), []); eq(R.parseChunk(rawChunk, null), []);
+eq(R.parseChunk({ cols: ["a"], rows: [[1]] }, idx), [], "missing required columns");
 
-  // --- merge + dedupe ---
-  const a = [R.normalizeItem({ label: "A", target: { series: "s", id: "1" }, note: "3" })];
-  const b = [R.normalizeItem({ label: "A longer", target: { series: "s", id: "1" }, note: "7", url: "https://x.org/" }),
-             R.normalizeItem({ label: "A", target: { series: "s", id: "1" }, note: "3" }),
-             R.normalizeItem({ label: "ext", url: "https://x.org/p" }),
-             R.normalizeItem({ label: "ext again", url: "https://x.org/p" }),
-             R.normalizeItem({ label: "plain" }), R.normalizeItem({ label: "plain" })];
-  const m = R.mergeItems(a, b);
-  eq(m.length, 3, "same target / url / label collapse");
-  eq(m[0].label, "A", "earlier source wins");
-  eq(m[0].note, "3, 7", "note numbers joined, no duplicates");
-  eq(m[0].url, "https://x.org/", "missing fields filled from later duplicate");
-  eq(R.mergeItems(null, undefined, []).length, 0);
+// ---- outgoing items ----
+const out = R.outgoingItems(rows, new Set([3401310006, 3401310010]));
+eq(out.length, 6, "only displayed paragraphs");
+eq(out[0].url, "https://www.sefaria.org/Psalms.119.92?lang=he"); eq(out[0].target, null); eq(out[0].note, "12"); eq(out[0].type, "תנ״ך"); eq(out[0].kind, "note");
+eq(out[1].target, { series: "etz-chaim", id: "9501500002" }); eq(out[1].url, null); eq(out[1].kind, "marei-makom"); eq(out[1].note, "");
+eq(out[2].conf, 1); eq(out[2].url, "https://www.sefaria.org/Yoma.76a?lang=he");
+eq(out[3].url, null, "rambam: no external link"); eq(out[3].note, "1", "trailing ) stripped");
+eq(out[4].key, "ec:50:2"); eq(out[5].url, null, "tanchuma has no Sefaria mapping");
+eq(R.outgoingItems(null), []); eq(R.outgoingItems([null, {}, 5]).length, 0);
+// merge: same key from two paragraphs joins notes; ranking puts reader links first, then external, then text-only
+const merged = R.rankItems(R.mergeItems(R.outgoingItems(rows)));
+eq(merged.length, 6);
+eq(merged[0].target.series, "etz-chaim");
+eq(merged[1].label, "תהלים קיט, צב"); eq(merged[1].note, "12, 2", "same canonical key → one item, notes joined");
+assert.ok(merged[2].url && !merged[3].url && !merged[3].target);
 
-  console.log("references-adapter tests passed");
-})().catch(e => { console.error(e); process.exit(1); });
+// ---- canonical → Sefaria rules ----
+eq(R.canonicalUrl("tanakh:Psalms:119:92"), "https://www.sefaria.org/Psalms.119.92?lang=he");
+eq(R.canonicalUrl("tanakh:I Samuel:2:3"), "https://www.sefaria.org/I_Samuel.2.3?lang=he");
+eq(R.canonicalUrl("shas:Shabbat:21b"), "https://www.sefaria.org/Shabbat.21b?lang=he");
+eq(R.canonicalUrl("mishna:Avot:5:1"), "https://www.sefaria.org/Mishnah_Avot.5.1?lang=he");
+eq(R.canonicalUrl("yerushalmi:Berakhot:1:1"), "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1?lang=he");
+eq(R.canonicalUrl("tosefta:Negaim:6"), "https://www.sefaria.org/Tosefta_Negaim.6?lang=he");
+eq(R.canonicalUrl("midrash:Bereshit Rabbah:12:15"), "https://www.sefaria.org/Bereshit_Rabbah.12.15?lang=he");
+eq(R.canonicalUrl("zohar:3:288b"), "https://www.sefaria.org/Zohar.3.288b?lang=he");
+eq(R.canonicalUrl("sa:Yoreh Deah:84"), "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.84?lang=he");
+for (const bad of ["rambam:תשובה:3:4", "midrash:Tanchuma:1:2", "tanakh:Psalms", "tanakh:../x:1:1", "shas:Yoma:76", "sa-admur:Orach Chaim:242:2", "node:tanya:1", "", null, undefined, 5])
+  eq(R.canonicalUrl(bad), null, "no link for " + bad);
+assert.ok(!R.canonicalUrl("tanakh:Ps\"><script>:1:1"));
+
+// ---- incoming (refs-in) ----
+const entries = [[2, 3401310008, 2756, "1269", 3, 10], [1, 4001381309, -1, "", 2, 11], [2, 3401310008, 2756, "7", 1, 10], [9, 1, 1, "", 3, 0], "junk", [0, 0, 0, "", 3, 0]];
+const ins = R.incomingItems(entries, idx, s => ({ tanya: "תניא", "likkutei-torah": "לקוטי תורה" })[s] || "");
+eq(ins.length, 3, "unknown slug index / zero nid / junk dropped");
+eq(ins[0], { label: "תניא", target: { series: "tanya", id: "3401310008" }, url: null, kind: "backlink", note: "1269", reason: "", score: null, meta: "", conf: 3, type: "", key: "" });
+eq(ins[1].type, "", "backlink type (what the source cites) is not shown");
+eq(R.incomingItems([[2, 5, 1, "#0", 3, 0]], idx)[0].note, "", "#<i> note ids are not user-facing");
+const insM = R.mergeItems(ins);
+eq(insM.length, 2, "same (slug,nid) from n: and u: keys deduped"); eq(insM[0].note, "1269, 7"); eq(insM[0].conf, 3);
+eq(R.incomingItems(null, idx), []); eq(R.incomingItems(entries, null), []);
+eq(R.incomingItems([[0, 5, 1, "", 3, 0]], idx, null)[0].label, "etz-chaim", "falls back to slug");
+
+// ---- backlink keys + shard plan ----
+const keys = R.backlinkKeys("tanya", { targetNid: 3401310008, targetUnit: 2756, docNid: 3401310001, units: [2756, 2757, -1, "x"], pageNids: [3401310008, 3401310009] });
+eq(keys, ["n:tanya:3401310008", "u:2756", "n:tanya:3401310001", "k:node:tanya:3401310001", "u:2757", "n:tanya:3401310009"]);
+eq(R.backlinkKeys("tanya", { targetUnit: -1 }), []);
+const plan = R.shardPlan(["u:2754", "n:tanya:3401310008", "k:tanakh:Job:38:7", "n:tanya:x"], 64, 2);
+eq(plan.map(p => p.shard), [10, 50], "first-seen order, capped"); eq(plan[0].keys, ["u:2754"]);
+eq(R.shardPlan(keys, 64).length <= 6, true); eq(R.shardPlan([], 64), []);
+
+// ---- normalizeItem / merge basics (unchanged contract) ----
+eq(R.safeUrl("javascript:alert(1)"), null); eq(R.safeUrl("data:text/html,x"), null); eq(R.safeUrl("/rel"), null);
+eq(R.safeUrl("https://www.sefaria.org/Psalms.1.1"), "https://www.sefaria.org/Psalms.1.1");
+eq(R.normalizeItem({ label: "x", conf: 9 }).conf, null, "conf outside 1..3 dropped");
+eq(R.normalizeItem({ label: "", target: null, url: null }), null);
+eq(R.normalizeItem({ label: "a", target: { series: "Bad Slug", id: "1" } }).target, null);
+eq(R.normalizeItem({ label: "a", target: "tanya/3401310008" }).target, { series: "tanya", id: "3401310008" });
+const m = R.mergeItems([R.normalizeItem({ label: "A", target: "tanya/1", note: "3", conf: 1 })], [R.normalizeItem({ label: "B", target: "tanya/1", note: "7", conf: 3, url: "https://x.org/" })], [null]);
+eq(m.length, 1); eq(m[0].label, "A"); eq(m[0].note, "3, 7"); eq(m[0].conf, 3); eq(m[0].url, "https://x.org/");
+eq(R.mergeItems(null, undefined), []);
+
+console.log("references-adapter tests ok");
