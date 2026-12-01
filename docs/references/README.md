@@ -1,6 +1,6 @@
 # שכבת ההפניות (מראי מקומות, הערות וציונים והפניות בגוף הטקסט): סכמת נתונים
 
-נבנה ב־1.12.2026 בכלים דטרמיניסטיים בלבד: ביטויים רגולריים, הרחבת ראשי תיבות ומפות תוכן של הספרים. לא הופעל שום מודל AI ולא שום API בתשלום.
+נבנה ב־1.12.2026 בכלים דטרמיניסטיים (ביטויים רגולריים, הרחבת ראשי תיבות ומפות תוכן), ואחר כך הושלם באותו יום בשכבת AI: בחירות high/med בלבד מ־Claude Sonnet (T-19) ומאצוות OpenAI Batch (P3), בלי לדרוס פענוח דטרמיניסטי קיים.
 השכבה מכסה את כל 103 הקורפוסים שב־`data/text`. היא משמשת בסיס לפאנל "מקורות וקשרים" (משימה מקבילה). הנתונים לא משנים את הממשק: אף קובץ JS או CSS של האתר לא נגע.
 
 ## הקבצים
@@ -11,11 +11,11 @@
 | `data/refs/<slug>/<chunk>.js` | הפניות **קדימה** מכל פסקה בקורפוס `<slug>`, באותה חלוקה כמו `data/text/<slug>/<chunk>.js`. הקורא טוען רק את החלק שמוצג. |
 | `data/refs-in/NN.js` | הפניות **חוזרות** ("מפנים לכאן"), מחולקות ל־64 רסיסים לפי `crc32(utf8(key)) % 64`. |
 | `data/references.summary.json` | כיסוי לפי קורפוס ולפי סוג יעד, ואחוזי פענוח. |
-| `tools/refs/*.py` | הבונה: `nodemap.py` ואחריו `extract.py`, ואז `build_refs.py`. הסבר מלא בסוף המסמך. |
+| `tools/refs/*.py` | הבונה: `nodemap.py` ואחריו `extract.py`, ואז `build_refs.py`. השלמת AI: `merge_ai_refs.py`. הסבר מלא בסוף המסמך. |
 
 ## שורה ב־`refs/<slug>/<chunk>`
 
-`cols` = `src_nid, src_unit, note_id, note_label, start, end, type, key, conf, method, status, t_slug, t_nid, t_unit, label`
+`cols` = `src_nid, src_unit, note_id, note_label, start, end, type, key, conf, method, status, t_slug, t_nid, t_unit, label, sefaria`
 
 - `src_nid`: מזהה הפסקה בקורא (`#/read/<slug>/<src_nid>`).
 - `src_unit`: יחידת עץ (אינדקס גלובלי ב־`tree.js`/`tree-u*.js`, כמו ב־`tree-year-sources.json`). הערך הוא ‎-1 כשאין יחידה.
@@ -23,6 +23,8 @@
   - `#<i>` הוא בלוק הערות בלי מזהה (למשל "מקורות ומראה מקומות"). אז `note_label` הוא מספר ההערה "N)" שלפני הציון.
 - `start`, `end`: טווח הציון בטקסט הרגיל המנורמל של ההערה או של גוף הפסקה. הנרמול מסיר תגיות HTML ואת תוכן `<sup>`, מסיר ניקוד, ממיר ״ ל־" ו־׳ ל־', ומכווץ רווחים לרווח אחד. הפונקציה היא `strip()` ב־`tools/refs/extract.py`.
 - `label`: לשון הציון עצמו, עד 60 תווים, למשל `זח"ג רפח, ב`. זו לא העתקה של טקסט המקור.
+- `sefaria`: נתיב ספריא באנגלית (למשל `Mishneh_Torah,_Repentance.3.4`), או מחרוזת ריקה. נוסף מ-P3 לרמב״ם ולשו״ע/שו״ע הרב. כתובת מלאה: `https://www.sefaria.org/<sefaria>`.
+  - פאנל המקורות (PR #288) בונה קישורי ספריא מ-`key` בלבד, ב-`canonicalUrl`. לכן מפתחות `sa:Orach Chaim:…` / `sa:Yoreh Deah:…` כבר נפתחים בספריא (בפורמט `Shulchan_Arukh,_Orach_Chayim.…?lang=he`). מפתחות `rambam:` ו-`sa-admur:` עדיין בלי קישור בפאנל, עד עדכון UI קטן שיקרא את עמודת `sefaria` (בלי לשנות את מבנה הנתונים).
 - `type`: אינדקס ל־`types`. הערכים: `tanakh, shas, yerushalmi, mishna, tosefta, midrash, zohar, kabbalah, rambam, halacha, tanya, chassidus, maamar, igrot, sichot, other`.
 - `key`: אינדקס ל־`keys` של אותו חלק. זה **היעד הקנוני** (פירוט בטבלה הבאה).
 - `conf`: רמת הביטחון.
@@ -35,6 +37,7 @@
   - `kabbalah`: `chavruta.kabbalah.find_refs`.
   - `regex`: ציונים קלאסיים, אגרות, סה"ש, סה"מ ותו"מ.
   - `dh`: מאמר לפי ד"ה.
+  - `ai`: פענוח high/med של מודל (T-19 Claude או P3 הקשרי). בחירות low לא מוזגו ונשארו עמומות.
 - `status`: מצב הפענוח.
   - `ok`: נפתר ליחידת עץ, לפסקה בקורא, או לשניהם.
   - `canonical`: יעד קנוני תקין שאין לו טקסט באתר (תנ"ך, ש"ס, רמב"ם וכו').
