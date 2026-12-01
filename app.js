@@ -2863,7 +2863,7 @@ const Tts = (() => {
     return t;
   }
   function expandAbbr(text) { return text.replace(/[א-ת"״׳']+/g, w => /[א-ת]/.test(w) ? expandToken(w) : w); }
-  const st = { open: false, blocks: [], i: 0, playing: false, bar: null, art: null, rate: +(lsGet("chv-tts-rate") || 0.95), voice: lsGet("chv-tts-voice") || "", emph: lsGet("chv-tts-emph") !== "0", gen: 0 };
+  const st = { open: false, blocks: [], i: 0, playing: false, bar: null, art: null, rate: +(lsGet("chv-tts-rate") || 0.95), voice: lsGet("chv-tts-voice") || "", emph: lsGet("chv-tts-emph") !== "0", follow: lsGet("chv-tts-follow") !== "0", hl: lsGet("chv-tts-hl") !== "0", host: null, onClose: null, compact: false, gen: 0 };
   const supported = !!(SS && window.SpeechSynthesisUtterance);
 
   function clean(el, emph) {
@@ -2876,7 +2876,7 @@ const Tts = (() => {
   function collect(art) {
     const sel = "h1,h2,h3,h4,p,li,blockquote,tr";
     const all = [...art.querySelectorAll(sel)];
-    return all.filter(e => !e.closest(".no-print,[hidden]") && (e.tagName === "TR" ? !e.querySelector("tr,p,li") : !e.querySelector(sel)))
+    return all.filter(e => !e.closest(".no-print,[hidden],.ft-notes,.ft-pgmark") && (e.tagName === "TR" ? !e.querySelector("tr,p,li") : !e.querySelector(sel)))
       .filter(e => clean(e, false).length > 1);
   }
   function chunks(t) {
@@ -2895,9 +2895,9 @@ const Tts = (() => {
   function mark(i) {
     st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
     const b = st.blocks[i]; if (!b) return;
-    b.classList.add("tts-cur");
-    const r = b.getBoundingClientRect();
-    if (r.top < 90 || r.bottom > innerHeight - 110) b.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    if (st.hl) b.classList.add("tts-cur");
+    const r = b.getBoundingClientRect(), top = st.host ? st.host.getBoundingClientRect().bottom + 12 : 90, bottom = st.host ? 80 : 110;
+    if (st.follow && (r.top < top || r.bottom > innerHeight - bottom)) b.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     refresh();
   }
   function speakBlock() {
@@ -2941,7 +2941,7 @@ const Tts = (() => {
     ui.pp.setAttribute("aria-label", st.playing ? "השהה הקראה" : "הפעל הקראה");
     ui.pos.textContent = st.blocks.length ? `${Math.min(st.i + 1, st.blocks.length)} / ${st.blocks.length}` : "";
   }
-  function buildBar() {
+  function buildBar(compact) {
     const voices = () => SS.getVoices();
     ui.pp = h("button", { class: "tts-b", type: "button", onclick: () => st.playing ? pause() : play() }, "▶");
     ui.pos = h("span", { class: "tts-pos" });
@@ -2966,22 +2966,29 @@ const Tts = (() => {
         h("button", { class: "tts-b", type: "button", "aria-label": "עצור", onclick: stop }, "⏹"),
         ui.pos, h("span", { class: "tts-sp" }), ui.rate, ui.rl,
         h("button", { class: "tts-b", type: "button", "aria-label": "סגור", onclick: close }, "✕")),
-      h("div", { class: "tts-row tts-row2" }, ui.sel, ui.em), ui.note);
+      h("div", { class: "tts-row tts-row2" }, ui.sel, ui.em,
+        // תצוגה צרה (מובייל): הדגשת הפסקה הנקראת וגלילה אחריה — ברירת המחדל זהה להתנהגות הקיימת (שתיהן פעילות).
+        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.hl || null, onchange: e => { st.hl = e.target.checked; lsSet("chv-tts-hl", st.hl ? "1" : "0"); if (!st.hl) st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur")); else if (st.playing) mark(st.i); } }), "הדגשת הפסקה") : null,
+        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.follow || null, onchange: e => { st.follow = e.target.checked; lsSet("chv-tts-follow", st.follow ? "1" : "0"); } }), "גלילה אוטומטית") : null), ui.note);
+    if (compact) bar.classList.add("tts-compact");
     fill(); SS.addEventListener?.("voiceschanged", fill); setTimeout(fill, 400); setTimeout(fill, 1500);
     return bar;
   }
-  function open(art) {
+  function open(art, opts) {
     if (!supported) return;
-    st.art = art;
-    if (!st.bar) st.bar = buildBar();
-    document.body.append(st.bar); st.open = true; st.blocks = collect(art); st.i = 0; refresh();
+    const o = opts || {}, compact = !!o.host;
+    st.art = art; st.host = o.host || null; st.onClose = typeof o.onClose === "function" ? o.onClose : null;
+    if (!st.bar || st.compact !== compact) { st.bar = buildBar(compact); st.compact = compact; }
+    (st.host || document.body).append(st.bar); st.open = true; st.blocks = collect(art); st.i = 0; refresh();
   }
-  function close() { stop(); st.bar?.remove(); st.open = false; st.art = null; }
+  function close() { stop(); st.bar?.remove(); const cb = st.onClose; st.open = false; st.art = null; st.host = null; st.onClose = null; if (cb) cb(); }
   function button(art) {
     if (!supported) return null;
     return h("button", { class: "linkbtn no-print tts-open", type: "button", onclick: () => { if (st.open && st.art === art) { close(); } else { close(); open(art); play(); } } }, icon("i-speaker"), "הקראה");
   }
-  return { button, close, stop };
+  /** פתיחה בתוך מארח נתון (נגן מקוצר מתחת לסרגל העליון בתצוגה הצרה); בלי מארח — כמו הכפתור הרגיל. */
+  function openIn(art, opts) { if (!supported || !art) return false; close(); open(art, opts); play(); return true; }
+  return { button, close, stop, openIn, supported, isOpen: () => st.open, isPlaying: () => st.playing };
 })();
 
 /* חברותא · מצב ״קשרים״ (לוח קשרים בסגנון ספריא) ולוח החקר שבתוך ביאור */
