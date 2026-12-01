@@ -1,7 +1,7 @@
 /* Chavruta service worker: app-shell precache, network-first data, cache-first static assets. */
 "use strict";
 
-const CACHE_VERSION = "v9-home-compact-20261129";
+const CACHE_VERSION = "v11-sources-panel-r2-20261201";
 const SHELL_CACHE = "chavruta-shell-" + CACHE_VERSION;
 const ASSET_CACHE = "chavruta-assets-" + CACHE_VERSION;
 const DATA_CACHE = "chavruta-data-" + CACHE_VERSION;
@@ -17,6 +17,7 @@ const PRECACHE_URLS = [
   "./app.css",
   "./app.js",
   "./daily-anchors.js",
+  "./references-adapter.js",
   "./print.css",
   "./personalize.js",
   "./personalize.css",

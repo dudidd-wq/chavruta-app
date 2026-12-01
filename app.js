@@ -134,7 +134,7 @@ function loadChunk(name) {
     if (name === "new") query.set("v", newsVersion + "-" + Math.floor(Date.now() / 300000));
     if (name === "core" || name === "content-counts" || name === "tree" || name === "book-catalog" || /^tree-(?:u[0-9]+|t|years)$/.test(name)) query.set("v", document.querySelector('meta[name="chavruta-tree-version"]')?.content || "tree");
     if (name === "core" || name === "content-counts" || name === "links" || name === "search" || name === "parsha" || name.startsWith("topics") || name.startsWith("b:")) query.set("v", document.querySelector('meta[name="chavruta-corpus-version"]')?.content || document.querySelector('meta[name="chavruta-tree-version"]')?.content || "corpus");
-    if (name === "cite-resolutions" || name.startsWith("cite-text-") || name === "kab-citers" || name === "kabbalah" || name === "corr-links" || name === "cite-backlinks") query.set("v", document.querySelector('script[src^="app.js?v="]')?.getAttribute("src")?.split("?v=")[1] || "cite");
+    if (name === "cite-resolutions" || name.startsWith("cite-text-") || name === "kab-citers" || name === "kabbalah" || name === "corr-links" || name === "cite-backlinks" || name.startsWith("refs/") || name.startsWith("refs-in/")) query.set("v", document.querySelector('script[src^="app.js?v="]')?.getAttribute("src")?.split("?v=")[1] || "cite");
     if (name.startsWith("text/")) query.set("v", typeof ftVersion === "function" ? ftVersion(name) : "text");
     if (attempt) query.set("retry", String(attempt));
     const assetBase = (document.querySelector('meta[name="chavruta-asset-base"]') || {}).content || "";
@@ -7038,7 +7038,7 @@ async function ftDocView(main, s, t, i, q, ctx) {
   };
   ftScanBind({ s, t, body, scanPane, layoutTools, stage, docLeaves, initialPageId: t.n[target][0], q, ctx, revealTextPage });
   const heHost = h("div");
-  main.append(nav(), heHost, ftRelated(t, target), ftCredit(s, t.n[target][0]));
+  main.append(nav(), heHost, ftRelated(t, target, { body, docId: t.n[d][0] }), ftCredit(s, t.n[target][0]));
   ftMafteiachLayer(s, t, d, nikudTools).then(el => { if (!ctx.alive()) return; if (el) heHost.replaceWith(el); else heHost.remove(); });
   body.addEventListener("click", e => {
     const a = e.target.closest("a.ft-ref, a.ft-back"); if (!a) return;
@@ -7222,26 +7222,9 @@ function ftKabTarget(r) {
   return { href: id ? mkHash(["read", slug, String(id)]) : mkHash(["read", slug]), packed: true, page: !!id };
 }
 
-function ftCorrHref(x) {
-  if (x && x.slug && x.nid) return mkHash(["read", x.slug, String(x.nid)]);
-  if (x && x.slug) return mkHash(["read", x.slug]);
-  return "";
-}
-
-function ftCorrItem(x, kind) {
-  const href = ftCorrHref(x);
-  const title = [x.heading, x.book].filter(Boolean).join(" · ") || "מקור";
-  const meta = [x.rebbe, x.year].filter(Boolean).join(" · ");
-  const item = h("li", { class: "ft-corr-item" });
-  if (href) item.append(h("a", { href }, title));
-  else item.append(h("span", null, title));
-  if (meta) item.append(h("small", { class: "muted" }, " · " + meta));
-  if (kind === "dh") item.append(h("span", { class: "ft-corr-tag" }, "אותו ד״ה"));
-  if (kind === "cited") item.append(h("span", { class: "ft-corr-tag ft-corr-tag-hyp" }, "מפנה לכאן"));
-  if (href && x.slug && !x.nid) item.append(h("small", { class: "muted" }, " · בספרייה"));
-  if (!href) item.append(h("small", { class: "muted" }, " · אין עמוד באתר"));
-  return item;
-}
+/* ---- מקורות וקשרים: שלושה חלקים מתויגים (מזכיר / מוזכר ב / קשרים אפשריים) ---- */
+const FT_SRC_CAP = 8;
+let FT_SRC_SEQ = 0;
 
 let CORR_LINKS = null;
 function loadCorrLinks() {
@@ -7253,77 +7236,209 @@ function loadCiteBacklinks() {
   return CITE_BACKLINKS ? Promise.resolve(CITE_BACKLINKS) : loadChunk("cite-backlinks").then(d => (CITE_BACKLINKS = d || { byKey: {} })).catch(() => (CITE_BACKLINKS = { byKey: {} }));
 }
 
-function ftRelated(t, target) {
+/* ---- שכבת ההפניות האמיתית (docs/references/README.md): refs/index, refs/<slug>/<chunk>, refs-in/NN. הכול נטען בפתיחת הפאנל בלבד ונשמר במטמון. ---- */
+const FT_REFS_MAX_SHARDS = 6;
+let FT_REFS_INDEX = null;
+function loadRefsIndex() {
+  if (!FT_REFS_INDEX) FT_REFS_INDEX = Promise.resolve(window.ChavrutaRefs ? loadChunk("refs/index").then(d => window.ChavrutaRefs.normalizeIndex(d)) : null).catch(() => null);
+  return FT_REFS_INDEX;
+}
+
+/** הפניות יוצאות (ליחידות/עמודים המוצגים) והפניות חוזרות. כל כשל — החלק פשוט ריק. לא זורק. */
+async function ftLoadRefsLayer(t, pageNids, targetNid, docNid) {
+  const R = window.ChavrutaRefs, res = { out: [], in: [] };
+  try {
+    const idx = R && await loadRefsIndex();
+    if (!idx) return res;
+    const have = idx.chunks[t.slug] || new Set(), nids = new Set(pageNids);
+    const need = new Set();
+    for (const nid of pageNids) { const i = t.byId.get(nid); const c = i == null ? -1 : t.n[i][2]; if (Number.isInteger(c) && c >= 0 && have.has(R.chunkName(c))) need.add(R.chunkName(c)); }
+    const rows = [];
+    await Promise.all([...need].map(c => loadChunk("refs/" + t.slug + "/" + c).then(d => { for (const r of R.parseChunk(d, idx)) rows.push(r); }).catch(() => null)));
+    rows.sort((a, b) => a.srcNid - b.srcNid);
+    const mine = rows.filter(r => nids.has(r.srcNid));
+    res.out = R.outgoingItems(mine);
+    for (const it of res.out) {
+      if (it.target || it.url) continue;
+      const w = (it.key || "").split(":")[0];
+      if (FT_KAB_SLUG[w]) { const d = ftKabTarget({ work: w, ku: it.key }); if (d.packed) it.href = d.href; }
+    }
+    // הפניות חוזרות: מפתחות לפי סדר חשיבות, ולכל היותר FT_REFS_MAX_SHARDS רסיסים (~250KB כל אחד)
+    const tr = mine.find(r => r.srcNid === targetNid);
+    const keys = R.backlinkKeys(t.slug, { targetNid, targetUnit: tr ? tr.srcUnit : -1, docNid, units: [...new Set(mine.map(r => r.srcUnit))], pageNids });
+    const plan = R.shardPlan(keys, idx.shards, FT_REFS_MAX_SHARDS);
+    const entries = [];
+    await Promise.all(plan.map(p => loadChunk("refs-in/" + String(p.shard).padStart(2, "0")).then(d => { for (const k of p.keys) for (const e of (d && d.byKey && d.byKey[k]) || []) entries.push(e); }).catch(() => null)));
+    entries.sort((a, b) => (b[4] || 0) - (a[4] || 0));
+    res.in = R.incomingItems(entries, idx, slug => ftSeries(slug)?.title || "");
+  } catch (_) { /* החלקים נשארים ריקים */ }
+  return res;
+}
+
+/** כותרת היחידה המפנה (לפי ה־toc של הספר) — רק אם ה־toc כבר טעון או קטן (עד ~4,000 צמתים). */
+async function ftHeadingOf(slug, nid, mayLoad) {
+  const s = ftSeries(slug);
+  if (!s || !FT.tocs) return "";
+  if (!FT.tocs.has(slug) && !(mayLoad && s.nodes <= 4000)) return "";
+  const t = await ftToc(slug), i = t.byId.get(nid);
+  if (i == null) return "";
+  const own = t.n[i][1] || "", doc = t.n[ftDocOf(t, i)][1] || "";
+  const name = doc && doc !== s.title ? doc : own !== s.title ? own : "";
+  return name ? trunc(name, 70) : "";
+}
+function ftEnrichHeadings(ul, mayLoad) {
+  let budget = FT_SRC_CAP;
+  for (const li of ul.querySelectorAll("li[data-tslug]:not([hidden]):not([data-enriched])")) {
+    if (mayLoad && budget-- <= 0) mayLoad = false;   // רק הפריטים הראשונים רשאים לטעון toc; השאר — רק אם הוא כבר במטמון
+    li.dataset.enriched = "1";
+    ftHeadingOf(li.dataset.tslug, +li.dataset.tnid, mayLoad).then(txt => {
+      const a = li.querySelector("a");
+      if (txt && a) a.after(h("small", { class: "muted ft-src-meta" }, " · " + txt));
+    }).catch(() => {});
+  }
+}
+
+function ftRefHref(it) {
+  if (it.href) return it.href;
+  const tg = it.target;
+  if (tg && (!FT.idx || ftSeries(tg.series))) return mkHash(["read", tg.series].concat(tg.id ? [tg.id] : []));
+  return "";
+}
+
+function ftRefHost(url) { try { return new URL(url).hostname.replace(/^www\./, ""); } catch (_) { return ""; } }
+
+function ftRefItem(it, hyp) {
+  const href = ftRefHref(it);
+  const sTitle = it.target && FT.idx ? (ftSeries(it.target.series)?.title || "") : "";
+  const label = it.label || sTitle || (it.target ? it.target.series : "") || ftRefHost(it.url) || "מקור";
+  const noteTxt = it.note ? (it.note.includes(",") ? "הערות " : "הערה ") + it.note : "";
+  const li = h("li", { class: "ft-src-item" });
+  if (href) li.append(h("a", { href }, label));
+  else if (it.url) {
+    const host = ftRefHost(it.url);
+    li.append(h("a", { href: it.url, target: "_blank", rel: "noopener noreferrer" }, label, h("span", { class: "ft-src-sr" }, " (אתר חיצוני" + (host ? " — " + host : "") + ", נפתח בלשונית חדשה)")), h("span", { class: "ft-src-ext", "aria-hidden": "true" }, " ↗"));
+  } else li.append(h("span", null, label));
+  const meta = [...new Set([sTitle && sTitle !== label ? sTitle : "", sTitle ? "" : it.type, it.meta, noteTxt].filter(Boolean))].join(" · ");
+  if (meta) li.append(h("small", { class: "muted ft-src-meta" }, " · " + meta));
+  if (it.conf === 1) li.append(" ", h("small", { class: "ft-src-low", title: "זיהוי ההפניה לא ודאי" }, "זיהוי לא ודאי"));
+  if (it.kind === "backlink" && it.target) { li.dataset.tslug = it.target.series; li.dataset.tnid = it.target.id || ""; }
+  if (hyp) {
+    li.append(" ", h("span", { class: "ft-corr-tag ft-corr-tag-hyp" }, h("span", { class: "ft-src-sr" }, "קשר אפשרי, השערה: "), it.reason || "קשר אפשרי"));
+    if (it.score != null) li.append(h("small", { class: "muted" }, " · ציון " + Math.round(it.score * 100) + "%"));
+  }
+  if (!href && !it.url) li.append(h("small", { class: "muted ft-src-meta" }, it.target ? " · אין עמוד באתר" : ""));
+  return li;
+}
+
+/** חלק מתויג: כותרת + ספירה + הסבר + רשימה מוגבלת עם ״הצג עוד״ (בלי גלילה אינסופית). */
+function ftRefSection(title, note, items, hyp) {
+  const n = ++FT_SRC_SEQ, hid = "ft-src-h" + n, lid = "ft-src-l" + n;
+  const sec = h("section", { class: "ft-src-sec" + (hyp ? " ft-src-hyp" : ""), "aria-labelledby": hid },
+    h("h3", { class: "ft-corr-h", id: hid }, title, " ", h("span", { class: "ft-src-count" }, "(" + items.length.toLocaleString("he") + ")")));
+  if (hyp) sec.append(h("p", { class: "ft-src-badge-row" }, h("span", { class: "ft-src-badge" }, h("span", { class: "ft-src-sr" }, "שימו לב: "), "השערה"), " ", h("span", { class: "ft-related-note" }, note)));
+  else if (note) sec.append(h("p", { class: "ft-related-note" }, note));
+  if (!items.length) { sec.append(h("p", { class: "muted ft-src-empty" }, "אין נתונים כרגע.")); return sec; }
+  const ul = h("ul", { class: "ft-related-list", id: lid });
+  items.forEach((it, i) => { const li = ftRefItem(it, hyp); if (i >= FT_SRC_CAP) { li.hidden = true; li.dataset.extra = "1"; } ul.append(li); });
+  sec.append(ul);
+  ftEnrichHeadings(ul, true);
+  if (items.length > FT_SRC_CAP) {
+    const rest = items.length - FT_SRC_CAP;
+    const btn = h("button", { type: "button", class: "btn sm ft-src-more", "aria-expanded": "false", "aria-controls": lid }, "הצג עוד " + rest.toLocaleString("he"));
+    btn.addEventListener("click", () => {
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      for (const li of ul.querySelectorAll("li[data-extra]")) li.hidden = !open;
+      if (open) ftEnrichHeadings(ul, false);
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "הצג פחות" : "הצג עוד " + rest.toLocaleString("he");
+    });
+    sec.append(btn);
+  }
+  return sec;
+}
+
+/** הפניות שבהערות הטקסט המוצג (קישורי ft-cite) → פריטי ״מזכיר״. */
+function ftNoteCites(body) {
+  const out = [];
+  if (!body || !window.ChavrutaRefs) return out;
+  for (const a of body.querySelectorAll(".ft-note a.ft-cite")) {
+    const series = a.getAttribute("data-slug") || "", id = a.getAttribute("data-id") || "";
+    const note = (a.closest(".ft-note")?.id || "").match(/-n-(e?\d+)$/)?.[1] || "";
+    const it = window.ChavrutaRefs.normalizeItem({ label: a.textContent, target: series ? { series, id } : null, kind: "note", note: note.replace(/^e/, "") });
+    if (it) out.push(it);
+  }
+  return out;
+}
+
+function ftRelated(t, target, opts) {
+  const o = opts || {};
   const id = t.n[target][0];
-  const box = h("details", { class: "ft-related" }, h("summary", null, "מקורות וקשרים"));
-  const body = h("div", { class: "ft-related-body" });
+  const ids = [...new Set([id].concat(o.docId ? [o.docId] : []))];
+  const uid = "ft-src-body" + (++FT_SRC_SEQ);
+  const box = h("details", { class: "ft-related ft-sources" }, h("summary", { id: uid + "-s" }, "מקורות וקשרים"));
+  const body = h("div", { class: "ft-related-body", id: uid, role: "region", "aria-labelledby": uid + "-s" });
   box.append(body);
+  // סנכרון סריקה: ה־layout (טקסט / יחד / סריקה) לא תמיד נשמר ב־localStorage (למשל כשהגיע מ־?view= בכתובת),
+  // לכן קישור ליחידה אחרת נושא את ה־layout הנוכחי; היחידה היעד מציירת את הסריקה בדף שבו היא מתחילה (pageAlign=anchor).
+  body.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest('a[href^="#/read/"]');
+    const mode = (document.querySelector(".ft-stage")?.className.match(/\bis-(text|split|scan)\b/) || [])[1];
+    if (!a || !mode || /[?&]view=/.test(a.getAttribute("href"))) return;
+    a.setAttribute("href", a.getAttribute("href") + (a.getAttribute("href").includes("?") ? "&" : "?") + "view=" + mode);
+  });
   box.addEventListener("toggle", async () => {
     if (!box.open || box.dataset.loaded) return;
     box.dataset.loaded = "1";
-    body.replaceChildren(h("p", { class: "muted" }, "טוען הפניות…"));
+    body.replaceChildren(h("p", { class: "muted", role: "status" }, "טוען הפניות…"));
+    const safe = p => Promise.resolve(p).catch(() => null);
+    const pageNids = [...(o.body ? o.body.querySelectorAll(".ft-page[id]") : [])].map(e => +e.id.slice(3)).filter(n => n > 0);
+    if (!pageNids.includes(id)) pageNids.push(id);
+    const layer = (await Promise.all([safe(typeof loadKabCiters === "function" ? loadKabCiters() : null), safe(loadCorrLinks()), safe(loadCiteBacklinks()), ftLoadRefsLayer(t, pageNids, id, o.docId || 0)]))[3] || { out: [], in: [] };
     try {
-      await Promise.all([
-        typeof loadKabCiters === "function" ? loadKabCiters() : Promise.resolve(),
-        loadCorrLinks(),
-        loadCiteBacklinks(),
-      ]);
-    } catch (e) { body.replaceChildren(h("p", { class: "muted" }, "לא ניתן לטעון את ההפניות כרגע.")); return; }
-    const C = typeof KAB_CITERS === "object" && KAB_CITERS || { byCiting: {}, byUrl: {}, rebbeim: [] };
-    const recs = [], seen = new Set();
-    const keys = ["cl:" + id, "dh:" + id, String(id)];
-    for (const key of keys) {
-      for (const r of (C.byCiting[key] || []).concat(C.byUrl[key] || [])) {
-        const k = (r.ku || "") + "|" + (r.work || "") + "|" + (r.match || "");
-        if (seen.has(k)) continue;
-        seen.add(k); recs.push(r);
+      const R = window.ChavrutaRefs;
+      if (!R) throw new Error("no adapter");
+      // 1) מזכיר: שכבת ההפניות (refs/<slug>/<chunk>) + קישורי ft-cite בהערות המוצגות + הפניות לקבלה
+      const C = typeof KAB_CITERS === "object" && KAB_CITERS || { byCiting: {}, byUrl: {} };
+      const kab = [], seenK = new Set();
+      for (const key of ids.flatMap(i => ["cl:" + i, "dh:" + i, String(i)])) {
+        for (const r of (C.byCiting[key] || []).concat(C.byUrl[key] || [])) {
+          const k = (r.ku || "") + "|" + (r.work || "") + "|" + (r.match || "");
+          if (seenK.has(k)) continue; seenK.add(k);
+          const dest = ftKabTarget(r);
+          const it = R.normalizeItem({ label: [r.match || r.work, r.title].filter(Boolean).join(" · ") || "קבלה", kind: "kabbalah", meta: dest.packed ? (dest.page ? "" : "בספרייה") : "בעץ הקבלה" });
+          if (it) { it.href = dest.href; kab.push(it); }
+        }
       }
-    }
-    const corr = (CORR_LINKS && CORR_LINKS.byNid && CORR_LINKS.byNid[String(id)]) || { same_dh: [] };
-    const dh = (corr.same_dh || []).slice(0, 6);
-    const parts = [];
-    const intro = h("p", { class: "ft-related-note" }, "מאמרים באותו ד״ה, מאומתים לפי הכותרת; מאמרים שמפנים לכאן בהערותיהם; והפניות לקבלה שבטקסט. אם הספר ארוז, הקישור מוביל לעמוד הטיפוגרפיה. אחרת — ", h("a", { href: mkHash(["tree", "k"]) }, "לעץ הקבלה"), ".");
-    parts.push(intro);
-    if (dh.length) {
-      const ul = h("ul", { class: "ft-related-list" });
-      for (const x of dh) ul.append(ftCorrItem(x, "dh"));
-      const head = corr.heading ? "עוד על ד״ה «" + corr.heading + "»" : "עוד על ד״ה זה";
-      parts.push(h("h3", { class: "ft-corr-h" }, head), ul);
-    }
-    const backKey = (t.slug || "") + ":" + id;
-    const cited = ((CITE_BACKLINKS && CITE_BACKLINKS.byKey && CITE_BACKLINKS.byKey[backKey]) || []).slice(0, 8);
-    if (cited.length) {
-      const ul = h("ul", { class: "ft-related-list" });
-      for (const x of cited) {
-        ul.append(ftCorrItem({
-          heading: x.note_n ? ("הערה " + x.note_n) : "",
-          book: x.book || x.src_slug,
-          slug: x.src_slug || x.slug,
-          nid: x.src_id || x.nid,
-        }, "cited"));
+      const outs = R.rankItems(R.mergeItems(layer.out, ftNoteCites(o.body), kab));
+      // 2) מוזכר ב: refs-in (u:/n:/k:) + cite-backlinks
+      const back = [];
+      for (const i of ids) for (const x of ((CITE_BACKLINKS && CITE_BACKLINKS.byKey && CITE_BACKLINKS.byKey[t.slug + ":" + i]) || [])) {
+        const it = R.normalizeItem({ label: x.book || x.src_slug || x.slug, target: { series: x.src_slug || x.slug, id: String(x.src_id || x.nid || "") }, kind: "backlink", note: x.note_n });
+        if (it) back.push(it);
       }
-      const more = ((CITE_BACKLINKS.byKey[backKey] || []).length - cited.length);
-      if (more > 0) ul.append(h("li", { class: "muted" }, "ועוד " + more.toLocaleString("he") + " הפניות לכאן"));
-      parts.push(h("h3", { class: "ft-corr-h" }, "מאמרים שמפנים לכאן"), h("p", { class: "ft-related-note" }, "הפניות בהערות של מאמרים אחרים אל העמוד הזה, גם אם אין כאן הערות משלו."), ul);
-    }
-    if (recs.length) {
-      const ul = h("ul", { class: "ft-related-list" });
-      const shown = recs.slice(0, 24);
-      for (const r of shown) {
-        const label = [r.match || r.work, r.title].filter(Boolean).join(" · ");
-        const dest = ftKabTarget(r);
-        const item = h("li", null, h("a", { href: dest.href }, label || "מקור"));
-        if (!dest.packed) item.append(h("small", { class: "muted" }, " · בעץ הקבלה"));
-        else if (!dest.page) item.append(h("small", { class: "muted" }, " · בספרייה"));
-        ul.append(item);
+      const ins = R.mergeItems(layer.in, back);
+      // 3) קשרים אפשריים (השערה): corr-links (אותו ד״ה)
+      const hyps = [];
+      const corr = (CORR_LINKS && CORR_LINKS.byNid && CORR_LINKS.byNid[String(id)]) || { same_dh: [] };
+      for (const x of (corr.same_dh || [])) {
+        const it = R.normalizeItem({ label: [x.heading, x.book].filter(Boolean).join(" · "), target: x.slug ? { series: x.slug, id: x.nid ? String(x.nid) : "" } : null, kind: "dh", reason: "אותו ד״ה", meta: [x.rebbe, x.year].filter(Boolean).join(" · ") });
+        if (it) hyps.push(it);
       }
-      if (recs.length > shown.length) ul.append(h("li", { class: "muted" }, "ועוד " + (recs.length - shown.length) + " הפניות"));
-      parts.push(h("h3", { class: "ft-corr-h" }, "הפניות לקבלה"), h("p", null, recs.length.toLocaleString("he") + " הפניות לקבלה ביחידה זו"), ul);
+      const rel = R.mergeItems(hyps);
+      const parts = [];
+      if (!outs.length && !ins.length && !rel.length) {
+        parts.push(h("p", { class: "muted" }, "לא נמצאו הפניות או מאמרים מקבילים ליחידה הזו בנתונים שיש בידינו."));
+      } else {
+        parts.push(
+          ftRefSection("מקורות שהיחידה מזכירה", "הפניות מההערות ומגוף הטקסט של היחידה. מקור שיש בספרייה מקושר אליה; תנ״ך, ש״ס ועוד — לספריא; אחרת טקסט בלבד. ״זיהוי לא ודאי״ — הפענוח האוטומטי עמום.", outs),
+          ftRefSection("מאמרים שמפנים לכאן", "הפניות בהערות של יחידות אחרות אל היחידה הזו, גם אם אין כאן הערות משלה.", ins),
+          ftRefSection("קשרים אפשריים", "קשר לפי התאמת כותרת או נושא — לא הפניה מפורשת. ייתכנו טעויות.", rel, true));
+      }
+      parts.push(h("p", { class: "ft-related-note ft-src-foot" }, "הפניות לקבלה בעץ: ", h("a", { href: mkHash(["tree", "k"]) }, "עץ הקבלה"), "."));
+      body.replaceChildren(...parts);
+    } catch (e) {
+      body.replaceChildren(h("p", { class: "muted" }, "לא ניתן להציג את ההפניות כרגע."));
     }
-    if (!dh.length && !cited.length && !recs.length) {
-      parts.push(h("p", { class: "muted" }, "לא נמצאו הפניות או מאמרים מקבילים ליחידה הזו בנתונים שיש בידינו."));
-    }
-    body.replaceChildren(...parts);
   });
   return box;
 }
