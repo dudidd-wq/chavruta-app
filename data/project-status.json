@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T07:19+02:00",
-  "generated_label": "01.12.2026, 07:19 שעון ישראל",
+  "generated": "2026-12-01T08:10+02:00",
+  "generated_label": "01.12.2026, 08:10 שעון ישראל",
   "timezone": "Asia/Jerusalem",
   "coverage": {
     "rows": [
@@ -1209,7 +1209,7 @@
       "done": 10650,
       "total": 10650,
       "pct": 100.0,
-      "as_of": "30.11 21:08",
+      "as_of": "01.12 08:10",
       "status": "done",
       "status_label": "הסתיים",
       "note": "קודם דרך המנויים, והשארית ל־Sonnet בתוך התקרה שאושרה."
