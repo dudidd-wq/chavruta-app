@@ -61,7 +61,11 @@ jobs:
           sleep 1
           node --check personalize.js
           node --check personalize-head.js
+          node --check mobile.js
           python tests/theme_smoke.py http://127.0.0.1:8765/
 
       - name: Editions shelf smoke test (local tree and catalog)
         run: python tests/shelf_smoke.py http://127.0.0.1:8765/
+
+      - name: Mobile reader smoke test (390/360 clean reader, 1280 desktop unchanged)
+        run: python tests/mobile_smoke.py http://127.0.0.1:8765/

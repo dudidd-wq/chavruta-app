@@ -1,0 +1,97 @@
+/* חברותא · שכבת מסך צר (<768px) — ראו mobile.js. כל הכללים כאן מותנים במחלקה html.m-on,
+   שמופעלת רק ברוחב קטן מ־768px; בדסקטופ הקובץ אינו משפיע על דבר. */
+.m-head, .m-bot, .m-drawer, .m-sheet, .m-scrim { display: none; }
+@media (max-width: 767.98px) {
+  html.m-on { --m-top-h: 56px; --m-bot-h: 56px; }
+  html.m-on body { overflow-x: clip; }
+  html.m-locked body { overflow: hidden; }
+
+  /* ---- דף הבית: בלי תפריטי המחקר; המשך קריאה ומדף ---- */
+  html.m-on .top .psw, html.m-on .top .modesw { display: none; }
+  html.m-on #view.home .h-entries { display: none; }
+  .m-home { display: grid; gap: 14px; margin: 18px 0 8px; }
+  .m-resume { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 14px 16px; border-radius: 14px; background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--ink); text-decoration: none; }
+  .m-resume-k { grid-column: 1; font: 600 .8rem/1.3 var(--sans, system-ui); color: var(--accent); }
+  .m-resume b { grid-column: 1; font: 700 1.15rem/1.35 var(--serif); }
+  .m-resume-m { grid-column: 1; font-size: .82rem; color: var(--ink-3); }
+  .m-resume-go { grid-column: 2; grid-row: 1 / span 3; align-self: center; color: var(--accent); font-size: 1.3rem; }
+  .m-shelf-h { margin: 6px 0 0; font: 700 1.25rem/1.3 var(--serif); }
+  .m-shelf { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .m-shelf-r { padding: 10px 0 12px; border-bottom: 1px solid var(--rule-2); }
+  .m-shelf-rh { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .m-shelf-rh b { font: 700 1.02rem/1.3 var(--serif); }
+  .m-shelf-rh small { color: var(--ink-3); font-size: .8rem; }
+  .m-shelf-b { display: flex; flex-wrap: wrap; gap: 6px; }
+  .m-book { padding: 6px 11px; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); text-decoration: none; font-size: .9rem; line-height: 1.3; max-width: 100%; overflow-wrap: anywhere; }
+  .m-book.m-more { color: var(--accent); border-style: dashed; }
+  .m-links { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .9rem; padding-top: 4px; }
+  .m-links a { color: var(--accent); }
+
+  /* ---- קורא נקי ---- */
+  html.m-reader .top, html.m-reader .bottombar, html.m-reader .toc-fab, html.m-reader .site-foot,
+  html.m-reader #view .crumbs, html.m-reader #view .ft-tools, html.m-reader #view .ft-head .lede,
+  html.m-reader .reading-setup-invite { display: none !important; }
+  html.m-reader .m-head { display: block; position: sticky; top: 0; z-index: 60; background: color-mix(in srgb, var(--paper) 96%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule-2); }
+  .m-top { display: flex; align-items: center; gap: 6px; min-height: var(--m-top-h); padding: 6px 10px; box-sizing: border-box; }
+  .m-title { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 1rem/1.3 var(--serif); text-align: center; }
+  .m-btn { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); font: 600 .9rem/1 var(--sans, system-ui); text-decoration: none; cursor: pointer; }
+  .m-btn[aria-pressed="true"], .m-btn[aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+  .m-aa { font: 700 1.05rem/1 var(--serif); }
+  .m-back { border-color: transparent; background: transparent; color: var(--accent); padding: 0 4px; }
+  html.m-reader #view { padding-bottom: calc(var(--m-bot-h) + 24px + env(safe-area-inset-bottom, 0px)); }
+  html.m-reader #view .ft-head { margin-top: 8px; }
+  html.m-reader #view .ft-head .page-title { font-size: 1.45rem; }
+  html.m-reader #view .ft-docnav { flex-wrap: wrap; gap: 8px; }
+  html.m-reader #view .ft-docnav .btn { max-width: 100%; overflow-wrap: anywhere; }
+  html.m-reader #view img, html.m-reader #view table { max-width: 100%; }
+  html.m-on[data-m-notes="off"] #view .ft-notes, html.m-on[data-m-notes="off"] #view a.ft-ref { display: none !important; }
+
+  /* נגן ההקראה — בתוך הזרימה, ממש מתחת לסרגל העליון (ולא בתחתית המסך) */
+  html.m-reader body:has(.tts) { padding-bottom: 0; }
+  .m-tts-host .tts { position: static; box-shadow: none; border-top: 1px solid var(--rule-2); border-bottom: 0; padding: 8px 10px; gap: 6px; background: var(--card); }
+  .m-tts-host .tts-row { gap: 6px; }
+  .m-tts-host .tts-b[aria-label="עצור"] { display: none; } /* בנייד: השהיה + סגירה מספיקות; ✕ עוצר וסוגר */
+  .m-tts-host .tts-b { width: 34px; height: 34px; font-size: .9rem; }
+  .m-tts-host .tts input[type=range] { flex: 1 1 60px; width: auto; min-width: 50px; }
+  .m-tts-host .tts-row2 { gap: 4px 12px; }
+  .m-tts-host .tts select { flex: 1 1 100%; }
+  html.m-reader .tts-cur { scroll-margin-top: 180px; }
+
+  /* סרגל תחתון */
+  html.m-reader .m-bot { display: flex; gap: 8px; align-items: center; position: fixed; z-index: 55; inset-inline: 0; bottom: 0; padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)); background: color-mix(in srgb, var(--paper) 96%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--rule); box-sizing: border-box; }
+  .m-src-btn { flex: 1 1 auto; min-width: 0; min-height: 44px; border-radius: 12px; border: 1px solid var(--accent-line); background: var(--accent-soft); color: var(--accent); font: 700 .95rem/1.2 var(--sans, system-ui); cursor: pointer; }
+  .m-src-n { font-variant-numeric: tabular-nums; }
+
+  /* מגירה וגיליון תחתונים */
+  html.m-reader .m-scrim:not([hidden]) { display: block; position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.32); }
+  html.m-reader .m-drawer:not([hidden]), html.m-reader .m-sheet:not([hidden]) { display: flex; flex-direction: column; position: fixed; z-index: 90; inset-inline: 0; bottom: 0; max-height: 84vh; max-height: 84dvh; background: var(--card); color: var(--ink); border-radius: 18px 18px 0 0; box-shadow: 0 -10px 30px rgba(0,0,0,.2); padding: 6px 14px calc(14px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; transform: translateY(12px); opacity: .6; transition: transform .18s ease, opacity .18s ease; }
+  html.m-reader .m-drawer.open, html.m-reader .m-sheet.open { transform: none; opacity: 1; }
+  .m-grab { width: 42px; height: 4px; border-radius: 4px; background: var(--rule); margin: 4px auto 6px; flex: 0 0 auto; }
+  .m-dhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 6px; flex: 0 0 auto; }
+  .m-dhead b { font: 700 1.1rem/1.3 var(--serif); }
+  .m-x { min-width: 44px; padding: 0; }
+  .m-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 10px; border-bottom: 1px solid var(--rule-2); flex: 0 0 auto; }
+  .m-tab { flex: 0 1 auto; min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink-2); font: 600 .86rem/1.2 var(--sans, system-ui); cursor: pointer; white-space: normal; }
+  .m-tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+  .m-pane, .m-sheet-body { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; min-height: 0; padding-top: 10px; }
+  .m-pane .ft-sources { margin: 0; padding: 0; border: 0; max-width: none; }
+  .m-pane .ft-sources > summary { display: none; }
+  .m-pane .ft-related-body { margin-top: 0; overflow-wrap: anywhere; }
+  .m-time-k { margin: 6px 0; font: 600 .85rem/1.3 var(--sans, system-ui); color: var(--ink-3); }
+  .m-row { display: grid; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--rule-2); }
+  .m-row-k { font: 600 .82rem/1.3 var(--sans, system-ui); color: var(--ink-3); }
+  .m-row-v { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .m-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: 500 .9rem/1.2 var(--sans, system-ui); text-decoration: none; cursor: pointer; }
+  .m-chip.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .m-font[data-font="noto"] { font-family: "Noto Serif Hebrew", serif; } .m-font[data-font="frank"] { font-family: "Frank Ruhl Libre", serif; }
+  .m-font[data-font="david"] { font-family: "David Libre", David, serif; } .m-font[data-font="ezra"] { font-family: "Ezra SIL", serif; }
+  .m-font[data-font="cardo"] { font-family: "Cardo", serif; } .m-font[data-font="assistant"] { font-family: "Assistant", sans-serif; }
+  .m-font[data-font="noto-rashi"] { font-family: "Noto Rashi Hebrew", serif; }
+  .m-step { min-width: 46px; justify-content: center; font-weight: 700; }
+  .m-size { min-width: 48px; text-align: center; font-variant-numeric: tabular-nums; }
+  .m-sw { width: 18px; height: 18px; border-radius: 50%; border: 2px solid; display: inline-grid; place-items: center; box-sizing: border-box; }
+  .m-sw i { width: 6px; height: 6px; border-radius: 50%; }
+  .m-sheet-foot { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; }
+}
+@media (max-width: 767.98px) and (prefers-reduced-motion: reduce) { html.m-reader .m-drawer, html.m-reader .m-sheet { transition: none; } }
+@media print { .m-head, .m-bot, .m-drawer, .m-sheet, .m-scrim { display: none !important; } }
