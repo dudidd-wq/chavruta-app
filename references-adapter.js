@@ -26,6 +26,23 @@
     try { const x = new URL(s); return x.protocol === "http:" || x.protocol === "https:" ? x.href : null; } catch (_) { return null; }
   }
 
+  /** Scan / PDF pages (HebrewBooks, Internet Archive, Drive, any .pdf): a reference must never link there — the exact page is unknown. */
+  function isScanUrl(u) {
+    try {
+      const x = new URL(String(u)), host = x.hostname.replace(/^www\./, "").toLowerCase();
+      return /(^|\.)(hebrewbooks\.org|archive\.org|drive\.google\.com|docs\.google\.com)$/.test(host) || /\.pdf$/i.test(x.pathname);
+    } catch (_) { return false; }
+  }
+
+  /** In-reader link (#/read/<slug>/<nid>) of a reference → always the digital text view: ?view=text replaces any view=scan|split. */
+  function textViewHref(href) {
+    const m = String(href == null ? "" : href).match(/^(#\/read\/[^?]*)(?:\?(.*))?$/);
+    if (!m) return href;
+    const q = (m[2] || "").split("&").filter(p => p && !/^view=/.test(p));
+    q.push("view=text");
+    return m[1] + "?" + q.join("&");
+  }
+
   /** target: {series, id?} | "series/id" | null. id is optional (series root). */
   function normTarget(t) {
     if (typeof t === "string") {
@@ -44,7 +61,7 @@
   function normalizeItem(x, defaultKind) {
     if (!x || typeof x !== "object") return null;
     const target = normTarget(x.target);
-    const url = safeUrl(x.url);
+    const url0 = safeUrl(x.url), url = url0 && !isScanUrl(url0) ? url0 : null;
     const label = clean(x.label);
     if (!label && !target && !url) return null;
     const kind = KINDS.has(x.kind) ? x.kind : (defaultKind || "cite");
@@ -231,5 +248,5 @@
     return [...map.values()].map(it => { it.note = it.notes.join(", "); return it; });
   }
 
-  return { normalizeItem, mergeItems, rankItems, safeUrl, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonicalUrl, TYPE_HE };
+  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonicalUrl, TYPE_HE };
 });

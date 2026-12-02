@@ -1,7 +1,7 @@
 /* Chavruta service worker: app-shell precache, network-first data, cache-first static assets. */
 "use strict";
 
-const CACHE_VERSION = "v12-mobile-reader-20261202";
+const CACHE_VERSION = "v13-refs-digital-20261202";
 const SHELL_CACHE = "chavruta-shell-" + CACHE_VERSION;
 const ASSET_CACHE = "chavruta-assets-" + CACHE_VERSION;
 const DATA_CACHE = "chavruta-data-" + CACHE_VERSION;

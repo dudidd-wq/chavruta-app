@@ -128,6 +128,76 @@ def mobile_390(browser, errors) -> None:
     page.context.close()
 
 
+def refs_open_digital(browser, errors, w: int, h: int) -> None:
+    """Reference links go to the digital text (view=text) even when the saved layout is scan."""
+    page = new_page(browser, w, h, errors)
+    page.add_init_script("try { localStorage.setItem('chavruta-reader-layout-v1', 'scan'); } catch (_) {}")
+    page.goto(READER, wait_until="domcontentloaded")
+    page.wait_for_selector("#view .ft-body .ft-page", state="attached", timeout=20000)
+    page.wait_for_timeout(600)
+    stage = lambda: page.evaluate("(document.querySelector('.ft-stage')?.className.match(/\\bis-(text|split|scan)\\b/) || [])[1] || ''")
+    check(stage() == "scan", f"{w}: reader starts in saved scan mode (got {stage() or 'none'})")
+    cites = page.eval_on_selector_all("#view a.ft-cite, .ft-sources a.ft-cite", "els => els.map(a => a.getAttribute('href'))")
+    check(all("view=text" in x for x in cites), f"{w}: in-text citation links open the text view ({len(cites)} links)")
+    if w < 768:
+        page.wait_for_function("/\\(\\d/.test(document.querySelector('.m-src-btn').textContent)", timeout=20000)
+        page.click(".m-src-btn")
+    else:
+        page.click("#view details.ft-sources > summary")
+    page.wait_for_selector(".ft-sources .ft-src-item a[href^='#/read/']", timeout=20000)
+    hrefs = page.eval_on_selector_all(".ft-sources a[href^='#/read/']", "els => els.map(a => a.getAttribute('href'))")
+    check(len(hrefs) > 0 and all("view=text" in x for x in hrefs), f"{w}: every internal reference link in the panel carries view=text ({len(hrefs)} links)")
+    check(not any(("view=scan" in x or "view=split" in x) for x in hrefs), f"{w}: no reference link carries view=scan/split")
+    page.click(".ft-sources .ft-src-item a[href^='#/read/']")
+    page.wait_for_function("/view=text/.test(location.hash)", timeout=10000)
+    page.wait_for_selector("#view .ft-body .ft-page", timeout=20000)
+    page.wait_for_timeout(500)
+    check(stage() in ("text", ""), f"{w}: following a reference from scan mode opens the text view (got {stage() or 'no scan pane'})")
+    check(page.evaluate("localStorage.getItem('chavruta-reader-layout-v1')") == "scan", f"{w}: the saved layout preference is not overwritten")
+    page.context.close()
+
+
+def search_digital_first(browser, errors, w: int, h: int) -> None:
+    """Search: digital text first by default, a small digital / scans / all switch, scan-only rows labelled."""
+    page = new_page(browser, w, h, errors)
+    page.goto(BASE + "index.html#/search?q=" + "תניא", wait_until="domcontentloaded")
+    page.wait_for_selector(".src-results .src-bar", timeout=30000)
+    chips = page.eval_on_selector_all(".src-bar .fchip", "els => els.map(e => [e.firstChild.textContent, e.getAttribute('aria-pressed'), e.querySelector('small').textContent])")
+    check([c[0] for c in chips] == ["טקסט דיגיטלי", "סריקות", "הכול"], f"{w}: search shows the digital / scans / all switch")
+    check(chips[0][1] == "true", f"{w}: digital text is the default selection")
+    check(page.locator(".src-results .src-badge").count() == 0 and page.locator(".src-results a.ft-in").count() > 0, f"{w}: default list has only digital text rows (no scan label)")
+    hrefs = page.eval_on_selector_all(".src-results a.ft-in", "els => els.map(a => a.getAttribute('href'))")
+    check(all("view=text" in x for x in hrefs), f"{w}: digital results open the text view ({len(hrefs)} links)")
+    check(not page.eval_on_selector_all(".src-results table a[aria-haspopup='dialog']:not(.ft-src)", "els => els.length"), f"{w}: no scan link among the digital results")
+    page.click(".src-bar .fchip >> text=סריקות")
+    check(page.locator(".src-results a.ft-in").count() == 0 and page.locator(".src-results .src-badge").count() > 0, f"{w}: scans filter lists only scan-only rows, each labelled סריקה")
+    page.click(".src-bar .fchip >> text=הכול")
+    first_kinds = page.eval_on_selector_all(".src-results tbody tr", "rows => rows.map(r => r.querySelector('a.ft-in') ? 'd' : r.querySelector('.src-badge') ? 's' : 'o').join('')")
+    check(first_kinds.lstrip("d").find("d") == -1 and first_kinds.startswith("d"), f"{w}: in 'all' every digital row comes before the scans")
+    check(no_hscroll(page), f"{w}: search results have no horizontal scroll")
+    page.context.close()
+
+
+def notes_default_open(browser, errors, w: int, h: int) -> None:
+    """Footnotes of the digital edition are open by default; on mobile אא can turn them off."""
+    page = new_page(browser, w, h, errors)
+    page.goto(BASE + "index.html#/read/pelach-harimon/4801940076", wait_until="domcontentloaded")
+    page.wait_for_selector("#view .ft-page .ft-notes", timeout=30000)
+    page.wait_for_timeout(500)
+    check(page.evaluate("document.querySelectorAll('#view .ft-notes').length > 0 && [...document.querySelectorAll('#view .ft-notes')].every(d => d.open)"), f"{w}: footnotes are open by default")
+    check(page.is_visible("#view .ft-notes .ft-note"), f"{w}: footnote text is visible without a click")
+    if w < 768:
+        page.click(".m-aa")
+        page.click(".m-sheet .m-chip >> text=הערות שוליים")
+        page.click(".m-sheet .m-x")
+        check(not page.is_visible("#view .ft-notes .ft-note"), f"{w}: אא footnotes toggle turns them off")
+        page.click(".m-aa")
+        page.click(".m-sheet .m-chip >> text=הערות שוליים")
+        page.click(".m-sheet .m-x")
+        check(page.is_visible("#view .ft-notes .ft-note"), f"{w}: אא footnotes toggle turns them back on")
+    page.context.close()
+
+
 def mobile_360(browser, errors) -> None:
     page = new_page(browser, 360, 740, errors)
     open_reader(page)
@@ -177,6 +247,12 @@ def main() -> int:
         try:
             mobile_390(browser, errors)
             mobile_360(browser, errors)
+            refs_open_digital(browser, errors, 390, 844)
+            refs_open_digital(browser, errors, 1280, 800)
+            search_digital_first(browser, errors, 360, 740)
+            search_digital_first(browser, errors, 1280, 800)
+            notes_default_open(browser, errors, 390, 844)
+            notes_default_open(browser, errors, 1280, 800)
             desktop_1280(browser, errors)
         finally:
             browser.close()

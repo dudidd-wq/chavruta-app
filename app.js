@@ -4066,9 +4066,40 @@ const treeUrl = u => u.startsWith("cl:") ? "https://www.chabadlibrary.org/books/
 function treeSourceLink(label, url, info = {}) {
   const normalized = sourceURL(treeUrl(String(url || "")));
   // טקסט מלא בספרייה (fulltext.js): הכותרת פותחת את הקורא באתר, והמקור נשאר בקישור קטן לידה
-  const read = typeof ftHashFor === "function" ? (ftHashFor(String(info.text || "")) || ftHashFor(String(url || ""))) : null;
+  let read = typeof ftHashFor === "function" ? (ftHashFor(String(info.text || "")) || ftHashFor(String(url || ""))) : null;
+  if (read && info.textView) read = ftTextHref(read);   // תוצאת חיפוש דיגיטלית נפתחת בטקסט, לא בסריקה
   if (read) return h("span", { class: "ft-pair" }, h("a", { href: read, class: "ft-in", title: "קריאת הטקסט המלא באתר" }, label), normalized ? sourceLink({ ...info, title: info.title || label, url: normalized.href }, icon("i-ext"), { class: "ft-src", title: "המקור", "aria-label": "המקור: " + label }) : null);
-  return normalized ? sourceLink({ ...info, title: info.title || label, url: normalized.href }, label) : label;
+  const link = normalized ? sourceLink({ ...info, title: info.title || label, url: normalized.href }, label) : label;
+  if (info.badge && normalized && ["pdf", "hebrewbooks", "drive"].includes(sourceTarget(normalized.href)?.kind)) return h("span", { class: "ft-pair" }, link, " ", h("span", { class: "src-badge", title: "אין לנו טקסט דיגיטלי ליחידה הזו: נפתח צילום המקור" }, "סריקה"));
+  return link;
+}
+/** סוג יחידת עץ לפי מה שהיא פותחת: digital = יש לה טקסט בקורא; scan = רק צילום (היברובוקס / PDF / דרייב); other = שאר הקישורים או בלי קישור */
+function treeUnitKind(T, i) {
+  const u = treeRow(T, i); if (!u) return "other";
+  if (typeof ftHashFor === "function" && (ftHashFor(String(u[9] || "")) || ftHashFor(String(u[8] || "")))) return "digital";
+  const n = sourceURL(treeUrl(String(u[8] || "")));
+  return n && ["pdf", "hebrewbooks", "drive"].includes(sourceTarget(n.href)?.kind) ? "scan" : "other";
+}
+/** תוצאות יחידות עץ עם בורר ״טקסט דיגיטלי / סריקות / הכול״ (ברירת מחדל: טקסט דיגיטלי; אם אין — הכול, עם תווית ״סריקה״). o.limit, o.extraDigital */
+function treeSrcResults(T, hits, o = {}) {
+  const kinds = hits.map(i => treeUnitKind(T, i));
+  const by = k => hits.filter((_, j) => kinds[j] === k);
+  const dig = by("digital"), scan = by("scan"), oth = by("other");
+  const nDig = dig.length || o.extraDigital || 0, nAll = hits.length;
+  let src = o.src === "scan" || o.src === "all" || o.src === "digital" ? o.src : (nDig ? "digital" : "all");
+  const root = h("div", { class: "src-results" });
+  const draw = () => {
+    const chips = h("div", { class: "fbar src-bar", role: "group", "aria-label": "מה להציג בתוצאות" });
+    for (const [v, l, n] of [["digital", "טקסט דיגיטלי", nDig], ["scan", "סריקות", scan.length], ["all", "הכול", nAll]])
+      chips.append(h("button", { type: "button", class: "fchip", "aria-pressed": src === v, onclick: () => { src = v; o.onChange?.(v); draw(); } }, l, h("small", null, n.toLocaleString("he"))));
+    const list = src === "digital" ? dig : src === "scan" ? scan : dig.concat(scan, oth);
+    const note = !o.src && !nDig && nAll ? h("p", { class: "muted" }, "אין תוצאות בטקסט דיגיטלי — מוצגים הקישורים לסריקות ולמקורות, ולכל סריקה יש תווית ״סריקה״.") : src === "digital" && nAll > nDig ? h("p", { class: "muted" }, `מוצג הטקסט הדיגיטלי. עוד ${(nAll - nDig).toLocaleString("he")} יחידות שיש להן רק סריקה או מקור חיצוני — בכפתורים ״סריקות״ ו״הכול״.`) : null;
+    const shownList = o.limit ? list.slice(0, o.limit) : list;
+    root.replaceChildren(chips, note, shownList.length ? treeTable(T, shownList, true, { textView: true, badge: true }) : h("p", { class: "muted" }, "אין תוצאות בבחירה הזו."));
+    o.after?.(list, src);
+  };
+  draw();
+  return root;
 }
 const TREE_PAGE = 150;
 
@@ -4448,7 +4479,9 @@ async function treeHome(main, T, q, ctx) {
     let hits;
     try { hits = await treeSearch(T, s, 300); } catch (e) { res.replaceChildren(h("p", { class: "muted" }, "לא ניתן לטעון את אינדקס החיפוש: " + (e.message || e))); return; }
     if (my !== seq) return;
-    res.replaceChildren(h("p", { class: "muted" }, hits.length >= 300 ? "300 התוצאות הראשונות" : `${hits.length} תוצאות`), treeTable(T, hits, true));
+    if (typeof ftReady === "function") await ftReady();
+    if (my !== seq) return;
+    res.replaceChildren(h("p", { class: "muted" }, hits.length >= 300 ? "300 התוצאות הראשונות" : `${hits.length} תוצאות`), treeSrcResults(T, hits, {}));
   };
   let tmo; inp.addEventListener("input", () => { clearTimeout(tmo); tmo = setTimeout(doSearch, 250); });
   main.append(h("div", { class: "tree-search" }, inp), res);
@@ -4611,7 +4644,7 @@ async function treeSearch(T, s, max = 300) {
   return hits;
 }
 
-function treeTable(T, ids, showBook) {
+function treeTable(T, ids, showBook, opts = {}) {
   const citers = KAB_CITERS || { byUrl: {}, byCiting: {} };
   const tb = h("tbody");
   for (const i of ids) {
@@ -4624,7 +4657,7 @@ function treeTable(T, ids, showBook) {
       h("div", { class: "muted sm citing-list" }, ...recs.slice(0, 6).flatMap((r, j) => [j ? "; " : "", (r.work ? r.work + " · " : "") + (r.match || "")]))) : h("td", null, "");
     tb.append(h("tr", null,
       showBook ? h("td", null, treeDot(typeof booksAuthor === "function" ? booksAuthor(T,u[0]) : bk[0]), " ", h("a", { href: mkHash(["tree", "b", u[0]]) }, bk[1])) : null,
-      h("td", null, treeSourceLink(u[2] || "(ללא כותרת)", u[8], { author: T.rebbeim[bk[0]], book: bk[1], page: u[4], text: u[9] }), u[3] ? h("div", { class: "muted sm" }, u[3]) : null),
+      h("td", null, treeSourceLink(u[2] || "(ללא כותרת)", u[8], { author: T.rebbeim[bk[0]], book: bk[1], page: u[4], text: u[9], textView: opts.textView, badge: opts.badge }), u[3] ? h("div", { class: "muted sm" }, u[3]) : null),
       h("td", null, T.genres[u[1]]), h("td", null, u[5]), h("td", null, u[4]), h("td", null, tags), citeCell));
   }
   return h("div", { class: "tbl-wrap" }, h("table", { class: "tree-tbl" },
@@ -6212,11 +6245,15 @@ VIEWS.search = async function (rest, q, ctx) {
     if (!types.has("u") || !uh.length) return;
     noRes.remove();
     const TOP = 40;
+    if (typeof ftReady === "function") await ftReady();
+    if (!ctx.alive()) return;
+    const lib = resBox.querySelector("#res-library");
     resBox.append(h("section", { class: "res-grp", id: "res-tree" },
       h("h2", null, "יחידות בעץ הידע", h("small", null, uh.length >= 300 ? "300+" : uh.length)),
-      h("p", { class: "muted" }, "מאמרים, שיחות, אגרות ורשימות שהמילים מופיעות בכותרת שלהם בעץ הידע — עם הספר, השנה, העמוד וקישור למקום ברשת."),
-      treeTable(T, uh.slice(0, TOP), true),
+      h("p", { class: "muted" }, "מאמרים, שיחות, אגרות ורשימות שהמילים מופיעות בכותרת שלהם בעץ הידע — עם הספר, השנה, העמוד וקישור למקום ברשת. הטקסט הדיגיטלי קודם; יחידה שיש לה רק צילום מסומנת ״סריקה״."),
+      treeSrcResults(T, uh, { src: q.get("src") || "", limit: TOP, extraDigital: libCount, onChange: v => { if (lib) lib.hidden = v === "scan"; quietHash(mkHash(["search"], Object.assign({ q: qs }, q.get("t") ? { t: q.get("t") } : {}, q.get("g") ? { g: q.get("g") } : {}, q.get("d") ? { d: q.get("d") } : {}, { src: v }))); } }),
       h("p", null, h("a", { href: mkHash(["tree"], { q: qs }) }, uh.length > TOP ? `לכל ${uh.length >= 300 ? "300 התוצאות הראשונות" : uh.length + " התוצאות"} בעץ הידע ←` : "לחיפוש בעץ הידע ←"))));
+    if (lib && q.get("src") === "scan") lib.hidden = true;
     chvStackTables?.(resBox);
   } catch (e) { uCnt.textContent = "—"; }
 };
@@ -6413,7 +6450,7 @@ function ftSafe(html, prefix) {
     if (tag === "A") {
       const href = node.getAttribute("href") || "";
       if (!/^#\/read\/[a-z0-9-]+\/\d+$/.test(href)) { add(node, to); continue; }
-      el.setAttribute("href", href);
+      el.setAttribute("href", ftTextHref(href));
       el.className = "ft-cite";
       const slug = node.getAttribute("data-slug") || "";
       const id = node.getAttribute("data-id") || "";
@@ -7305,10 +7342,16 @@ function ftEnrichHeadings(ul, mayLoad) {
   }
 }
 
+/** קישור הפניה אל הקורא נפתח תמיד בטקסט הדיגיטלי (view=text), גם אם המשתמש היה במצב סריקה או ״יחד״. */
+function ftTextHref(href) {
+  const R = window.ChavrutaRefs;
+  return R && R.textViewHref ? R.textViewHref(href) : href;
+}
+
 function ftRefHref(it) {
-  if (it.href) return it.href;
+  if (it.href) return ftTextHref(it.href);
   const tg = it.target;
-  if (tg && (!FT.idx || ftSeries(tg.series))) return mkHash(["read", tg.series].concat(tg.id ? [tg.id] : []));
+  if (tg && (!FT.idx || ftSeries(tg.series))) return ftTextHref(mkHash(["read", tg.series].concat(tg.id ? [tg.id] : [])));
   return "";
 }
 
@@ -7385,13 +7428,13 @@ function ftRelated(t, target, opts) {
   const box = h("details", { class: "ft-related ft-sources" }, h("summary", { id: uid + "-s" }, "מקורות וקשרים"));
   const body = h("div", { class: "ft-related-body", id: uid, role: "region", "aria-labelledby": uid + "-s" });
   box.append(body);
-  // סנכרון סריקה: ה־layout (טקסט / יחד / סריקה) לא תמיד נשמר ב־localStorage (למשל כשהגיע מ־?view= בכתובת),
-  // לכן קישור ליחידה אחרת נושא את ה־layout הנוכחי; היחידה היעד מציירת את הסריקה בדף שבו היא מתחילה (pageAlign=anchor).
+  // קישור הפניה ליחידה אחרת נפתח תמיד בטקסט הדיגיטלי: view=text גובר גם על מצב סריקה / ״יחד״ שנשמר
+  // או שהיה פתוח. הסריקה זמינה ביחידה היעד בלחיצה על ״סריקה״ (מצב ההעדפה השמור לא משתנה).
   body.addEventListener("click", e => {
     const a = e.target.closest && e.target.closest('a[href^="#/read/"]');
-    const mode = (document.querySelector(".ft-stage")?.className.match(/\bis-(text|split|scan)\b/) || [])[1];
-    if (!a || !mode || /[?&]view=/.test(a.getAttribute("href"))) return;
-    a.setAttribute("href", a.getAttribute("href") + (a.getAttribute("href").includes("?") ? "&" : "?") + "view=" + mode);
+    if (!a) return;
+    const href = a.getAttribute("href"), next = ftTextHref(href);
+    if (next !== href) a.setAttribute("href", next);
   });
   box.addEventListener("toggle", async () => {
     if (!box.open || box.dataset.loaded) return;
@@ -7529,7 +7572,7 @@ function ftPage(t, j, row, marker) {
       it.append(ftSafe(html, "")); if (n) it.append(" ", h("a", { class: "ft-back", href: "#", "data-note": pre + "-r-" + n }, "↩"));
       ol.append(it);
     }
-    sec.append(h("details", { class: "ft-notes" }, h("summary", null, "הערות ומראי מקומות (" + notes.filter(x => x[0]).length + ")"), ol));
+    sec.append(h("details", { class: "ft-notes", open: "" }, h("summary", null, "הערות ומראי מקומות (" + notes.filter(x => x[0]).length + ")"), ol));
   }
   return sec;
 }
@@ -7553,7 +7596,7 @@ async function ftSearchSection(qs, resBox, ctx) {
   const hits = await ftSearchHeadings(qs); if (!ctx.alive() || !hits.length) return 0;
   resBox.append(h("section", { class: "res-grp", id: "res-library" }, h("h2", null, "בספרייה (טקסט מלא)", h("small", null, hits.length >= 60 ? "60+" : hits.length)),
     h("p", { class: "muted" }, "מאמרים, פרקים ושיחות שהמילים מופיעות בכותרת שלהם, לקריאה מלאה באתר."),
-    h("div", null, ...hits.map(({ s, t, j }) => h("a", { class: "res-it", href: mkHash(["read", t.slug, String(t.n[j][0])]) },
+    h("div", null, ...hits.map(({ s, t, j }) => h("a", { class: "res-it", href: ftTextHref(mkHash(["read", t.slug, String(t.n[j][0])])) },
       h("div", { class: "t" }, t.n[j][1]), h("div", { class: "m" }, h("span", null, s.rebbe), h("span", null, [s.title, ...ftPath(t, j).slice(1, -1).map(x => t.n[x][1])].join(" › "))))))));
   return hits.length;
 }

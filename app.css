@@ -1929,3 +1929,8 @@ a.ft-cite { color: var(--accent); text-decoration: underline; text-underline-off
 }
 .ft-src-low { margin-inline-start: .3em; padding: 0 .4em; border: 1px dashed var(--ink-3, #777); border-radius: 4px; font: 500 11px/1.6 var(--sans); color: var(--ink-2); white-space: nowrap; }
 @media (forced-colors: active) { .ft-src-low { border-color: CanvasText; color: CanvasText; } }
+
+/* ---- חיפוש: בורר טקסט דיגיטלי / סריקות / הכול ותווית ״סריקה״ ---- */
+.src-bar { margin: .4rem 0 .6rem; }
+.src-bar .fchip { min-height: 2.2rem; }
+.src-badge { display: inline-block; padding: 0 .45rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .72rem; line-height: 1.5; color: var(--ink-3); background: var(--paper-2); white-space: nowrap; }
