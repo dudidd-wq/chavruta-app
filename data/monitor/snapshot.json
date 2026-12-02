@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:37:40+00:00",
+ "generated_at": "2026-12-02T13:07:14+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-12-01T22:36:25+00:00"
+   "last_success_at": "2026-12-02T13:05:11+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:25+00:00",
+   "checked_at": "2026-12-02T13:05:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-01T22:36:25+00:00"
+   "last_success_at": "2026-12-02T13:05:11+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:27+00:00",
+   "checked_at": "2026-12-02T13:05:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-01T22:36:27+00:00"
+   "last_success_at": "2026-12-02T13:05:12+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:28+00:00",
+   "checked_at": "2026-12-02T13:05:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:36:28+00:00"
+   "last_success_at": "2026-12-02T13:05:14+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:30+00:00",
+   "checked_at": "2026-12-02T13:05:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:36:30+00:00"
+   "last_success_at": "2026-12-02T13:05:15+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:32+00:00",
+   "checked_at": "2026-12-02T13:05:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:36:32+00:00"
+   "last_success_at": "2026-12-02T13:05:17+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:33+00:00",
+   "checked_at": "2026-12-02T13:05:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -666,7 +666,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-01T22:36:33+00:00"
+   "last_success_at": "2026-12-02T13:05:19+00:00"
   },
   {
    "id": "chabadzoom",
@@ -680,7 +680,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:35+00:00",
+   "checked_at": "2026-12-02T13:05:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -896,7 +896,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-12-01T22:36:35+00:00"
+   "last_success_at": "2026-12-02T13:05:21+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -910,7 +910,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:36+00:00",
+   "checked_at": "2026-12-02T13:05:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -923,7 +923,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-01T22:36:36+00:00"
+   "last_success_at": "2026-12-02T13:05:23+00:00"
   },
   {
    "id": "avita",
@@ -937,7 +937,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:38+00:00",
+   "checked_at": "2026-12-02T13:05:25+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -955,7 +955,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:38+00:00",
+   "checked_at": "2026-12-02T13:05:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -977,7 +977,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-01T22:36:38+00:00"
+   "last_success_at": "2026-12-02T13:05:25+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -991,10 +991,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:40+00:00",
+   "checked_at": "2026-12-02T13:05:27+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5716",
+     "title": "Vayeishev 5752: France is Refined, the World is Refined",
+     "url": "https://dvarmalchus770.org/2026/12/01/vayeishev-5752-france-is-refined-the-world-is-refined-2/",
+     "date": "Tue, 01 Dec 2026 23:09:00 +0000",
+     "blurb": "The Rebbe begins this sicha by restating that we are the final generation of exile and, thus automatically, the first generation of Geuloh, because “we have already finished all matters of the avodah and are already standing ready for the true and complete Geuloh through Moshiach Tzidkeinu immediately.” There is, however, a question from some quarters: […]",
+     "first_seen": "2026-12-02T13:05:27+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5716",
+     "title": "Vayeishev 5752: France is Refined, the World is Refined",
+     "url": "https://dvarmalchus770.org/2026/12/01/vayeishev-5752-france-is-refined-the-world-is-refined-2/",
+     "date": "Tue, 01 Dec 2026 23:09:00 +0000",
+     "blurb": "The Rebbe begins this sicha by restating that we are the final generation of exile and, thus automatically, the first generation of Geuloh, because “we have already finished all matters of the avodah and are already standing ready for the true and complete Geuloh through Moshiach Tzidkeinu immediately.” There is, however, a question from some quarters: […]",
+     "first_seen": "2026-12-02T13:05:27+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5717",
      "title": "17) Kuntres 19 Kislev: The Power of Chassidim",
@@ -1165,7 +1182,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:36:40+00:00"
+   "last_success_at": "2026-12-02T13:05:27+00:00"
   },
   {
    "id": "soulwords",
@@ -1179,7 +1196,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:41+00:00",
+   "checked_at": "2026-12-02T13:05:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1249,7 +1266,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-01T22:36:41+00:00"
+   "last_success_at": "2026-12-02T13:05:28+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1263,7 +1280,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:42+00:00",
+   "checked_at": "2026-12-02T13:05:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1360,7 +1377,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-12-01T22:36:42+00:00"
+   "last_success_at": "2026-12-02T13:05:30+00:00"
   },
   {
    "id": "pls",
@@ -1374,7 +1391,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:44+00:00",
+   "checked_at": "2026-12-02T13:05:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1572,7 +1589,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-01T22:36:44+00:00"
+   "last_success_at": "2026-12-02T13:05:31+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1586,7 +1603,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:45+00:00",
+   "checked_at": "2026-12-02T13:05:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1619,8 +1636,8 @@
      "first_seen": "2026-10-18T04:51:52+00:00"
     }
    ],
-   "total": 2,
-   "last_success_at": "2026-12-01T22:36:45+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-02T13:05:32+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1634,7 +1651,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:46+00:00",
+   "checked_at": "2026-12-02T13:05:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1642,7 +1659,7 @@
      "id": "https://theweeklysicha.org/episode/tws-vayishlach-87",
      "title": "tws vayishlach 87",
      "url": "https://theweeklysicha.org/episode/tws-vayishlach-87",
-     "date": "2026-12-01T16:00:31.169Z",
+     "date": "2026-12-02T00:00:25.666Z",
      "first_seen": "2026-11-26T13:10:59+00:00"
     },
     {
@@ -1717,7 +1734,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-12-01T22:36:46+00:00"
+   "last_success_at": "2026-12-02T13:05:32+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1731,10 +1748,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:47+00:00",
+   "checked_at": "2026-12-02T13:05:33+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10042",
+     "title": "Why Do We Betray the People We Love? - Women's Vayeishev Class",
+     "url": "https://www.theyeshiva.net/item/10042",
+     "date": "Tue, 1 Dec 2026 09:30:00 -0500",
+     "blurb": "What Did Yosef See In Her? A Teaching of the Maggid of Mezritch on the Deeper Longing Inside a Desire You Can't Resist This class was presented on Tuesday, Parshas Vayeishev, 21 Kislev, 5787, December 1, 2026.",
+     "first_seen": "2026-12-02T13:05:33+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10042",
+     "title": "Why Do We Betray the People We Love? - Women's Vayeishev Class",
+     "url": "https://www.theyeshiva.net/item/10042",
+     "date": "Tue, 1 Dec 2026 09:30:00 -0500",
+     "blurb": "What Did Yosef See In Her? A Teaching of the Maggid of Mezritch on the Deeper Longing Inside a Desire You Can't Resist This class was presented on Tuesday, Parshas Vayeishev, 21 Kislev, 5787, December 1, 2026.",
+     "first_seen": "2026-12-02T13:05:33+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10041",
      "title": "The Day I Saw My Defenses Being Born, My Life Changed - Monday: Maamar Yafeh Sha'ah Achas #11",
@@ -1968,8 +2002,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1567,
-   "last_success_at": "2026-12-01T22:36:47+00:00"
+   "total": 1568,
+   "last_success_at": "2026-12-02T13:05:33+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1983,33 +2017,24 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:51+00:00",
+   "checked_at": "2026-12-02T13:05:36+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "yt:video:YZGwQoOePUI",
-     "title": "Samach Vav Part 259:",
-     "url": "https://www.youtube.com/watch?v=YZGwQoOePUI",
-     "date": "2026-12-01T14:44:44+00:00",
-     "blurb": "",
-     "first_seen": "2026-12-01T22:36:51+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "yt:video:YZGwQoOePUI",
-     "title": "Samach Vav Part 259:",
+     "title": "Samach Vav Part 259: Bittul of the body breaks the yesh, while bittul of the soul includes dignity",
      "url": "https://www.youtube.com/watch?v=YZGwQoOePUI",
-     "date": "2026-12-01T14:44:44+00:00",
-     "blurb": "",
+     "date": "2026-12-02T03:52:28+00:00",
+     "blurb": "Samach Vav p. 209-210: Dovid's soul was from malchus, and his avodah manifested in purging the material body -- he was \"a broken and crushed heart,\" \"poor and needy.\" Bittul originating in the soul, while being a state of utter bittul b'metziyus, also contains an element (a sense) of dignity and exaltedness, as it was by Moshe, Joseph and Rashbi. Indeed, their elevated state is not due to a sense of their own greatness, but only due to their utter bittul to G-dliness, and thus their feeling of pride and exaltedness of the G-dliness within them. But bittul related to the body manifests only in the form of shiflus, without any sense of pride, to sublimate the ego and crassness of the yesh.",
      "first_seen": "2026-12-01T22:36:51+00:00"
     },
     {
      "id": "yt:video:68y2mbV19Sc",
-     "title": "Samach Vav Part 258:",
+     "title": "Samach Vav Part 258: Difference between souls of of ma\"h and ba\"n. Eliyahu's body ascended to heaven",
      "url": "https://www.youtube.com/watch?v=68y2mbV19Sc",
      "date": "2026-12-01T04:18:19+00:00",
-     "blurb": "Samach Vav p. 209: The souls of ma\"h primary revelation below is the revelation of the soul, while the body is only secondary by them, and therefore does not conceal the soul. primarily from z\"a -- which is \"sof olam ha'ain sof\" -- remain souls of atzilus even when they descend into biy\"a (like fish in the sea, in the inner dimension of malchus). Their primary avodah is to reveal the soul -- oivdei Hashem b'nishmasom, bittul b'metziyus. Souls of ba\"n are primarily from malchus -- \"shoresh u'mokor d'biy\"a, and their primary avodah is to refine the body, oivdei Hashem b'gufam, bittul ha'yesh.",
+     "blurb": "Samach Vav p. 209: The primary function of the souls of ma\"h below (like Moshe) is the expression of their radiating souls, while their bodies are secondary and therefore do not conceal the soul. The souls of malchus, by contrast, have a relationship (engage) with (relate to) their bodies, and are therefore concealed by the bodies, and need avodah to refine the bodies to be in a state of bittul ha'yesh. This is true even regarding higher levels of souls of ba\"n, where the bodies are completely refined, like that of Eliyahu, to the point that his body became totally transformed into a spiritual entity like the body of an angel and ascended together with his soul, more refined than the body of Moshe, which required burial. Moshe's body was utterly sublimated due to the intense power of his soul (similar to the divine unity of Hashem echad from the top down), which we can say originated from the higher yichud of abba v'ima, and thus caused bittul b'metziyus of the body to be a container to G-dliness. And yet, his body still required burial, unlike Eliyahu whose body was totally refined. (In Etz Chaim we find that the bodies of the ten martyrs were like souls, since tzaddikim have the power to transform their bodies into spirit. These are also souls of ba\"n, but there are many levels in these souls, and even though their bodies are refined, they don't ascend to heaven like the body of Eliyahu.)",
      "first_seen": "2026-11-30T15:25:11+00:00"
     },
     {
@@ -2446,7 +2471,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-01T22:36:51+00:00"
+   "last_success_at": "2026-12-02T13:05:36+00:00"
   },
   {
    "id": "neirot",
@@ -2460,7 +2485,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:51+00:00",
+   "checked_at": "2026-12-02T13:05:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2522,7 +2547,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:36:51+00:00"
+   "last_success_at": "2026-12-02T13:05:36+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2536,7 +2561,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:56+00:00",
+   "checked_at": "2026-12-02T13:05:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2630,7 +2655,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-01T22:36:56+00:00"
+   "last_success_at": "2026-12-02T13:05:38+00:00"
   },
   {
    "id": "melukat",
@@ -2644,7 +2669,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:57+00:00",
+   "checked_at": "2026-12-02T13:05:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2706,7 +2731,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-01T22:36:57+00:00"
+   "last_success_at": "2026-12-02T13:05:40+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2720,18 +2745,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:36:58+00:00",
+   "checked_at": "2026-12-02T13:06:00+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "ce212b65-efc5-4c20-a447-a8160db7bdd7",
-     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 1",
-     "url": "https://share.transistor.fm/s/9b14c257",
-     "date": "Tue, 01 Dec 2026 09:24:24 -0500",
-     "blurb": "This episode covers from Chapter 1 through Chapter 2. Why does the Torah tell us about Esav's family?",
-     "first_seen": "2026-12-01T22:36:58+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "ce212b65-efc5-4c20-a447-a8160db7bdd7",
@@ -3087,7 +3103,7 @@
     }
    ],
    "total": 379,
-   "last_success_at": "2026-12-01T22:36:58+00:00"
+   "last_success_at": "2026-12-02T13:06:00+00:00"
   },
   {
    "id": "wellsprings",
@@ -3101,7 +3117,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:00+00:00",
+   "checked_at": "2026-12-02T13:06:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3147,7 +3163,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-01T22:37:00+00:00"
+   "last_success_at": "2026-12-02T13:06:01+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3161,10 +3177,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:00+00:00",
+   "checked_at": "2026-12-02T13:06:02+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.2",
+     "title": "יום ד' פ' וישב, כ\"ב כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 02 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] ולפנ\"ז אומר רש\"י חידוש גדול יותר – כמה נוגע להקב\"ה כבודם של ישראל : כאשר גויים מסתובבים ומדברים בגנותו של נער יהודי א' בן י\"ז , אע\"פ 1) גם לדעתם לא הי' שום מעשה, 2) הם יודעים בעצמם שזוהי \" עלילה \" (או עכ\"פ מסתפקים בזה), 3) הם בעצמם היו \" שטופי זימה \" – אין הקב\"ה יכול לסבול את זה ו\"הביא . . סורחנם של אלו – \" כל העולם נהפך \" – שיפנו אליהם ולא אליו \"! והלימוד: כאשר יהודי קשור עם ה' נעשה הוא בעה\"ב על כל העולם ! לא רק פס\"ד של תורה משנה את הטבע (כמ\"ש בירושלמי וכו'), אלא גם כאשר \"עבד עברי\" הוא בצער (ולא על שיושב בבית הסוהר שלא בצדק , אלא) שמדברים בגנותו , או שיהודי מצטער באמת על זה שגוי חושב (ועאכו\"כ מדבר ועושה) על יהודי מה שלא צריך – \" הופך הקב\"ה את כל העולם \" כדי שיתחילו לדבר אודות \"סרחונם\" של ה\"סרוח\" ויפסיקו לדבר ע\"ד עלילה על יהודי . [המשך יבוא] משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=02-12-2026 Synopsis (Continued.) And before this, Rashi introduces an even greater novelty, showing Hashem’s concern for the honor of the Jewish people : When non-Jews go about speaking disparagingly of a single 17-year-old Jewish boy , even though (1) they themselves know that nothing happened; (2) they know it is a “ false accusation ” (or at least have doubts about its truth); and (3) they themselves are “ steeped in immorality ” – Hashem cannot tolerate it, and He therefore “brings the failings of these ones” and turns the entire world upside down so that people will divert their attention to them . Th",
+     "first_seen": "2026-12-02T13:06:02+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.2",
+     "title": "יום ד' פ' וישב, כ\"ב כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 02 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] ולפנ\"ז אומר רש\"י חידוש גדול יותר – כמה נוגע להקב\"ה כבודם של ישראל : כאשר גויים מסתובבים ומדברים בגנותו של נער יהודי א' בן י\"ז , אע\"פ 1) גם לדעתם לא הי' שום מעשה, 2) הם יודעים בעצמם שזוהי \" עלילה \" (או עכ\"פ מסתפקים בזה), 3) הם בעצמם היו \" שטופי זימה \" – אין הקב\"ה יכול לסבול את זה ו\"הביא . . סורחנם של אלו – \" כל העולם נהפך \" – שיפנו אליהם ולא אליו \"! והלימוד: כאשר יהודי קשור עם ה' נעשה הוא בעה\"ב על כל העולם ! לא רק פס\"ד של תורה משנה את הטבע (כמ\"ש בירושלמי וכו'), אלא גם כאשר \"עבד עברי\" הוא בצער (ולא על שיושב בבית הסוהר שלא בצדק , אלא) שמדברים בגנותו , או שיהודי מצטער באמת על זה שגוי חושב (ועאכו\"כ מדבר ועושה) על יהודי מה שלא צריך – \" הופך הקב\"ה את כל העולם \" כדי שיתחילו לדבר אודות \"סרחונם\" של ה\"סרוח\" ויפסיקו לדבר ע\"ד עלילה על יהודי . [המשך יבוא] משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=02-12-2026 Synopsis (Continued.) And before this, Rashi introduces an even greater novelty, showing Hashem’s concern for the honor of the Jewish people : When non-Jews go about speaking disparagingly of a single 17-year-old Jewish boy , even though (1) they themselves know that nothing happened; (2) they know it is a “ false accusation ” (or at least have doubts about its truth); and (3) they themselves are “ steeped in immorality ” – Hashem cannot tolerate it, and He therefore “brings the failings of these ones” and turns the entire world upside down so that people will divert their attention to them . Th",
+     "first_seen": "2026-12-02T13:06:02+00:00"
+    },
     {
      "id": "2026.12.1",
      "title": "יום ג' פ' וישב, כ\"א כסלו, ה'תשפ\"ז",
@@ -3510,8 +3543,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1442,
-   "last_success_at": "2026-12-01T22:37:00+00:00"
+   "total": 1443,
+   "last_success_at": "2026-12-02T13:06:02+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3525,7 +3558,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:07+00:00",
+   "checked_at": "2026-12-02T13:06:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3537,8 +3570,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-12-01T22:37:07+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-02T13:06:07+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3552,7 +3585,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:07+00:00",
+   "checked_at": "2026-12-02T13:06:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3579,7 +3612,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-01T22:37:07+00:00"
+   "last_success_at": "2026-12-02T13:06:07+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3592,7 +3625,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:09+00:00",
+   "checked_at": "2026-12-02T13:06:08+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3609,7 +3642,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:09+00:00",
+   "checked_at": "2026-12-02T13:06:08+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3626,7 +3659,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:09+00:00",
+   "checked_at": "2026-12-02T13:06:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3653,7 +3686,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-01T22:37:09+00:00"
+   "last_success_at": "2026-12-02T13:06:08+00:00"
   },
   {
    "id": "lchaim",
@@ -3666,8 +3699,8 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:10+00:00",
-   "status": "ok",
+   "checked_at": "2026-12-02T13:06:08+00:00",
+   "status": "error",
    "new": [],
    "latest": [
     {
@@ -3749,7 +3782,9 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:37:10+00:00"
+   "error": "ReadTimeout: HTTPSConnectionPool(host='torahtable.com', port=443): Read timed out. (read timeout=25)",
+   "last_success_at": "2026-12-01T22:37:10+00:00",
+   "retained": true
   },
   {
    "id": "one_point",
@@ -3762,7 +3797,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:11+00:00",
+   "checked_at": "2026-12-02T13:06:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3803,7 +3838,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:37:11+00:00"
+   "last_success_at": "2026-12-02T13:06:34+00:00"
   },
   {
    "id": "derher",
@@ -3816,7 +3851,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:13+00:00",
+   "checked_at": "2026-12-02T13:06:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3833,7 +3868,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:13+00:00",
+   "checked_at": "2026-12-02T13:06:37+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3850,7 +3885,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:13+00:00",
+   "checked_at": "2026-12-02T13:06:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3954,7 +3989,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-01T22:37:13+00:00"
+   "last_success_at": "2026-12-02T13:06:37+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3967,7 +4002,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:15+00:00",
+   "checked_at": "2026-12-02T13:06:37+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3984,7 +4019,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:15+00:00",
+   "checked_at": "2026-12-02T13:06:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4046,7 +4081,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-01T22:37:15+00:00"
+   "last_success_at": "2026-12-02T13:06:37+00:00"
   },
   {
    "id": "anash",
@@ -4059,27 +4094,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:16+00:00",
+   "checked_at": "2026-12-02T13:06:38+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://anash.org/?p=1141034",
-     "title": "Talmidim Launch Shiurim Archive of Rabbi Zalman Baras",
-     "url": "https://anash.org/talmidim-launch-shiurim-archive-of-rabbi-zalman-baras/",
-     "date": "Tue, 01 Dec 2026 17:25:00 +0000",
-     "blurb": "",
-     "first_seen": "2026-12-01T22:37:16+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1141841",
-     "title": "Sydney Celebrates Yud Tes Kislev with Community Farbrengen",
-     "url": "https://anash.org/sydney-celebrates-yud-tes-kislev-with-community-farbrengen/",
-     "date": "Tue, 01 Dec 2026 16:57:35 +0000",
-     "blurb": "An evening of inspiration, achdus, nigunim, and dancing brought together members of the Sydney Jewish community to celebrate the Rosh Hashanah of Chassidus.",
-     "first_seen": "2026-12-01T22:37:16+00:00"
+     "id": "https://anash.org/?p=1142071",
+     "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (3)",
+     "url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-3/",
+     "date": "Wed, 02 Dec 2026 00:04:25 +0000",
+     "blurb": "Over twelve letters, Rabbi Chaim Chazan , mashpia in Pomona, NY, and a Litvishe friend, explore the nature of Chabad Chassidus, questioning whether its approach of avodah pnimis is within reach of the average person in our times.",
+     "first_seen": "2026-12-02T13:06:38+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1142071",
+     "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (3)",
+     "url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-3/",
+     "date": "Wed, 02 Dec 2026 00:04:25 +0000",
+     "blurb": "Over twelve letters, Rabbi Chaim Chazan , mashpia in Pomona, NY, and a Litvishe friend, explore the nature of Chabad Chassidus, questioning whether its approach of avodah pnimis is within reach of the average person in our times.",
+     "first_seen": "2026-12-02T13:06:38+00:00"
+    },
     {
      "id": "https://anash.org/?p=1141034",
      "title": "Talmidim Launch Shiurim Archive of Rabbi Zalman Baras",
@@ -4761,8 +4796,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 11,
-   "last_success_at": "2026-12-01T22:37:16+00:00"
+   "total": 12,
+   "last_success_at": "2026-12-02T13:06:38+00:00"
   },
   {
    "id": "collive",
@@ -4775,7 +4810,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:17+00:00",
+   "checked_at": "2026-12-02T13:06:39+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4792,7 +4827,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:17+00:00",
+   "checked_at": "2026-12-02T13:06:39+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4809,17 +4844,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:17+00:00",
-   "status": "ok",
-   "new": [
-    {
-     "id": "https://www.hageula.com/news/press/28346.htm",
-     "title": "ימי ההכנה לה' טבת ארבעים שנה: קטלוג ספרי קה\"ת - מעודכן",
-     "url": "https://www.hageula.com/news/press/28346.htm",
-     "date": "",
-     "first_seen": "2026-12-01T22:37:17+00:00"
-    }
-   ],
+   "checked_at": "2026-12-02T13:06:39+00:00",
+   "status": "error",
+   "new": [],
    "latest": [
     {
      "id": "https://www.hageula.com/news/press/28346.htm",
@@ -4900,7 +4927,9 @@
     }
    ],
    "total": 18,
-   "last_success_at": "2026-12-01T22:37:17+00:00"
+   "error": "SSLError: HTTPSConnectionPool(host='www.hageula.com', port=443): Max retries exceeded with url: /news/press (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE",
+   "last_success_at": "2026-12-01T22:37:17+00:00",
+   "retained": true
   },
   {
    "id": "abc770",
@@ -4913,7 +4942,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:19+00:00",
+   "checked_at": "2026-12-02T13:06:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4959,7 +4988,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T22:37:19+00:00"
+   "last_success_at": "2026-12-02T13:06:48+00:00"
   },
   {
    "id": "kehot",
@@ -4972,7 +5001,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T22:37:21+00:00",
+   "checked_at": "2026-12-02T13:06:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5882,7 +5911,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-12-01T22:37:21+00:00"
+   "last_success_at": "2026-12-02T13:06:49+00:00"
   }
  ],
  "browser_checks": {
