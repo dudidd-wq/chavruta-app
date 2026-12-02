@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:07:14+00:00",
+ "generated_at": "2026-12-02T13:16:18+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-12-02T13:05:11+00:00"
+   "last_success_at": "2026-12-02T13:15:10+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:11+00:00",
+   "checked_at": "2026-12-02T13:15:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-02T13:05:11+00:00"
+   "last_success_at": "2026-12-02T13:15:10+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:12+00:00",
+   "checked_at": "2026-12-02T13:15:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-02T13:05:12+00:00"
+   "last_success_at": "2026-12-02T13:15:11+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:14+00:00",
+   "checked_at": "2026-12-02T13:15:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:05:14+00:00"
+   "last_success_at": "2026-12-02T13:15:12+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:15+00:00",
+   "checked_at": "2026-12-02T13:15:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:05:15+00:00"
+   "last_success_at": "2026-12-02T13:15:14+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:17+00:00",
+   "checked_at": "2026-12-02T13:15:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:05:17+00:00"
+   "last_success_at": "2026-12-02T13:15:16+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:19+00:00",
+   "checked_at": "2026-12-02T13:15:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -666,7 +666,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-02T13:05:19+00:00"
+   "last_success_at": "2026-12-02T13:15:17+00:00"
   },
   {
    "id": "chabadzoom",
@@ -680,7 +680,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:21+00:00",
+   "checked_at": "2026-12-02T13:15:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -896,7 +896,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-12-02T13:05:21+00:00"
+   "last_success_at": "2026-12-02T13:15:19+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -910,7 +910,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:23+00:00",
+   "checked_at": "2026-12-02T13:15:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -923,7 +923,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-02T13:05:23+00:00"
+   "last_success_at": "2026-12-02T13:15:19+00:00"
   },
   {
    "id": "avita",
@@ -937,7 +937,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:25+00:00",
+   "checked_at": "2026-12-02T13:15:21+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -955,7 +955,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:25+00:00",
+   "checked_at": "2026-12-02T13:15:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -977,7 +977,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-02T13:05:25+00:00"
+   "last_success_at": "2026-12-02T13:15:21+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -991,18 +991,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:27+00:00",
+   "checked_at": "2026-12-02T13:15:23+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "http://dvarmalchus770.org/?p=5716",
-     "title": "Vayeishev 5752: France is Refined, the World is Refined",
-     "url": "https://dvarmalchus770.org/2026/12/01/vayeishev-5752-france-is-refined-the-world-is-refined-2/",
-     "date": "Tue, 01 Dec 2026 23:09:00 +0000",
-     "blurb": "The Rebbe begins this sicha by restating that we are the final generation of exile and, thus automatically, the first generation of Geuloh, because “we have already finished all matters of the avodah and are already standing ready for the true and complete Geuloh through Moshiach Tzidkeinu immediately.” There is, however, a question from some quarters: […]",
-     "first_seen": "2026-12-02T13:05:27+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "http://dvarmalchus770.org/?p=5716",
@@ -1182,7 +1173,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:05:27+00:00"
+   "last_success_at": "2026-12-02T13:15:23+00:00"
   },
   {
    "id": "soulwords",
@@ -1196,7 +1187,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:28+00:00",
+   "checked_at": "2026-12-02T13:15:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1266,7 +1257,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-02T13:05:28+00:00"
+   "last_success_at": "2026-12-02T13:15:24+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1280,7 +1271,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:30+00:00",
+   "checked_at": "2026-12-02T13:15:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1377,7 +1368,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-12-02T13:05:30+00:00"
+   "last_success_at": "2026-12-02T13:15:25+00:00"
   },
   {
    "id": "pls",
@@ -1391,7 +1382,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:31+00:00",
+   "checked_at": "2026-12-02T13:15:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1589,7 +1580,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-02T13:05:31+00:00"
+   "last_success_at": "2026-12-02T13:15:27+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1603,7 +1594,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:32+00:00",
+   "checked_at": "2026-12-02T13:15:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1636,8 +1627,8 @@
      "first_seen": "2026-10-18T04:51:52+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-12-02T13:05:32+00:00"
+   "total": 2,
+   "last_success_at": "2026-12-02T13:15:28+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1651,7 +1642,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:32+00:00",
+   "checked_at": "2026-12-02T13:15:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1734,7 +1725,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-12-02T13:05:32+00:00"
+   "last_success_at": "2026-12-02T13:15:29+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1748,18 +1739,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:33+00:00",
+   "checked_at": "2026-12-02T13:15:30+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.theyeshiva.net/item/10042",
-     "title": "Why Do We Betray the People We Love? - Women's Vayeishev Class",
-     "url": "https://www.theyeshiva.net/item/10042",
-     "date": "Tue, 1 Dec 2026 09:30:00 -0500",
-     "blurb": "What Did Yosef See In Her? A Teaching of the Maggid of Mezritch on the Deeper Longing Inside a Desire You Can't Resist This class was presented on Tuesday, Parshas Vayeishev, 21 Kislev, 5787, December 1, 2026.",
-     "first_seen": "2026-12-02T13:05:33+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.theyeshiva.net/item/10042",
@@ -2003,7 +1985,7 @@
     }
    ],
    "total": 1568,
-   "last_success_at": "2026-12-02T13:05:33+00:00"
+   "last_success_at": "2026-12-02T13:15:30+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2017,7 +1999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:36+00:00",
+   "checked_at": "2026-12-02T13:15:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2471,7 +2453,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-02T13:05:36+00:00"
+   "last_success_at": "2026-12-02T13:15:32+00:00"
   },
   {
    "id": "neirot",
@@ -2485,7 +2467,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:36+00:00",
+   "checked_at": "2026-12-02T13:15:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2547,7 +2529,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:05:36+00:00"
+   "last_success_at": "2026-12-02T13:15:33+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2561,7 +2543,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:38+00:00",
+   "checked_at": "2026-12-02T13:15:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2655,7 +2637,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-02T13:05:38+00:00"
+   "last_success_at": "2026-12-02T13:15:37+00:00"
   },
   {
    "id": "melukat",
@@ -2669,7 +2651,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:05:40+00:00",
+   "checked_at": "2026-12-02T13:15:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2731,7 +2713,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-02T13:05:40+00:00"
+   "last_success_at": "2026-12-02T13:15:38+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2745,7 +2727,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:00+00:00",
+   "checked_at": "2026-12-02T13:15:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3103,7 +3085,7 @@
     }
    ],
    "total": 379,
-   "last_success_at": "2026-12-02T13:06:00+00:00"
+   "last_success_at": "2026-12-02T13:15:39+00:00"
   },
   {
    "id": "wellsprings",
@@ -3117,7 +3099,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:01+00:00",
+   "checked_at": "2026-12-02T13:15:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3163,7 +3145,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-02T13:06:01+00:00"
+   "last_success_at": "2026-12-02T13:15:40+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3177,18 +3159,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:02+00:00",
+   "checked_at": "2026-12-02T13:15:41+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.2",
-     "title": "יום ד' פ' וישב, כ\"ב כסלו, ה'תשפ\"ז",
-     "url": "",
-     "date": "Wed, 02 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן [המשך] ולפנ\"ז אומר רש\"י חידוש גדול יותר – כמה נוגע להקב\"ה כבודם של ישראל : כאשר גויים מסתובבים ומדברים בגנותו של נער יהודי א' בן י\"ז , אע\"פ 1) גם לדעתם לא הי' שום מעשה, 2) הם יודעים בעצמם שזוהי \" עלילה \" (או עכ\"פ מסתפקים בזה), 3) הם בעצמם היו \" שטופי זימה \" – אין הקב\"ה יכול לסבול את זה ו\"הביא . . סורחנם של אלו – \" כל העולם נהפך \" – שיפנו אליהם ולא אליו \"! והלימוד: כאשר יהודי קשור עם ה' נעשה הוא בעה\"ב על כל העולם ! לא רק פס\"ד של תורה משנה את הטבע (כמ\"ש בירושלמי וכו'), אלא גם כאשר \"עבד עברי\" הוא בצער (ולא על שיושב בבית הסוהר שלא בצדק , אלא) שמדברים בגנותו , או שיהודי מצטער באמת על זה שגוי חושב (ועאכו\"כ מדבר ועושה) על יהודי מה שלא צריך – \" הופך הקב\"ה את כל העולם \" כדי שיתחילו לדבר אודות \"סרחונם\" של ה\"סרוח\" ויפסיקו לדבר ע\"ד עלילה על יהודי . [המשך יבוא] משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=02-12-2026 Synopsis (Continued.) And before this, Rashi introduces an even greater novelty, showing Hashem’s concern for the honor of the Jewish people : When non-Jews go about speaking disparagingly of a single 17-year-old Jewish boy , even though (1) they themselves know that nothing happened; (2) they know it is a “ false accusation ” (or at least have doubts about its truth); and (3) they themselves are “ steeped in immorality ” – Hashem cannot tolerate it, and He therefore “brings the failings of these ones” and turns the entire world upside down so that people will divert their attention to them . Th",
-     "first_seen": "2026-12-02T13:06:02+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.2",
@@ -3544,7 +3517,7 @@
     }
    ],
    "total": 1443,
-   "last_success_at": "2026-12-02T13:06:02+00:00"
+   "last_success_at": "2026-12-02T13:15:41+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3558,7 +3531,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:07+00:00",
+   "checked_at": "2026-12-02T13:15:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3570,8 +3543,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-12-02T13:06:07+00:00"
+   "total": 5,
+   "last_success_at": "2026-12-02T13:15:46+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3585,7 +3558,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:07+00:00",
+   "checked_at": "2026-12-02T13:15:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3612,7 +3585,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-02T13:06:07+00:00"
+   "last_success_at": "2026-12-02T13:15:46+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3625,7 +3598,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:08+00:00",
+   "checked_at": "2026-12-02T13:15:47+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3642,7 +3615,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:08+00:00",
+   "checked_at": "2026-12-02T13:15:47+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3659,7 +3632,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:08+00:00",
+   "checked_at": "2026-12-02T13:15:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3686,7 +3659,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-02T13:06:08+00:00"
+   "last_success_at": "2026-12-02T13:15:47+00:00"
   },
   {
    "id": "lchaim",
@@ -3699,8 +3672,8 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:08+00:00",
-   "status": "error",
+   "checked_at": "2026-12-02T13:15:48+00:00",
+   "status": "ok",
    "new": [],
    "latest": [
     {
@@ -3782,9 +3755,7 @@
     }
    ],
    "total": 10,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='torahtable.com', port=443): Read timed out. (read timeout=25)",
-   "last_success_at": "2026-12-01T22:37:10+00:00",
-   "retained": true
+   "last_success_at": "2026-12-02T13:15:48+00:00"
   },
   {
    "id": "one_point",
@@ -3797,7 +3768,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:34+00:00",
+   "checked_at": "2026-12-02T13:15:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3838,7 +3809,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:06:34+00:00"
+   "last_success_at": "2026-12-02T13:15:50+00:00"
   },
   {
    "id": "derher",
@@ -3851,7 +3822,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:37+00:00",
+   "checked_at": "2026-12-02T13:15:51+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3868,7 +3839,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:37+00:00",
+   "checked_at": "2026-12-02T13:15:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3885,7 +3856,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:37+00:00",
+   "checked_at": "2026-12-02T13:15:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3989,7 +3960,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-02T13:06:37+00:00"
+   "last_success_at": "2026-12-02T13:15:51+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4002,7 +3973,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:37+00:00",
+   "checked_at": "2026-12-02T13:15:53+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4019,7 +3990,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:37+00:00",
+   "checked_at": "2026-12-02T13:15:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4081,7 +4052,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-02T13:06:37+00:00"
+   "last_success_at": "2026-12-02T13:15:53+00:00"
   },
   {
    "id": "anash",
@@ -4094,18 +4065,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:38+00:00",
+   "checked_at": "2026-12-02T13:15:54+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1142071",
-     "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (3)",
-     "url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-3/",
-     "date": "Wed, 02 Dec 2026 00:04:25 +0000",
-     "blurb": "Over twelve letters, Rabbi Chaim Chazan , mashpia in Pomona, NY, and a Litvishe friend, explore the nature of Chabad Chassidus, questioning whether its approach of avodah pnimis is within reach of the average person in our times.",
-     "first_seen": "2026-12-02T13:06:38+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1142071",
@@ -4797,7 +4759,7 @@
     }
    ],
    "total": 12,
-   "last_success_at": "2026-12-02T13:06:38+00:00"
+   "last_success_at": "2026-12-02T13:15:54+00:00"
   },
   {
    "id": "collive",
@@ -4810,7 +4772,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:39+00:00",
+   "checked_at": "2026-12-02T13:15:55+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4827,7 +4789,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:39+00:00",
+   "checked_at": "2026-12-02T13:15:55+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4844,8 +4806,8 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:39+00:00",
-   "status": "error",
+   "checked_at": "2026-12-02T13:15:55+00:00",
+   "status": "ok",
    "new": [],
    "latest": [
     {
@@ -4927,9 +4889,7 @@
     }
    ],
    "total": 18,
-   "error": "SSLError: HTTPSConnectionPool(host='www.hageula.com', port=443): Max retries exceeded with url: /news/press (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE",
-   "last_success_at": "2026-12-01T22:37:17+00:00",
-   "retained": true
+   "last_success_at": "2026-12-02T13:15:55+00:00"
   },
   {
    "id": "abc770",
@@ -4942,7 +4902,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:48+00:00",
+   "checked_at": "2026-12-02T13:15:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4988,7 +4948,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:06:48+00:00"
+   "last_success_at": "2026-12-02T13:15:56+00:00"
   },
   {
    "id": "kehot",
@@ -5001,7 +4961,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:06:49+00:00",
+   "checked_at": "2026-12-02T13:15:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5911,7 +5871,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-12-02T13:06:49+00:00"
+   "last_success_at": "2026-12-02T13:15:59+00:00"
   }
  ],
  "browser_checks": {
