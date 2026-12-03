@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:16:18+00:00",
+ "generated_at": "2026-12-03T03:49:03+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-12-02T13:15:10+00:00"
+   "last_success_at": "2026-12-03T03:47:35+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:10+00:00",
+   "checked_at": "2026-12-03T03:47:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-02T13:15:10+00:00"
+   "last_success_at": "2026-12-03T03:47:35+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:11+00:00",
+   "checked_at": "2026-12-03T03:47:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-02T13:15:11+00:00"
+   "last_success_at": "2026-12-03T03:47:37+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:12+00:00",
+   "checked_at": "2026-12-03T03:47:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:12+00:00"
+   "last_success_at": "2026-12-03T03:47:38+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:14+00:00",
+   "checked_at": "2026-12-03T03:47:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -247,17 +247,25 @@
      "id": "https://heichalmenachemmonsey.org/?p=7899",
      "title": "לעבן מיט די פרשה על פי חסידות – הרב אשר פרקש (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/reb_osher_forkosh_weekly/",
-     "date": "Tue, 24 Nov 2026 18:00:35 +0000",
-     "blurb": "ויאבק איש עמו: די ערשטע תורה פון דעם אלטן רבין נאך פעטערבורג (פרשת וישלח – י”ט כסלו תשפ”ז) מקורות: שיחת י”ט כסלו תרצ”ג; ד”ה כמים הפנים תרל”ט; שיחת שבת וישב תשכ”א וישכם לבן בבוקר:...",
+     "date": "Wed, 02 Dec 2026 18:00:35 +0000",
+     "blurb": "דמות דיוקנו של אביו: די חשיבות פון זעהן פני הצדיק (פרשת וישב – חנוכה תשפ”ז) מקורות: שיחת י”ט כסלו תרצ”א; מאמר ד”ה להבין ענין נטילת ידים תרל”ב; שיחת י”ט כסלו תשכ”א; אגרות קודש חלק...",
      "first_seen": "2026-10-18T04:51:34+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9269",
      "title": "המשך בשעה שהקדימו תער”ב חלק ג [מאמרים נז-צג] – הרב לימא וילהעלם (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/ayen_beis_vol_3_shiurim/",
-     "date": "Tue, 24 Nov 2026 04:30:37 +0000",
+     "date": "Tue, 01 Dec 2026 04:30:37 +0000",
      "blurb": "כל יום שני 9:45-10:45 בערב להמשך תער”ב חלק ראשון לחצו כאן להמשך תער”ב חלק שני לחצו כאן להורדת השיעורים בפורמט MP3 לחצו כאן להורדת חוברת המאמרים: “ראה אנכי”, “שופטים ושוטרים”, “כי תצא” לחצו כאן...",
      "first_seen": "2026-10-18T04:51:34+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10091",
+     "title": "המשך יו”ט של ר”ה תרס”ו – הרב משה אליהו גוראריה (מתעדכן)",
+     "url": "https://heichalmenachemmonsey.org/5666_moshe_gurary_monsey/",
+     "date": "Fri, 27 Nov 2026 04:45:50 +0000",
+     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 4 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת וישלח תשפ”ז) 3 – ד”ה יו”ט של ר”ה...",
+     "first_seen": "2026-11-12T12:40:50+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9896",
@@ -266,14 +274,6 @@
      "date": "Sun, 22 Nov 2026 19:00:23 +0000",
      "blurb": "שיעור שבועי שנמסר ב’היכל התורה – תפארת דוד’, עירמאנט כל יום ראשון 1:30-12:30 שיעור 13: מאמר ד”ה ויאבק איש עמו [פרשת וישלח, דף כו] – אך ברא הקב”ה קליפות שנלחמים עם הקדושה? ואיך מבטלים...",
      "first_seen": "2026-10-18T04:51:34+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10091",
-     "title": "המשך יו”ט של ר”ה תרס”ו – הרב משה אליהו גוראריה (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/5666_moshe_gurary_monsey/",
-     "date": "Fri, 20 Nov 2026 04:45:50 +0000",
-     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 3 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת ויצא תשפ”ז) 2 – ד”ה יו”ט של ר”ה...",
-     "first_seen": "2026-11-12T12:40:50+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9775",
@@ -333,7 +333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:14+00:00"
+   "last_success_at": "2026-12-03T03:47:40+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +347,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:16+00:00",
+   "checked_at": "2026-12-03T03:47:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +430,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:16+00:00"
+   "last_success_at": "2026-12-03T03:47:42+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,7 +444,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:17+00:00",
+   "checked_at": "2026-12-03T03:47:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -666,7 +666,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-02T13:15:17+00:00"
+   "last_success_at": "2026-12-03T03:47:43+00:00"
   },
   {
    "id": "chabadzoom",
@@ -680,10 +680,25 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:19+00:00",
+   "checked_at": "2026-12-03T03:47:45+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "content:ae5534da8bb5d1ff",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chabadzoom.co.il/series",
+     "date": "",
+     "first_seen": "2026-12-03T03:47:45+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "content:ae5534da8bb5d1ff",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chabadzoom.co.il/series",
+     "date": "",
+     "first_seen": "2026-12-03T03:47:45+00:00"
+    },
     {
      "id": "content:7a538c40ecff6d4f",
      "title": "עדכון בתוכן הדף",
@@ -895,8 +910,8 @@
      "first_seen": "2026-10-18T04:51:41+00:00"
     }
    ],
-   "total": 570,
-   "last_success_at": "2026-12-02T13:15:19+00:00"
+   "total": 569,
+   "last_success_at": "2026-12-03T03:47:45+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -910,7 +925,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:19+00:00",
+   "checked_at": "2026-12-03T03:47:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -923,7 +938,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-02T13:15:19+00:00"
+   "last_success_at": "2026-12-03T03:47:47+00:00"
   },
   {
    "id": "avita",
@@ -937,7 +952,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:21+00:00",
+   "checked_at": "2026-12-03T03:47:50+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -955,7 +970,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:21+00:00",
+   "checked_at": "2026-12-03T03:47:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -977,7 +992,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-02T13:15:21+00:00"
+   "last_success_at": "2026-12-03T03:47:50+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -991,7 +1006,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:23+00:00",
+   "checked_at": "2026-12-03T03:47:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1173,7 +1188,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:23+00:00"
+   "last_success_at": "2026-12-03T03:47:51+00:00"
   },
   {
    "id": "soulwords",
@@ -1187,7 +1202,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:24+00:00",
+   "checked_at": "2026-12-03T03:47:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1257,7 +1272,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-02T13:15:24+00:00"
+   "last_success_at": "2026-12-03T03:47:53+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1271,7 +1286,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:25+00:00",
+   "checked_at": "2026-12-03T03:47:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1368,7 +1383,7 @@
     }
    ],
    "total": 121,
-   "last_success_at": "2026-12-02T13:15:25+00:00"
+   "last_success_at": "2026-12-03T03:47:54+00:00"
   },
   {
    "id": "pls",
@@ -1382,7 +1397,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:27+00:00",
+   "checked_at": "2026-12-03T03:47:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1580,7 +1595,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-02T13:15:27+00:00"
+   "last_success_at": "2026-12-03T03:47:55+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1594,7 +1609,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:28+00:00",
+   "checked_at": "2026-12-03T03:47:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1628,7 +1643,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-02T13:15:28+00:00"
+   "last_success_at": "2026-12-03T03:47:57+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1642,7 +1657,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:29+00:00",
+   "checked_at": "2026-12-03T03:47:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1650,7 +1665,7 @@
      "id": "https://theweeklysicha.org/episode/tws-vayishlach-87",
      "title": "tws vayishlach 87",
      "url": "https://theweeklysicha.org/episode/tws-vayishlach-87",
-     "date": "2026-12-02T00:00:25.666Z",
+     "date": "2026-12-02T16:00:32.861Z",
      "first_seen": "2026-11-26T13:10:59+00:00"
     },
     {
@@ -1725,7 +1740,7 @@
     }
    ],
    "total": 122,
-   "last_success_at": "2026-12-02T13:15:29+00:00"
+   "last_success_at": "2026-12-03T03:47:58+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1739,7 +1754,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:30+00:00",
+   "checked_at": "2026-12-03T03:47:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1769,7 +1784,7 @@
     },
     {
      "id": "https://www.theyeshiva.net/item/10039",
-     "title": "Hell and Paradise Are Simply the End of Denial - Thursday: Maamar Yafeh Sha'ah Achas #10",
+     "title": "Hell and Paradise Are Simply the End of Denial - Maamar Yafeh Sha'ah Achas #10",
      "url": "https://www.theyeshiva.net/item/10039",
      "date": "Thu, 26 Nov 2026 08:00:00 -0500",
      "blurb": "How the Ache of Our Generation Can Open Us to the Bliss of Redemption What if paradise vs. hell is the experience of re-experiencing your life, but this time without denial? The imagery of fire and snow, snakes and scorpions, gives form to something deeply personal. Your own choices and passions come back to you, and this time you feel them from the deepest truth of who you are. You see your preciousness, your capacity to love, and the divine presence within your human life. From that place, you relive the moments you went numb to get through something, the years you spent trying to win approval, and the choices in which you betrayed your soul. The pleasure that once helped you escape can return as pain of equal intensity. You can finally feel what you gave up for that pleasure. And that very pain allows you to purge the filth and move freely into the bliss of oneness. The Mitteler Rebbe takes this a step further. In His grace, Hashem gives us a chance to go through this purging and cleansing in our lifetime. That is the startling meaning in Avraham’s prayer for Gehenom in this world. A person can have everything that looks like success and still feel an ache inside. Sometimes that ache is truth banging on the walls of a life we built to feel secure. We can patch the crack and reach for another layer of control, or we can let it open and see what our defenses have kept us from feeling. What feels like Hashem peeling away our skin may be the loss of a mask we have worn so long",
@@ -1985,7 +2000,7 @@
     }
    ],
    "total": 1568,
-   "last_success_at": "2026-12-02T13:15:30+00:00"
+   "last_success_at": "2026-12-03T03:47:59+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1999,10 +2014,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:32+00:00",
+   "checked_at": "2026-12-03T03:48:02+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:8IgmpANxJXI",
+     "title": "Samach Vav Part 260: The gestation process of a ba\"n soul enabling it to refine the body below",
+     "url": "https://www.youtube.com/watch?v=8IgmpANxJXI",
+     "date": "2026-12-02T14:43:43+00:00",
+     "blurb": "Samach Vav p. 210: The primary function of a ba\"n soul's gestation process above is also to develop its ability to refine its \"body\" (choimer) -- the soul's garments, which empowers it to refine the body upon its descent below.",
+     "first_seen": "2026-12-03T03:48:02+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:8IgmpANxJXI",
+     "title": "Samach Vav Part 260: The gestation process of a ba\"n soul enabling it to refine the body below",
+     "url": "https://www.youtube.com/watch?v=8IgmpANxJXI",
+     "date": "2026-12-02T14:43:43+00:00",
+     "blurb": "Samach Vav p. 210: The primary function of a ba\"n soul's gestation process above is also to develop its ability to refine its \"body\" (choimer) -- the soul's garments, which empowers it to refine the body upon its descent below.",
+     "first_seen": "2026-12-03T03:48:02+00:00"
+    },
     {
      "id": "yt:video:YZGwQoOePUI",
      "title": "Samach Vav Part 259: Bittul of the body breaks the yesh, while bittul of the soul includes dignity",
@@ -2453,7 +2485,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-02T13:15:32+00:00"
+   "last_success_at": "2026-12-03T03:48:02+00:00"
   },
   {
    "id": "neirot",
@@ -2467,7 +2499,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:33+00:00",
+   "checked_at": "2026-12-03T03:48:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2529,7 +2561,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:33+00:00"
+   "last_success_at": "2026-12-03T03:48:02+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2543,7 +2575,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:37+00:00",
+   "checked_at": "2026-12-03T03:48:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2637,7 +2669,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-02T13:15:37+00:00"
+   "last_success_at": "2026-12-03T03:48:04+00:00"
   },
   {
    "id": "melukat",
@@ -2651,7 +2683,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:38+00:00",
+   "checked_at": "2026-12-03T03:48:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2713,7 +2745,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-02T13:15:38+00:00"
+   "last_success_at": "2026-12-03T03:48:06+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2727,10 +2759,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:39+00:00",
+   "checked_at": "2026-12-03T03:48:07+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "cd521d6f-bd28-4657-ab6c-a4f4313335fe",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 2",
+     "url": "https://share.transistor.fm/s/a018bee5",
+     "date": "Wed, 02 Dec 2026 09:27:41 -0500",
+     "blurb": "This episode covers from Chapter 3 through Chapter 4. The broken vessels: How they broke, what broke,",
+     "first_seen": "2026-12-03T03:48:07+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "cd521d6f-bd28-4657-ab6c-a4f4313335fe",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 2",
+     "url": "https://share.transistor.fm/s/a018bee5",
+     "date": "Wed, 02 Dec 2026 09:27:41 -0500",
+     "blurb": "This episode covers from Chapter 3 through Chapter 4. The broken vessels: How they broke, what broke,",
+     "first_seen": "2026-12-03T03:48:07+00:00"
+    },
     {
      "id": "ce212b65-efc5-4c20-a447-a8160db7bdd7",
      "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 1",
@@ -3084,8 +3133,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 379,
-   "last_success_at": "2026-12-02T13:15:39+00:00"
+   "total": 380,
+   "last_success_at": "2026-12-03T03:48:07+00:00"
   },
   {
    "id": "wellsprings",
@@ -3099,7 +3148,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:40+00:00",
+   "checked_at": "2026-12-03T03:48:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3145,7 +3194,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-02T13:15:40+00:00"
+   "last_success_at": "2026-12-03T03:48:08+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3159,10 +3208,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:41+00:00",
+   "checked_at": "2026-12-03T03:48:09+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.3",
+     "title": "יום ה' פ' וישב, כ\"ג כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] הרי שמפרש\"י בפשוטם של כתובים ניתן ללמוד הוראה בחיי היום-יום : יכול להיות יהודי שבהעדר ידיעתו במהותה של התורה טוען הוא שאין לקשר תורה עם העולם ! כדי להתמודד עם העולם צריך לדעת לכתוב מאמרים יפים בעתונים... אבל להגיע ל\"וואַשינגטון\" ולומר לפלוני בן פלוני או לחבר בקונגרס וכיו\"ב שרב פסק שעליו לעשות כך כך – ה\"ז מופרך לגמרי..., התורה, טוען הוא, היא \" קדוש \", שייכת לבני - ישראל בלבד... ולומר שרב בישראל יש לו דיעה בנוגע לאיסור החזרת שטחים – ה\"ז בטלנות הגדולה ביותר , ועוד \" חילול ה' \"..! הנה יש לדעת ששיטה זו היא היפך התורה ! התורה היא הבעה\"ב על העולם , ואדרבה – התורה \" לא בשמים היא\" וניתנה למטה דוקא כדי שתהי' לה דיעה בענינים שלמטה ! ב' חלקים משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=03-12-2026 Synopsis (Continued.) Based on the above, from Rashi’s commentary according to the plain meaning of Scripture , we can derive a practical lesson for everyday life : There can be a Jew who, because he fails to understand the essence of Torah, argues that Torah is holy and pertains only to the Jewish people, and that it should not be tied to worldly matters . To deal with the world, he argues, one must to know how to write nice articles in the newspapers etc., but to go to Washington and tell a member of Congress or the like that a rabbi has issued a halachic ruling with regards to returning territories, and that the ruling must be followed, is foolhardy and a chillul Hashem . But one must understand that th",
+     "first_seen": "2026-12-03T03:48:09+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.3",
+     "title": "יום ה' פ' וישב, כ\"ג כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] הרי שמפרש\"י בפשוטם של כתובים ניתן ללמוד הוראה בחיי היום-יום : יכול להיות יהודי שבהעדר ידיעתו במהותה של התורה טוען הוא שאין לקשר תורה עם העולם ! כדי להתמודד עם העולם צריך לדעת לכתוב מאמרים יפים בעתונים... אבל להגיע ל\"וואַשינגטון\" ולומר לפלוני בן פלוני או לחבר בקונגרס וכיו\"ב שרב פסק שעליו לעשות כך כך – ה\"ז מופרך לגמרי..., התורה, טוען הוא, היא \" קדוש \", שייכת לבני - ישראל בלבד... ולומר שרב בישראל יש לו דיעה בנוגע לאיסור החזרת שטחים – ה\"ז בטלנות הגדולה ביותר , ועוד \" חילול ה' \"..! הנה יש לדעת ששיטה זו היא היפך התורה ! התורה היא הבעה\"ב על העולם , ואדרבה – התורה \" לא בשמים היא\" וניתנה למטה דוקא כדי שתהי' לה דיעה בענינים שלמטה ! ב' חלקים משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=03-12-2026 Synopsis (Continued.) Based on the above, from Rashi’s commentary according to the plain meaning of Scripture , we can derive a practical lesson for everyday life : There can be a Jew who, because he fails to understand the essence of Torah, argues that Torah is holy and pertains only to the Jewish people, and that it should not be tied to worldly matters . To deal with the world, he argues, one must to know how to write nice articles in the newspapers etc., but to go to Washington and tell a member of Congress or the like that a rabbi has issued a halachic ruling with regards to returning territories, and that the ruling must be followed, is foolhardy and a chillul Hashem . But one must understand that th",
+     "first_seen": "2026-12-03T03:48:09+00:00"
+    },
     {
      "id": "2026.12.2",
      "title": "יום ד' פ' וישב, כ\"ב כסלו, ה'תשפ\"ז",
@@ -3516,8 +3582,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1443,
-   "last_success_at": "2026-12-02T13:15:41+00:00"
+   "total": 1444,
+   "last_success_at": "2026-12-03T03:48:09+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3531,7 +3597,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:46+00:00",
+   "checked_at": "2026-12-03T03:48:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3544,7 +3610,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-02T13:15:46+00:00"
+   "last_success_at": "2026-12-03T03:48:13+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3558,7 +3624,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:46+00:00",
+   "checked_at": "2026-12-03T03:48:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3585,7 +3651,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-02T13:15:46+00:00"
+   "last_success_at": "2026-12-03T03:48:13+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3598,7 +3664,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:47+00:00",
+   "checked_at": "2026-12-03T03:48:15+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3615,7 +3681,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:47+00:00",
+   "checked_at": "2026-12-03T03:48:15+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3632,7 +3698,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:47+00:00",
+   "checked_at": "2026-12-03T03:48:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3659,7 +3725,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-02T13:15:47+00:00"
+   "last_success_at": "2026-12-03T03:48:15+00:00"
   },
   {
    "id": "lchaim",
@@ -3672,7 +3738,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:48+00:00",
+   "checked_at": "2026-12-03T03:48:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3755,7 +3821,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:48+00:00"
+   "last_success_at": "2026-12-03T03:48:16+00:00"
   },
   {
    "id": "one_point",
@@ -3768,7 +3834,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:50+00:00",
+   "checked_at": "2026-12-03T03:48:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3809,7 +3875,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:50+00:00"
+   "last_success_at": "2026-12-03T03:48:30+00:00"
   },
   {
    "id": "derher",
@@ -3822,7 +3888,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:51+00:00",
+   "checked_at": "2026-12-03T03:48:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3839,7 +3905,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:51+00:00",
+   "checked_at": "2026-12-03T03:48:37+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3856,7 +3922,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:51+00:00",
+   "checked_at": "2026-12-03T03:48:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3960,7 +4026,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-02T13:15:51+00:00"
+   "last_success_at": "2026-12-03T03:48:37+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3973,7 +4039,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:53+00:00",
+   "checked_at": "2026-12-03T03:48:39+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3990,7 +4056,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:53+00:00",
+   "checked_at": "2026-12-03T03:48:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4052,7 +4118,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-02T13:15:53+00:00"
+   "last_success_at": "2026-12-03T03:48:39+00:00"
   },
   {
    "id": "anash",
@@ -4065,10 +4131,75 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:54+00:00",
+   "checked_at": "2026-12-03T03:48:40+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1141070",
+     "title": "Historic Celebration Held at Alter Rebbe’s Prison Fortress",
+     "url": "https://anash.org/historic-celebration-held-at-alter-rebbes-prison-fortress/",
+     "date": "Wed, 02 Dec 2026 23:12:00 +0000",
+     "blurb": "228 years after the Alter Rebbe was released from the Peter and Paul Fortress in St. Petersburg, hundreds of Yidden gathered inside the very same complex to celebrate his geulah with a grand, historic Chassidishe farbrengen.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142294",
+     "title": "Scroll on YouTube and Watch the Plot of Tanya Unfold",
+     "url": "https://anash.org/scroll-on-youtube-and-watch-the-plot-of-tanya-unfold/",
+     "date": "Wed, 02 Dec 2026 19:17:57 +0000",
+     "blurb": "“Tanya Infographics,” a new video series, guides viewers through the Alter Rebbe’s philosophical system in short, visual clips",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142095",
+     "title": "Air Force Chaplain Joins 800 Kids in Global Farbrengen",
+     "url": "https://anash.org/air-force-chaplain-joins-800-kids-in-global-farbrengen/",
+     "date": "Wed, 02 Dec 2026 14:01:00 +0000",
+     "blurb": "U.S. Air Force chaplain Rabbi Elie Estrin spoke to more than 800 young shluchim at MyShliach’s Yud Tes Kislev farbrengen about what it means to serve as soldiers in Hashem’s army.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142096",
+     "title": "Educators Learn the Rebbe’s Chinuch Methods for the Classroom",
+     "url": "https://anash.org/educators-learn-the-rebbes-chinuch-methods-for-the-classroom/",
+     "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "blurb": "How the Rebbe used the 12 Pesukim to build children’s confidence and teach them to persevere is the focus of a relaunched Merkos Chinuch Office series that drew hundreds of mechanchim and mechanchos.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1141070",
+     "title": "Historic Celebration Held at Alter Rebbe’s Prison Fortress",
+     "url": "https://anash.org/historic-celebration-held-at-alter-rebbes-prison-fortress/",
+     "date": "Wed, 02 Dec 2026 23:12:00 +0000",
+     "blurb": "228 years after the Alter Rebbe was released from the Peter and Paul Fortress in St. Petersburg, hundreds of Yidden gathered inside the very same complex to celebrate his geulah with a grand, historic Chassidishe farbrengen.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142294",
+     "title": "Scroll on YouTube and Watch the Plot of Tanya Unfold",
+     "url": "https://anash.org/scroll-on-youtube-and-watch-the-plot-of-tanya-unfold/",
+     "date": "Wed, 02 Dec 2026 19:17:57 +0000",
+     "blurb": "“Tanya Infographics,” a new video series, guides viewers through the Alter Rebbe’s philosophical system in short, visual clips",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142095",
+     "title": "Air Force Chaplain Joins 800 Kids in Global Farbrengen",
+     "url": "https://anash.org/air-force-chaplain-joins-800-kids-in-global-farbrengen/",
+     "date": "Wed, 02 Dec 2026 14:01:00 +0000",
+     "blurb": "U.S. Air Force chaplain Rabbi Elie Estrin spoke to more than 800 young shluchim at MyShliach’s Yud Tes Kislev farbrengen about what it means to serve as soldiers in Hashem’s army.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142096",
+     "title": "Educators Learn the Rebbe’s Chinuch Methods for the Classroom",
+     "url": "https://anash.org/educators-learn-the-rebbes-chinuch-methods-for-the-classroom/",
+     "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "blurb": "How the Rebbe used the 12 Pesukim to build children’s confidence and teach them to persevere is the focus of a relaunched Merkos Chinuch Office series that drew hundreds of mechanchim and mechanchos.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
     {
      "id": "https://anash.org/?p=1142071",
      "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (3)",
@@ -4758,8 +4889,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 12,
-   "last_success_at": "2026-12-02T13:15:54+00:00"
+   "total": 10,
+   "last_success_at": "2026-12-03T03:48:40+00:00"
   },
   {
    "id": "collive",
@@ -4772,7 +4903,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:55+00:00",
+   "checked_at": "2026-12-03T03:48:41+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4789,7 +4920,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:55+00:00",
+   "checked_at": "2026-12-03T03:48:41+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4806,7 +4937,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:55+00:00",
+   "checked_at": "2026-12-03T03:48:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4889,7 +5020,7 @@
     }
    ],
    "total": 18,
-   "last_success_at": "2026-12-02T13:15:55+00:00"
+   "last_success_at": "2026-12-03T03:48:41+00:00"
   },
   {
    "id": "abc770",
@@ -4902,7 +5033,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:56+00:00",
+   "checked_at": "2026-12-03T03:48:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4948,7 +5079,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-02T13:15:56+00:00"
+   "last_success_at": "2026-12-03T03:48:43+00:00"
   },
   {
    "id": "kehot",
@@ -4961,7 +5092,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-02T13:15:59+00:00",
+   "checked_at": "2026-12-03T03:48:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5871,7 +6002,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-12-02T13:15:59+00:00"
+   "last_success_at": "2026-12-03T03:48:45+00:00"
   }
  ],
  "browser_checks": {
