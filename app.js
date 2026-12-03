@@ -5074,6 +5074,16 @@ function booksEntry(T, id) {
 function booksPath(id) {
   return typeof id === "number" ? ["books", "b", id] : ["books", ...String(id).split(":")];
 }
+/** הטקסט הדיגיטלי בקורא (#/read/<slug>) של סדרת קטלוג המהדורות; null כשאין לסדרה טקסט דיגיטלי (או שהאינדקס טרם נטען) */
+function booksDigitalSeries(si) {
+  return si == null || si === "" ? null : FT.idx?.series.find(s => s.catalogSeries === Number(si)) || null;
+}
+function booksDigitalEntry(si) {
+  const d = booksDigitalSeries(si); if (!d) return null;
+  return h("section", { class: "books-digital", "aria-label": "המהדורה הדיגיטלית" },
+    h("a", { class: "btn primary", href: mkHash(["read", d.slug]) }, "קריאה במהדורה הדיגיטלית"),
+    h("small", { class: "muted" }, d.title + " · " + d.pages.toLocaleString("he") + " עמ׳ · הטקסט כפי שהוא בספריית חב״ד, באתר"));
+}
 function booksAuthorReview(T, review) {
   return "שיוך בבדיקה: היחידות רשומות תחת " + T.rebbeim[review.unitAuthor] + "; העותק המקושר מקוטלג תחת " + review.sourceAuthors.map(r => T.rebbeim[r]).join(" / ") + ". ייתכן שזהו חיבור משולב או הקדמה בתוך ספר של מחבר אחר.";
 }
@@ -5145,7 +5155,8 @@ function booksGroup(main, T, group, ctx, covers) {
   main.append(h("nav", { class: "crumbs", "aria-label": "מיקום" }, h("a", { href: mkHash(["books"]) }, "ספרים")),
     h("header", { class: "books-book-head" }, booksGroupCover(T, group, covers), h("div", null, h("h1", { class: "page-title" }, group.name),
       h("p", { class: "muted" }, T.rebbeim[group.r] || "אוספי פרסומים"))),
-    h("p", { class: "books-note" }, "בחרו כרך, מהדורה ומקור. לכל רישום נשמרים תוכן העניינים, העימוד וההפניות שלו; הצגתם תחת שם ספר אחד אינה אישור לזהות הנוסח."));
+    h("p", { class: "books-note" }, "בחרו כרך, מהדורה ומקור. לכל רישום נשמרים תוכן העניינים, העימוד וההפניות שלו; הצגתם תחת שם ספר אחד אינה אישור לזהות הנוסח."),
+    ...[booksDigitalEntry(group.entries.find(e => e.series != null)?.series)].filter(Boolean));
   const choices = group.entries.filter(e => !e.overview);
   const choose = h("select", { "aria-label": "בחירת כרך, מהדורה ומקור" }, h("option", { value: "" }, "בחירת כרך, מהדורה ומקור…"),
     ...choices.map((e, i) => h("option", { value: String(i) }, e.name + " · " + e.source)));
@@ -5278,7 +5289,7 @@ VIEWS.books = async function(rest, q, ctx) {
   const main = $("#view"); main.className = "main page wide books"; main.replaceChildren(h("p", { class: "loading", role: "status" }, "טוען את מדף הספרים…"));
   document.title = "ספרים · חברותא";
   let T;
-  try { [T] = await Promise.all([loadChunk("tree"), booksCoverManifest()]); }
+  try { [T] = await Promise.all([loadChunk("tree"), booksCoverManifest(), ftReady()]); }
   catch (_) { if (ctx.alive()) main.replaceChildren(h("div", { class: "empty" }, "לא ניתן לטעון את הספרים כעת.", h("button", { class: "btn", type: "button", onclick: () => route() }, "ניסיון נוסף"))); return; }
   if (!ctx.alive()) return;
   if (T.series) try { booksRegisterCatalog(T, await loadChunk("book-catalog")); } catch (err) { console.warn("book-catalog not applied", err); }
@@ -5325,7 +5336,7 @@ function booksShelf(main, T, q, ctx, initialCovers, opts = {}) {
       if (browsingAll && total > list.length) heading.append(h("a", { href: mkHash(["books"], { r }) }, "לכל ספרי " + (T.rebbeim[r] || "")));
       const grid = h("div", { class: "books-grid" });
       const workCards = list.filter(b=>b.r>=0), unpictured = list.filter(b=>b.r<0);
-      for (const b of workCards) grid.append(h("a", { class: "books-card" + (b.entries.some(e=>booksCoverScans(T,e.id)?.length)?"":" books-card-without-photo"), href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, booksGroupCover(T, b, covers), h("h3", null, b.name), h("small", { class: "muted" }, b.entries.length === 1 ? "כרך ומקור אחד" : b.entries.length + " כרכים, מהדורות ומקורות"), h("small", { class: "books-mapping" }, b.mapped ? "יש יחידות מקוטלגות" : "טרם מופו יחידות")));
+      for (const b of workCards) grid.append(h("a", { class: "books-card" + (b.entries.some(e=>booksCoverScans(T,e.id)?.length)?"":" books-card-without-photo"), href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, booksGroupCover(T, b, covers), h("h3", null, b.name), h("small", { class: "muted" }, b.entries.length === 1 ? "כרך ומקור אחד" : b.entries.length + " כרכים, מהדורות ומקורות"), h("small", { class: "books-mapping" }, b.mapped ? "יש יחידות מקוטלגות" : "טרם מופו יחידות"), booksDigitalSeries(b.entries.find(e => e.series != null)?.series) ? h("small", { class: "books-digital-badge" }, "יש מהדורה דיגיטלית") : null));
       const textList = unpictured.length ? h("details", { class: "books-unphotographed", open: !workCards.length || !!search.value.trim() },
         h("summary", null, unpictured.length + " ספרים ואוספים ללא צילום שער מקושר"), h("ul", { class: "books-text-list" }, ...unpictured.map(b => h("li", null,
           h("a", { class: "books-text-card", href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, b.name),
@@ -5354,6 +5365,7 @@ async function booksBook(main, T, id, q, ctx, covers) {
   document.title = name + " · ספרים · חברותא";
   main.append(h("nav", { class: "crumbs", "aria-label": "מיקום" }, h("a", { href: mkHash(["read"], { tab: "editions" }) }, "ספרייה"), " › ", h("a", { href: mkHash(["read"], { tab: "editions", r }) }, T.rebbeim[r] || "אוספי פרסומים")),
     h("header", { class: "books-book-head" }, booksCover(T, id, covers), h("div", null, h("h1", { class: "page-title" }, name), h("p", { class: "muted" }, [T.rebbeim[r], source].filter(Boolean).join(" · ")), h("a", { href: entry.series == null ? mkHash(["tree", "b", id]) : mkHash(["tree", "r", r], { s: entry.series }) }, "הספר בעץ הידע"))));
+  { const digital = booksDigitalEntry(entry.series); if (digital) main.append(digital); }
   if (entry.collection?.kind === "publisher_collection") main.append(h("p", { class: "books-note" }, "אוסף של " + entry.collection.count + " קובצי פרסום נפרדים מאתר קה״ת: מאמרים, שיחות ותדפיסים. קה״ת היא ההוצאה לאור; לא נקבע לאוסף מחבר אחד. הרישום אינו ספר אחד בעל מספר פרקים זה."));
   if (entry.collection?.kind === "source_index") main.append(h("p",{class:"books-note"},"זהו מפתח הכולל "+entry.collection.count+" רישומי מקורות, ולא כרך מודפס אחד."));
   if (entry.unverifiedSource) main.append(h("p", { class: "books-note" }, "זהו רישום מבנה. שיוך סריקה לכרך זה טרם אומת; עותקים עם קישור מפורש זמינים בבחירת המקור של הסדרה."));
