@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-hazaken-col/c000",{"schema":1,"slug":"maamarei-admur-hazaken-col","chunk":"c000","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["dh:זה איתא"],"rows":[[9410011007,-1,"1","",47,59,12,0,1,4,5,-1,0,-1,"בד\"ה זה איתא",""]]});
