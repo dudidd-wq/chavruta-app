@@ -5089,7 +5089,7 @@ function booksDigitalSeries(si) {
 function booksDigitalEntry(si) {
   const d = booksDigitalSeries(si); if (!d) return null;
   return h("section", { class: "books-digital", "aria-label": "המהדורה הדיגיטלית" },
-    h("a", { class: "btn primary", href: mkHash(["read", d.slug]) }, "קריאה במהדורה הדיגיטלית"),
+    h("a", { class: "btn primary", href: ftTextHref(mkHash(["read", d.slug])) }, "קריאה במהדורה הדיגיטלית"),
     h("small", { class: "muted" }, d.title + " · " + d.pages.toLocaleString("he") + " עמ׳ · הטקסט כפי שהוא בספריית חב״ד, באתר"));
 }
 function booksAuthorReview(T, review) {
@@ -6354,7 +6354,9 @@ function ftHashFor(urlOrUid, q) {
   const id = m ? +(m[1] || m[2] || m[3]) : (FT.igr && s.startsWith("igr:") ? +FT.igr[s] : 0);
   if (!id) return null;
   const slug = FT.ids.get(id);
-  return slug ? mkHash(["read", slug, String(id)], q || {}) : null;
+  if (!slug) return null;
+  const href = mkHash(["read", slug, String(id)], q || {});
+  return q && q.view ? href : ftTextHref(href);
 }
 /** האם קישור/מזהה עשוי להיות בקורא (לפני שהמפה נטענה) */
 function ftMayMap(...xs) { return xs.some(x => x && (FT_TEXT_RE.test(String(x)) || String(x).startsWith("igr:"))); }
@@ -6586,7 +6588,7 @@ async function libraryEditions(main, q, ctx) {
   if (extra.length) host.append(h("section", { class: "books-digital-only", "aria-label": "מהדורות דיגיטליות נוספות" },
     h("h2", null, "מהדורות דיגיטליות נוספות"),
     h("p", { class: "books-note muted" }, "ספרים שהטקסט המלא שלהם בקורא באתר, ועדיין אין להם רישום כרכים ומהדורות בקטלוג."),
-    h("ul", { class: "books-text-list" }, ...extra.map(s => h("li", null, h("a", { class: "ft-in", href: mkHash(["read", s.slug]) }, s.title),
+    h("ul", { class: "books-text-list" }, ...extra.map(s => h("li", null, h("a", { class: "ft-in", href: ftTextHref(mkHash(["read", s.slug])) }, s.title),
       h("small", { class: "muted" }, s.rebbe + " · " + s.pages.toLocaleString("he") + " עמ׳ · מהדורה דיגיטלית"))))));
   if (!ctx.keep) window.scrollTo(0, 0);
 }
@@ -6632,7 +6634,7 @@ function ftHome(main, q) {
       box.append(h("section", { class: "ft-gen", style: "--gc:" + gcol(g), "aria-label": name },
         h("header", { class: "ft-gen-h" }, h("h2", null, h("i", { class: "dot", "aria-hidden": "true" }), name),
           h("p", null, (list.length === 1 ? "ספר אחד" : list.length + " ספרים") + " · " + sum.toLocaleString("he") + " עמ׳")),
-        h("ul", { class: "ft-list" }, ...list.map(s => h("li", null, h("a", { class: "ft-card", href: mkHash(["read", s.slug]) },
+        h("ul", { class: "ft-list" }, ...list.map(s => h("li", null, h("a", { class: "ft-card", href: ftTextHref(mkHash(["read", s.slug])) },
           h("b", null, s.title), s.rebbe !== lead ? h("small", { class: "ft-by" }, s.rebbe) : null, h("small", { class: "ft-pp" }, s.pages.toLocaleString("he") + " עמ׳")))))));
     }
     if (!box.children.length) box.append(h("p", { class: "muted" }, "לא נמצא ספר בשם הזה."));
@@ -6650,7 +6652,7 @@ function ftTocView(main, s, t, i, q) {
   main.append(ftCrumbs(t, i, s), h("h1", { class: "page-title" }, title), h("p", { class: "lede" }, s.rebbe + " · " + ftCount(t, i).toLocaleString("he") + " עמודים"));
   const inp = h("input", { type: "search", class: "tree-q", placeholder: "חיפוש כותרת או דיבור המתחיל…", "aria-label": "חיפוש בתוכן", value: q.get("f") || "" });
   const box = h("div", { class: "ft-toc" });
-  const link = j => h("a", { href: mkHash(["read", t.slug, String(t.n[j][0])]) }, t.n[j][1] || "(ללא כותרת)");
+  const link = j => h("a", { href: ftTextHref(mkHash(["read", t.slug, String(t.n[j][0])])) }, t.n[j][1] || "(ללא כותרת)");
   const list = (j, depth) => {
     const ol = h("ol", { class: "ft-toc-l" });
     for (const k of ftKids(t, j)) {
