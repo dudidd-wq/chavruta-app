@@ -2115,6 +2115,7 @@ function itemCard(nid, opts = {}) {
   if (notes.length) root.append(h("details", null, h("summary", null, "הערות הכרטיס (" + notes.length + ")"), h("dl", { class: "notes" }, ...notes.flatMap(([k, v]) => [h("dt", null, k), h("dd", null, trunc(v, 700))]))));
   const srcRow = h("div", { class: "acts" });
   const addSource = (url, label) => srcRow.append(mode === "print" ? h("a", { href: url }, label) : sourceLink(sourceFromNode(n, url), label, { class: "btn" }));
+  if (n.u && mode !== "print" && ftMayMap(n.u)) ftWhenReady(srcRow, () => { const r = ftHashFor(n.u); if (r && !srcRow.querySelector(".ft-digital")) { srcRow.querySelector("a")?.classList.add("ft-src"); srcRow.prepend(h("a", { class: "btn primary ft-in ft-digital", href: ftTextHref(r), title: "קריאת הטקסט המלא באתר" }, icon("n-read"), "קריאה בטקסט הדיגיטלי")); } });
   if (n.u) addSource(n.u, "קריאה כאן · " + srcName(n));
   if (n.uh && n.uh !== n.u) addSource(n.uh, "גם בהיברובוקס");
   if (n.ua && n.ua !== n.u) addSource(n.ua, "נוסח נוסף");
@@ -2716,6 +2717,8 @@ VIEWS.biur = async function (rest, q, ctx) {
   wrapCells(art);
   chvStackTables(art);
   for (const e of $$("[data-n]", art)) if (!getNode(e.dataset.n)) { e.removeAttribute("data-n"); e.setAttribute("data-out", "1"); e.classList.remove("nref", "rowref", "srcitem"); }
+  // קישורי ספריית חב״ד בתוך הביאור: כשיש ליחידה טקסט דיגיטלי, הקישור (גם בפתיחה בלשונית חדשה) מוביל לקורא באתר
+  ftWhenReady(art, () => { for (const a of $$('a[href*="chabadlibrary.org/books/"]', art)) { const r = ftHashFor(a.getAttribute("href")); if (!r) continue; a.setAttribute("href", ftTextHref(r)); a.removeAttribute("target"); a.removeAttribute("rel"); a.classList.add("ft-in"); a.title = a.title || "קריאת הטקסט המלא באתר"; } });
   art.addEventListener("click", ev => onArticleClick(ev, d));
   art.addEventListener("keydown", ev => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches?.("li.srcitem,.cite,.exref,.nref")) { ev.preventDefault(); onArticleClick(ev, d); } });
   for (const e of $$(".cite,.exref", art)) { if (!e.hasAttribute("tabindex")) e.setAttribute("tabindex", "0"); e.setAttribute("role", "button"); }
@@ -3530,7 +3533,9 @@ SourcesView.render = async function (main, q, ctx, embedded) {
       if (n.un.length + n.ch.length > 7) tags.append(h("span", null, "+" + (n.un.length + n.ch.length - 7)));
       tr.append(h("td", { class: "tt" }, h("span", { class: "ig inl", style: { "--gc": gcol(n.g) } }, glyphSvg(n, 18)), nodeTitle(n, 90)),
         h("td", { class: "rbc" }, rebbeChip(n)), h("td", { class: "num" }, n.ys || "—"), h("td", { class: "num" }, n.yw || "—"), h("td", { class: "num" }, n.yp || "—"), h("td", null, n.gn), h("td", null, catChip(n)), h("td", null, tags),
-        h("td", null, n.u ? h("a", { href: n.u, target: "_blank", rel: "noopener noreferrer", "aria-label": "פתח במקור" }, icon("i-ext")) : "—"));
+        h("td", null, n.u ? (() => { const ext = h("a", { href: n.u, target: "_blank", rel: "noopener noreferrer", "aria-label": "פתח במקור" }, icon("i-ext")), cell = h("span", { class: "ft-pair" }, ext);
+          if (ftMayMap(n.u)) ftWhenReady(cell, () => { const r = ftIconLink(n.u); if (r && !cell.querySelector(".ft-in")) { ext.classList.add("ft-src"); cell.prepend(r, " "); } });
+          return cell; })() : "—"));
       tb.append(tr);
     }
     if (rows.length > LIM) tb.append(h("tr", null, h("td", { colspan: cols.length }, `מוצגים ${LIM} הראשונים. צמצמו את המסננים כדי לראות את השאר.`)));
@@ -4071,6 +4076,8 @@ function treeSourceLink(label, url, info = {}) {
   if (read) return h("span", { class: "ft-pair" }, h("a", { href: read, class: "ft-in", title: "קריאת הטקסט המלא באתר" }, label), normalized ? sourceLink({ ...info, title: info.title || label, url: normalized.href }, icon("i-ext"), { class: "ft-src", title: "המקור", "aria-label": "המקור: " + label }) : null);
   const link = normalized ? sourceLink({ ...info, title: info.title || label, url: normalized.href }, label) : label;
   if (info.badge && normalized && ["pdf", "hebrewbooks", "drive"].includes(sourceTarget(normalized.href)?.kind)) return h("span", { class: "ft-pair" }, link, " ", h("span", { class: "src-badge", title: "אין לנו טקסט דיגיטלי ליחידה הזו: נפתח צילום המקור" }, "סריקה"));
+  // מפת הקורא עוד לא נטענה (העמוד לא חיכה ל-ftReady): כשהיא נטענת, הקישור מוחלף באותה מתכונת — הכותרת לקורא באתר, המקור בקישור קטן
+  if (link instanceof Node && ftMayMap(info.text, url)) ftWhenReady(link, () => { const up = treeSourceLink(label, url, info); if (up?.classList?.contains("ft-pair") && up.querySelector(".ft-in") && link.parentNode) link.replaceWith(up); });
   return link;
 }
 /** סוג יחידת עץ לפי מה שהיא פותחת: digital = יש לה טקסט בקורא; scan = רק צילום (היברובוקס / PDF / דרייב); other = שאר הקישורים או בלי קישור */
@@ -4558,7 +4565,7 @@ function treeRebbe(main, T, r, q) {
     const work = workGroups?.find(g => g.id === "g:s:" + seriesId);
     if (work) det.append(h("p", null, h("a", { href: mkHash(booksPath(work.id)) }, "בחירת כרך, מהדורה ומקור"),
       h("span", { class: "muted" }, " · " + work.unitBooks.reduce((sum, b) => sum + (T.bcount[b] || 0), 0).toLocaleString("he") + " יחידות מקוטלגות")));
-    if (s.cl) det.append(h("p", null, treeSourceLink("קריאה בספריית חב״ד", "cl:" + s.cl, { title: s.n, author: name, book: s.n })));
+    if (s.cl) det.append(h("p", null, treeSourceLink(ftHashFor("cl:" + s.cl) ? "קריאה במהדורה הדיגיטלית" : "קריאה בספריית חב״ד", "cl:" + s.cl, { title: s.n, author: name, book: s.n })));
     const structure = s.vols.filter(v => v[3]?.confirmed === false);
     if (structure.length) det.append(h("details",null,h("summary",null,"תיאור מבנה הסדרה"),h("ul",null,...structure.map(v=>h("li",null,v[0]+" · "+v[1])))));
     if (s.vols.some(v=>v[3]?.confirmed !== false)) {
@@ -4577,7 +4584,8 @@ function treeRebbe(main, T, r, q) {
       for (const [t, u] of s.col) ul.append(h("li", null, treeSourceLink(t, "https://media.col.org.il/files/uploads/original/" + u, { author: name, book: s.n })));
       det.append(h("p", { class: "muted" }, "קובצי PDF לקריאה — מאגר האינדקסים של חב״ד און ליין:"), ul);
     }
-    if (s.url) det.append(h("p", null, h("a", { href: s.url, target: "_blank", rel: "noopener" }, "הערך בחב״דפדיה ", icon("i-ext"))));
+    if (s.url && /chabadlibrary\.org\/books\//.test(s.url)) { if (!s.cl) det.append(h("p", null, treeSourceLink(ftHashFor(s.url) ? "קריאה במהדורה הדיגיטלית" : "קריאה בספריית חב״ד", s.url, { title: s.n, author: name, book: s.n }))); }
+    else if (s.url) det.append(h("p", null, h("a", { href: s.url, target: "_blank", rel: "noopener" }, "הערך בחב״דפדיה ", icon("i-ext"))));
     main.append(det);
   }
   const bks = (T._booksOf.get(r) || []).map(b => [b, T.bcount[b] || 0]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
@@ -5074,6 +5082,16 @@ function booksEntry(T, id) {
 function booksPath(id) {
   return typeof id === "number" ? ["books", "b", id] : ["books", ...String(id).split(":")];
 }
+/** הטקסט הדיגיטלי בקורא (#/read/<slug>) של סדרת קטלוג המהדורות; null כשאין לסדרה טקסט דיגיטלי (או שהאינדקס טרם נטען) */
+function booksDigitalSeries(si) {
+  return si == null || si === "" ? null : FT.idx?.series.find(s => s.catalogSeries === Number(si)) || null;
+}
+function booksDigitalEntry(si) {
+  const d = booksDigitalSeries(si); if (!d) return null;
+  return h("section", { class: "books-digital", "aria-label": "המהדורה הדיגיטלית" },
+    h("a", { class: "btn primary", href: mkHash(["read", d.slug]) }, "קריאה במהדורה הדיגיטלית"),
+    h("small", { class: "muted" }, d.title + " · " + d.pages.toLocaleString("he") + " עמ׳ · הטקסט כפי שהוא בספריית חב״ד, באתר"));
+}
 function booksAuthorReview(T, review) {
   return "שיוך בבדיקה: היחידות רשומות תחת " + T.rebbeim[review.unitAuthor] + "; העותק המקושר מקוטלג תחת " + review.sourceAuthors.map(r => T.rebbeim[r]).join(" / ") + ". ייתכן שזהו חיבור משולב או הקדמה בתוך ספר של מחבר אחר.";
 }
@@ -5145,7 +5163,8 @@ function booksGroup(main, T, group, ctx, covers) {
   main.append(h("nav", { class: "crumbs", "aria-label": "מיקום" }, h("a", { href: mkHash(["books"]) }, "ספרים")),
     h("header", { class: "books-book-head" }, booksGroupCover(T, group, covers), h("div", null, h("h1", { class: "page-title" }, group.name),
       h("p", { class: "muted" }, T.rebbeim[group.r] || "אוספי פרסומים"))),
-    h("p", { class: "books-note" }, "בחרו כרך, מהדורה ומקור. לכל רישום נשמרים תוכן העניינים, העימוד וההפניות שלו; הצגתם תחת שם ספר אחד אינה אישור לזהות הנוסח."));
+    h("p", { class: "books-note" }, "בחרו כרך, מהדורה ומקור. לכל רישום נשמרים תוכן העניינים, העימוד וההפניות שלו; הצגתם תחת שם ספר אחד אינה אישור לזהות הנוסח."),
+    ...[booksDigitalEntry(group.entries.find(e => e.series != null)?.series)].filter(Boolean));
   const choices = group.entries.filter(e => !e.overview);
   const choose = h("select", { "aria-label": "בחירת כרך, מהדורה ומקור" }, h("option", { value: "" }, "בחירת כרך, מהדורה ומקור…"),
     ...choices.map((e, i) => h("option", { value: String(i) }, e.name + " · " + e.source)));
@@ -5278,7 +5297,7 @@ VIEWS.books = async function(rest, q, ctx) {
   const main = $("#view"); main.className = "main page wide books"; main.replaceChildren(h("p", { class: "loading", role: "status" }, "טוען את מדף הספרים…"));
   document.title = "ספרים · חברותא";
   let T;
-  try { [T] = await Promise.all([loadChunk("tree"), booksCoverManifest()]); }
+  try { [T] = await Promise.all([loadChunk("tree"), booksCoverManifest(), ftReady()]); }
   catch (_) { if (ctx.alive()) main.replaceChildren(h("div", { class: "empty" }, "לא ניתן לטעון את הספרים כעת.", h("button", { class: "btn", type: "button", onclick: () => route() }, "ניסיון נוסף"))); return; }
   if (!ctx.alive()) return;
   if (T.series) try { booksRegisterCatalog(T, await loadChunk("book-catalog")); } catch (err) { console.warn("book-catalog not applied", err); }
@@ -5325,7 +5344,7 @@ function booksShelf(main, T, q, ctx, initialCovers, opts = {}) {
       if (browsingAll && total > list.length) heading.append(h("a", { href: mkHash(["books"], { r }) }, "לכל ספרי " + (T.rebbeim[r] || "")));
       const grid = h("div", { class: "books-grid" });
       const workCards = list.filter(b=>b.r>=0), unpictured = list.filter(b=>b.r<0);
-      for (const b of workCards) grid.append(h("a", { class: "books-card" + (b.entries.some(e=>booksCoverScans(T,e.id)?.length)?"":" books-card-without-photo"), href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, booksGroupCover(T, b, covers), h("h3", null, b.name), h("small", { class: "muted" }, b.entries.length === 1 ? "כרך ומקור אחד" : b.entries.length + " כרכים, מהדורות ומקורות"), h("small", { class: "books-mapping" }, b.mapped ? "יש יחידות מקוטלגות" : "טרם מופו יחידות")));
+      for (const b of workCards) grid.append(h("a", { class: "books-card" + (b.entries.some(e=>booksCoverScans(T,e.id)?.length)?"":" books-card-without-photo"), href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, booksGroupCover(T, b, covers), h("h3", null, b.name), h("small", { class: "muted" }, b.entries.length === 1 ? "כרך ומקור אחד" : b.entries.length + " כרכים, מהדורות ומקורות"), h("small", { class: "books-mapping" }, b.mapped ? "יש יחידות מקוטלגות" : "טרם מופו יחידות"), booksDigitalSeries(b.entries.find(e => e.series != null)?.series) ? h("small", { class: "books-digital-badge" }, "יש מהדורה דיגיטלית") : null));
       const textList = unpictured.length ? h("details", { class: "books-unphotographed", open: !workCards.length || !!search.value.trim() },
         h("summary", null, unpictured.length + " ספרים ואוספים ללא צילום שער מקושר"), h("ul", { class: "books-text-list" }, ...unpictured.map(b => h("li", null,
           h("a", { class: "books-text-card", href: mkHash(b.entries.length === 1 ? booksPath(b.entries[0].id) : booksPath(b.id)) }, b.name),
@@ -5354,6 +5373,7 @@ async function booksBook(main, T, id, q, ctx, covers) {
   document.title = name + " · ספרים · חברותא";
   main.append(h("nav", { class: "crumbs", "aria-label": "מיקום" }, h("a", { href: mkHash(["read"], { tab: "editions" }) }, "ספרייה"), " › ", h("a", { href: mkHash(["read"], { tab: "editions", r }) }, T.rebbeim[r] || "אוספי פרסומים")),
     h("header", { class: "books-book-head" }, booksCover(T, id, covers), h("div", null, h("h1", { class: "page-title" }, name), h("p", { class: "muted" }, [T.rebbeim[r], source].filter(Boolean).join(" · ")), h("a", { href: entry.series == null ? mkHash(["tree", "b", id]) : mkHash(["tree", "r", r], { s: entry.series }) }, "הספר בעץ הידע"))));
+  { const digital = booksDigitalEntry(entry.series); if (digital) main.append(digital); }
   if (entry.collection?.kind === "publisher_collection") main.append(h("p", { class: "books-note" }, "אוסף של " + entry.collection.count + " קובצי פרסום נפרדים מאתר קה״ת: מאמרים, שיחות ותדפיסים. קה״ת היא ההוצאה לאור; לא נקבע לאוסף מחבר אחד. הרישום אינו ספר אחד בעל מספר פרקים זה."));
   if (entry.collection?.kind === "source_index") main.append(h("p",{class:"books-note"},"זהו מפתח הכולל "+entry.collection.count+" רישומי מקורות, ולא כרך מודפס אחד."));
   if (entry.unverifiedSource) main.append(h("p", { class: "books-note" }, "זהו רישום מבנה. שיוך סריקה לכרך זה טרם אומת; עותקים עם קישור מפורש זמינים בבחירת המקור של הסדרה."));
@@ -5371,7 +5391,7 @@ async function booksBook(main, T, id, q, ctx, covers) {
   if (entry.unitBooks.length === 1) { const native = treeNativeContents(T, entry.unitBooks[0]); if (native) content.append(native); }
   if (entry.series != null) {
     const series = T.series[entry.series];
-    if (series.cl) content.append(treeSourceLink("פתיחת הסדרה בספריית חב״ד", "cl:" + series.cl, { title: series.n, author: T.rebbeim[r], book: series.n }));
+    if (series.cl && !booksDigitalSeries(entry.series)) content.append(treeSourceLink("פתיחת הסדרה בספריית חב״ד", "cl:" + series.cl, { title: series.n, author: T.rebbeim[r], book: series.n }));
     if (entry.unitBooks.length) content.append(h("p", { class: "books-note" }, "מפתחות המקושרים לאותה סריקה: ", ...entry.unitBooks.map(b => h("a", { href: mkHash(["tree", "b", b]) }, T.books[b][1] + " · "))));
     if (!entry.document && !meta.scans.length && series.col?.length) content.append(h("ul", null, ...series.col.map(([title, url]) => h("li", null, treeSourceLink(title, "https://media.col.org.il/files/uploads/original/" + url, { title, author: T.rebbeim[r], book: series.n })))));
   }
@@ -5409,10 +5429,10 @@ async function booksBook(main, T, id, q, ctx, covers) {
   const draw = () => {
     const words = norm(search.value).split(" ").filter(Boolean), filtered = rows.filter(u => words.every(w => norm([u[2], u[3], u[4], u[5]].join(" ")).includes(w)));
     select.replaceChildren(h("option", { value: "" }, "בחירת כותרת או עמוד"), ...filtered.map((u, i) => h("option", { value: i }, [u[2], u[4] ? "ע׳ " + u[4] : ""].filter(Boolean).join(" · "))));
-    select.onchange = () => { if (select.value === "") return; const info = booksUnitInfo(T, id, filtered[Number(select.value)]); if (sourceURL(info.url)) SourceReader.open(info, select); };
+    select.onchange = () => { if (select.value === "") return; const u = filtered[Number(select.value)], info = booksUnitInfo(T, id, u), read = ftHashFor(String(u[9] || "")) || ftHashFor(info.url); if (read) { go(ftTextHref(read)); return; } if (sourceURL(info.url)) SourceReader.open(info, select); };
     list.replaceChildren(...filtered.slice(0, limit).map(u => {
       const info = booksUnitInfo(T, id, u);
-      return h("li", null, sourceURL(info.url) ? sourceLink(info, u[2] || "ללא כותרת") : h("span", null, u[2] || "ללא כותרת"), h("small", { class: "muted" }, [T.books[u[0]][0] !== r ? info.author : "", u[3], u[4] ? "ע׳ " + u[4] : "", u[5]].filter(Boolean).join(" · ")));
+      return h("li", null, sourceURL(info.url) ? treeSourceLink(u[2] || "ללא כותרת", info.url, { ...info, text: u[9] }) : h("span", null, u[2] || "ללא כותרת"), h("small", { class: "muted" }, [T.books[u[0]][0] !== r ? info.author : "", u[3], u[4] ? "ע׳ " + u[4] : "", u[5]].filter(Boolean).join(" · ")));
     }));
     count.textContent = filtered.length.toLocaleString("he") + " יחידות בתוכן המקוטלג"; more.replaceChildren();
     if (filtered.length > limit) more.append(h("button", { class: "btn", type: "button", onclick: () => { limit += 100; draw(); } }, "הצגת יחידות נוספות"));
@@ -6336,6 +6356,19 @@ function ftHashFor(urlOrUid, q) {
   const slug = FT.ids.get(id);
   return slug ? mkHash(["read", slug, String(id)], q || {}) : null;
 }
+/** האם קישור/מזהה עשוי להיות בקורא (לפני שהמפה נטענה) */
+function ftMayMap(...xs) { return xs.some(x => x && (FT_TEXT_RE.test(String(x)) || String(x).startsWith("igr:"))); }
+/** מריץ fn מיד אם מפת הקורא כבר נטענה, ואחרת אחרי ftReady — כדי שכל קישור לטקסט שיש לו מהדורה דיגיטלית ייפתח בקורא גם בעמוד שלא חיכה לה */
+function ftWhenReady(el, fn) {
+  if (FT.ids?.size) { fn(); return el; }
+  ftReady().then(() => { if (FT.ids?.size) setTimeout(fn, 0); });
+  return el;
+}
+/** קישור קטן «קריאה באתר» (אייקון) ליד קישור חיצוני לספריית חב״ד, כשהיחידה בקורא */
+function ftIconLink(urlOrUid) {
+  const href = ftHashFor(urlOrUid); if (!href) return null;
+  return h("a", { class: "ft-in ft-icon", href: ftTextHref(href), title: "קריאת הטקסט המלא באתר", "aria-label": "קריאת הטקסט המלא באתר" }, icon("n-read"));
+}
 /** עץ התוכן של סדרה, עם אינדקסים: byId, parent, leaves (סדר הקריאה) */
 async function ftToc(slug) {
   if (FT.tocs.has(slug)) return FT.tocs.get(slug);
@@ -6548,6 +6581,13 @@ async function libraryEditions(main, q, ctx) {
   host.replaceChildren();
   const covers = booksCovers(T); ctx.cleanup = () => covers.close();
   booksShelf(host, T, q, ctx, covers, { embedded: true });
+  // ספרים שיש להם מהדורה דיגיטלית בקורא אבל אין להם רישום בקטלוג המהדורות (זהר, שו״ע הרב קה״ת וכו׳): שלא ייעלמו מהמדף
+  const extra = (FT.idx?.series || []).filter(s => s.catalogSeries == null);
+  if (extra.length) host.append(h("section", { class: "books-digital-only", "aria-label": "מהדורות דיגיטליות נוספות" },
+    h("h2", null, "מהדורות דיגיטליות נוספות"),
+    h("p", { class: "books-note muted" }, "ספרים שהטקסט המלא שלהם בקורא באתר, ועדיין אין להם רישום כרכים ומהדורות בקטלוג."),
+    h("ul", { class: "books-text-list" }, ...extra.map(s => h("li", null, h("a", { class: "ft-in", href: mkHash(["read", s.slug]) }, s.title),
+      h("small", { class: "muted" }, s.rebbe + " · " + s.pages.toLocaleString("he") + " עמ׳ · מהדורה דיגיטלית"))))));
   if (!ctx.keep) window.scrollTo(0, 0);
 }
 

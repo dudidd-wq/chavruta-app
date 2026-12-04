@@ -69,3 +69,6 @@ jobs:
 
       - name: Mobile reader smoke test (390/360 clean reader, 1280 desktop unchanged)
         run: python tests/mobile_smoke.py http://127.0.0.1:8765/
+
+      - name: Digital-edition links smoke test (every digital text opens the in-site reader)
+        run: python tests/links_smoke.py http://127.0.0.1:8765/
