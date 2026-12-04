@@ -88,6 +88,51 @@ def main() -> int:
                 while held:
                     held.pop().continue_()
                 page.close()
+
+            # Every library card that has a digital edition must open the text, even if the
+            # last saved reader layout was "scan". צוואת הריב״ש is the regression case.
+            page = context.new_page()
+            errors: list[str] = []
+            page.on("pageerror", lambda exc: errors.append(str(exc)))
+            page.add_init_script("try{localStorage.setItem('chavruta-reader-layout-v1','scan')}catch(e){}")
+            page.goto(BASE + "index.html#/read", wait_until="domcontentloaded")
+            page.locator(".ft-card").first.wait_for(state="visible", timeout=30000)
+            missing = page.evaluate("""() => {
+              const bad = [];
+              for (const a of document.querySelectorAll('.ft-card')) {
+                const href = a.getAttribute('href') || '';
+                if (!href.startsWith('#/read/') || !/[?&]view=text(?:&|$)/.test(href))
+                  bad.push(((a.querySelector('b')||a).textContent || '').trim().slice(0, 40) + ' -> ' + href);
+              }
+              return { n: document.querySelectorAll('.ft-card').length, bad };
+            }""")
+            print(f"#/read library cards: {missing['n']}, without view=text: {len(missing['bad'])}")
+            if missing["n"] < 80:
+                failures.append(f"library shelf expected at least 80 digital series cards, got {missing['n']}")
+            if missing["bad"]:
+                failures.append(f"library cards do not open the digital text: {len(missing['bad'])} e.g. {missing['bad'][:3]}")
+            card = page.locator(".ft-card", has_text="צוואת הריב")
+            if not card.count():
+                failures.append("צוואת הריב״ש is missing from the library shelf")
+            else:
+                card.first.click()
+                toc = page.locator(".ft-toc a, .ft-toc-l a").first
+                toc.wait_for(state="visible", timeout=30000)
+                if "view=text" not in (toc.get_attribute("href") or ""):
+                    failures.append("צוואת הריב״ש TOC link lacks view=text")
+                toc.click()
+                page.locator(".ft-stage").first.wait_for(state="visible", timeout=30000)
+                page.wait_for_timeout(1500)
+                cls = page.locator(".ft-stage").get_attribute("class") or ""
+                body = page.locator(".ft-body")
+                print(f"צוואת הריב״ש with saved scan pref: {cls}, text len {len(body.inner_text()) if body.count() else 0}")
+                if "is-text" not in cls:
+                    failures.append(f"צוואת הריב״ש opened as {cls} although a digital edition exists (saved layout was scan)")
+                if not body.count() or len(body.inner_text()) < 100:
+                    failures.append("צוואת הריב״ש digital text did not render")
+            if errors:
+                failures.append("library card page errors: " + " | ".join(errors[:2]))
+            page.close()
         finally:
             browser.close()
     if failures:
