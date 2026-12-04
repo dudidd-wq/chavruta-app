@@ -6912,10 +6912,16 @@ async function ftScanDraw(canvasHost, book, page, zoom, signal, kind) {
 
 function ftScanBind({ s, t, body, scanPane, layoutTools, stage, docLeaves, initialPageId, q, ctx, revealTextPage }) {
   const hasScan = !!ftScanTarget(s, initialPageId) || ftScanList(s).length;
+  /* שער איכות OCR (tools/quality/ocr_gate.py): סדרה שנכשלה מסומנת gate:"scan" — מציגים סריקה בלבד והטקסט הדיגיטלי מוסתר */
+  const gated = s.gate === "scan";
   layoutTools.replaceChildren();
-  if (!hasScan) { scanPane.hidden = true; scanPane.replaceChildren(); stage.className = "ft-stage is-text"; return null; }
+  if (!hasScan) {
+    scanPane.hidden = true; scanPane.replaceChildren(); stage.className = "ft-stage is-text";
+    if (gated) { body.hidden = true; body.before(h("div", { class: "empty ft-gate-note", role: "status" }, h("b", null, "הטקסט הדיגיטלי של הספר עדיין לא מוכן"), "הוא לא עבר בדיקת איכות אוטומטית, ולכן הוא מוסתר עד שיתוקן.")); }
+    return null;
+  }
 
-  let mode = ftScanPref(q), zoom = ftScanZoomPref(), kind, book, page, align, seq = 0, controller, observer, syncing = false;
+  let mode = gated ? "scan" : ftScanPref(q), zoom = ftScanZoomPref(), kind, book, page, align, seq = 0, controller, observer, syncing = false;
   const status = h("p", { class: "ft-scan-status", role: "status" });
   const view = h("div", { class: "ft-scan-view", tabindex: "0", "aria-label": "צילום הדף — אפשר לגלול ולהגדיל" });
   const pageInput = h("input", { type: "number", min: "1", max: "99999", class: "ft-scan-page", "aria-label": "מספר הדף בסריקה" });
@@ -6940,12 +6946,13 @@ function ftScanBind({ s, t, body, scanPane, layoutTools, stage, docLeaves, initi
     stage.className = "ft-stage is-" + mode;
     scanPane.hidden = mode === "text";
     for (const btn of layoutTools.querySelectorAll("button[data-layout]")) btn.setAttribute("aria-pressed", btn.dataset.layout === mode ? "true" : "false");
-    if (persist !== false) try { localStorage.setItem(FT_SCAN_LAYOUT_KEY, mode); } catch (_) {}
+    if (persist !== false && !gated) try { localStorage.setItem(FT_SCAN_LAYOUT_KEY, mode); } catch (_) {}
     if (mode !== "text") requestAnimationFrame(() => draw());
   };
 
   const modes = [["text", "טקסט", "טקסט"], ["split", "טקסט וסריקה", "יחד"], ["scan", "סריקה", "סריקה"]];
-  for (const [id, long, short] of modes) {
+  if (gated) layoutTools.append(h("span", { class: "ft-gate-tag", title: "הטקסט הדיגיטלי לא עבר בדיקת איכות אוטומטית" }, "סריקה בלבד · הטקסט הדיגיטלי עדיין לא מוכן"));
+  else for (const [id, long, short] of modes) {
     const btn = h("button", { type: "button", class: "btn sm", "data-layout": id, "aria-pressed": "false" },
       h("span", { class: "ft-layout-long" }, long), h("span", { class: "ft-layout-short" }, short));
     btn.addEventListener("click", () => setMode(id));

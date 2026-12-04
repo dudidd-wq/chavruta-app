@@ -1,0 +1,1815 @@
+{
+ "series": {
+  "benaos-deshe": {
+   "metrics": {
+    "badfin": 0.0022,
+    "badpages": 0.1641,
+    "dup": 0.0078,
+    "junk": 0.0335,
+    "latin": 0.0329,
+    "mojibake": 0.0,
+    "score": 0.2379,
+    "shortlines": 0.1208,
+    "sub": 0.0022,
+    "unk": 0.0139
+   },
+   "reasons": [
+    "junk=0.034>=0.02",
+    "score=0.238>=0.15"
+   ],
+   "status": "fail",
+   "v": "19dcd9a360"
+  },
+  "derech-mitzvotecha": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0051,
+    "shortlines": 0.029,
+    "sub": 0.0007,
+    "unk": 0.0037
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "cab7d80e18"
+  },
+  "divrei-moshiach-5752b": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0004,
+    "latin": 0.0004,
+    "mojibake": 0.0,
+    "score": 0.0119,
+    "shortlines": 0.1329,
+    "sub": 0.001,
+    "unk": 0.0082
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e3099e1d34"
+  },
+  "etz-chaim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0066,
+    "shortlines": 0.0067,
+    "sub": 0.0009,
+    "unk": 0.0048
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "3ef43cad58"
+  },
+  "haggadah-shel-pesach": {
+   "metrics": {
+    "badfin": 0.0106,
+    "badpages": 0.0791,
+    "dup": 0.0,
+    "junk": 0.0073,
+    "latin": 0.005,
+    "mojibake": 0.0,
+    "score": 0.1595,
+    "shortlines": 0.4929,
+    "sub": 0.0126,
+    "unk": 0.0466
+   },
+   "reasons": [
+    "score=0.160>=0.15"
+   ],
+   "status": "fail",
+   "v": "c50dc983c9"
+  },
+  "hayom-yom": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0026,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0187,
+    "shortlines": 0.0082,
+    "sub": 0.0012,
+    "unk": 0.0148
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e66ed1bb15"
+  },
+  "hemshech-ayin-beis": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0019,
+    "shortlines": 0.0,
+    "sub": 0.0002,
+    "unk": 0.0015
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "72963243fa"
+  },
+  "igrot-admur-haemtzai": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0159,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0324,
+    "shortlines": 0.0833,
+    "sub": 0.0021,
+    "unk": 0.0203
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6c27099190"
+  },
+  "igrot-admur-hazaken": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0129,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0298,
+    "shortlines": 0.0551,
+    "sub": 0.0024,
+    "unk": 0.0185
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0eba8ce20e"
+  },
+  "igrot-maharash": {
+   "metrics": {
+    "badfin": 0.0023,
+    "badpages": 0.0291,
+    "dup": 0.0097,
+    "junk": 0.0004,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.0433,
+    "shortlines": 0.2022,
+    "sub": 0.0032,
+    "unk": 0.0163
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "89c175f507"
+  },
+  "igrot-rashab": {
+   "metrics": {
+    "badfin": 0.0063,
+    "badpages": 0.005,
+    "dup": 0.005,
+    "junk": 0.0011,
+    "latin": 0.001,
+    "mojibake": 0.0,
+    "score": 0.0485,
+    "shortlines": 0.3584,
+    "sub": 0.0046,
+    "unk": 0.02
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6a6507d0a7"
+  },
+  "igrot-rayatz": {
+   "metrics": {
+    "badfin": 0.0077,
+    "badpages": 0.0175,
+    "dup": 0.0125,
+    "junk": 0.0098,
+    "latin": 0.0096,
+    "mojibake": 0.0,
+    "score": 0.0896,
+    "shortlines": 0.4223,
+    "sub": 0.0033,
+    "unk": 0.0197
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "c79921dca3"
+  },
+  "igrot-rebbe": {
+   "metrics": {
+    "badfin": 0.0005,
+    "badpages": 0.0,
+    "dup": 0.0025,
+    "junk": 0.0002,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.0356,
+    "shortlines": 0.2287,
+    "sub": 0.0049,
+    "unk": 0.0241
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "61ad32ab6f"
+  },
+  "igrot-tzemach-tzedek": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0248,
+    "shortlines": 0.1975,
+    "sub": 0.0025,
+    "unk": 0.0199
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4f5747df00"
+  },
+  "imrei-bina": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0063,
+    "shortlines": 0.0109,
+    "sub": 0.001,
+    "unk": 0.004
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "f5f9b8abb2"
+  },
+  "inyanah-shel-toras-hachassidus": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0004,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0094,
+    "shortlines": 0.0128,
+    "sub": 0.0012,
+    "unk": 0.0056
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0688a8d843"
+  },
+  "kehot-kuntreisim-adhaz": {
+   "metrics": {
+    "badfin": 0.0016,
+    "badpages": 0.035,
+    "dup": 0.0025,
+    "junk": 0.0181,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.0895,
+    "shortlines": 0.1399,
+    "sub": 0.0018,
+    "unk": 0.0108
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4068f101e9"
+  },
+  "kehot-kuntreisim-haemtzai": {
+   "metrics": {
+    "badfin": 0.0002,
+    "badpages": 0.0174,
+    "dup": 0.0,
+    "junk": 0.0156,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.062,
+    "shortlines": 0.1378,
+    "sub": 0.0005,
+    "unk": 0.005
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "768b1a73ec"
+  },
+  "kehot-kuntreisim-maharash": {
+   "metrics": {
+    "badfin": 0.0008,
+    "badpages": 0.0408,
+    "dup": 0.0204,
+    "junk": 0.0005,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0332,
+    "shortlines": 0.1752,
+    "sub": 0.001,
+    "unk": 0.0076
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "93ceb5614e"
+  },
+  "kehot-kuntreisim-rashab": {
+   "metrics": {
+    "badfin": 0.0012,
+    "badpages": 0.015,
+    "dup": 0.0,
+    "junk": 0.0004,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0273,
+    "shortlines": 0.0178,
+    "sub": 0.0015,
+    "unk": 0.0131
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1852fb749d"
+  },
+  "kehot-kuntreisim-rayatz": {
+   "metrics": {
+    "badfin": 0.0018,
+    "badpages": 0.0125,
+    "dup": 0.0,
+    "junk": 0.0033,
+    "latin": 0.0001,
+    "mojibake": 0.0075,
+    "score": 0.0536,
+    "shortlines": 0.0758,
+    "sub": 0.003,
+    "unk": 0.0239
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "c019cb7ca0"
+  },
+  "kehot-kuntreisim-rebbe": {
+   "metrics": {
+    "badfin": 0.001,
+    "badpages": 0.0244,
+    "dup": 0.0,
+    "junk": 0.0019,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0406,
+    "shortlines": 0.0266,
+    "sub": 0.0026,
+    "unk": 0.0153
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "69d1da8075"
+  },
+  "kehot-kuntreisim-tzemach-tzedek": {
+   "metrics": {
+    "badfin": 0.0004,
+    "badpages": 0.0225,
+    "dup": 0.0025,
+    "junk": 0.0083,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0485,
+    "shortlines": 0.1728,
+    "sub": 0.0013,
+    "unk": 0.0089
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "616b69c26f"
+  },
+  "keter-shem-tov": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.005,
+    "junk": 0.0065,
+    "latin": 0.0064,
+    "mojibake": 0.0,
+    "score": 0.0388,
+    "shortlines": 0.3575,
+    "sub": 0.0013,
+    "unk": 0.0102
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6254f3be6a"
+  },
+  "kovetz-28-sivan": {
+   "metrics": {
+    "badfin": 0.002,
+    "badpages": 0.0103,
+    "dup": 0.0,
+    "junk": 0.0066,
+    "latin": 0.0052,
+    "mojibake": 0.0,
+    "score": 0.053,
+    "shortlines": 0.0256,
+    "sub": 0.0021,
+    "unk": 0.0146
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "f77beb464d"
+  },
+  "kuntres-umaayan": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0063,
+    "shortlines": 0.1564,
+    "sub": 0.0008,
+    "unk": 0.0047
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "216d79c273"
+  },
+  "likkut-maanot-kodesh": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0925,
+    "junk": 0.0008,
+    "latin": 0.0007,
+    "mojibake": 0.0,
+    "score": 0.0187,
+    "shortlines": 0.1455,
+    "sub": 0.0016,
+    "unk": 0.0125
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "b2c280342d"
+  },
+  "likkutei-sichot": {
+   "metrics": {
+    "badfin": 0.0007,
+    "badpages": 0.005,
+    "dup": 0.0,
+    "junk": 0.0029,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0314,
+    "shortlines": 0.1064,
+    "sub": 0.0024,
+    "unk": 0.014
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0a79500093"
+  },
+  "likkutei-torah": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0044,
+    "shortlines": 0.015,
+    "sub": 0.0006,
+    "unk": 0.0029
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "7de9901a9a"
+  },
+  "likutei-dibburim": {
+   "metrics": {
+    "badfin": 0.0038,
+    "badpages": 0.035,
+    "dup": 0.005,
+    "junk": 0.0004,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0623,
+    "shortlines": 0.5363,
+    "sub": 0.0042,
+    "unk": 0.0275
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "7c8bcfcc02"
+  },
+  "maamarei-admur-haemtzai": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0001,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0057,
+    "shortlines": 0.021,
+    "sub": 0.0006,
+    "unk": 0.004
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "277339f250"
+  },
+  "maamarei-admur-haemtzai-col": {
+   "metrics": {
+    "badfin": 0.0027,
+    "badpages": 0.0025,
+    "dup": 0.0,
+    "junk": 0.018,
+    "latin": 0.0149,
+    "mojibake": 0.0,
+    "score": 0.1063,
+    "shortlines": 0.5367,
+    "sub": 0.0068,
+    "unk": 0.017
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e1df20e318"
+  },
+  "maamarei-admur-hazaken": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0005,
+    "latin": 0.0005,
+    "mojibake": 0.0,
+    "score": 0.0074,
+    "shortlines": 0.0261,
+    "sub": 0.0008,
+    "unk": 0.0036
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e9613179dd"
+  },
+  "maamarei-admur-hazaken-col": {
+   "metrics": {
+    "badfin": 0.0043,
+    "badpages": 0.005,
+    "dup": 0.0,
+    "junk": 0.0005,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0537,
+    "shortlines": 0.5346,
+    "sub": 0.0104,
+    "unk": 0.0202
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1b2481a7d9"
+  },
+  "maamarei-rashab": {
+   "metrics": {
+    "badfin": 0.0031,
+    "badpages": 0.02,
+    "dup": 0.0,
+    "junk": 0.006,
+    "latin": 0.0045,
+    "mojibake": 0.0,
+    "score": 0.083,
+    "shortlines": 0.5091,
+    "sub": 0.011,
+    "unk": 0.0226
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "60ba705f4d"
+  },
+  "maamarei-tzemach-tzedek": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0042,
+    "shortlines": 0.0266,
+    "sub": 0.0005,
+    "unk": 0.0028
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "5729a036a8"
+  },
+  "maamarim-melukatim": {
+   "metrics": {
+    "badfin": 0.0008,
+    "badpages": 0.0059,
+    "dup": 0.0,
+    "junk": 0.0004,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0136,
+    "shortlines": 0.0701,
+    "sub": 0.0009,
+    "unk": 0.0058
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e210be8095"
+  },
+  "maggid-devarav-leyaakov-hb": {
+   "metrics": {
+    "badfin": 0.0084,
+    "badpages": 0.9643,
+    "dup": 0.0,
+    "junk": 0.0034,
+    "latin": 0.0014,
+    "mojibake": 0.0,
+    "score": 0.7249,
+    "shortlines": 0.0536,
+    "sub": 0.0311,
+    "unk": 0.1522
+   },
+   "reasons": [
+    "unk=0.152>=0.1",
+    "badpages=0.964>=0.25",
+    "score=0.725>=0.15"
+   ],
+   "status": "fail",
+   "v": "d96a869887"
+  },
+  "mikdash-melekh": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0123,
+    "shortlines": 0.0004,
+    "sub": 0.0015,
+    "unk": 0.0092
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "fb69ffcca2"
+  },
+  "ner-mitzva": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0047,
+    "shortlines": 0.0109,
+    "sub": 0.0008,
+    "unk": 0.0031
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0c09c49e25"
+  },
+  "or-hatorah": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0047,
+    "shortlines": 0.0257,
+    "sub": 0.0005,
+    "unk": 0.0034
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "b937a9a245"
+  },
+  "or-hatorah-hb": {
+   "metrics": {
+    "badfin": 0.0012,
+    "badpages": 0.0225,
+    "dup": 0.0,
+    "junk": 0.0009,
+    "latin": 0.0004,
+    "mojibake": 0.0,
+    "score": 0.0508,
+    "shortlines": 0.0428,
+    "sub": 0.0072,
+    "unk": 0.0197
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e59baf5d0d"
+  },
+  "or-neerav": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0184,
+    "shortlines": 0.0274,
+    "sub": 0.0026,
+    "unk": 0.0131
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4af33919ab"
+  },
+  "or-torah": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0025,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0098,
+    "shortlines": 0.3107,
+    "sub": 0.001,
+    "unk": 0.0066
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "3181b0023f"
+  },
+  "or-torah-hb": {
+   "metrics": {
+    "badfin": 0.0008,
+    "badpages": 0.0275,
+    "dup": 0.0,
+    "junk": 0.0018,
+    "latin": 0.0013,
+    "mojibake": 0.0,
+    "score": 0.059,
+    "shortlines": 0.0818,
+    "sub": 0.007,
+    "unk": 0.0231
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "91cf33e5e7"
+  },
+  "pardes-rimonim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0035,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0152,
+    "shortlines": 0.0098,
+    "sub": 0.0016,
+    "unk": 0.0103
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "93ee71e885"
+  },
+  "pelach-harimon": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0034,
+    "shortlines": 0.0062,
+    "sub": 0.0005,
+    "unk": 0.0024
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "2fef69c008"
+  },
+  "pirush-hamilot": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0046,
+    "shortlines": 0.0267,
+    "sub": 0.0006,
+    "unk": 0.0033
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "144d205834"
+  },
+  "piskei-dinim-mitteler": {
+   "metrics": {
+    "badfin": 0.0007,
+    "badpages": 0.1135,
+    "dup": 0.0,
+    "junk": 0.0003,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.1192,
+    "shortlines": 0.0646,
+    "sub": 0.0086,
+    "unk": 0.0428
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "912b4028c5"
+  },
+  "piskei-dinim-tzemach-tzedek": {
+   "metrics": {
+    "badfin": 0.0017,
+    "badpages": 0.01,
+    "dup": 0.0,
+    "junk": 0.0003,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.046,
+    "shortlines": 0.0334,
+    "sub": 0.0063,
+    "unk": 0.024
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "c4189162b2"
+  },
+  "piskei-hasidur": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0155,
+    "shortlines": 0.0038,
+    "sub": 0.0016,
+    "unk": 0.0123
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4aab710897"
+  },
+  "pri-etz-chaim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.007,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0064,
+    "shortlines": 0.0046,
+    "sub": 0.0008,
+    "unk": 0.0047
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "9be466ea4c"
+  },
+  "ramaz-on-zohar": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0148,
+    "shortlines": 0.0009,
+    "sub": 0.002,
+    "unk": 0.0107
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "bdb147b5d2"
+  },
+  "reshimat-hamaasar": {
+   "metrics": {
+    "badfin": 0.0017,
+    "badpages": 0.1262,
+    "dup": 0.0,
+    "junk": 0.0027,
+    "latin": 0.0011,
+    "mojibake": 0.0,
+    "score": 0.1368,
+    "shortlines": 0.0458,
+    "sub": 0.0063,
+    "unk": 0.0485
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "040114af9c"
+  },
+  "reshimot": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0104,
+    "junk": 0.0003,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0125,
+    "shortlines": 0.0905,
+    "sub": 0.0013,
+    "unk": 0.0085
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1f3828488c"
+  },
+  "reshimot-col": {
+   "metrics": {
+    "badfin": 0.0037,
+    "badpages": 0.0175,
+    "dup": 0.0,
+    "junk": 0.0022,
+    "latin": 0.001,
+    "mojibake": 0.0,
+    "score": 0.0689,
+    "shortlines": 0.5068,
+    "sub": 0.0061,
+    "unk": 0.033
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "17fe9f343c"
+  },
+  "reshit-chochmah": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0025,
+    "dup": 0.0075,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0197,
+    "shortlines": 0.002,
+    "sub": 0.0023,
+    "unk": 0.0139
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6a10967ba9"
+  },
+  "sefer-habahir": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0051,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0213,
+    "shortlines": 0.0,
+    "sub": 0.0022,
+    "unk": 0.0143
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "142a3b7856"
+  },
+  "sefer-hachakira": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0028,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0143,
+    "shortlines": 0.1359,
+    "sub": 0.0016,
+    "unk": 0.0094
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "fb00164a79"
+  },
+  "sefer-haerchim": {
+   "metrics": {
+    "badfin": 0.0035,
+    "badpages": 0.0125,
+    "dup": 0.0,
+    "junk": 0.0018,
+    "latin": 0.0011,
+    "mojibake": 0.0,
+    "score": 0.0495,
+    "shortlines": 0.035,
+    "sub": 0.0056,
+    "unk": 0.0185
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "c23bf7b124"
+  },
+  "sefer-hamaamarim-basi-legani": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0075,
+    "shortlines": 0.1129,
+    "sub": 0.001,
+    "unk": 0.0056
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "3f44b87d70"
+  },
+  "sefer-hamaamarim-moadim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0025,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0024,
+    "shortlines": 0.0168,
+    "sub": 0.0003,
+    "unk": 0.0018
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "05eefa58f9"
+  },
+  "sefer-hamaamarim-rayatz": {
+   "metrics": {
+    "badfin": 0.0019,
+    "badpages": 0.0025,
+    "dup": 0.0,
+    "junk": 0.0002,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0236,
+    "shortlines": 0.1021,
+    "sub": 0.0039,
+    "unk": 0.0101
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4feee78e4f"
+  },
+  "sefer-hamaamarim-rayatz-col": {
+   "metrics": {
+    "badfin": 0.0039,
+    "badpages": 0.0325,
+    "dup": 0.0,
+    "junk": 0.0017,
+    "latin": 0.0013,
+    "mojibake": 0.0,
+    "score": 0.0866,
+    "shortlines": 0.4548,
+    "sub": 0.0127,
+    "unk": 0.0307
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "69a102175b"
+  },
+  "sefer-hasichos-5747-5750": {
+   "metrics": {
+    "badfin": 0.0049,
+    "badpages": 0.0175,
+    "dup": 0.0,
+    "junk": 0.0011,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0663,
+    "shortlines": 0.0745,
+    "sub": 0.0085,
+    "unk": 0.0273
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "359d8092ce"
+  },
+  "sefer-hasichos-5751-5752": {
+   "metrics": {
+    "badfin": 0.0046,
+    "badpages": 0.01,
+    "dup": 0.0,
+    "junk": 0.0016,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0617,
+    "shortlines": 0.0598,
+    "sub": 0.008,
+    "unk": 0.0263
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "ccc241febf"
+  },
+  "sefer-hasichot-rayatz": {
+   "metrics": {
+    "badfin": 0.0004,
+    "badpages": 0.015,
+    "dup": 0.0,
+    "junk": 0.0015,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.043,
+    "shortlines": 0.074,
+    "sub": 0.0016,
+    "unk": 0.027
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "ecbc86f73d"
+  },
+  "sefer-hazichronot": {
+   "metrics": {
+    "badfin": 0.0022,
+    "badpages": 0.135,
+    "dup": 0.0,
+    "junk": 0.0004,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.1683,
+    "shortlines": 0.5263,
+    "sub": 0.0105,
+    "unk": 0.0737
+   },
+   "reasons": [
+    "score=0.168>=0.15"
+   ],
+   "status": "fail",
+   "v": "ee53bb9bc3"
+  },
+  "sefer-hazichronot-yiddish": {
+   "metrics": {
+    "badfin": 0.0042,
+    "badpages": 0.895,
+    "dup": 0.0,
+    "junk": 0.0063,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.6623,
+    "shortlines": 0.0697,
+    "sub": 0.0233,
+    "unk": 0.141
+   },
+   "reasons": [
+    "unk=0.141>=0.1",
+    "badpages=0.895>=0.25",
+    "score=0.662>=0.15"
+   ],
+   "status": "fail",
+   "v": "ee2dfbc1eb"
+  },
+  "sefer-yetzirah": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.1667,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0288,
+    "shortlines": 0.0,
+    "sub": 0.0041,
+    "unk": 0.0206
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "b6bcc00402"
+  },
+  "shaar-hagilgulim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.014,
+    "shortlines": 0.0129,
+    "sub": 0.0017,
+    "unk": 0.0105
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "e66262fbe4"
+  },
+  "shaar-hakavanot": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0079,
+    "shortlines": 0.0915,
+    "sub": 0.0011,
+    "unk": 0.0057
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "01d96b0a14"
+  },
+  "shaar-hapesukim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.005,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0109,
+    "shortlines": 0.0,
+    "sub": 0.0017,
+    "unk": 0.0076
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "a353fc41fb"
+  },
+  "shaar-maamarei-rashbi": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0025,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0108,
+    "shortlines": 0.0,
+    "sub": 0.0017,
+    "unk": 0.0073
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1406f6f7c8"
+  },
+  "shaar-maamarei-razal": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0109,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0174,
+    "shortlines": 0.0,
+    "sub": 0.0016,
+    "unk": 0.0086
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "03d79d8a24"
+  },
+  "shaar-ruach-hakodesh": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0192,
+    "dup": 0.0144,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0308,
+    "shortlines": 0.0,
+    "sub": 0.0029,
+    "unk": 0.0153
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0e81bc4393"
+  },
+  "shaarei-halacha-uminhag": {
+   "metrics": {
+    "badfin": 0.0008,
+    "badpages": 0.0075,
+    "dup": 0.0,
+    "junk": 0.0011,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0532,
+    "shortlines": 0.0667,
+    "sub": 0.0089,
+    "unk": 0.0265
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "99f63158df"
+  },
+  "shaarei-kedusha": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0378,
+    "shortlines": 0.0,
+    "sub": 0.0042,
+    "unk": 0.0294
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "f08bb7a5c3"
+  },
+  "shaarei-orah": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0032,
+    "shortlines": 0.0046,
+    "sub": 0.0004,
+    "unk": 0.0023
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6091afbc7e"
+  },
+  "shaarei-teshuva": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0056,
+    "shortlines": 0.0018,
+    "sub": 0.0008,
+    "unk": 0.004
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "bb9d466e36"
+  },
+  "shenei-luchot-haberit": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.005,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.02,
+    "shortlines": 0.0022,
+    "sub": 0.0024,
+    "unk": 0.0127
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "468079eee8"
+  },
+  "shulchan-aruch-harav": {
+   "metrics": {
+    "badfin": 0.0043,
+    "badpages": 0.1404,
+    "dup": 0.0,
+    "junk": 0.0062,
+    "latin": 0.0036,
+    "mojibake": 0.0,
+    "score": 0.205,
+    "shortlines": 0.1794,
+    "sub": 0.0197,
+    "unk": 0.0647
+   },
+   "reasons": [
+    "score=0.205>=0.15"
+   ],
+   "status": "fail",
+   "v": "0f04bab28e"
+  },
+  "shulchan-aruch-harav-kehot": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0025,
+    "dup": 0.01,
+    "junk": 0.0002,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.0174,
+    "shortlines": 0.1131,
+    "sub": 0.0019,
+    "unk": 0.0114
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1014332154"
+  },
+  "shut-admur-hazaken": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0003,
+    "latin": 0.0003,
+    "mojibake": 0.0,
+    "score": 0.0183,
+    "shortlines": 0.0781,
+    "sub": 0.002,
+    "unk": 0.0131
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4a2640a00b"
+  },
+  "shut-torat-shalom": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0112,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0225,
+    "shortlines": 0.1022,
+    "sub": 0.0018,
+    "unk": 0.0132
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "7b9fbbe9a8"
+  },
+  "shut-tzemach-tzedek": {
+   "metrics": {
+    "badfin": 0.0046,
+    "badpages": 0.0049,
+    "dup": 0.0,
+    "junk": 0.0002,
+    "latin": 0.0001,
+    "mojibake": 0.0,
+    "score": 0.0341,
+    "shortlines": 0.0278,
+    "sub": 0.0033,
+    "unk": 0.0151
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "7c4d3617ee"
+  },
+  "sifrei-admur-haemtzai-col": {
+   "metrics": {
+    "badfin": 0.0028,
+    "badpages": 0.03,
+    "dup": 0.0,
+    "junk": 0.0045,
+    "latin": 0.0029,
+    "mojibake": 0.0,
+    "score": 0.0613,
+    "shortlines": 0.5587,
+    "sub": 0.0048,
+    "unk": 0.0149
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "31d0f06234"
+  },
+  "sifrei-rabbi-levi-yitzchak": {
+   "metrics": {
+    "badfin": 0.0012,
+    "badpages": 0.015,
+    "dup": 0.0,
+    "junk": 0.0022,
+    "latin": 0.0011,
+    "mojibake": 0.0,
+    "score": 0.0683,
+    "shortlines": 0.1828,
+    "sub": 0.0099,
+    "unk": 0.0307
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "71da31cb2c"
+  },
+  "tanya": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0047,
+    "shortlines": 0.089,
+    "sub": 0.0006,
+    "unk": 0.0034
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "657e83c135"
+  },
+  "tanya-mahadura-kama": {
+   "metrics": {
+    "badfin": 0.0018,
+    "badpages": 0.0375,
+    "dup": 0.005,
+    "junk": 0.0013,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.054,
+    "shortlines": 0.1553,
+    "sub": 0.0048,
+    "unk": 0.018
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "0fc39649c6"
+  },
+  "tikkunei-zohar": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0119,
+    "shortlines": 0.0087,
+    "sub": 0.0013,
+    "unk": 0.0092
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "50e32adea9"
+  },
+  "tomer-devorah": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0264,
+    "shortlines": 0.0,
+    "sub": 0.0032,
+    "unk": 0.0199
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "6e124bf559"
+  },
+  "torah-or": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.004,
+    "shortlines": 0.0,
+    "sub": 0.0005,
+    "unk": 0.0029
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "90531c483d"
+  },
+  "torat-chaim": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.004,
+    "shortlines": 0.0026,
+    "sub": 0.0005,
+    "unk": 0.0028
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "29d4cdd952"
+  },
+  "torat-menachem": {
+   "metrics": {
+    "badfin": 0.0002,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0002,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.009,
+    "shortlines": 0.1268,
+    "sub": 0.0008,
+    "unk": 0.0062
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4b3daddbcd"
+  },
+  "torat-menachem-5742-5752": {
+   "metrics": {
+    "badfin": 0.0037,
+    "badpages": 0.0,
+    "dup": 0.0025,
+    "junk": 0.0053,
+    "latin": 0.0024,
+    "mojibake": 0.0,
+    "score": 0.06,
+    "shortlines": 0.5388,
+    "sub": 0.0054,
+    "unk": 0.0234
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "86358a1f7f"
+  },
+  "torat-menachem-sk-5734-5741": {
+   "metrics": {
+    "badfin": 0.0004,
+    "badpages": 0.0,
+    "dup": 0.0025,
+    "junk": 0.0004,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0191,
+    "shortlines": 0.0437,
+    "sub": 0.0021,
+    "unk": 0.0129
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "b4148120b9"
+  },
+  "torat-menachem-sk-5748-5751": {
+   "metrics": {
+    "badfin": 0.0003,
+    "badpages": 0.0,
+    "dup": 0.0525,
+    "junk": 0.0056,
+    "latin": 0.001,
+    "mojibake": 0.0,
+    "score": 0.0231,
+    "shortlines": 0.1513,
+    "sub": 0.0004,
+    "unk": 0.0039
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "025f629dde"
+  },
+  "torat-shmuel": {
+   "metrics": {
+    "badfin": 0.0004,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0002,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.006,
+    "shortlines": 0.0417,
+    "sub": 0.0006,
+    "unk": 0.0034
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "58e5a6bd03"
+  },
+  "tzavaat-harivash": {
+   "metrics": {
+    "badfin": 0.002,
+    "badpages": 0.0092,
+    "dup": 0.0,
+    "junk": 0.0032,
+    "latin": 0.0028,
+    "mojibake": 0.0,
+    "score": 0.0608,
+    "shortlines": 0.1229,
+    "sub": 0.0087,
+    "unk": 0.0225
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "17b87812e3"
+  },
+  "yahel-or": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0025,
+    "dup": 0.005,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.01,
+    "shortlines": 0.061,
+    "sub": 0.0012,
+    "unk": 0.0062
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "66e6e6c7f8"
+  },
+  "zohar": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0025,
+    "dup": 0.005,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0196,
+    "shortlines": 0.0,
+    "sub": 0.002,
+    "unk": 0.0144
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "ec665da610"
+  },
+  "zohar-chadash": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.0025,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0276,
+    "shortlines": 0.0,
+    "sub": 0.0029,
+    "unk": 0.0204
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "10358f710e"
+  },
+  "zohar-hebrew-translation": {
+   "metrics": {
+    "badfin": 0.0002,
+    "badpages": 0.0,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0141,
+    "shortlines": 0.0,
+    "sub": 0.0019,
+    "unk": 0.0099
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "1caf7ec087"
+  },
+  "zohar-sulam": {
+   "metrics": {
+    "badfin": 0.0,
+    "badpages": 0.0025,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0203,
+    "shortlines": 0.0,
+    "sub": 0.002,
+    "unk": 0.015
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "b06ca1d7f0"
+  }
+ },
+ "thresholds": {
+  "badpages": 0.25,
+  "dup": 0.25,
+  "junk": 0.02,
+  "mojibake": 0.05,
+  "score": 0.15,
+  "unk": 0.1
+ },
+ "waivers": {}
+}

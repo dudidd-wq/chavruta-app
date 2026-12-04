@@ -34,6 +34,9 @@ jobs:
       - name: Shared content counts stay consistent across sections
         run: python tools/app/content_counts.py --app-root . --check
 
+      - name: OCR quality gate (a series that fails must be marked scan-only)
+        run: python tools/quality/ocr_gate.py --check --workers 2
+
       - name: Syntax-check JavaScript
         run: |
           node --check status.js

@@ -1940,3 +1940,6 @@ a.ft-cite { color: var(--accent); text-decoration: underline; text-underline-off
 .ft-icon { display: inline-flex; vertical-align: middle; }
 .ft-icon svg { width: 1.05em; height: 1.05em; }
 .books-digital-only { margin: 2rem 0; }
+
+.ft-gate-tag { font-size: .85rem; opacity: .75; }
+.ft-gate-note { margin-block: 1rem; }
