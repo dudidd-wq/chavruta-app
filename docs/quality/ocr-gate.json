@@ -1099,37 +1099,37 @@
   },
   "sefer-hasichos-5747-5750": {
    "metrics": {
-    "badfin": 0.0049,
-    "badpages": 0.0175,
+    "badfin": 0.0046,
+    "badpages": 0.0025,
     "dup": 0.0,
-    "junk": 0.0011,
-    "latin": 0.0003,
+    "junk": 0.0012,
+    "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0663,
-    "shortlines": 0.0745,
-    "sub": 0.0085,
-    "unk": 0.0273
+    "score": 0.0488,
+    "shortlines": 0.0854,
+    "sub": 0.0068,
+    "unk": 0.0208
    },
    "reasons": [],
    "status": "pass",
-   "v": "359d8092ce"
+   "v": "82cc951f62"
   },
   "sefer-hasichos-5751-5752": {
    "metrics": {
     "badfin": 0.0046,
-    "badpages": 0.01,
+    "badpages": 0.0075,
     "dup": 0.0,
     "junk": 0.0016,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0617,
+    "score": 0.0615,
     "shortlines": 0.0598,
-    "sub": 0.008,
-    "unk": 0.0263
+    "sub": 0.0082,
+    "unk": 0.0269
    },
    "reasons": [],
    "status": "pass",
-   "v": "ccc241febf"
+   "v": "0295adb4ae"
   },
   "sefer-hasichot-rayatz": {
    "metrics": {
