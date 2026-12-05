@@ -8,10 +8,10 @@
     "junk": 0.0335,
     "latin": 0.0329,
     "mojibake": 0.0,
-    "score": 0.2381,
+    "score": 0.2382,
     "shortlines": 0.1208,
     "sub": 0.0022,
-    "unk": 0.014
+    "unk": 0.0141
    },
    "reasons": [
     "junk=0.034>=0.02",
@@ -28,7 +28,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0051,
+    "score": 0.0052,
     "shortlines": 0.029,
     "sub": 0.0007,
     "unk": 0.0037
@@ -79,13 +79,13 @@
     "junk": 0.0073,
     "latin": 0.005,
     "mojibake": 0.0,
-    "score": 0.1581,
+    "score": 0.1589,
     "shortlines": 0.4929,
-    "sub": 0.0121,
-    "unk": 0.0463
+    "sub": 0.0123,
+    "unk": 0.0466
    },
    "reasons": [
-    "score=0.158>=0.15"
+    "score=0.159>=0.15"
    ],
    "status": "fail",
    "v": "c50dc983c9"
@@ -151,7 +151,7 @@
     "mojibake": 0.0,
     "score": 0.03,
     "shortlines": 0.0551,
-    "sub": 0.0024,
+    "sub": 0.0025,
     "unk": 0.0186
    },
    "reasons": [],
@@ -166,10 +166,10 @@
     "junk": 0.0004,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0435,
+    "score": 0.0442,
     "shortlines": 0.2022,
-    "sub": 0.0032,
-    "unk": 0.0166
+    "sub": 0.0034,
+    "unk": 0.0168
    },
    "reasons": [],
    "status": "pass",
@@ -183,10 +183,10 @@
     "junk": 0.0011,
     "latin": 0.001,
     "mojibake": 0.0,
-    "score": 0.0504,
+    "score": 0.0505,
     "shortlines": 0.3584,
     "sub": 0.0048,
-    "unk": 0.0203
+    "unk": 0.0204
    },
    "reasons": [],
    "status": "pass",
@@ -200,10 +200,10 @@
     "junk": 0.0098,
     "latin": 0.0096,
     "mojibake": 0.0,
-    "score": 0.0917,
+    "score": 0.092,
     "shortlines": 0.4223,
-    "sub": 0.0034,
-    "unk": 0.0203
+    "sub": 0.0035,
+    "unk": 0.0204
    },
    "reasons": [],
    "status": "pass",
@@ -217,10 +217,10 @@
     "junk": 0.0002,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0373,
+    "score": 0.0374,
     "shortlines": 0.2287,
-    "sub": 0.0049,
-    "unk": 0.0244
+    "sub": 0.005,
+    "unk": 0.0245
    },
    "reasons": [],
    "status": "pass",
@@ -234,10 +234,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0249,
+    "score": 0.0251,
     "shortlines": 0.1975,
-    "sub": 0.0024,
-    "unk": 0.02
+    "sub": 0.0025,
+    "unk": 0.0201
    },
    "reasons": [],
    "status": "pass",
@@ -251,10 +251,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0064,
+    "score": 0.0065,
     "shortlines": 0.0109,
     "sub": 0.0011,
-    "unk": 0.004
+    "unk": 0.0041
    },
    "reasons": [],
    "status": "pass",
@@ -285,10 +285,10 @@
     "junk": 0.0181,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0898,
+    "score": 0.09,
     "shortlines": 0.1399,
     "sub": 0.0019,
-    "unk": 0.011
+    "unk": 0.0111
    },
    "reasons": [],
    "status": "pass",
@@ -321,7 +321,7 @@
     "mojibake": 0.0,
     "score": 0.035,
     "shortlines": 0.2091,
-    "sub": 0.0011,
+    "sub": 0.0012,
     "unk": 0.0089
    },
    "reasons": [],
@@ -353,10 +353,10 @@
     "junk": 0.0038,
     "latin": 0.0001,
     "mojibake": 0.0075,
-    "score": 0.058,
+    "score": 0.0582,
     "shortlines": 0.0803,
     "sub": 0.0031,
-    "unk": 0.0263
+    "unk": 0.0264
    },
    "reasons": [],
    "status": "pass",
@@ -370,10 +370,10 @@
     "junk": 0.0021,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.0436,
+    "score": 0.0438,
     "shortlines": 0.0314,
-    "sub": 0.0028,
-    "unk": 0.0171
+    "sub": 0.0029,
+    "unk": 0.0173
    },
    "reasons": [],
    "status": "pass",
@@ -387,9 +387,9 @@
     "junk": 0.0108,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0591,
+    "score": 0.0592,
     "shortlines": 0.2107,
-    "sub": 0.0016,
+    "sub": 0.0017,
     "unk": 0.011
    },
    "reasons": [],
@@ -404,10 +404,10 @@
     "junk": 0.0065,
     "latin": 0.0064,
     "mojibake": 0.0,
-    "score": 0.0389,
+    "score": 0.0391,
     "shortlines": 0.3575,
     "sub": 0.0014,
-    "unk": 0.0103
+    "unk": 0.0104
    },
    "reasons": [],
    "status": "pass",
@@ -421,9 +421,9 @@
     "junk": 0.0066,
     "latin": 0.0052,
     "mojibake": 0.0,
-    "score": 0.0535,
+    "score": 0.0537,
     "shortlines": 0.0256,
-    "sub": 0.0022,
+    "sub": 0.0023,
     "unk": 0.015
    },
    "reasons": [],
@@ -455,7 +455,7 @@
     "junk": 0.0008,
     "latin": 0.0007,
     "mojibake": 0.0,
-    "score": 0.0187,
+    "score": 0.0188,
     "shortlines": 0.1455,
     "sub": 0.0016,
     "unk": 0.0125
@@ -472,10 +472,10 @@
     "junk": 0.0029,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0318,
+    "score": 0.032,
     "shortlines": 0.1064,
     "sub": 0.0025,
-    "unk": 0.0143
+    "unk": 0.0144
    },
    "reasons": [],
    "status": "pass",
@@ -489,7 +489,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0044,
+    "score": 0.0045,
     "shortlines": 0.015,
     "sub": 0.0006,
     "unk": 0.0029
@@ -506,10 +506,10 @@
     "junk": 0.0004,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0638,
+    "score": 0.0642,
     "shortlines": 0.5363,
-    "sub": 0.0042,
-    "unk": 0.0276
+    "sub": 0.0043,
+    "unk": 0.0278
    },
    "reasons": [],
    "status": "pass",
@@ -523,10 +523,10 @@
     "junk": 0.0001,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.0057,
+    "score": 0.0058,
     "shortlines": 0.021,
     "sub": 0.0006,
-    "unk": 0.004
+    "unk": 0.0041
    },
    "reasons": [],
    "status": "pass",
@@ -540,10 +540,10 @@
     "junk": 0.018,
     "latin": 0.0149,
     "mojibake": 0.0,
-    "score": 0.1083,
+    "score": 0.1091,
     "shortlines": 0.5367,
-    "sub": 0.0072,
-    "unk": 0.0182
+    "sub": 0.0074,
+    "unk": 0.0185
    },
    "reasons": [],
    "status": "pass",
@@ -557,7 +557,7 @@
     "junk": 0.0005,
     "latin": 0.0005,
     "mojibake": 0.0,
-    "score": 0.0074,
+    "score": 0.0075,
     "shortlines": 0.0261,
     "sub": 0.0008,
     "unk": 0.0036
@@ -574,10 +574,10 @@
     "junk": 0.0005,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0547,
+    "score": 0.0552,
     "shortlines": 0.5346,
-    "sub": 0.0106,
-    "unk": 0.0207
+    "sub": 0.0108,
+    "unk": 0.0209
    },
    "reasons": [],
    "status": "pass",
@@ -591,10 +591,10 @@
     "junk": 0.006,
     "latin": 0.0045,
     "mojibake": 0.0,
-    "score": 0.0846,
+    "score": 0.0851,
     "shortlines": 0.5091,
-    "sub": 0.011,
-    "unk": 0.0228
+    "sub": 0.0112,
+    "unk": 0.023
    },
    "reasons": [],
    "status": "pass",
@@ -608,10 +608,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0041,
+    "score": 0.0042,
     "shortlines": 0.0266,
     "sub": 0.0005,
-    "unk": 0.0028
+    "unk": 0.0029
    },
    "reasons": [],
    "status": "pass",
@@ -693,7 +693,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0049,
+    "score": 0.0048,
     "shortlines": 0.0257,
     "sub": 0.0005,
     "unk": 0.0035
@@ -705,15 +705,15 @@
   "or-hatorah-hb": {
    "metrics": {
     "badfin": 0.0012,
-    "badpages": 0.0225,
+    "badpages": 0.025,
     "dup": 0.0,
     "junk": 0.0009,
     "latin": 0.0004,
     "mojibake": 0.0,
-    "score": 0.0515,
+    "score": 0.0534,
     "shortlines": 0.0428,
-    "sub": 0.0073,
-    "unk": 0.0203
+    "sub": 0.0075,
+    "unk": 0.0205
    },
    "reasons": [],
    "status": "pass",
@@ -761,10 +761,10 @@
     "junk": 0.0018,
     "latin": 0.0013,
     "mojibake": 0.0,
-    "score": 0.061,
+    "score": 0.0616,
     "shortlines": 0.0818,
-    "sub": 0.0072,
-    "unk": 0.0234
+    "sub": 0.0074,
+    "unk": 0.0237
    },
    "reasons": [],
    "status": "pass",
@@ -795,7 +795,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0035,
+    "score": 0.0036,
     "shortlines": 0.0062,
     "sub": 0.0005,
     "unk": 0.0025
@@ -812,7 +812,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0046,
+    "score": 0.0047,
     "shortlines": 0.0267,
     "sub": 0.0007,
     "unk": 0.0033
@@ -824,15 +824,15 @@
   "piskei-dinim-mitteler": {
    "metrics": {
     "badfin": 0.0007,
-    "badpages": 0.1206,
+    "badpages": 0.1241,
     "dup": 0.0,
     "junk": 0.0003,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.1237,
+    "score": 0.1262,
     "shortlines": 0.0646,
-    "sub": 0.0088,
-    "unk": 0.0433
+    "sub": 0.009,
+    "unk": 0.0436
    },
    "reasons": [],
    "status": "pass",
@@ -846,10 +846,10 @@
     "junk": 0.0003,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.0466,
+    "score": 0.0473,
     "shortlines": 0.0334,
-    "sub": 0.0065,
-    "unk": 0.0243
+    "sub": 0.0067,
+    "unk": 0.0245
    },
    "reasons": [],
    "status": "pass",
@@ -863,10 +863,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0157,
+    "score": 0.0154,
     "shortlines": 0.0038,
     "sub": 0.0016,
-    "unk": 0.0124
+    "unk": 0.0122
    },
    "reasons": [],
    "status": "pass",
@@ -897,10 +897,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0148,
+    "score": 0.0149,
     "shortlines": 0.0009,
     "sub": 0.002,
-    "unk": 0.0107
+    "unk": 0.0108
    },
    "reasons": [],
    "status": "pass",
@@ -914,7 +914,7 @@
     "junk": 0.0027,
     "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.1376,
+    "score": 0.1377,
     "shortlines": 0.0458,
     "sub": 0.0065,
     "unk": 0.049
@@ -948,10 +948,10 @@
     "junk": 0.0022,
     "latin": 0.001,
     "mojibake": 0.0,
-    "score": 0.0694,
+    "score": 0.0701,
     "shortlines": 0.5068,
-    "sub": 0.0062,
-    "unk": 0.0333
+    "sub": 0.0064,
+    "unk": 0.0336
    },
    "reasons": [],
    "status": "pass",
@@ -965,7 +965,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0198,
+    "score": 0.0199,
     "shortlines": 0.002,
     "sub": 0.0023,
     "unk": 0.014
@@ -982,7 +982,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0215,
+    "score": 0.0216,
     "shortlines": 0.0,
     "sub": 0.0024,
     "unk": 0.0142
@@ -999,10 +999,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0144,
+    "score": 0.0145,
     "shortlines": 0.1359,
-    "sub": 0.0016,
-    "unk": 0.0095
+    "sub": 0.0017,
+    "unk": 0.0096
    },
    "reasons": [],
    "status": "pass",
@@ -1016,10 +1016,10 @@
     "junk": 0.0018,
     "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.0502,
+    "score": 0.0505,
     "shortlines": 0.035,
-    "sub": 0.0058,
-    "unk": 0.0189
+    "sub": 0.0059,
+    "unk": 0.019
    },
    "reasons": [],
    "status": "pass",
@@ -1033,10 +1033,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0075,
+    "score": 0.0097,
     "shortlines": 0.1129,
-    "sub": 0.001,
-    "unk": 0.0056
+    "sub": 0.0017,
+    "unk": 0.0063
    },
    "reasons": [],
    "status": "pass",
@@ -1067,9 +1067,9 @@
     "junk": 0.0002,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.024,
+    "score": 0.0243,
     "shortlines": 0.1021,
-    "sub": 0.004,
+    "sub": 0.0041,
     "unk": 0.0103
    },
    "reasons": [],
@@ -1084,10 +1084,10 @@
     "junk": 0.0017,
     "latin": 0.0013,
     "mojibake": 0.0,
-    "score": 0.0868,
+    "score": 0.0877,
     "shortlines": 0.4548,
-    "sub": 0.0128,
-    "unk": 0.0309
+    "sub": 0.013,
+    "unk": 0.0312
    },
    "reasons": [],
    "status": "pass",
@@ -1101,10 +1101,10 @@
     "junk": 0.0012,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0525,
+    "score": 0.0531,
     "shortlines": 0.0889,
-    "sub": 0.0071,
-    "unk": 0.0215
+    "sub": 0.0073,
+    "unk": 0.0217
    },
    "reasons": [],
    "status": "pass",
@@ -1118,10 +1118,10 @@
     "junk": 0.0018,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0548,
+    "score": 0.0553,
     "shortlines": 0.069,
-    "sub": 0.0072,
-    "unk": 0.022
+    "sub": 0.0073,
+    "unk": 0.0222
    },
    "reasons": [],
    "status": "pass",
@@ -1135,10 +1135,10 @@
     "junk": 0.0015,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0431,
+    "score": 0.0433,
     "shortlines": 0.074,
-    "sub": 0.0016,
-    "unk": 0.0271
+    "sub": 0.0017,
+    "unk": 0.0272
    },
    "reasons": [],
    "status": "pass",
@@ -1147,18 +1147,18 @@
   "sefer-hazichronot": {
    "metrics": {
     "badfin": 0.0022,
-    "badpages": 0.14,
+    "badpages": 0.1425,
     "dup": 0.0,
     "junk": 0.0004,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.1715,
+    "score": 0.1734,
     "shortlines": 0.5263,
-    "sub": 0.0106,
-    "unk": 0.0742
+    "sub": 0.0108,
+    "unk": 0.0746
    },
    "reasons": [
-    "score=0.172>=0.15"
+    "score=0.173>=0.15"
    ],
    "status": "fail",
    "v": "ee53bb9bc3"
@@ -1166,20 +1166,20 @@
   "sefer-hazichronot-yiddish": {
    "metrics": {
     "badfin": 0.0042,
-    "badpages": 0.8875,
+    "badpages": 0.89,
     "dup": 0.0,
     "junk": 0.0063,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.6589,
+    "score": 0.6619,
     "shortlines": 0.0697,
-    "sub": 0.0233,
-    "unk": 0.1412
+    "sub": 0.0239,
+    "unk": 0.1418
    },
    "reasons": [
-    "unk=0.141>=0.1",
-    "badpages=0.887>=0.25",
-    "score=0.659>=0.15"
+    "unk=0.142>=0.1",
+    "badpages=0.890>=0.25",
+    "score=0.662>=0.15"
    ],
    "status": "fail",
    "v": "ee2dfbc1eb"
@@ -1209,7 +1209,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0141,
+    "score": 0.014,
     "shortlines": 0.0129,
     "sub": 0.0017,
     "unk": 0.0106
@@ -1226,7 +1226,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0079,
+    "score": 0.008,
     "shortlines": 0.0915,
     "sub": 0.0011,
     "unk": 0.0057
@@ -1243,10 +1243,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0112,
+    "score": 0.0113,
     "shortlines": 0.0,
-    "sub": 0.0017,
-    "unk": 0.0077
+    "sub": 0.0018,
+    "unk": 0.0078
    },
    "reasons": [],
    "status": "pass",
@@ -1260,9 +1260,9 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0108,
+    "score": 0.0109,
     "shortlines": 0.0,
-    "sub": 0.0017,
+    "sub": 0.0018,
     "unk": 0.0074
    },
    "reasons": [],
@@ -1277,10 +1277,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0176,
+    "score": 0.0178,
     "shortlines": 0.0,
     "sub": 0.0017,
-    "unk": 0.0087
+    "unk": 0.0088
    },
    "reasons": [],
    "status": "pass",
@@ -1294,10 +1294,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.031,
+    "score": 0.0313,
     "shortlines": 0.0,
-    "sub": 0.003,
-    "unk": 0.0154
+    "sub": 0.0031,
+    "unk": 0.0155
    },
    "reasons": [],
    "status": "pass",
@@ -1311,10 +1311,10 @@
     "junk": 0.0011,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0554,
+    "score": 0.0566,
     "shortlines": 0.0667,
-    "sub": 0.0091,
-    "unk": 0.0271
+    "sub": 0.0095,
+    "unk": 0.0275
    },
    "reasons": [],
    "status": "pass",
@@ -1345,7 +1345,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0032,
+    "score": 0.0033,
     "shortlines": 0.0046,
     "sub": 0.0005,
     "unk": 0.0023
@@ -1362,7 +1362,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0056,
+    "score": 0.0057,
     "shortlines": 0.0018,
     "sub": 0.0008,
     "unk": 0.0041
@@ -1374,14 +1374,14 @@
   "shenei-luchot-haberit": {
    "metrics": {
     "badfin": 0.0,
-    "badpages": 0.005,
+    "badpages": 0.0025,
     "dup": 0.0,
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0204,
+    "score": 0.0194,
     "shortlines": 0.0022,
-    "sub": 0.0025,
+    "sub": 0.0026,
     "unk": 0.013
    },
    "reasons": [],
@@ -1390,22 +1390,20 @@
   },
   "shulchan-aruch-harav": {
    "metrics": {
-    "badfin": 0.0043,
-    "badpages": 0.1461,
+    "badfin": 0.0,
+    "badpages": 0.0,
     "dup": 0.0,
-    "junk": 0.0062,
-    "latin": 0.0036,
+    "junk": 0.0003,
+    "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.2093,
-    "shortlines": 0.1794,
-    "sub": 0.02,
-    "unk": 0.0655
+    "score": 0.0165,
+    "shortlines": 0.0218,
+    "sub": 0.0023,
+    "unk": 0.0108
    },
-   "reasons": [
-    "score=0.209>=0.15"
-   ],
-   "status": "fail",
-   "v": "0f04bab28e"
+   "reasons": [],
+   "status": "pass",
+   "v": "6dc8e6134e"
   },
   "shulchan-aruch-harav-kehot": {
    "metrics": {
@@ -1415,10 +1413,10 @@
     "junk": 0.0002,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0175,
+    "score": 0.0172,
     "shortlines": 0.1131,
-    "sub": 0.002,
-    "unk": 0.0115
+    "sub": 0.0019,
+    "unk": 0.0112
    },
    "reasons": [],
    "status": "pass",
@@ -1432,10 +1430,10 @@
     "junk": 0.0003,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0184,
+    "score": 0.0182,
     "shortlines": 0.0781,
-    "sub": 0.0021,
-    "unk": 0.0132
+    "sub": 0.002,
+    "unk": 0.0131
    },
    "reasons": [],
    "status": "pass",
@@ -1449,7 +1447,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0228,
+    "score": 0.0226,
     "shortlines": 0.1022,
     "sub": 0.0018,
     "unk": 0.0134
@@ -1466,10 +1464,10 @@
     "junk": 0.0002,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.0346,
+    "score": 0.0349,
     "shortlines": 0.0278,
-    "sub": 0.0035,
-    "unk": 0.0153
+    "sub": 0.0036,
+    "unk": 0.0154
    },
    "reasons": [],
    "status": "pass",
@@ -1478,15 +1476,15 @@
   "sifrei-admur-haemtzai-col": {
    "metrics": {
     "badfin": 0.0028,
-    "badpages": 0.03,
+    "badpages": 0.0325,
     "dup": 0.0,
     "junk": 0.0045,
     "latin": 0.0029,
     "mojibake": 0.0,
-    "score": 0.0617,
+    "score": 0.0636,
     "shortlines": 0.5587,
-    "sub": 0.0049,
-    "unk": 0.0152
+    "sub": 0.0051,
+    "unk": 0.0154
    },
    "reasons": [],
    "status": "pass",
@@ -1500,10 +1498,10 @@
     "junk": 0.0022,
     "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.0688,
+    "score": 0.0694,
     "shortlines": 0.1828,
-    "sub": 0.01,
-    "unk": 0.0309
+    "sub": 0.0102,
+    "unk": 0.0311
    },
    "reasons": [],
    "status": "pass",
@@ -1534,10 +1532,10 @@
     "junk": 0.0013,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0569,
+    "score": 0.0575,
     "shortlines": 0.1553,
-    "sub": 0.0049,
-    "unk": 0.0183
+    "sub": 0.0051,
+    "unk": 0.0185
    },
    "reasons": [],
    "status": "pass",
@@ -1568,10 +1566,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0267,
+    "score": 0.0268,
     "shortlines": 0.0,
     "sub": 0.0033,
-    "unk": 0.02
+    "unk": 0.0201
    },
    "reasons": [],
    "status": "pass",
@@ -1588,7 +1586,7 @@
     "score": 0.0041,
     "shortlines": 0.0,
     "sub": 0.0005,
-    "unk": 0.0029
+    "unk": 0.003
    },
    "reasons": [],
    "status": "pass",
@@ -1636,10 +1634,10 @@
     "junk": 0.0053,
     "latin": 0.0024,
     "mojibake": 0.0,
-    "score": 0.061,
+    "score": 0.0614,
     "shortlines": 0.5388,
-    "sub": 0.0056,
-    "unk": 0.0239
+    "sub": 0.0058,
+    "unk": 0.024
    },
    "reasons": [],
    "status": "pass",
@@ -1653,10 +1651,10 @@
     "junk": 0.0004,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0192,
+    "score": 0.0195,
     "shortlines": 0.0437,
-    "sub": 0.0022,
-    "unk": 0.0129
+    "sub": 0.0023,
+    "unk": 0.013
    },
    "reasons": [],
    "status": "pass",
@@ -1704,7 +1702,7 @@
     "junk": 0.0025,
     "latin": 0.0022,
     "mojibake": 0.0,
-    "score": 0.0255,
+    "score": 0.0256,
     "shortlines": 0.1964,
     "sub": 0.0016,
     "unk": 0.0122
@@ -1738,10 +1736,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0196,
+    "score": 0.0197,
     "shortlines": 0.0,
     "sub": 0.002,
-    "unk": 0.0144
+    "unk": 0.0145
    },
    "reasons": [],
    "status": "pass",
@@ -1755,7 +1753,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0274,
+    "score": 0.0275,
     "shortlines": 0.0,
     "sub": 0.0028,
     "unk": 0.0204
@@ -1772,10 +1770,10 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0142,
+    "score": 0.0143,
     "shortlines": 0.0,
-    "sub": 0.0019,
-    "unk": 0.0099
+    "sub": 0.002,
+    "unk": 0.01
    },
    "reasons": [],
    "status": "pass",
@@ -1789,7 +1787,7 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0203,
+    "score": 0.0204,
     "shortlines": 0.0,
     "sub": 0.002,
     "unk": 0.0151
