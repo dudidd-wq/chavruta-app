@@ -13,6 +13,10 @@
   dup      >= 0.25   יותר מרבע מהעמודים עם רצף של 8 מילים שחוזר מיד (חפיפת חצאי עמוד שהודבקה פעמיים; נוסחאות חוזרות בספרות יוצרות ~5-15% לגיטימיים)
   score    >= 0.15   הציון המשוקלל (unk + 2*sub + 3*junk + 2*badfin + latin + 0.5*badpages + 0.5*mojibake)
 ביטול ידני: docs/quality/ocr-gate.json -> "waivers": {"slug": "סיבה"} (סדרה שנבדקה ידנית מול הסריקה ועוברת).
+
+שער הדיוק (tools/quality/ocr_accuracy.py) מודד שגיאות מול תעתיק עצמאי. הוא לא משנה תצוגה בעצמו: רק החלטה מתועדת
+ב-docs/quality/ocr-accuracy-decisions.json קובעת. display=scan -> gate=scan באינדקס (גם אם בדיקת הג'אנק עוברת);
+display=warn -> acc=warn באינדקס (תג אזהרה בקורא). waiver של בדיקת הג'אנק לא מבטל החלטת scan.
 """
 import json, sys, os, re, argparse, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -20,6 +24,7 @@ import text_quality as Q
 
 THRESHOLDS = {'mojibake': 0.05, 'junk': 0.02, 'unk': 0.10, 'badpages': 0.25, 'dup': 0.25, 'score': 0.15}
 BASE = 'docs/quality/ocr-gate.json'
+DECISIONS = 'docs/quality/ocr-accuracy-decisions.json'
 INDEX = 'data/text/index.js'
 KEEP = ('unk', 'sub', 'junk', 'latin', 'badfin', 'badpages', 'mojibake', 'dup', 'shortlines', 'score')
 
@@ -31,6 +36,17 @@ def load_index():
 
 def write_index(idx):
     open(INDEX, 'w', encoding='utf8').write('window.__D("text/index",' + json.dumps(idx, ensure_ascii=False, separators=(',', ':')) + ');\n')
+
+
+def decisions():
+    return json.load(open(DECISIONS, encoding='utf8')) if os.path.exists(DECISIONS) else {}
+
+
+def want(sl, base, dec):
+    """(gate, acc) הצפויים באינדקס לסדרה: כשל ג'אנק או החלטת דיוק scan -> gate=scan; החלטת דיוק warn -> acc=warn."""
+    d = dec.get(sl, {}).get('display')
+    scan = base['series'][sl]['status'] == 'fail' or d == 'scan'
+    return ('scan' if scan else None), ('warn' if d == 'warn' and not scan else None)
 
 
 def verdict(m):
@@ -68,9 +84,13 @@ def main():
     if a.update:
         met = measure(list(series), idx, a.pages, a.workers)
         base = {'thresholds': THRESHOLDS, 'waivers': waivers, 'series': {sl: entry(met[sl], series[sl]['v'], sl in waivers) for sl in series}}
+        dec = decisions()
         for sl, s in series.items():
-            if base['series'][sl]['status'] == 'fail': s['gate'] = 'scan'
+            g, acc = want(sl, base, dec)
+            if g: s['gate'] = g
             else: s.pop('gate', None)
+            if acc: s['acc'] = acc
+            else: s.pop('acc', None)
         write_index(idx)
         os.makedirs('docs/quality', exist_ok=True)
         json.dump(base, open(BASE, 'w', encoding='utf8'), ensure_ascii=False, indent=1, sort_keys=True)
@@ -96,10 +116,13 @@ def main():
             print(f"measured {sl}: {e['status']} {e['reasons']}")
             base['series'][sl] = e
             bad.append(f'{sl}: הבסיס docs/quality/ocr-gate.json לא מעודכן לגרסת הטקסט (הריצו --update); התוצאה כרגע: {e["status"]}')
+    dec = decisions()
     for sl, s in series.items():
-        failing = base['series'][sl]['status'] == 'fail'
-        if failing != (s.get('gate') == 'scan'):
-            bad.append(f"{sl}: הסימון באינדקס (gate={s.get('gate')}) לא תואם לתוצאת השער ({base['series'][sl]['status']}: {base['series'][sl]['reasons']})")
+        g, acc = want(sl, base, dec)
+        if g != s.get('gate'):
+            bad.append(f"{sl}: הסימון באינדקס (gate={s.get('gate')}) לא תואם לתוצאת השער ({base['series'][sl]['status']}: {base['series'][sl]['reasons']}; החלטת דיוק: {dec.get(sl, {}).get('display')})")
+        if acc != s.get('acc'):
+            bad.append(f"{sl}: הסימון באינדקס (acc={s.get('acc')}) לא תואם להחלטת הדיוק ({dec.get(sl, {}).get('display')})")
     for sl in base['series']:
         if sl not in series: bad.append(f'{sl}: בבסיס אך לא באינדקס (הריצו --update)')
     for b in bad: print('GATE FAIL:', b)
