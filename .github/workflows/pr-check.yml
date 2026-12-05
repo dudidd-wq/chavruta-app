@@ -37,6 +37,11 @@ jobs:
       - name: OCR quality gate (a series that fails must be marked scan-only)
         run: python tools/quality/ocr_gate.py --check --workers 2
 
+      - name: OCR accuracy gate (word errors vs. stored independent transcriptions; warns only, decisions flip display)
+        run: |
+          pip install --quiet rapidfuzz==3.14.7
+          python tools/quality/ocr_accuracy.py --check
+
       - name: Syntax-check JavaScript
         run: |
           node --check status.js

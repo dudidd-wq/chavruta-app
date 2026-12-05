@@ -1,0 +1,437 @@
+{
+ "series": {
+  "igrot-rebbe": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.00, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0194,
+    "samples": 3,
+    "word_err": 0.0016,
+    "words": 632
+   },
+   "reasons": [],
+   "ref": "0e77ecfeb1",
+   "v": "61ad32ab6f",
+   "verdict": "text",
+   "worst": [
+    "igrot-rebbe__0",
+    "igrot-rebbe__3",
+    "igrot-rebbe__1"
+   ]
+  },
+  "kehot-kuntreisim-adhaz": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.73, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.9519,
+    "order": 0.1711,
+    "samples": 3,
+    "word_err": 0.1747,
+    "words": 914
+   },
+   "reasons": [
+    "word_err=0.175>0.05",
+    "order=0.171>0.08"
+   ],
+   "ref": "d1b9265a14",
+   "v": "4068f101e9",
+   "verdict": "would-be-scan",
+   "worst": [
+    "kehot-kuntreisim-adhaz__2",
+    "kehot-kuntreisim-adhaz__0",
+    "kehot-kuntreisim-adhaz__1"
+   ]
+  },
+  "kehot-kuntreisim-haemtzai": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.94, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0553,
+    "samples": 3,
+    "word_err": 0.1077,
+    "words": 1365
+   },
+   "reasons": [
+    "word_err=0.108>0.05"
+   ],
+   "ref": "d09b97ab70",
+   "v": "768b1a73ec",
+   "verdict": "would-be-scan",
+   "worst": [
+    "kehot-kuntreisim-haemtzai__0",
+    "kehot-kuntreisim-haemtzai__1",
+    "kehot-kuntreisim-haemtzai__2"
+   ]
+  },
+  "kehot-kuntreisim-tzemach-tzedek": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=1.00, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0171,
+    "samples": 3,
+    "word_err": 0.0394,
+    "words": 1294
+   },
+   "reasons": [],
+   "ref": "f8a91ffcf4",
+   "v": "f6ac5cf80a",
+   "verdict": "warn",
+   "worst": [
+    "kehot-kuntreisim-tzemach-tzedek__2",
+    "kehot-kuntreisim-tzemach-tzedek__0",
+    "kehot-kuntreisim-tzemach-tzedek__1"
+   ]
+  },
+  "likkutei-sichot": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.31, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0394,
+    "samples": 4,
+    "word_err": 0.0275,
+    "words": 1709
+   },
+   "reasons": [],
+   "ref": "30a5623ec8",
+   "v": "0a79500093",
+   "verdict": "warn",
+   "worst": [
+    "likkutei-sichot__3",
+    "likkutei-sichot__2",
+    "likkutei-sichot__1"
+   ]
+  },
+  "likutei-dibburim": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.20, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0062,
+    "samples": 3,
+    "word_err": 0.0186,
+    "words": 1021
+   },
+   "reasons": [],
+   "ref": "b7ca738ccc",
+   "v": "7c8bcfcc02",
+   "verdict": "text",
+   "worst": [
+    "likutei-dibburim__2",
+    "likutei-dibburim__0",
+    "likutei-dibburim__1"
+   ]
+  },
+  "maamarei-admur-hazaken-col": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.75, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0513,
+    "samples": 4,
+    "word_err": 0.1712,
+    "words": 1700
+   },
+   "reasons": [
+    "word_err=0.171>0.05"
+   ],
+   "ref": "b67c19f8c1",
+   "v": "1b2481a7d9",
+   "verdict": "would-be-scan",
+   "worst": [
+    "maamarei-admur-hazaken-col__1",
+    "maamarei-admur-hazaken-col__0",
+    "maamarei-admur-hazaken-col__2"
+   ]
+  },
+  "maamarei-rashab": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.96, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0091,
+    "samples": 4,
+    "word_err": 0.1545,
+    "words": 1858
+   },
+   "reasons": [
+    "word_err=0.154>0.05"
+   ],
+   "ref": "f8bc720445",
+   "v": "60ba705f4d",
+   "verdict": "would-be-scan",
+   "worst": [
+    "maamarei-rashab__3",
+    "maamarei-rashab__1",
+    "maamarei-rashab__0"
+   ]
+  },
+  "maggid-devarav-leyaakov-hb": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.02, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.9212,
+    "order": 0.0244,
+    "samples": 3,
+    "word_err": 0.0124,
+    "words": 3057
+   },
+   "reasons": [],
+   "ref": "e8b953503a",
+   "v": "46f66dce14",
+   "verdict": "text",
+   "worst": [
+    "maggid-devarav-leyaakov-hb__2",
+    "maggid-devarav-leyaakov-hb__0",
+    "maggid-devarav-leyaakov-hb__1"
+   ]
+  },
+  "or-hatorah-hb": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.93, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0084,
+    "samples": 3,
+    "word_err": 0.0839,
+    "words": 1407
+   },
+   "reasons": [
+    "word_err=0.084>0.05"
+   ],
+   "ref": "19a26d1c70",
+   "v": "e59baf5d0d",
+   "verdict": "would-be-scan",
+   "worst": [
+    "or-hatorah-hb__0",
+    "or-hatorah-hb__2",
+    "or-hatorah-hb__1"
+   ]
+  },
+  "or-torah-hb": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.17, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.7417,
+    "order": 0.1074,
+    "samples": 3,
+    "word_err": 0.0421,
+    "words": 1634
+   },
+   "reasons": [
+    "order=0.107>0.08",
+    "complete=0.742<0.85"
+   ],
+   "ref": "ea3fb4d1ac",
+   "v": "91cf33e5e7",
+   "verdict": "would-be-scan",
+   "worst": [
+    "or-torah-hb__2",
+    "or-torah-hb__1",
+    "or-torah-hb__0"
+   ]
+  },
+  "piskei-dinim-mitteler": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.34, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.04,
+    "samples": 3,
+    "word_err": 0.0552,
+    "words": 1068
+   },
+   "reasons": [
+    "word_err=0.055>0.05"
+   ],
+   "ref": "dedeb5dee8",
+   "v": "912b4028c5",
+   "verdict": "would-be-scan",
+   "worst": [
+    "piskei-dinim-mitteler__2",
+    "piskei-dinim-mitteler__0",
+    "piskei-dinim-mitteler__1"
+   ]
+  },
+  "sefer-haerchim": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.62, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.6533,
+    "order": 0.4043,
+    "samples": 3,
+    "word_err": 0.418,
+    "words": 1765
+   },
+   "reasons": [
+    "word_err=0.418>0.05",
+    "order=0.404>0.08",
+    "complete=0.653<0.85"
+   ],
+   "ref": "79701e421f",
+   "v": "c23bf7b124",
+   "verdict": "would-be-scan",
+   "worst": [
+    "sefer-haerchim__0",
+    "sefer-haerchim__2",
+    "sefer-haerchim__1"
+   ]
+  },
+  "sefer-hasichos-5747-5750": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.74, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.4595,
+    "order": 0.3057,
+    "samples": 3,
+    "word_err": 0.5669,
+    "words": 1025
+   },
+   "reasons": [
+    "word_err=0.567>0.05",
+    "order=0.306>0.08",
+    "complete=0.460<0.85"
+   ],
+   "ref": "48f8ae2486",
+   "v": "5e7909fd75",
+   "verdict": "would-be-scan",
+   "worst": [
+    "sefer-hasichos-5747-5750__0",
+    "sefer-hasichos-5747-5750__1",
+    "sefer-hasichos-5747-5750__2"
+   ]
+  },
+  "shaarei-halacha-uminhag": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.87, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.9512,
+    "order": 0.0526,
+    "samples": 3,
+    "word_err": 0.1469,
+    "words": 737
+   },
+   "reasons": [
+    "word_err=0.147>0.05"
+   ],
+   "ref": "dff8857f51",
+   "v": "99f63158df",
+   "verdict": "would-be-scan",
+   "worst": [
+    "shaarei-halacha-uminhag__0",
+    "shaarei-halacha-uminhag__1",
+    "shaarei-halacha-uminhag__2"
+   ]
+  },
+  "tanya": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.00, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.012,
+    "samples": 2,
+    "word_err": 0.0096,
+    "words": 942
+   },
+   "reasons": [],
+   "ref": "703c3d1294",
+   "v": "657e83c135",
+   "verdict": "text",
+   "worst": [
+    "tanya__0",
+    "tanya__1"
+   ]
+  },
+  "tanya-mahadura-kama": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.04, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.9599,
+    "order": 0.0113,
+    "samples": 4,
+    "word_err": 0.0029,
+    "words": 1420
+   },
+   "reasons": [],
+   "ref": "c2ee669d61",
+   "v": "0fc39649c6",
+   "verdict": "text",
+   "worst": [
+    "tanya-mahadura-kama__1",
+    "tanya-mahadura-kama__3",
+    "tanya-mahadura-kama__2"
+   ]
+  },
+  "torat-menachem-5742-5752": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.92, transcription wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 0.9216,
+    "order": 0.0783,
+    "samples": 4,
+    "word_err": 0.126,
+    "words": 1455
+   },
+   "reasons": [
+    "word_err=0.126>0.05"
+   ],
+   "ref": "a56100b637",
+   "v": "86358a1f7f",
+   "verdict": "would-be-scan",
+   "worst": [
+    "torat-menachem-5742-5752__2",
+    "torat-menachem-5742-5752__1",
+    "torat-menachem-5742-5752__3"
+   ]
+  },
+  "torat-menachem-sk-5734-5741": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.09, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0,
+    "samples": 4,
+    "word_err": 0.0011,
+    "words": 1823
+   },
+   "reasons": [],
+   "ref": "c486ac2347",
+   "v": "b4148120b9",
+   "verdict": "text",
+   "worst": [
+    "torat-menachem-sk-5734-5741__1",
+    "torat-menachem-sk-5734-5741__0",
+    "torat-menachem-sk-5734-5741__2"
+   ]
+  },
+  "torat-menachem-sk-5748-5751": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.07, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0052,
+    "samples": 4,
+    "word_err": 0.0026,
+    "words": 1560
+   },
+   "reasons": [],
+   "ref": "a09415c17a",
+   "v": "025f629dde",
+   "verdict": "text",
+   "worst": [
+    "torat-menachem-sk-5748-5751__1",
+    "torat-menachem-sk-5748-5751__0",
+    "torat-menachem-sk-5748-5751__2"
+   ]
+  },
+  "tzavaat-harivash": {
+   "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.00, archaic: site wins when both valid); built 2026-12-05",
+   "metrics": {
+    "complete": 1.0,
+    "order": 0.0042,
+    "samples": 3,
+    "word_err": 0.0014,
+    "words": 723
+   },
+   "reasons": [],
+   "ref": "fd1a93179e",
+   "v": "370edadf3a",
+   "verdict": "text",
+   "worst": [
+    "tzavaat-harivash__1",
+    "tzavaat-harivash__0",
+    "tzavaat-harivash__2"
+   ]
+  }
+ },
+ "thresholds": {
+  "complete": 0.85,
+  "min_words": 400,
+  "order": 0.08,
+  "text": 0.02,
+  "warn": 0.05
+ }
+}
