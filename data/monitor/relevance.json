@@ -2626,5 +2626,30 @@
     "why": "חלק ד (אחרון) של התכתבות כללית על דרך חב״ד ועבודה פנימית (הרב חיים חזן וידיד ליטאי, מכתבים 11–12); דיון כללי שאינו מבאר מאמר, שיחה או מכתב מסוימים, כמו חלקים א–ג שסווגו כך. הדף נפתח.",
     "source_url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-4/",
     "checked_at": "2026-12-04T13:10:00+00:00"
+  },
+  "422354dba7c39220": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שתי שיחות חנוכה מלקוטי שיחות חלק ג׳ במסגרת SIE Weekly; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "f2d4aa9668a3e0cc": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת חנוכה של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 422354dba7c39220.",
+    "duplicate_of": "422354dba7c39220",
+    "source_url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "1eaf68fdf65d373a": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על התוועדות י״ט כסלו לילדים; אינה פרסום כתוב של מקור או ביאור.",
+    "source_url": "https://anash.org/oregons-statewide-farbrengen-had-something-special-for-the-kids/",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "3a312f1878e621c5": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור על מענה של הרבי לבחור; זיכרונות וסיפורים אינם נכנסים למדור, והפריט אינו עוסק במאמר, שיחה או מכתב מסוים.",
+    "source_url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
+    "checked_at": "2026-12-05T16:30:00+00:00"
   }
 }
