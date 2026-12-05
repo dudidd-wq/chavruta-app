@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "key": "f2d4aa9668a3e0cc",
+  "source": "SIE Weekly",
+  "source_id": "sie_weekly",
+  "title": "Download",
+  "url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+  "lang": "en",
+  "blurb": "",
+  "medium": "bulletin",
+  "first_seen": "2026-12-05T13:18:22+00:00"
+ },
+ {
+  "key": "1eaf68fdf65d373a",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "Oregon’s Statewide Farbrengen Had Something Special for the Kids",
+  "url": "https://anash.org/oregons-statewide-farbrengen-had-something-special-for-the-kids/",
+  "lang": "en",
+  "blurb": "Shluchim families from as far as five hours away gathered in Portland for Oregon’s first statewide Yud Tes Kislev farbrengen. The children held their own using MyShliach’s Farbrengen in a Box.",
+  "medium": "news",
+  "first_seen": "2026-12-05T13:18:52+00:00"
+ },
+ {
+  "key": "3a312f1878e621c5",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "I Nearly Ran Into the Rebbe, But the Rebbe Saw the Bright Side",
+  "url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
+  "lang": "en",
+  "blurb": "When bochur Shamai Ende nearly bumped into the Rebbe while rushing into 770 after waking up late for seder, he wrote to ask forgiveness and received a reply he never expected.",
+  "medium": "news",
+  "first_seen": "2026-12-05T13:18:52+00:00"
+ }
+]
