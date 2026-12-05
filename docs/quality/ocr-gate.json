@@ -636,24 +636,20 @@
   },
   "maggid-devarav-leyaakov-hb": {
    "metrics": {
-    "badfin": 0.0084,
-    "badpages": 0.9643,
+    "badfin": 0.0,
+    "badpages": 0.0,
     "dup": 0.0,
-    "junk": 0.0034,
-    "latin": 0.0014,
+    "junk": 0.0002,
+    "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.7289,
-    "shortlines": 0.0536,
-    "sub": 0.0318,
-    "unk": 0.1547
+    "score": 0.0166,
+    "shortlines": 0.05,
+    "sub": 0.0026,
+    "unk": 0.0108
    },
-   "reasons": [
-    "unk=0.155>=0.1",
-    "badpages=0.964>=0.25",
-    "score=0.729>=0.15"
-   ],
-   "status": "fail",
-   "v": "d96a869887"
+   "reasons": [],
+   "status": "pass",
+   "v": "46f66dce14"
   },
   "mikdash-melekh": {
    "metrics": {
