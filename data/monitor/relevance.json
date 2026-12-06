@@ -2651,5 +2651,30 @@
     "why": "סיפור על מענה של הרבי לבחור; זיכרונות וסיפורים אינם נכנסים למדור, והפריט אינו עוסק במאמר, שיחה או מכתב מסוים.",
     "source_url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
     "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "63b256f5f013da7b": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחה לפרשת מקץ מלקוטי שיחות חלק ג׳ (עמ׳ 819–822) במסגרת SIE Weekly, לצד המקור ביידיש; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "f05ac52139664ee6": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת מקץ של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 63b256f5f013da7b.",
+    "duplicate_of": "63b256f5f013da7b",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "6d042fd93689212d": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לשיחת מקץ (חנוכה) תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע הועלה ב־12.2025), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "49c1f3cf504096b0": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור חסידי (The Weekly Farbrengen) על ר׳ אהרן מדוקשיץ והמהר״ש; סיפורים וזיכרונות אינם נכנסים למדור, והפריט אינו מבאר מאמר, שיחה או מכתב מסוים. הדף נפתח.",
+    "source_url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
   }
 }

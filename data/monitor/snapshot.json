@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:27:49+00:00",
+ "generated_at": "2026-12-06T13:00:00+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:30+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:30+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:30+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:30+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -102,7 +102,7 @@
     }
    ],
    "total": 132,
-   "last_success_at": "2026-12-05T16:26:32+00:00"
+   "last_success_at": "2026-12-06T12:58:30+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:32+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:32+00:00",
+   "checked_at": "2026-12-06T12:58:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-05T16:26:32+00:00"
+   "last_success_at": "2026-12-06T12:58:32+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:33+00:00",
+   "checked_at": "2026-12-06T12:58:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-05T16:26:33+00:00"
+   "last_success_at": "2026-12-06T12:58:33+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:35+00:00",
+   "checked_at": "2026-12-06T12:58:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:26:35+00:00"
+   "last_success_at": "2026-12-06T12:58:35+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +239,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:37+00:00",
+   "checked_at": "2026-12-06T12:58:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -357,7 +357,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:26:37+00:00"
+   "last_success_at": "2026-12-06T12:58:37+00:00"
   },
   {
    "id": "hiskashrus",
@@ -371,7 +371,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:39+00:00",
+   "checked_at": "2026-12-06T12:58:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -454,7 +454,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:26:39+00:00"
+   "last_success_at": "2026-12-06T12:58:39+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -468,7 +468,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:40+00:00",
+   "checked_at": "2026-12-06T12:58:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -698,7 +698,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-05T16:26:40+00:00"
+   "last_success_at": "2026-12-06T12:58:41+00:00"
   },
   {
    "id": "chabadzoom",
@@ -712,7 +712,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:41+00:00",
+   "checked_at": "2026-12-06T12:58:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -935,7 +935,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-05T16:26:41+00:00"
+   "last_success_at": "2026-12-06T12:58:44+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -949,7 +949,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:43+00:00",
+   "checked_at": "2026-12-06T12:58:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -962,7 +962,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-05T16:26:43+00:00"
+   "last_success_at": "2026-12-06T12:58:46+00:00"
   },
   {
    "id": "avita",
@@ -976,7 +976,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:45+00:00",
+   "checked_at": "2026-12-06T12:58:48+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -994,7 +994,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:45+00:00",
+   "checked_at": "2026-12-06T12:58:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1016,7 +1016,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-05T16:26:45+00:00"
+   "last_success_at": "2026-12-06T12:58:48+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1030,10 +1030,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:47+00:00",
+   "checked_at": "2026-12-06T12:58:50+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5727",
+     "title": "Miketz (Chanukah) 5752: Oil and the Annointed One",
+     "url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+     "date": "Sun, 06 Dec 2026 01:18:00 +0000",
+     "blurb": "Chanukah commemorates and publicizes the miracle of the oil which lasted for eight days. Oil is unique in that it is an edible substance, but it is never consumed alone. We add oil to foods, and it enhances them, but oil by itself is harmful to a person. Thus, it is demands explanation why the festival of […]",
+     "first_seen": "2026-12-06T12:58:50+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5727",
+     "title": "Miketz (Chanukah) 5752: Oil and the Annointed One",
+     "url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+     "date": "Sun, 06 Dec 2026 01:18:00 +0000",
+     "blurb": "Chanukah commemorates and publicizes the miracle of the oil which lasted for eight days. Oil is unique in that it is an edible substance, but it is never consumed alone. We add oil to foods, and it enhances them, but oil by itself is harmful to a person. Thus, it is demands explanation why the festival of […]",
+     "first_seen": "2026-12-06T12:58:50+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5716",
      "title": "Vayeishev 5752: France is Refined, the World is Refined",
@@ -1212,7 +1229,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:26:47+00:00"
+   "last_success_at": "2026-12-06T12:58:50+00:00"
   },
   {
    "id": "soulwords",
@@ -1226,7 +1243,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:48+00:00",
+   "checked_at": "2026-12-06T12:58:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1296,7 +1313,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-05T16:26:48+00:00"
+   "last_success_at": "2026-12-06T12:58:52+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1310,10 +1327,25 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:50+00:00",
+   "checked_at": "2026-12-06T12:58:54+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "date": "",
+     "first_seen": "2026-12-06T12:58:54+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "date": "",
+     "first_seen": "2026-12-06T12:58:54+00:00"
+    },
     {
      "id": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
      "title": "Download",
@@ -1413,8 +1445,8 @@
      "first_seen": "2026-10-18T04:51:48+00:00"
     }
    ],
-   "total": 122,
-   "last_success_at": "2026-12-05T16:26:50+00:00"
+   "total": 123,
+   "last_success_at": "2026-12-06T12:58:54+00:00"
   },
   {
    "id": "pls",
@@ -1428,7 +1460,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:51+00:00",
+   "checked_at": "2026-12-06T12:58:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1626,7 +1658,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-05T16:26:51+00:00"
+   "last_success_at": "2026-12-06T12:58:56+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1640,7 +1672,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:52+00:00",
+   "checked_at": "2026-12-06T12:58:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1673,8 +1705,8 @@
      "first_seen": "2026-10-18T04:51:52+00:00"
     }
    ],
-   "total": 2,
-   "last_success_at": "2026-12-05T16:26:52+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-06T12:58:58+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1688,7 +1720,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:54+00:00",
+   "checked_at": "2026-12-06T12:58:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1778,7 +1810,7 @@
     }
    ],
    "total": 123,
-   "last_success_at": "2026-12-05T16:26:54+00:00"
+   "last_success_at": "2026-12-06T12:58:58+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1792,10 +1824,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:55+00:00",
+   "checked_at": "2026-12-06T12:58:59+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10045",
+     "title": "Day #2: The Miracle That Took 80 Years to Unfold - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10045",
+     "date": "Sat, 5 Dec 2026 18:00:00 -0500",
+     "blurb": "A Rabbi Invited a Survivor to Light the Menorah. What the Man Revealed Left Him Speechless",
+     "first_seen": "2026-12-06T12:58:59+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10045",
+     "title": "Day #2: The Miracle That Took 80 Years to Unfold - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10045",
+     "date": "Sat, 5 Dec 2026 18:00:00 -0500",
+     "blurb": "A Rabbi Invited a Survivor to Light the Menorah. What the Man Revealed Left Him Speechless",
+     "first_seen": "2026-12-06T12:58:59+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10044",
      "title": "Day #1: The Rabbi Who Refused to Die - Chanukah 5787 - a Video a Day",
@@ -2045,8 +2094,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1569,
-   "last_success_at": "2026-12-05T16:26:55+00:00"
+   "total": 1570,
+   "last_success_at": "2026-12-06T12:58:59+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2060,24 +2109,24 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:58+00:00",
+   "checked_at": "2026-12-06T12:59:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
     {
-     "id": "yt:video:3RekHh_g65s",
-     "title": "Samach Vav Part 262:",
-     "url": "https://www.youtube.com/watch?v=3RekHh_g65s",
-     "date": "2026-12-05T03:55:55+00:00",
-     "blurb": "Samach Vav p. 211-212: The two levels of souls -- of atzilus and biy\"a -- are called zerah adam and serah behaimah. Atzilus is called adam -- being that it adamah l'elyon, similar to above, in the likeness, revealing the concealed divine that is higher than atzilus.",
-     "first_seen": "2026-12-05T13:18:31+00:00"
-    },
-    {
      "id": "yt:video:m4dADF8TN3k",
      "title": "Chanukah. Tanya Chapter 37.07 Dynamics of Transforming the World",
      "url": "https://www.youtube.com/watch?v=m4dADF8TN3k",
-     "date": "2026-12-04T17:05:50+00:00",
+     "date": "2026-12-06T03:00:07+00:00",
      "blurb": "Chanukah. Tanya Chapter 37.07 Dynamics of Transforming the World The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman Goldstein • www.Chab",
+     "first_seen": "2026-12-05T13:18:31+00:00"
+    },
+    {
+     "id": "yt:video:3RekHh_g65s",
+     "title": "Samach Vav Part 262: Atzilus -- revealing the concealed divine above Atzilus",
+     "url": "https://www.youtube.com/watch?v=3RekHh_g65s",
+     "date": "2026-12-05T03:55:55+00:00",
+     "blurb": "Samach Vav p. 211-212: The two levels of souls -- of atzilus and biy\"a -- are called zerah adam (ma\"h) and zerah beheimah (ba\"n). Atzilus is called adam -- adamah l'elyon (resembling, like, similar to above), revealing the concealed divine above atzilus, allowing the hidden infinite light to be known in atzilus and below. Though it is not the same level as the actual hidden light, it is not a creation of a new personality, but a revelation of the very same hidden dimension, like the spirit of Moshe imparted to the elders.",
      "first_seen": "2026-12-05T13:18:31+00:00"
     },
     {
@@ -2546,7 +2595,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-05T16:26:58+00:00"
+   "last_success_at": "2026-12-06T12:59:02+00:00"
   },
   {
    "id": "neirot",
@@ -2560,7 +2609,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:26:58+00:00",
+   "checked_at": "2026-12-06T12:59:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2622,7 +2671,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:26:58+00:00"
+   "last_success_at": "2026-12-06T12:59:02+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2636,7 +2685,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:02+00:00",
+   "checked_at": "2026-12-06T12:59:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2730,7 +2779,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-05T16:27:02+00:00"
+   "last_success_at": "2026-12-06T12:59:05+00:00"
   },
   {
    "id": "melukat",
@@ -2744,7 +2793,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:03+00:00",
+   "checked_at": "2026-12-06T12:59:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2806,7 +2855,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-05T16:27:03+00:00"
+   "last_success_at": "2026-12-06T12:59:06+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2820,7 +2869,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:04+00:00",
+   "checked_at": "2026-12-06T12:59:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3202,7 +3251,7 @@
     }
    ],
    "total": 382,
-   "last_success_at": "2026-12-05T16:27:04+00:00"
+   "last_success_at": "2026-12-06T12:59:08+00:00"
   },
   {
    "id": "wellsprings",
@@ -3216,7 +3265,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:06+00:00",
+   "checked_at": "2026-12-06T12:59:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3262,7 +3311,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-05T16:27:06+00:00"
+   "last_success_at": "2026-12-06T12:59:10+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3276,10 +3325,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:06+00:00",
+   "checked_at": "2026-12-06T12:59:11+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.6",
+     "title": "יום א' פ' מקץ, כ\"ו כסלו – יום ב' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן מצות נר חנוכה היא שמונה ימים אע\"פ שהיא קשורה עם נס שאירע עם המנורה שבביהמ\"ק שהיתה של שבעה נרות! כי לאחרי שעבר משך זמן של גזירות ולא יכלו להדליק המנורה בביהמ\"ק, נתן ה' תוספת כח להתגבר על החושך ע\"י ההוספה באור של \"נר מצוה\". וההוראה : כאשר יהודי מתבונן ורואה שנס חנוכה אירע בזמן שביהמ\"ק הי' קיים אבל עכשיו נמצאים בחושך הגלות וכו', הרי הוא יכול להבהל ח\"ו‏ – ‏אומרים לו שכמו בזמן נס חנוכה נתן הקב\"ה את הכחות הדרושים להתגבר על החושך שהי' אז, עד\"ז לאחרי החורבן יש ליהודי מצוה זו של נרות חנוכה, ובכ\"מ שהוא נמצא, יש לו את כל הכחות להאיר לא רק את ביתו פנימה אלא גם \"(על פתח ביתו) מבחוץ \", ע\"י האור של שמונה נרות ולא רק של שבעה נרות כבביהמ\"ק. ויתירה מזו: דוקא נרות חנוכה \" אינן בטלים לעולם \"! וע\"י קיום מצות נר חנוכה נזכה לראות את נרות ציון בביהמ\"ק בקרוב ממש. ב' חלקים משיחת כ\"ו כסלו ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=06-12-2026 Synopsis The mitzvah of the Chanukah lights continues for eight days, even though it is based on a miracle that occurred with the Menorah in the Beis Hamikdash, which had seven lamps. Becase after a period where they were unable to light the Menorah in the Beis Hamikdash, Hashem granted additional strength to overcome the darkness, by increasing the light of the “lamp of mitzvah.” T he lesson is as follows: When a Jew reflects and sees that the miracle of Chanukah occurred when the Beis Hamikdash stood, whereas we now find ourselves in the darkness of exile , etc., and he may become frightened chas v’shalom – he is told tha",
+     "first_seen": "2026-12-06T12:59:11+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.6",
+     "title": "יום א' פ' מקץ, כ\"ו כסלו – יום ב' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן מצות נר חנוכה היא שמונה ימים אע\"פ שהיא קשורה עם נס שאירע עם המנורה שבביהמ\"ק שהיתה של שבעה נרות! כי לאחרי שעבר משך זמן של גזירות ולא יכלו להדליק המנורה בביהמ\"ק, נתן ה' תוספת כח להתגבר על החושך ע\"י ההוספה באור של \"נר מצוה\". וההוראה : כאשר יהודי מתבונן ורואה שנס חנוכה אירע בזמן שביהמ\"ק הי' קיים אבל עכשיו נמצאים בחושך הגלות וכו', הרי הוא יכול להבהל ח\"ו‏ – ‏אומרים לו שכמו בזמן נס חנוכה נתן הקב\"ה את הכחות הדרושים להתגבר על החושך שהי' אז, עד\"ז לאחרי החורבן יש ליהודי מצוה זו של נרות חנוכה, ובכ\"מ שהוא נמצא, יש לו את כל הכחות להאיר לא רק את ביתו פנימה אלא גם \"(על פתח ביתו) מבחוץ \", ע\"י האור של שמונה נרות ולא רק של שבעה נרות כבביהמ\"ק. ויתירה מזו: דוקא נרות חנוכה \" אינן בטלים לעולם \"! וע\"י קיום מצות נר חנוכה נזכה לראות את נרות ציון בביהמ\"ק בקרוב ממש. ב' חלקים משיחת כ\"ו כסלו ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=06-12-2026 Synopsis The mitzvah of the Chanukah lights continues for eight days, even though it is based on a miracle that occurred with the Menorah in the Beis Hamikdash, which had seven lamps. Becase after a period where they were unable to light the Menorah in the Beis Hamikdash, Hashem granted additional strength to overcome the darkness, by increasing the light of the “lamp of mitzvah.” T he lesson is as follows: When a Jew reflects and sees that the miracle of Chanukah occurred when the Beis Hamikdash stood, whereas we now find ourselves in the darkness of exile , etc., and he may become frightened chas v’shalom – he is told tha",
+     "first_seen": "2026-12-06T12:59:11+00:00"
+    },
     {
      "id": "2026.12.4",
      "title": "יום ועש\"ק פ' וישב, כ\"ד כסלו, ה'תשפ\"ז",
@@ -3649,8 +3715,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1445,
-   "last_success_at": "2026-12-05T16:27:06+00:00"
+   "total": 1446,
+   "last_success_at": "2026-12-06T12:59:11+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3664,7 +3730,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:11+00:00",
+   "checked_at": "2026-12-06T12:59:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3677,7 +3743,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-05T16:27:11+00:00"
+   "last_success_at": "2026-12-06T12:59:17+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3691,7 +3757,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:12+00:00",
+   "checked_at": "2026-12-06T12:59:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3718,7 +3784,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-05T16:27:12+00:00"
+   "last_success_at": "2026-12-06T12:59:19+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3731,7 +3797,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:13+00:00",
+   "checked_at": "2026-12-06T12:59:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3748,7 +3814,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:13+00:00",
+   "checked_at": "2026-12-06T12:59:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3765,7 +3831,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:13+00:00",
+   "checked_at": "2026-12-06T12:59:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3792,7 +3858,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-05T16:27:13+00:00"
+   "last_success_at": "2026-12-06T12:59:20+00:00"
   },
   {
    "id": "lchaim",
@@ -3805,7 +3871,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:14+00:00",
+   "checked_at": "2026-12-06T12:59:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3888,7 +3954,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:27:14+00:00"
+   "last_success_at": "2026-12-06T12:59:20+00:00"
   },
   {
    "id": "one_point",
@@ -3901,7 +3967,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:21+00:00",
+   "checked_at": "2026-12-06T12:59:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3942,7 +4008,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:27:21+00:00"
+   "last_success_at": "2026-12-06T12:59:21+00:00"
   },
   {
    "id": "derher",
@@ -3955,7 +4021,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:22+00:00",
+   "checked_at": "2026-12-06T12:59:22+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3972,7 +4038,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:22+00:00",
+   "checked_at": "2026-12-06T12:59:22+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3989,7 +4055,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:22+00:00",
+   "checked_at": "2026-12-06T12:59:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4093,7 +4159,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-05T16:27:22+00:00"
+   "last_success_at": "2026-12-06T12:59:22+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4106,7 +4172,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:24+00:00",
+   "checked_at": "2026-12-06T12:59:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4123,7 +4189,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:24+00:00",
+   "checked_at": "2026-12-06T12:59:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4184,8 +4250,8 @@
      "first_seen": "2026-10-22T05:10:29+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-12-05T16:27:24+00:00"
+   "total": 0,
+   "last_success_at": "2026-12-06T12:59:23+00:00"
   },
   {
    "id": "anash",
@@ -4198,10 +4264,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:25+00:00",
+   "checked_at": "2026-12-06T12:59:24+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=486030",
+     "title": "Let Them Drink, ‘Abi M’lernt Torah Ohr!’",
+     "url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+     "date": "Sat, 05 Dec 2026 22:21:00 +0000",
+     "blurb": "Having heard that the chassidim in Dokshitz gather to learn Torah Ohr while drinking 'punch liquor,' the Rebbe Maharash objected. But the next time R. Areh Dokshitzer came for yechidus , the Rebbe told him to resume.",
+     "first_seen": "2026-12-06T12:59:24+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=486030",
+     "title": "Let Them Drink, ‘Abi M’lernt Torah Ohr!’",
+     "url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+     "date": "Sat, 05 Dec 2026 22:21:00 +0000",
+     "blurb": "Having heard that the chassidim in Dokshitz gather to learn Torah Ohr while drinking 'punch liquor,' the Rebbe Maharash objected. But the next time R. Areh Dokshitzer came for yechidus , the Rebbe told him to resume.",
+     "first_seen": "2026-12-06T12:59:24+00:00"
+    },
     {
      "id": "https://anash.org/?p=1143120",
      "title": "Oregon’s Statewide Farbrengen Had Something Special for the Kids",
@@ -4955,8 +5038,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 6,
-   "last_success_at": "2026-12-05T16:27:25+00:00"
+   "total": 5,
+   "last_success_at": "2026-12-06T12:59:24+00:00"
   },
   {
    "id": "collive",
@@ -4969,7 +5052,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:27+00:00",
+   "checked_at": "2026-12-06T12:59:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4986,7 +5069,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:27+00:00",
+   "checked_at": "2026-12-06T12:59:25+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5003,7 +5086,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:27+00:00",
+   "checked_at": "2026-12-06T12:59:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5085,8 +5168,8 @@
      "first_seen": "2026-11-17T13:04:12+00:00"
     }
    ],
-   "total": 18,
-   "last_success_at": "2026-12-05T16:27:27+00:00"
+   "total": 17,
+   "last_success_at": "2026-12-06T12:59:25+00:00"
   },
   {
    "id": "abc770",
@@ -5099,7 +5182,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:28+00:00",
+   "checked_at": "2026-12-06T12:59:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5145,7 +5228,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-05T16:27:28+00:00"
+   "last_success_at": "2026-12-06T12:59:27+00:00"
   },
   {
    "id": "kehot",
@@ -5158,7 +5241,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-05T16:27:31+00:00",
+   "checked_at": "2026-12-06T12:59:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6068,7 +6151,7 @@
     }
    ],
    "total": 197,
-   "last_success_at": "2026-12-05T16:27:31+00:00"
+   "last_success_at": "2026-12-06T12:59:29+00:00"
   }
  ],
  "browser_checks": {
@@ -6457,7 +6540,7 @@
    "last_attempt_at": "2026-11-04T06:53:04+00:00"
   },
   "sie_weekly": {
-   "checked_at": "2026-12-05T16:30:00+00:00",
+   "checked_at": "2026-12-06T13:15:00+00:00",
    "items": [
     {
      "title": "SIE Weekly · Noach · Likkutei Sichos Volume 3",
@@ -6558,9 +6641,19 @@
      "sections": [
       "whatsnew"
      ]
+    },
+    {
+     "title": "SIE Weekly · Mikeitz · Likkutei Sichos Volume 3",
+     "url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "lang": "en",
+     "first_seen": "2026-12-06T12:58:54+00:00",
+     "genre": "תרגום שיחה",
+     "sections": [
+      "whatsnew"
+     ]
     }
    ],
-   "note": "נפתחה החוברת החדשה: חנוכה (30 עמ׳, שתי שיחות: חנוכה א׳ מש״פ וישב תשכ״ב, חנוכה ב׳ מליל ה׳ דחנוכה ושבת מקץ (זאת חנוכה) תש״כ); שער ה־PDF מאמת את הפרטים."
+   "note": "נפתחה החוברת החדשה: מקץ (16 עמ׳, לקוטי שיחות חלק ג׳ עמ׳ 819–822, משיחת ש״פ וישב תש״ך, עם המקור ביידיש); שער ה־PDF מאמת את הפרטים."
   },
   "hiskashrus": {
    "checked_at": "2026-10-30T07:03:39+00:00",
