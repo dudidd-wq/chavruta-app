@@ -2651,5 +2651,104 @@
     "why": "סיפור על מענה של הרבי לבחור; זיכרונות וסיפורים אינם נכנסים למדור, והפריט אינו עוסק במאמר, שיחה או מכתב מסוים.",
     "source_url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
     "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "63b256f5f013da7b": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחה לפרשת מקץ מלקוטי שיחות חלק ג׳ (עמ׳ 819–822) במסגרת SIE Weekly, לצד המקור ביידיש; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "f05ac52139664ee6": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת מקץ של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 63b256f5f013da7b.",
+    "duplicate_of": "63b256f5f013da7b",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "6d042fd93689212d": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לשיחת מקץ (חנוכה) תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע הועלה ב־12.2025), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "49c1f3cf504096b0": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור חסידי (The Weekly Farbrengen) על ר׳ אהרן מדוקשיץ והמהר״ש; סיפורים וזיכרונות אינם נכנסים למדור, והפריט אינו מבאר מאמר, שיחה או מכתב מסוים. הדף נפתח.",
+    "source_url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "ed180757b0e64c70": {
+    "cls": "לא רלוונטי",
+    "why": "ספר ילדים מאויר לחנוכה (סיפור על טנק מבצעים); אינו מקור או ביאור של מאמר/שיחה/מכתב. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EC-MITZTLUC",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "d71d906ba9f3ceb1": {
+    "cls": "כפול",
+    "why": "גיליון בני היכלא #7 לכסלו תשפ״ז, אותו פרסום שכבר נכנס למדור ב־23.11 לפי כתבת Anash (מפתח a9fd1dc8cad9251f). דף המוצר נפתח (186 עמ׳, עברית).",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HO-BNEIH7",
+    "checked_at": "2026-12-07T13:20:00+00:00",
+    "duplicate_of": "a9fd1dc8cad9251f"
+  },
+  "cd863d8e0630a143": {
+    "cls": "לא רלוונטי",
+    "why": "ספר אישי־השראתי (מסע אישי של המחבר); אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-LITTBBF",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "c20deb9337086e3c": {
+    "cls": "לא רלוונטי",
+    "why": "קובץ סיפורים, אמרות וזיכרונות מליובאוויטש של פעם (Wellsprings Press); זיכרונות וסיפורים אינם נכנסים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-ASIH",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "8d0e151665d4578e": {
+    "cls": "ישן",
+    "why": "קונטרס סיום והכנסת ספר תורה של הרבי — הוצאה מחודשת של קונטרס קה״ת שחולק בכ״ז חשון תשנ״ב (מאמרים להבין ענין כתיבת ס״ת תש״ל ופדה בשלום תשמ״א); אין בדף המוצר טענה לתוכן חדש. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-SIYU",
+    "checked_at": "2026-12-07T13:20:00+00:00",
+    "previous_url": "https://www.hebrewbooks.org/40520"
+  },
+  "6cc5d2c31fdc6bbe": {
+    "cls": "לא רלוונטי",
+    "why": "ספר על מבנה האישיות (A Guide for the Entangled, כרך 2); אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EM-TENK",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "239f04227f5a9c96": {
+    "cls": "לא רלוונטי",
+    "why": "חוברת קומיקס היסטורית על האחים מסלאוויטא; סיפור, לא מקור או ביאור. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EJ-INKAI",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "20b29efab0b35464": {
+    "cls": "לא רלוונטי",
+    "why": "ספר הדרכה לאישה היהודית עם סיפורים אישיים ועצות מעשיות; אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-FALL",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "1b4c254181d13fd5": {
+    "cls": "לא רלוונטי",
+    "why": "מדריך הלכתי ל־39 המלאכות; ספר הלכה, לא מקור או ביאור של מאמר/שיחה/מכתב. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EL-LEKOSK",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "05a3a50d9666a2c4": {
+    "cls": "לא רלוונטי",
+    "why": "סיפורים מהמשפיע ר׳ מענדל פוטרפאס לנוער; סיפורים אינם נכנסים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EY-MASHRMF",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "3825cb5bf2222988": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על חמש התוועדויות בווינה לכבוד י״ט כסלו; חדשות והתוועדויות אינן נכנסות. הדף נפתח.",
+    "source_url": "https://anash.org/vienna-hosted-crown-heights-rabbi-for-five-farbrengens/",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "04652d882ebe5532": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על כינוס 2,000 חברי כוללי תפארת זקנים לפני חנוכה; חדשות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/2000-seniors-celebrate-growth-of-the-rebbes-kolel-network/",
+    "checked_at": "2026-12-07T13:20:00+00:00"
   }
 }
