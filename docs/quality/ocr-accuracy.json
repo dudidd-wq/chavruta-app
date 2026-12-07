@@ -66,24 +66,23 @@
   "haggadah-shel-pesach": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.68, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.7689,
-    "order": 0.3094,
+    "complete": 0.0957,
+    "order": 0.0,
     "samples": 4,
-    "word_err": 0.1849,
+    "word_err": 0.9697,
     "words": 2068
    },
    "reasons": [
-    "word_err=0.185>0.05",
-    "order=0.309>0.08",
-    "complete=0.769<0.85"
+    "word_err=0.970>0.05",
+    "complete=0.096<0.85"
    ],
    "ref": "f5b5046761",
-   "v": "c50dc983c9",
+   "v": "e140ebf870",
    "verdict": "would-be-scan",
    "worst": [
-    "haggadah-shel-pesach__f4",
+    "haggadah-shel-pesach__f2",
     "haggadah-shel-pesach__f3",
-    "haggadah-shel-pesach__f1"
+    "haggadah-shel-pesach__f4"
    ]
   },
   "hayom-yom": {
@@ -1215,40 +1214,40 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.92, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9931,
-    "order": 0.003,
+    "order": 0.0029,
     "samples": 20,
-    "word_err": 0.0331,
+    "word_err": 0.0097,
     "words": 5501
    },
    "reasons": [],
    "ref": "ed8263574b",
-   "v": "ee53bb9bc3",
-   "verdict": "warn",
+   "v": "59ea101644",
+   "verdict": "text",
    "worst": [
     "sefer-hazichronot__f16",
-    "sefer-hazichronot__f6",
-    "sefer-hazichronot__f17"
+    "sefer-hazichronot__f18",
+    "sefer-hazichronot__f8"
    ]
   },
   "sefer-hazichronot-yiddish": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.78, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.9819,
-    "order": 0.0239,
+    "complete": 0.9596,
+    "order": 0.0146,
     "samples": 20,
-    "word_err": 0.1227,
+    "word_err": 0.0829,
     "words": 8068
    },
    "reasons": [
-    "word_err=0.123>0.05"
+    "word_err=0.083>0.05"
    ],
    "ref": "fddefe342c",
-   "v": "ee2dfbc1eb",
+   "v": "1c14d0169f",
    "verdict": "would-be-scan",
    "worst": [
+    "sefer-hazichronot-yiddish__f8",
     "sefer-hazichronot-yiddish__f12",
-    "sefer-hazichronot-yiddish__f2",
-    "sefer-hazichronot-yiddish__f17"
+    "sefer-hazichronot-yiddish__f10"
    ]
   },
   "shaar-hagilgulim": {

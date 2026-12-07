@@ -1144,43 +1144,43 @@
   },
   "sefer-hazichronot": {
    "metrics": {
-    "badfin": 0.0022,
-    "badpages": 0.1425,
+    "badfin": 0.0012,
+    "badpages": 0.12,
     "dup": 0.0,
-    "junk": 0.0004,
+    "junk": 0.0003,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.1733,
-    "shortlines": 0.5263,
-    "sub": 0.0107,
-    "unk": 0.0745
+    "score": 0.1519,
+    "shortlines": 0.0479,
+    "sub": 0.0097,
+    "unk": 0.0691
    },
    "reasons": [
-    "score=0.173>=0.15"
+    "score=0.152>=0.15"
    ],
-   "status": "fail",
-   "v": "ee53bb9bc3"
+   "status": "pass",
+   "v": "59ea101644"
   },
   "sefer-hazichronot-yiddish": {
    "metrics": {
-    "badfin": 0.0042,
-    "badpages": 0.89,
+    "badfin": 0.0045,
+    "badpages": 0.48,
     "dup": 0.0,
-    "junk": 0.0063,
-    "latin": 0.0,
+    "junk": 0.0011,
+    "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.662,
-    "shortlines": 0.0697,
-    "sub": 0.024,
-    "unk": 0.1418
+    "score": 0.3683,
+    "shortlines": 0.0316,
+    "sub": 0.0044,
+    "unk": 0.1059
    },
    "reasons": [
-    "unk=0.142>=0.1",
-    "badpages=0.890>=0.25",
-    "score=0.662>=0.15"
+    "unk=0.106>=0.1",
+    "badpages=0.480>=0.25",
+    "score=0.368>=0.15"
    ],
    "status": "fail",
-   "v": "ee2dfbc1eb"
+   "v": "1c14d0169f"
   },
   "sefer-yetzirah": {
    "metrics": {
@@ -1803,5 +1803,7 @@
   "score": 0.15,
   "unk": 0.1
  },
- "waivers": {}
+ "waivers": {
+  "sefer-hazichronot": "חריגה מאושרת בידי דודי, 2026-12-07 (t444u), אחרי בדיקה מול הסריקות: ציון 0.1519 מול סף 0.15; 15/15 עמודי מדגם תואמים לסריקה; שער דיוק word_err=0.0097 (פסיקה: טקסט). ראו docs/quality/ocr-accuracy-decisions.json."
+ }
 }
