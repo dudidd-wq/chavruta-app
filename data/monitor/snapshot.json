@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:03:07+00:00",
+ "generated_at": "2026-12-08T13:12:41+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-08T13:01:09+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:09+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-08T13:01:09+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-08T13:01:09+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,8 +82,8 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:09+00:00",
-   "status": "error",
+   "checked_at": "2026-12-08T13:11:18+00:00",
+   "status": "ok",
    "new": [],
    "latest": [
     {
@@ -102,9 +102,7 @@
     }
    ],
    "total": 132,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kehot.org', port=443): Max retries exceeded with url: /Kuntreisim (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kehot.",
-   "last_success_at": "2026-12-07T16:41:49+00:00",
-   "retained": true
+   "last_success_at": "2026-12-08T13:11:18+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -117,7 +115,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-08T13:01:34+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -135,12 +133,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:34+00:00",
+   "checked_at": "2026-12-08T13:11:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-08T13:01:34+00:00"
+   "last_success_at": "2026-12-08T13:11:18+00:00"
   },
   {
    "id": "chassidut_org",
@@ -154,12 +152,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:35+00:00",
+   "checked_at": "2026-12-08T13:11:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-08T13:01:35+00:00"
+   "last_success_at": "2026-12-08T13:11:19+00:00"
   },
   {
    "id": "biurim",
@@ -173,7 +171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:36+00:00",
+   "checked_at": "2026-12-08T13:11:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -227,7 +225,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:01:36+00:00"
+   "last_success_at": "2026-12-08T13:11:21+00:00"
   },
   {
    "id": "hm_monsey",
@@ -241,18 +239,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:38+00:00",
+   "checked_at": "2026-12-08T13:11:23+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10178",
-     "title": "תורה אור: ד”ה ת”ר מצות נר חנוכה [קטע ד”ה והנה ענין העלת המדות]  – הרב חיים שלום דייטש (כו כסלו תשפז)",
-     "url": "https://heichalmenachemmonsey.org/26_kislev_5787/",
-     "date": "Sun, 06 Dec 2026 22:53:54 +0000",
-     "blurb": "תורה אור – מקץ, דף 66 במסגרת שיעורו השבועי – בשידור חי – כל יום ראשון 2:15-1:15 אחה”צ להורדת המאמר לחצו כאן",
-     "first_seen": "2026-12-08T13:01:38+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://heichalmenachemmonsey.org/?p=10178",
@@ -376,7 +365,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:01:38+00:00"
+   "last_success_at": "2026-12-08T13:11:23+00:00"
   },
   {
    "id": "hiskashrus",
@@ -390,7 +379,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:41+00:00",
+   "checked_at": "2026-12-08T13:11:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -473,7 +462,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:01:41+00:00"
+   "last_success_at": "2026-12-08T13:11:25+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -487,7 +476,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:42+00:00",
+   "checked_at": "2026-12-08T13:11:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -717,7 +706,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-08T13:01:42+00:00"
+   "last_success_at": "2026-12-08T13:11:27+00:00"
   },
   {
    "id": "chabadzoom",
@@ -731,7 +720,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:47+00:00",
+   "checked_at": "2026-12-08T13:11:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -954,7 +943,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-08T13:01:47+00:00"
+   "last_success_at": "2026-12-08T13:11:30+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -968,7 +957,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:49+00:00",
+   "checked_at": "2026-12-08T13:11:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -981,7 +970,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-08T13:01:49+00:00"
+   "last_success_at": "2026-12-08T13:11:32+00:00"
   },
   {
    "id": "avita",
@@ -995,7 +984,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:51+00:00",
+   "checked_at": "2026-12-08T13:11:34+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1013,7 +1002,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:51+00:00",
+   "checked_at": "2026-12-08T13:11:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1035,7 +1024,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-08T13:01:51+00:00"
+   "last_success_at": "2026-12-08T13:11:34+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1049,7 +1038,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:53+00:00",
+   "checked_at": "2026-12-08T13:11:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1247,7 +1236,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:01:53+00:00"
+   "last_success_at": "2026-12-08T13:11:36+00:00"
   },
   {
    "id": "soulwords",
@@ -1261,7 +1250,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:55+00:00",
+   "checked_at": "2026-12-08T13:11:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1331,7 +1320,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-08T13:01:55+00:00"
+   "last_success_at": "2026-12-08T13:11:37+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1345,7 +1334,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:58+00:00",
+   "checked_at": "2026-12-08T13:11:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1456,7 +1445,7 @@
     }
    ],
    "total": 123,
-   "last_success_at": "2026-12-08T13:01:58+00:00"
+   "last_success_at": "2026-12-08T13:11:38+00:00"
   },
   {
    "id": "pls",
@@ -1470,7 +1459,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:01:59+00:00",
+   "checked_at": "2026-12-08T13:11:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1668,7 +1657,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-08T13:01:59+00:00"
+   "last_success_at": "2026-12-08T13:11:40+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1682,7 +1671,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:03+00:00",
+   "checked_at": "2026-12-08T13:11:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1716,7 +1705,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-08T13:02:03+00:00"
+   "last_success_at": "2026-12-08T13:11:43+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1730,7 +1719,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:04+00:00",
+   "checked_at": "2026-12-08T13:11:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1820,7 +1809,7 @@
     }
    ],
    "total": 123,
-   "last_success_at": "2026-12-08T13:02:04+00:00"
+   "last_success_at": "2026-12-08T13:11:44+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1834,26 +1823,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:06+00:00",
+   "checked_at": "2026-12-08T13:11:45+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.theyeshiva.net/item/10047",
-     "title": "Day #4: When Heaven Needed a Plumber - Chanukah 5787 - a Video a Day",
-     "url": "https://www.theyeshiva.net/item/10047",
-     "date": "Mon, 7 Dec 2026 15:00:00 -0500",
-     "blurb": "You Don't Have to Know How to Solve the Entire Problem. Just Do Your Part",
-     "first_seen": "2026-12-08T13:02:06+00:00"
-    },
-    {
-     "id": "https://www.theyeshiva.net/item/10043",
-     "title": "When Even Hell Can't Help and Everything I Called Me Has to Go - Monday: Maamar Yafeh Sha'ah Achas #12",
-     "url": "https://www.theyeshiva.net/item/10043",
-     "date": "Mon, 7 Dec 2026 08:00:00 -0500",
-     "blurb": "Who Will Hold Me When Everything Unravels and There Is Nothing Left? What happens when the very “I” has been replace by fakeness? He described the experience of “Kaf Hakela.” I built a fake sense of I. Not just my emotions were hijacked; my very I is a fake. My very I has become a lie. I’m a junky for fake energy. Then I touch the edge of myself, the edge of existence, and my entire I evaporates into thin air; I am forced to give it up because it becomes unbearable. The pain destroys the very definition of self I had, and I give it up. And then, paradoxically, I can be newborn. G-d can reinvent me. In Class 12 of Yafeh Sha’ah Achas , Rabbi YY Jacobson brings the Mitteler Rebbe’s teaching into a conversation about narcissistic personality disorder, addiction, and dissociation. A person can spend years moving from one craving to the next because the next pursuit is the only place they know how to find energy. Beneath the activity, there may be no anxiety they can feel, no shame they can name, no grief they can reach. The self they built to survive has become the only self they recognize. This is the startling meaning of “even hell can’t help.” If Gehenom is the experience of finally feeling what you spent a lifetime avoiding, how can it reach you when you have lost access to the part of you that can feel? The Mitteler Rebbe gives us the unsettling image of a soul burned to ashes. Sometimes life becomes unbearable, and the identity that kept a person going can no longer carry th",
-     "first_seen": "2026-12-08T13:02:06+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.theyeshiva.net/item/10047",
@@ -2137,7 +2109,7 @@
     }
    ],
    "total": 1573,
-   "last_success_at": "2026-12-08T13:02:06+00:00"
+   "last_success_at": "2026-12-08T13:11:45+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2151,7 +2123,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:09+00:00",
+   "checked_at": "2026-12-08T13:11:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2661,7 +2633,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-08T13:02:09+00:00"
+   "last_success_at": "2026-12-08T13:11:48+00:00"
   },
   {
    "id": "neirot",
@@ -2675,7 +2647,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:09+00:00",
+   "checked_at": "2026-12-08T13:11:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2737,7 +2709,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:02:09+00:00"
+   "last_success_at": "2026-12-08T13:11:49+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2751,7 +2723,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:12+00:00",
+   "checked_at": "2026-12-08T13:11:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2845,7 +2817,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-08T13:02:12+00:00"
+   "last_success_at": "2026-12-08T13:11:59+00:00"
   },
   {
    "id": "melukat",
@@ -2859,7 +2831,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:14+00:00",
+   "checked_at": "2026-12-08T13:12:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2921,7 +2893,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-08T13:02:14+00:00"
+   "last_success_at": "2026-12-08T13:12:00+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2935,7 +2907,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:16+00:00",
+   "checked_at": "2026-12-08T13:12:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3333,7 +3305,7 @@
     }
    ],
    "total": 384,
-   "last_success_at": "2026-12-08T13:02:16+00:00"
+   "last_success_at": "2026-12-08T13:12:01+00:00"
   },
   {
    "id": "wellsprings",
@@ -3347,7 +3319,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:17+00:00",
+   "checked_at": "2026-12-08T13:12:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3393,7 +3365,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-08T13:02:17+00:00"
+   "last_success_at": "2026-12-08T13:12:03+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3407,18 +3379,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:18+00:00",
+   "checked_at": "2026-12-08T13:12:03+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.8",
-     "title": "יום ג' פ' מקץ, כ\"ח כסלו – יום ד' דחנוכה, ה'תשפ\"ז",
-     "url": "",
-     "date": "Tue, 08 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן חידושו של נס השמן דחנוכה על נס דומה שהי' אצל שרה (ורבקה) ש\" היו הנרות דולקות מערב שבת לערב שבת \": אצל שרה הי' הנס – הוספה איכותי בכח שמן, שהשמן לא נשרף כ\"כ מהר . ובנוגע לנס חנוכה מצינו כמה ביאורים: 1) גם שם הי' הנס שניתוסף באיכות השמן – שכל יום נשרף רק שמינית (ולפי\"ז זה אותו סוג נס שאצל שרה, אלא שבחנוכה זה הי' לח' ימים ולא ז'). אבל ביאור זה קשה, שלפי\"ז יוצא שבז' ימי חנוכה הי' חסר השיעור של \" חצי לוג \" שנצרך להדלקת המנורה. 2) שניתוסף כל יום בכמות השמן (שמצאו כל בוקר את הפך \"מלא כבתחילה\" וכיו\"ב). וא\"ז לא מצינו אצל שרה. אבל גם ביאור זה קשה דהרי ההדלקה צ\"ל ב\"שמן זית \" ולא ב\"שמן נס \". (ויצטרכו לבאר בדוחק שמספיק שיהי' לשמן התכונות של \"שמן זית\"). 3) ולכן י\"ל שהנס חנוכה הי' נס עצום שלא מצינו דוגמתו – ב' הפכיים בבת-אחת : מצד א' הי' כליון השמן, וביחד עם זה השמן לא נחסר ! משיחת \"זאת חנוכה\" ה'תשל\"ה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=08-12-2026 Synopsis The unique quality of the miracle of oil on Chanukah , compared to a similar miracle that occurred with Sarah (and Rivkah) whose “ candles burned from one Erev Shabbos until the next ” is as follows: In Sarah’s case, the miracle was a qualitative increase in the capacity of the oil, so that it did not burn as quickly . And regarding the miracle of Chanukah, we find several explanations: (1) Here, too, the miracle was a qualitative change in the oil, so that only 1/8 of it burned each day. (According to this explanation, it was the same type of miracle as Sarah’s, except that it last for 8 days ins",
-     "first_seen": "2026-12-08T13:02:18+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.8",
@@ -3814,7 +3777,7 @@
     }
    ],
    "total": 1448,
-   "last_success_at": "2026-12-08T13:02:18+00:00"
+   "last_success_at": "2026-12-08T13:12:03+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3828,7 +3791,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:25+00:00",
+   "checked_at": "2026-12-08T13:12:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3841,7 +3804,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-08T13:02:25+00:00"
+   "last_success_at": "2026-12-08T13:12:08+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3855,7 +3818,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:26+00:00",
+   "checked_at": "2026-12-08T13:12:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3882,7 +3845,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-08T13:02:26+00:00"
+   "last_success_at": "2026-12-08T13:12:09+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3895,7 +3858,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:27+00:00",
+   "checked_at": "2026-12-08T13:12:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3912,7 +3875,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:27+00:00",
+   "checked_at": "2026-12-08T13:12:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3929,7 +3892,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:27+00:00",
+   "checked_at": "2026-12-08T13:12:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3956,7 +3919,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-08T13:02:27+00:00"
+   "last_success_at": "2026-12-08T13:12:10+00:00"
   },
   {
    "id": "lchaim",
@@ -3969,7 +3932,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:27+00:00",
+   "checked_at": "2026-12-08T13:12:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4052,7 +4015,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:02:27+00:00"
+   "last_success_at": "2026-12-08T13:12:11+00:00"
   },
   {
    "id": "one_point",
@@ -4065,7 +4028,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:29+00:00",
+   "checked_at": "2026-12-08T13:12:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4106,7 +4069,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:02:29+00:00"
+   "last_success_at": "2026-12-08T13:12:12+00:00"
   },
   {
    "id": "derher",
@@ -4119,7 +4082,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:30+00:00",
+   "checked_at": "2026-12-08T13:12:13+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4136,7 +4099,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:30+00:00",
+   "checked_at": "2026-12-08T13:12:13+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4153,7 +4116,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:30+00:00",
+   "checked_at": "2026-12-08T13:12:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4257,7 +4220,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-08T13:02:30+00:00"
+   "last_success_at": "2026-12-08T13:12:13+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4270,7 +4233,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:30+00:00",
+   "checked_at": "2026-12-08T13:12:16+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4287,7 +4250,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:30+00:00",
+   "checked_at": "2026-12-08T13:12:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4349,7 +4312,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-08T13:02:30+00:00"
+   "last_success_at": "2026-12-08T13:12:16+00:00"
   },
   {
    "id": "anash",
@@ -4362,26 +4325,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:31+00:00",
+   "checked_at": "2026-12-08T13:12:17+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1143176",
-     "title": "Chassidus Celebrations Spread Across the Jewish Spectrum",
-     "url": "https://anash.org/chassidus-celebrations-spread-across-the-jewish-spectrum/",
-     "date": "Mon, 07 Dec 2026 22:59:19 +0000",
-     "blurb": "Across a wide range of Jewish communities, Yud Tes Kislev was marked with events, gatherings and farbrengens, bringing together Yidden from different backgrounds and sectors to celebrate the Rosh Hashanah of Chassidus.",
-     "first_seen": "2026-12-08T13:02:31+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1142072",
-     "title": "New Initiative Brings the Rebbe’s English Letters to WhatsApp",
-     "url": "https://anash.org/new-initiative-brings-the-rebbes-english-letters-to-whatsapp/",
-     "date": "Mon, 07 Dec 2026 17:05:00 +0000",
-     "blurb": "A new WhatsApp group launched by R' Yechiel Kalmenson on Yud-Tes Kislev is bringing one of the Rebbe's new English letters to listeners every day, read aloud in a short voice note.",
-     "first_seen": "2026-12-08T13:02:31+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1143176",
@@ -5177,7 +5123,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-08T13:02:31+00:00"
+   "last_success_at": "2026-12-08T13:12:17+00:00"
   },
   {
    "id": "collive",
@@ -5190,7 +5136,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:32+00:00",
+   "checked_at": "2026-12-08T13:12:18+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5207,7 +5153,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:32+00:00",
+   "checked_at": "2026-12-08T13:12:18+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5224,7 +5170,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:32+00:00",
+   "checked_at": "2026-12-08T13:12:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5307,7 +5253,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-08T13:02:32+00:00"
+   "last_success_at": "2026-12-08T13:12:18+00:00"
   },
   {
    "id": "abc770",
@@ -5320,7 +5266,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:34+00:00",
+   "checked_at": "2026-12-08T13:12:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5366,7 +5312,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-08T13:02:34+00:00"
+   "last_success_at": "2026-12-08T13:12:20+00:00"
   },
   {
    "id": "kehot",
@@ -5379,7 +5325,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-08T13:02:36+00:00",
+   "checked_at": "2026-12-08T13:12:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6369,7 +6315,7 @@
     }
    ],
    "total": 207,
-   "last_success_at": "2026-12-08T13:02:36+00:00"
+   "last_success_at": "2026-12-08T13:12:22+00:00"
   }
  ],
  "browser_checks": {
