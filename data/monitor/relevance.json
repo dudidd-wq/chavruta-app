@@ -2750,5 +2750,23 @@
     "why": "כתבת חדשות על כינוס 2,000 חברי כוללי תפארת זקנים לפני חנוכה; חדשות ואירועים אינם נכנסים. הדף נפתח.",
     "source_url": "https://anash.org/2000-seniors-celebrate-growth-of-the-rebbes-kolel-network/",
     "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "69ebfa8dd398d0a9": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על התוועדויות ואירועי י״ט כסלו בקהילות שונות; אינה פרסום כתוב של מאמר או ביאור. העמוד נפתח.",
+    "source_url": "https://anash.org/chassidus-celebrations-spread-across-the-jewish-spectrum/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
+  },
+  "67e11d22af0679ab": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על קבוצת WhatsApp שמקריאה מכתבים באנגלית בהודעות קוליות; הקלטה ויוזמת הפצה, לא פרסום כתוב חדש (סדרת המכתבים עצמה כבר במדור). העמוד נפתח.",
+    "source_url": "https://anash.org/new-initiative-brings-the-rebbes-english-letters-to-whatsapp/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
+  },
+  "1f387ccb884c92c7": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לקונטרס חנוכה תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע הועלה ב־12.2025), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/07/18-kuntres-chanukah-5752-2/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
   }
 }

@@ -1,18 +1,19 @@
 {
- "generated": "2026-12-07T16:43:02+00:00",
- "items": 45,
- "pending": 1,
+ "generated": "2026-12-08T13:03:07+00:00",
+ "items": 44,
+ "pending": 0,
  "counts": {
   "manual": 7,
   "browser": 6,
-  "ok": 35
+  "error": 1,
+  "ok": 34
  },
  "sources": [
   {
    "id": "chabadlibrary",
    "name": "ספריית חב״ד",
    "status": "manual",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:09+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -20,7 +21,7 @@
    "id": "lahak",
    "name": "לה״ק — ועד הנחות בלשון הקודש",
    "status": "browser",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:09+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -28,7 +29,7 @@
    "id": "chassidutbehirah",
    "name": "חסידות בהירה",
    "status": "manual",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:09+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -36,23 +37,23 @@
    "id": "hebrewbooks",
    "name": "היברובוקס",
    "status": "manual",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:09+00:00",
    "lastSuccess": "",
    "retained": false
   },
   {
    "id": "kehot_kuntreisim",
    "name": "הוצאת קה״ת (קונטרסים)",
-   "status": "ok",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "status": "error",
+   "checked": "2026-12-08T13:01:09+00:00",
    "lastSuccess": "2026-12-07T16:41:49+00:00",
-   "retained": false
+   "retained": true
   },
   {
    "id": "chabadlibrarybooks",
    "name": "ספריית חב״ד ספרים",
    "status": "manual",
-   "checked": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:34+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -60,71 +61,71 @@
    "id": "maamarim_com",
    "name": "מאמרים — The Rebbe's Maamarim",
    "status": "ok",
-   "checked": "2026-12-07T16:41:49+00:00",
-   "lastSuccess": "2026-12-07T16:41:49+00:00",
+   "checked": "2026-12-08T13:01:34+00:00",
+   "lastSuccess": "2026-12-08T13:01:34+00:00",
    "retained": false
   },
   {
    "id": "chassidut_org",
    "name": "סיכום מאמרי הרבי",
    "status": "ok",
-   "checked": "2026-12-07T16:41:50+00:00",
-   "lastSuccess": "2026-12-07T16:41:50+00:00",
+   "checked": "2026-12-08T13:01:35+00:00",
+   "lastSuccess": "2026-12-08T13:01:35+00:00",
    "retained": false
   },
   {
    "id": "biurim",
    "name": "ביאורים במאמרי רבינו",
    "status": "ok",
-   "checked": "2026-12-07T16:41:52+00:00",
-   "lastSuccess": "2026-12-07T16:41:52+00:00",
+   "checked": "2026-12-08T13:01:36+00:00",
+   "lastSuccess": "2026-12-08T13:01:36+00:00",
    "retained": false
   },
   {
    "id": "hm_monsey",
    "name": "היכל מנחם מונסי",
    "status": "ok",
-   "checked": "2026-12-07T16:41:53+00:00",
-   "lastSuccess": "2026-12-07T16:41:53+00:00",
+   "checked": "2026-12-08T13:01:38+00:00",
+   "lastSuccess": "2026-12-08T13:01:38+00:00",
    "retained": false
   },
   {
    "id": "hiskashrus",
    "name": "התקשרות",
    "status": "ok",
-   "checked": "2026-12-07T16:41:55+00:00",
-   "lastSuccess": "2026-12-07T16:41:55+00:00",
+   "checked": "2026-12-08T13:01:41+00:00",
+   "lastSuccess": "2026-12-08T13:01:41+00:00",
    "retained": false
   },
   {
    "id": "lichyot_chassidus",
    "name": "לחיות חסידות — הרב אשר פרקש",
    "status": "ok",
-   "checked": "2026-12-07T16:41:57+00:00",
-   "lastSuccess": "2026-12-07T16:41:57+00:00",
+   "checked": "2026-12-08T13:01:42+00:00",
+   "lastSuccess": "2026-12-08T13:01:42+00:00",
    "retained": false
   },
   {
    "id": "chabadzoom",
    "name": "חב״ד זום",
    "status": "ok",
-   "checked": "2026-12-07T16:41:59+00:00",
-   "lastSuccess": "2026-12-07T16:41:59+00:00",
+   "checked": "2026-12-08T13:01:47+00:00",
+   "lastSuccess": "2026-12-08T13:01:47+00:00",
    "retained": false
   },
   {
    "id": "kovtzimdrive",
    "name": "KovtzimDrive",
    "status": "ok",
-   "checked": "2026-12-07T16:42:01+00:00",
-   "lastSuccess": "2026-12-07T16:42:01+00:00",
+   "checked": "2026-12-08T13:01:49+00:00",
+   "lastSuccess": "2026-12-08T13:01:49+00:00",
    "retained": false
   },
   {
    "id": "avita",
    "name": "אביטה",
    "status": "manual",
-   "checked": "2026-12-07T16:42:03+00:00",
+   "checked": "2026-12-08T13:01:51+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -132,143 +133,143 @@
    "id": "plt",
    "name": "Project Likkutei Torah",
    "status": "ok",
-   "checked": "2026-12-07T16:42:03+00:00",
-   "lastSuccess": "2026-12-07T16:42:03+00:00",
+   "checked": "2026-12-08T13:01:51+00:00",
+   "lastSuccess": "2026-12-08T13:01:51+00:00",
    "retained": false
   },
   {
    "id": "dvarmalchus770",
    "name": "Dvar Malchus 770",
    "status": "ok",
-   "checked": "2026-12-07T16:42:05+00:00",
-   "lastSuccess": "2026-12-07T16:42:05+00:00",
+   "checked": "2026-12-08T13:01:53+00:00",
+   "lastSuccess": "2026-12-08T13:01:53+00:00",
    "retained": false
   },
   {
    "id": "soulwords",
    "name": "SoulWords",
    "status": "ok",
-   "checked": "2026-12-07T16:42:06+00:00",
-   "lastSuccess": "2026-12-07T16:42:06+00:00",
+   "checked": "2026-12-08T13:01:55+00:00",
+   "lastSuccess": "2026-12-08T13:01:55+00:00",
    "retained": false
   },
   {
    "id": "sie_weekly",
    "name": "SIE Weekly",
    "status": "ok",
-   "checked": "2026-12-07T16:42:08+00:00",
-   "lastSuccess": "2026-12-07T16:42:08+00:00",
+   "checked": "2026-12-08T13:01:58+00:00",
+   "lastSuccess": "2026-12-08T13:01:58+00:00",
    "retained": false
   },
   {
    "id": "pls",
    "name": "Project Likkutei Sichos",
    "status": "ok",
-   "checked": "2026-12-07T16:42:09+00:00",
-   "lastSuccess": "2026-12-07T16:42:09+00:00",
+   "checked": "2026-12-08T13:01:59+00:00",
+   "lastSuccess": "2026-12-08T13:01:59+00:00",
    "retained": false
   },
   {
    "id": "chayenu_ls",
    "name": "Chayenu — לקוטי שיחות",
    "status": "ok",
-   "checked": "2026-12-07T16:42:11+00:00",
-   "lastSuccess": "2026-12-07T16:42:11+00:00",
+   "checked": "2026-12-08T13:02:03+00:00",
+   "lastSuccess": "2026-12-08T13:02:03+00:00",
    "retained": false
   },
   {
    "id": "weekly_sicha",
    "name": "The Weekly Sicha",
    "status": "ok",
-   "checked": "2026-12-07T16:42:12+00:00",
-   "lastSuccess": "2026-12-07T16:42:12+00:00",
+   "checked": "2026-12-08T13:02:04+00:00",
+   "lastSuccess": "2026-12-08T13:02:04+00:00",
    "retained": false
   },
   {
    "id": "theyeshiva",
    "name": "TheYeshiva.net",
    "status": "ok",
-   "checked": "2026-12-07T16:42:13+00:00",
-   "lastSuccess": "2026-12-07T16:42:13+00:00",
+   "checked": "2026-12-08T13:02:06+00:00",
+   "lastSuccess": "2026-12-08T13:02:06+00:00",
    "retained": false
   },
   {
    "id": "chassidus_applied",
    "name": "Chassidus Applied",
    "status": "ok",
-   "checked": "2026-12-07T16:42:16+00:00",
-   "lastSuccess": "2026-12-07T16:42:16+00:00",
+   "checked": "2026-12-08T13:02:09+00:00",
+   "lastSuccess": "2026-12-08T13:02:09+00:00",
    "retained": false
   },
   {
    "id": "neirot",
    "name": "Neirot",
    "status": "ok",
-   "checked": "2026-12-07T16:42:16+00:00",
-   "lastSuccess": "2026-12-07T16:42:16+00:00",
+   "checked": "2026-12-08T13:02:09+00:00",
+   "lastSuccess": "2026-12-08T13:02:09+00:00",
    "retained": false
   },
   {
    "id": "chassidus_explained",
    "name": "Chassidus Explained",
    "status": "ok",
-   "checked": "2026-12-07T16:42:19+00:00",
-   "lastSuccess": "2026-12-07T16:42:19+00:00",
+   "checked": "2026-12-08T13:02:12+00:00",
+   "lastSuccess": "2026-12-08T13:02:12+00:00",
    "retained": false
   },
   {
    "id": "melukat",
    "name": "Project Melukat",
    "status": "ok",
-   "checked": "2026-12-07T16:42:20+00:00",
-   "lastSuccess": "2026-12-07T16:42:20+00:00",
+   "checked": "2026-12-08T13:02:14+00:00",
+   "lastSuccess": "2026-12-08T13:02:14+00:00",
    "retained": false
   },
   {
    "id": "daily_maamar",
    "name": "Daily Maamar",
    "status": "ok",
-   "checked": "2026-12-07T16:42:22+00:00",
-   "lastSuccess": "2026-12-07T16:42:22+00:00",
+   "checked": "2026-12-08T13:02:16+00:00",
+   "lastSuccess": "2026-12-08T13:02:16+00:00",
    "retained": false
   },
   {
    "id": "wellsprings",
    "name": "Wellsprings of Chassidus",
    "status": "ok",
-   "checked": "2026-12-07T16:42:23+00:00",
-   "lastSuccess": "2026-12-07T16:42:23+00:00",
+   "checked": "2026-12-08T13:02:17+00:00",
+   "lastSuccess": "2026-12-08T13:02:17+00:00",
    "retained": false
   },
   {
    "id": "daily_sicha",
    "name": "The Daily Sicha",
    "status": "ok",
-   "checked": "2026-12-07T16:42:24+00:00",
-   "lastSuccess": "2026-12-07T16:42:24+00:00",
+   "checked": "2026-12-08T13:02:18+00:00",
+   "lastSuccess": "2026-12-08T13:02:18+00:00",
    "retained": false
   },
   {
    "id": "learnchassidus",
    "name": "Learn Chassidus",
    "status": "ok",
-   "checked": "2026-12-07T16:42:28+00:00",
-   "lastSuccess": "2026-12-07T16:42:28+00:00",
+   "checked": "2026-12-08T13:02:25+00:00",
+   "lastSuccess": "2026-12-08T13:02:25+00:00",
    "retained": false
   },
   {
    "id": "simplychassidus",
    "name": "Simply Chassidus",
    "status": "ok",
-   "checked": "2026-12-07T16:42:29+00:00",
-   "lastSuccess": "2026-12-07T16:42:29+00:00",
+   "checked": "2026-12-08T13:02:26+00:00",
+   "lastSuccess": "2026-12-08T13:02:26+00:00",
    "retained": false
   },
   {
    "id": "alonei_chabad",
    "name": "עלוני חב״ד ישראל",
    "status": "browser",
-   "checked": "2026-12-07T16:42:30+00:00",
+   "checked": "2026-12-08T13:02:27+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -276,7 +277,7 @@
    "id": "sichas_hashavua",
    "name": "שיחת השבוע",
    "status": "browser",
-   "checked": "2026-12-07T16:42:30+00:00",
+   "checked": "2026-12-08T13:02:27+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -284,31 +285,31 @@
    "id": "lmaan_yishmeu",
    "name": "למען ישמעו",
    "status": "ok",
-   "checked": "2026-12-07T16:42:30+00:00",
-   "lastSuccess": "2026-12-07T16:42:30+00:00",
+   "checked": "2026-12-08T13:02:27+00:00",
+   "lastSuccess": "2026-12-08T13:02:27+00:00",
    "retained": false
   },
   {
    "id": "lchaim",
    "name": "L'Chaim Weekly",
    "status": "ok",
-   "checked": "2026-12-07T16:42:31+00:00",
-   "lastSuccess": "2026-12-07T16:42:31+00:00",
+   "checked": "2026-12-08T13:02:27+00:00",
+   "lastSuccess": "2026-12-08T13:02:27+00:00",
    "retained": false
   },
   {
    "id": "one_point",
    "name": "One Point",
    "status": "ok",
-   "checked": "2026-12-07T16:42:32+00:00",
-   "lastSuccess": "2026-12-07T16:42:32+00:00",
+   "checked": "2026-12-08T13:02:29+00:00",
+   "lastSuccess": "2026-12-08T13:02:29+00:00",
    "retained": false
   },
   {
    "id": "derher",
    "name": "Derher",
    "status": "browser",
-   "checked": "2026-12-07T16:42:34+00:00",
+   "checked": "2026-12-08T13:02:30+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -316,7 +317,7 @@
    "id": "beitchabad",
    "name": "בית חב״ד",
    "status": "manual",
-   "checked": "2026-12-07T16:42:34+00:00",
+   "checked": "2026-12-08T13:02:30+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -324,15 +325,15 @@
    "id": "dvarmalchus_org",
    "name": "dvarmalchus.org",
    "status": "ok",
-   "checked": "2026-12-07T16:42:34+00:00",
-   "lastSuccess": "2026-12-07T16:42:34+00:00",
+   "checked": "2026-12-08T13:02:30+00:00",
+   "lastSuccess": "2026-12-08T13:02:30+00:00",
    "retained": false
   },
   {
    "id": "maynotecha_inst",
    "name": "מכון מעיינותיך",
    "status": "manual",
-   "checked": "2026-12-07T16:42:36+00:00",
+   "checked": "2026-12-08T13:02:30+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -340,23 +341,23 @@
    "id": "chabad_org_magazine",
    "name": "Chabad.org — Torah Texts (מגזין)",
    "status": "ok",
-   "checked": "2026-12-07T16:42:36+00:00",
-   "lastSuccess": "2026-12-07T16:42:36+00:00",
+   "checked": "2026-12-08T13:02:30+00:00",
+   "lastSuccess": "2026-12-08T13:02:30+00:00",
    "retained": false
   },
   {
    "id": "anash",
    "name": "Anash.org",
    "status": "ok",
-   "checked": "2026-12-07T16:42:37+00:00",
-   "lastSuccess": "2026-12-07T16:42:37+00:00",
+   "checked": "2026-12-08T13:02:31+00:00",
+   "lastSuccess": "2026-12-08T13:02:31+00:00",
    "retained": false
   },
   {
    "id": "collive",
    "name": "COLlive",
    "status": "browser",
-   "checked": "2026-12-07T16:42:38+00:00",
+   "checked": "2026-12-08T13:02:32+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -364,7 +365,7 @@
    "id": "chabadinfo",
    "name": "חב״ד אינפו",
    "status": "browser",
-   "checked": "2026-12-07T16:42:38+00:00",
+   "checked": "2026-12-08T13:02:32+00:00",
    "lastSuccess": "",
    "retained": false
   },
@@ -372,24 +373,24 @@
    "id": "hageula",
    "name": "hageula.com — הוצאה לאור",
    "status": "ok",
-   "checked": "2026-12-07T16:42:38+00:00",
-   "lastSuccess": "2026-12-07T16:42:38+00:00",
+   "checked": "2026-12-08T13:02:32+00:00",
+   "lastSuccess": "2026-12-08T13:02:32+00:00",
    "retained": false
   },
   {
    "id": "abc770",
    "name": "abc770",
    "status": "ok",
-   "checked": "2026-12-07T16:42:40+00:00",
-   "lastSuccess": "2026-12-07T16:42:40+00:00",
+   "checked": "2026-12-08T13:02:34+00:00",
+   "lastSuccess": "2026-12-08T13:02:34+00:00",
    "retained": false
   },
   {
    "id": "kehot",
    "name": "הוצאת קה״ת (חנות)",
    "status": "ok",
-   "checked": "2026-12-07T16:42:42+00:00",
-   "lastSuccess": "2026-12-07T16:42:42+00:00",
+   "checked": "2026-12-08T13:02:36+00:00",
+   "lastSuccess": "2026-12-08T13:02:36+00:00",
    "retained": false
   }
  ]
