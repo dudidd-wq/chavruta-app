@@ -1966,4 +1966,5 @@ a.ft-cite { color: var(--accent); text-decoration: underline; text-underline-off
 .books-digital-only { margin: 2rem 0; }
 
 .ft-gate-tag { font-size: .85rem; opacity: .75; }
+.ft-acc-tag { font-size: .8rem; padding: .1rem .5rem; border-radius: 999px; border: 1px solid color-mix(in srgb, #b7791f 55%, transparent); background: color-mix(in srgb, #f6e05e 22%, transparent); }
 .ft-gate-note { margin-block: 1rem; }

@@ -6957,6 +6957,8 @@ function ftScanBind({ s, t, body, scanPane, layoutTools, stage, docLeaves, initi
   };
 
   const modes = [["text", "טקסט", "טקסט"], ["split", "טקסט וסריקה", "יחד"], ["scan", "סריקה", "סריקה"]];
+  /* שער דיוק OCR (tools/quality/ocr_accuracy.py): סדרה שהוחלט עליה acc:"warn" (2%–5% שגיאות מילה במדגם) — מציגים טקסט עם תג אזהרה */
+  if (!gated && s.acc === "warn") layoutTools.append(h("span", { class: "ft-acc-tag", role: "note", title: "בבדיקת דיוק מול הסריקה נמצאו בטקסט הזה כמה שגיאות זיהוי (2%–5% מהמילים). במקרה של ספק כדאי לבדוק בסריקה." }, "ייתכנו שגיאות זיהוי · כדאי להשוות לסריקה"));
   if (gated) layoutTools.append(h("span", { class: "ft-gate-tag", title: "הטקסט הדיגיטלי לא עבר בדיקת איכות אוטומטית" }, "סריקה בלבד · הטקסט הדיגיטלי עדיין לא מוכן"));
   else for (const [id, long, short] of modes) {
     const btn = h("button", { type: "button", class: "btn sm", "data-layout": id, "aria-pressed": "false" },
