@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:56:11+00:00",
+ "generated_at": "2026-12-10T19:41:04+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-09T17:54:58+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:54:58+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-09T17:54:58+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-09T17:54:58+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,10 +82,25 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:54:58+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "title": "חג הסוכות-שמיני עצרת – ה'תש\"ג",
+     "url": "https://www.kehot.org/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "date": "2026-12-10",
+     "first_seen": "2026-12-10T19:39:51+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "title": "חג הסוכות-שמיני עצרת – ה'תש\"ג",
+     "url": "https://www.kehot.org/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "date": "2026-12-10",
+     "first_seen": "2026-12-10T19:39:51+00:00"
+    },
     {
      "id": "/Content/kuntreisim/9/22/2026/-7-5680.pdf",
      "title": "מאמרי למען דעת, ורוח אלקים מרחפת פר\"ת",
@@ -101,8 +116,8 @@
      "first_seen": "2026-10-20T07:59:26+00:00"
     }
    ],
-   "total": 132,
-   "last_success_at": "2026-12-09T17:54:58+00:00"
+   "total": 133,
+   "last_success_at": "2026-12-10T19:39:51+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +130,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-09T17:54:59+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +148,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:54:59+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-09T17:54:59+00:00"
+   "last_success_at": "2026-12-10T19:39:51+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +167,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:00+00:00",
+   "checked_at": "2026-12-10T19:39:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-09T17:55:00+00:00"
+   "last_success_at": "2026-12-10T19:39:52+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +186,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:01+00:00",
+   "checked_at": "2026-12-10T19:39:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +240,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:01+00:00"
+   "last_success_at": "2026-12-10T19:39:53+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,10 +254,26 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:03+00:00",
+   "checked_at": "2026-12-10T19:39:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=7899",
+     "title": "לעבן מיט די פרשה על פי חסידות – הרב אשר פרקש (מתעדכן)",
+     "url": "https://heichalmenachemmonsey.org/reb_osher_forkosh_weekly/",
+     "date": "Wed, 09 Dec 2026 18:00:35 +0000",
+     "blurb": "דער קץ פון פרשת מקץ (פרשת מקץ – חנוכה תשפ”ז) מקורות: של”ה הקדוש פרשתינו; שיחת פרשת מקץ תנש”א; לקוטי שיחות חלק ט”ו מקץ, א דמות דיוקנו של אביו: די חשיבות פון זעהן פני הצדיק...",
+     "first_seen": "2026-10-18T04:51:34+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=9269",
+     "title": "המשך בשעה שהקדימו תער”ב חלק ג [מאמרים נז-צג] – הרב לימא וילהעלם (מתעדכן)",
+     "url": "https://heichalmenachemmonsey.org/ayen_beis_vol_3_shiurim/",
+     "date": "Tue, 08 Dec 2026 04:30:37 +0000",
+     "blurb": "כל יום שני 9:45-10:45 בערב להמשך תער”ב חלק ראשון לחצו כאן להמשך תער”ב חלק שני לחצו כאן להורדת השיעורים בפורמט MP3 לחצו כאן להורדת חוברת המאמרים: “ראה אנכי”, “שופטים ושוטרים”, “כי תצא” לחצו כאן...",
+     "first_seen": "2026-10-18T04:51:34+00:00"
+    },
     {
      "id": "https://heichalmenachemmonsey.org/?p=10178",
      "title": "תורה אור: ד”ה ת”ר מצות נר חנוכה [קטע ד”ה והנה ענין העלת המדות]  – הרב חיים שלום דייטש (כו כסלו תשפז)",
@@ -252,28 +283,28 @@
      "first_seen": "2026-12-08T13:01:38+00:00"
     },
     {
+     "id": "https://heichalmenachemmonsey.org/?p=9896",
+     "title": "תורה אור-לקוטי תורה – הרב לימא ווילהעלם {לשמיעה בלבד} (מתעדכן)",
+     "url": "https://heichalmenachemmonsey.org/likutei_torah_lima/",
+     "date": "Sun, 06 Dec 2026 19:00:23 +0000",
+     "blurb": "שיעור שבועי שנמסר ב’היכל התורה – תפארת דוד’, עירמאנט כל יום ראשון 1:30-12:30 שיעור 14: מאמר ד”ה ת”ר מצות נר חנוכה {קטע ד”ה והנה ענין העלת המדות} [פרשת מקץ, דף 66] – ——————-? (כ”ו...",
+     "first_seen": "2026-10-18T04:51:34+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10091",
+     "title": "המשך יו”ט של ר”ה תרס”ו – הרב משה אליהו גוראריה (מתעדכן)",
+     "url": "https://heichalmenachemmonsey.org/5666_moshe_gurary_monsey/",
+     "date": "Fri, 04 Dec 2026 04:45:50 +0000",
+     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 5 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת וישב תשפ”ז) 4 – ד”ה יו”ט של ר”ה...",
+     "first_seen": "2026-11-12T12:40:50+00:00"
+    },
+    {
      "id": "https://heichalmenachemmonsey.org/?p=10174",
      "title": "שלש דרגות בניסי חנוכה באחדות השם ובעבודת האדם (כ”ב כסלו תשפ”ז) – הרב יוסף קליין [לשמיעה בלבד]",
      "url": "https://heichalmenachemmonsey.org/22_kislev_5787/",
      "date": "Thu, 03 Dec 2026 04:30:52 +0000",
      "blurb": "שיעור שנמסר כהכנה לחנוכה בספר התניא בבית מדרש ד’מאדא – מאנסי, מידי יום רביעי",
      "first_seen": "2026-12-04T05:12:37+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=7899",
-     "title": "לעבן מיט די פרשה על פי חסידות – הרב אשר פרקש (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/reb_osher_forkosh_weekly/",
-     "date": "Wed, 02 Dec 2026 18:00:35 +0000",
-     "blurb": "דמות דיוקנו של אביו: די חשיבות פון זעהן פני הצדיק (פרשת וישב – חנוכה תשפ”ז) מקורות: שיחת י”ט כסלו תרצ”א; מאמר ד”ה להבין ענין נטילת ידים תרל”ב; שיחת י”ט כסלו תשכ”א; אגרות קודש חלק...",
-     "first_seen": "2026-10-18T04:51:34+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=9269",
-     "title": "המשך בשעה שהקדימו תער”ב חלק ג [מאמרים נז-צג] – הרב לימא וילהעלם (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/ayen_beis_vol_3_shiurim/",
-     "date": "Tue, 01 Dec 2026 04:30:37 +0000",
-     "blurb": "כל יום שני 9:45-10:45 בערב להמשך תער”ב חלק ראשון לחצו כאן להמשך תער”ב חלק שני לחצו כאן להורדת השיעורים בפורמט MP3 לחצו כאן להורדת חוברת המאמרים: “ראה אנכי”, “שופטים ושוטרים”, “כי תצא” לחצו כאן...",
-     "first_seen": "2026-10-18T04:51:34+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=10163",
@@ -290,22 +321,6 @@
      "date": "Sun, 29 Nov 2026 04:30:44 +0000",
      "blurb": "לכבוד יומא דהילולא של כ”ק המגיד ממעזריטש נ”ע – י”ט כסלו תקל”ג וחג הגאולה של כ”ק אדמו”ר הזקן נ”ע, בעל התניא והשו”ע – י”ט כסלו תקנ”ט באולם טאשנאד, בארגון “היכל מנחם” – מאנסי",
      "first_seen": "2026-12-04T05:12:37+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10091",
-     "title": "המשך יו”ט של ר”ה תרס”ו – הרב משה אליהו גוראריה (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/5666_moshe_gurary_monsey/",
-     "date": "Fri, 27 Nov 2026 04:45:50 +0000",
-     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 4 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת וישלח תשפ”ז) 3 – ד”ה יו”ט של ר”ה...",
-     "first_seen": "2026-11-12T12:40:50+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=9896",
-     "title": "תורה אור-לקוטי תורה – הרב לימא ווילהעלם {לשמיעה בלבד} (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/likutei_torah_lima/",
-     "date": "Sun, 22 Nov 2026 19:00:23 +0000",
-     "blurb": "שיעור שבועי שנמסר ב’היכל התורה – תפארת דוד’, עירמאנט כל יום ראשון 1:30-12:30 שיעור 13: מאמר ד”ה ויאבק איש עמו [פרשת וישלח, דף כו] – אך ברא הקב”ה קליפות שנלחמים עם הקדושה? ואיך מבטלים...",
-     "first_seen": "2026-10-18T04:51:34+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9775",
@@ -365,7 +380,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:03+00:00"
+   "last_success_at": "2026-12-10T19:39:56+00:00"
   },
   {
    "id": "hiskashrus",
@@ -379,7 +394,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:05+00:00",
+   "checked_at": "2026-12-10T19:39:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -462,7 +477,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:05+00:00"
+   "last_success_at": "2026-12-10T19:39:57+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -476,7 +491,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:06+00:00",
+   "checked_at": "2026-12-10T19:39:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -706,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-09T17:55:06+00:00"
+   "last_success_at": "2026-12-10T19:39:59+00:00"
   },
   {
    "id": "chabadzoom",
@@ -720,7 +735,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:08+00:00",
+   "checked_at": "2026-12-10T19:40:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -943,7 +958,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-09T17:55:08+00:00"
+   "last_success_at": "2026-12-10T19:40:01+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -957,7 +972,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:11+00:00",
+   "checked_at": "2026-12-10T19:40:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -965,12 +980,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-04",
+     "date": "2026-12-09",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-09T17:55:11+00:00"
+   "last_success_at": "2026-12-10T19:40:04+00:00"
   },
   {
    "id": "avita",
@@ -984,7 +999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:13+00:00",
+   "checked_at": "2026-12-10T19:40:06+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1002,7 +1017,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:13+00:00",
+   "checked_at": "2026-12-10T19:40:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1024,7 +1039,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-09T17:55:13+00:00"
+   "last_success_at": "2026-12-10T19:40:06+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1038,7 +1053,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:15+00:00",
+   "checked_at": "2026-12-10T19:40:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1236,7 +1251,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:15+00:00"
+   "last_success_at": "2026-12-10T19:40:07+00:00"
   },
   {
    "id": "soulwords",
@@ -1250,7 +1265,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:16+00:00",
+   "checked_at": "2026-12-10T19:40:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1320,7 +1335,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-09T17:55:16+00:00"
+   "last_success_at": "2026-12-10T19:40:09+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1334,7 +1349,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:17+00:00",
+   "checked_at": "2026-12-10T19:40:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1445,7 +1460,7 @@
     }
    ],
    "total": 123,
-   "last_success_at": "2026-12-09T17:55:17+00:00"
+   "last_success_at": "2026-12-10T19:40:10+00:00"
   },
   {
    "id": "pls",
@@ -1459,7 +1474,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:18+00:00",
+   "checked_at": "2026-12-10T19:40:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1657,7 +1672,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-09T17:55:18+00:00"
+   "last_success_at": "2026-12-10T19:40:11+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1671,7 +1686,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:20+00:00",
+   "checked_at": "2026-12-10T19:40:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1705,7 +1720,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-09T17:55:20+00:00"
+   "last_success_at": "2026-12-10T19:40:13+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1719,7 +1734,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:21+00:00",
+   "checked_at": "2026-12-10T19:40:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1727,7 +1742,7 @@
      "id": "https://theweeklysicha.org/episode/tws-vayeishev-87",
      "title": "tws vayeishev 87",
      "url": "https://theweeklysicha.org/episode/tws-vayeishev-87",
-     "date": "2026-12-09T14:00:20.078Z",
+     "date": "2026-12-10T06:00:24.946Z",
      "first_seen": "2026-12-05T13:18:26+00:00"
     },
     {
@@ -1809,7 +1824,7 @@
     }
    ],
    "total": 123,
-   "last_success_at": "2026-12-09T17:55:21+00:00"
+   "last_success_at": "2026-12-10T19:40:14+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1823,19 +1838,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:22+00:00",
+   "checked_at": "2026-12-10T19:40:16+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://www.theyeshiva.net/item/10063",
-     "title": "Can We Talk About the Secret of Our Generation? - Wednesday: Maamar Yafeh Sha'ah Achas #13",
-     "url": "https://www.theyeshiva.net/item/10063",
-     "date": "Wed, 9 Dec 2026 08:00:00 -0500",
-     "blurb": "Masturbation, Pornography, and the Bliss We Forgot View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10063",
-     "first_seen": "2026-12-09T17:55:22+00:00"
+     "id": "https://www.theyeshiva.net/item/10049",
+     "title": "Day #6: The Shema That Shook Times Square - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10049",
+     "date": "Wed, 9 Dec 2026 15:00:00 -0500",
+     "blurb": "A Jewish Hostage Made a Promise in Captivity. Thousands of Jewish Teenagers Helped Him Fulfill the Dream",
+     "first_seen": "2026-12-10T19:40:16+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10049",
+     "title": "Day #6: The Shema That Shook Times Square - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10049",
+     "date": "Wed, 9 Dec 2026 15:00:00 -0500",
+     "blurb": "A Jewish Hostage Made a Promise in Captivity. Thousands of Jewish Teenagers Helped Him Fulfill the Dream",
+     "first_seen": "2026-12-10T19:40:16+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10063",
      "title": "Can We Talk About the Secret of Our Generation? - Wednesday: Maamar Yafeh Sha'ah Achas #13",
@@ -2141,8 +2164,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1576,
-   "last_success_at": "2026-12-09T17:55:22+00:00"
+   "total": 1577,
+   "last_success_at": "2026-12-10T19:40:16+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2156,24 +2179,33 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:26+00:00",
+   "checked_at": "2026-12-10T19:40:19+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:1OxF3Lg0lLA",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=1OxF3Lg0lLA",
+     "date": "2026-12-10T14:41:46+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-10T19:40:19+00:00"
+    }
+   ],
    "latest": [
     {
-     "id": "yt:video:rc-lhprY-K8",
+     "id": "yt:video:1OxF3Lg0lLA",
      "title": "Samach Vav",
-     "url": "https://www.youtube.com/watch?v=rc-lhprY-K8",
-     "date": "2026-12-09T14:52:19+00:00",
+     "url": "https://www.youtube.com/watch?v=1OxF3Lg0lLA",
+     "date": "2026-12-10T14:41:46+00:00",
      "blurb": "",
-     "first_seen": "2026-12-09T16:02:02+00:00"
+     "first_seen": "2026-12-10T19:40:19+00:00"
     },
     {
-     "id": "yt:video:ZT09DqQZ2JM",
-     "title": "Samach Vav",
-     "url": "https://www.youtube.com/watch?v=ZT09DqQZ2JM",
-     "date": "2026-12-09T15:14:08+00:00",
-     "blurb": "",
+     "id": "yt:video:rc-lhprY-K8",
+     "title": "Samach Vav Part 266: Atzilus is adamah l'elyon to A\"K, which is Ein Sof b'hasholah",
+     "url": "https://www.youtube.com/watch?v=rc-lhprY-K8",
+     "date": "2026-12-10T04:02:40+00:00",
+     "blurb": "Samach Vav p. 213-214: Atzilus is adamah l'elyon to A\"K, which is Ein Sof b'hasholah (borrowed), like \"water that has no end\" relative to the levels below it.",
      "first_seen": "2026-12-09T16:02:02+00:00"
     },
     {
@@ -2199,6 +2231,14 @@
      "date": "2026-12-07T05:21:23+00:00",
      "blurb": "Samach Vav p. 212-213: Atzilus is therefore called kinyan, which is indicative of an item that has not been created anew, but has moved from one domain to another, like property acquired and transferred from a seller to a buyer. Yet, in atzilus it's not quite like a kinyan, where the very item has remained the same. In contrast, in atzilus the energy is not as it was in its source, and yet it is not a new identity, just a revelation from a higher level. Question: why then is chochma of atzilus like yesh m'ayin (ha'chochma m'ayin t'motzei) from above atzilus?",
      "first_seen": "2026-12-07T13:06:24+00:00"
+    },
+    {
+     "id": "yt:video:ZT09DqQZ2JM",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=ZT09DqQZ2JM",
+     "date": "2026-12-09T15:14:08+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-09T16:02:02+00:00"
     },
     {
      "id": "yt:video:l2etLAa9IQk",
@@ -2690,7 +2730,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-09T17:55:26+00:00"
+   "last_success_at": "2026-12-10T19:40:19+00:00"
   },
   {
    "id": "neirot",
@@ -2704,7 +2744,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:26+00:00",
+   "checked_at": "2026-12-10T19:40:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2766,7 +2806,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:26+00:00"
+   "last_success_at": "2026-12-10T19:40:19+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2780,7 +2820,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:29+00:00",
+   "checked_at": "2026-12-10T19:40:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2874,7 +2914,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-09T17:55:29+00:00"
+   "last_success_at": "2026-12-10T19:40:23+00:00"
   },
   {
    "id": "melukat",
@@ -2888,7 +2928,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:30+00:00",
+   "checked_at": "2026-12-10T19:40:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2950,7 +2990,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-09T17:55:30+00:00"
+   "last_success_at": "2026-12-10T19:40:24+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2964,10 +3004,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:31+00:00",
+   "checked_at": "2026-12-10T19:40:25+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "cba11c8c-47e5-41a5-98f0-27c9f5c3d122",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/cfde66d7",
+     "date": "Thu, 10 Dec 2026 09:21:27 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 3. Reaching to the lowest!",
+     "first_seen": "2026-12-10T19:40:25+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "cba11c8c-47e5-41a5-98f0-27c9f5c3d122",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/cfde66d7",
+     "date": "Thu, 10 Dec 2026 09:21:27 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 3. Reaching to the lowest!",
+     "first_seen": "2026-12-10T19:40:25+00:00"
+    },
     {
      "id": "1c4ac90b-7621-4e1d-940b-b3d56fbe95a6",
      "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 8",
@@ -3377,8 +3434,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 386,
-   "last_success_at": "2026-12-09T17:55:31+00:00"
+   "total": 387,
+   "last_success_at": "2026-12-10T19:40:25+00:00"
   },
   {
    "id": "wellsprings",
@@ -3392,7 +3449,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:33+00:00",
+   "checked_at": "2026-12-10T19:40:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3438,7 +3495,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-09T17:55:33+00:00"
+   "last_success_at": "2026-12-10T19:40:27+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3452,10 +3509,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:34+00:00",
+   "checked_at": "2026-12-10T19:40:28+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.10",
+     "title": "יום ה' פ' מקץ, אדר\"ח טבת – יום ו' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן 1) מצות נר חנוכה היא שבכל יום ויום מימי החנוכה מדליקים נר נוסף . וההוראה הנפלאה : כאשר יהודי מתבגר בעוד יום עליו להוסיף באור ולהדליק נר נוסף! ועד\"ז בנוגע אלו שהם בגיל מבוגר וכבר עברו ריבוי זמן שבו עסקו בתומ\"צ, עליהם לדעת, שדוקא להם ניתנה השליחות להוסיף עוד יותר ולהעלות בקודש, וה' נותן את הכחות הדרושים. 2) בחמישי דפ' מקץ מסופר שכאשר יעקב שלח את בניו לקנות מזון במצרים ברכם ואמר להם \"וא-ל שדי יתן לכם רחמים\". וההוראה : כאשר הולכים בשליחותו של ה' לדאוג עבור בנ\"י למזון גשמי או רוחני, ישנה ההבטחה ש\"א-ל שדי יתן לכם רחמים\", חן וחסד לפני מושל המדינה בכל מקום שבנ\"י נמצאים, שיעזור להם במזונם הגשמי והרוחני וכו'. ב' חלקים משיחת יום ה' פ' מקץ, כ\"ו כסלו ה'תשמ\"ה, לחברי הכולל \"תפארת זקנים - לוי יצחק\" ו\"חכמות נשים\" שיחיו, אחרי תפילת מנחה והדלקת נר ג' דחנוכה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=10-12-2026 Synopsis (1) The mitzvah of the Chanukah lights requires one to add another candle every night, which serves as a wondrous lesson: When a Jew grows older by another day, he must increase the light and add another candle. Similarly, those who are advanced in age and have already spent many years engaged in Torah and mitzvos must know that they in particular have been entrusted with the mission of increasing even more and continually ascending in holiness, and Hashem grants them the necessary strength to do it. (2) Chamishi of Parashas Miketz says that when Yaakov sent his sons to buy food in Egypt, he blessed them, “May G-d Almi-ghty grant you mercy befor",
+     "first_seen": "2026-12-10T19:40:28+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.10",
+     "title": "יום ה' פ' מקץ, אדר\"ח טבת – יום ו' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן 1) מצות נר חנוכה היא שבכל יום ויום מימי החנוכה מדליקים נר נוסף . וההוראה הנפלאה : כאשר יהודי מתבגר בעוד יום עליו להוסיף באור ולהדליק נר נוסף! ועד\"ז בנוגע אלו שהם בגיל מבוגר וכבר עברו ריבוי זמן שבו עסקו בתומ\"צ, עליהם לדעת, שדוקא להם ניתנה השליחות להוסיף עוד יותר ולהעלות בקודש, וה' נותן את הכחות הדרושים. 2) בחמישי דפ' מקץ מסופר שכאשר יעקב שלח את בניו לקנות מזון במצרים ברכם ואמר להם \"וא-ל שדי יתן לכם רחמים\". וההוראה : כאשר הולכים בשליחותו של ה' לדאוג עבור בנ\"י למזון גשמי או רוחני, ישנה ההבטחה ש\"א-ל שדי יתן לכם רחמים\", חן וחסד לפני מושל המדינה בכל מקום שבנ\"י נמצאים, שיעזור להם במזונם הגשמי והרוחני וכו'. ב' חלקים משיחת יום ה' פ' מקץ, כ\"ו כסלו ה'תשמ\"ה, לחברי הכולל \"תפארת זקנים - לוי יצחק\" ו\"חכמות נשים\" שיחיו, אחרי תפילת מנחה והדלקת נר ג' דחנוכה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=10-12-2026 Synopsis (1) The mitzvah of the Chanukah lights requires one to add another candle every night, which serves as a wondrous lesson: When a Jew grows older by another day, he must increase the light and add another candle. Similarly, those who are advanced in age and have already spent many years engaged in Torah and mitzvos must know that they in particular have been entrusted with the mission of increasing even more and continually ascending in holiness, and Hashem grants them the necessary strength to do it. (2) Chamishi of Parashas Miketz says that when Yaakov sent his sons to buy food in Egypt, he blessed them, “May G-d Almi-ghty grant you mercy befor",
+     "first_seen": "2026-12-10T19:40:28+00:00"
+    },
     {
      "id": "2026.12.9",
      "title": "יום ד' פ' מקץ, כ\"ט כסלו – יום ה' דחנוכה, ה'תשפ\"ז",
@@ -3857,8 +3931,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1449,
-   "last_success_at": "2026-12-09T17:55:34+00:00"
+   "total": 1450,
+   "last_success_at": "2026-12-10T19:40:28+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3872,7 +3946,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:39+00:00",
+   "checked_at": "2026-12-10T19:40:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3885,7 +3959,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-09T17:55:39+00:00"
+   "last_success_at": "2026-12-10T19:40:34+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3899,7 +3973,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:40+00:00",
+   "checked_at": "2026-12-10T19:40:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3926,7 +4000,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-09T17:55:40+00:00"
+   "last_success_at": "2026-12-10T19:40:34+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3939,7 +4013,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:41+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3956,7 +4030,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:41+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3973,7 +4047,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:41+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4000,7 +4074,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-09T17:55:41+00:00"
+   "last_success_at": "2026-12-10T19:40:36+00:00"
   },
   {
    "id": "lchaim",
@@ -4013,7 +4087,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:42+00:00",
+   "checked_at": "2026-12-10T19:40:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4096,7 +4170,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:42+00:00"
+   "last_success_at": "2026-12-10T19:40:37+00:00"
   },
   {
    "id": "one_point",
@@ -4109,7 +4183,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:44+00:00",
+   "checked_at": "2026-12-10T19:40:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4150,7 +4224,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:44+00:00"
+   "last_success_at": "2026-12-10T19:40:38+00:00"
   },
   {
    "id": "derher",
@@ -4163,7 +4237,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:45+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4180,7 +4254,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:45+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4197,7 +4271,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:45+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4308,7 +4382,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-09T17:55:45+00:00"
+   "last_success_at": "2026-12-10T19:40:39+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4321,7 +4395,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:47+00:00",
+   "checked_at": "2026-12-10T19:40:41+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4338,7 +4412,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:47+00:00",
+   "checked_at": "2026-12-10T19:40:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4400,7 +4474,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-09T17:55:47+00:00"
+   "last_success_at": "2026-12-10T19:40:41+00:00"
   },
   {
    "id": "anash",
@@ -4413,10 +4487,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:48+00:00",
+   "checked_at": "2026-12-10T19:40:43+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1145795",
+     "title": "After 30 Years, the Rebbe’s Sefer Torah Mantel Returns to 770",
+     "url": "https://anash.org/after-30-years-the-rebbes-sefer-torah-mantel-returns-to-770/",
+     "date": "Wed, 09 Dec 2026 20:36:42 +0000",
+     "blurb": "A mantel of the Rebbe’s small Sefer Torah that had been missing for more than 30 years has recently resurfaced and made its way back to 770, where it once again dressed the Rebbe’s Sefer Torah.",
+     "first_seen": "2026-12-10T19:40:43+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1145795",
+     "title": "After 30 Years, the Rebbe’s Sefer Torah Mantel Returns to 770",
+     "url": "https://anash.org/after-30-years-the-rebbes-sefer-torah-mantel-returns-to-770/",
+     "date": "Wed, 09 Dec 2026 20:36:42 +0000",
+     "blurb": "A mantel of the Rebbe’s small Sefer Torah that had been missing for more than 30 years has recently resurfaced and made its way back to 770, where it once again dressed the Rebbe’s Sefer Torah.",
+     "first_seen": "2026-12-10T19:40:43+00:00"
+    },
     {
      "id": "https://anash.org/?p=1145188",
      "title": "The Chossid Who Kept the Rebbe’s Secrets",
@@ -5226,8 +5317,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 4,
-   "last_success_at": "2026-12-09T17:55:48+00:00"
+   "total": 3,
+   "last_success_at": "2026-12-10T19:40:43+00:00"
   },
   {
    "id": "collive",
@@ -5240,7 +5331,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:49+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5257,7 +5348,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:49+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5274,7 +5365,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:49+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5364,7 +5455,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-09T17:55:49+00:00"
+   "last_success_at": "2026-12-10T19:40:44+00:00"
   },
   {
    "id": "abc770",
@@ -5377,7 +5468,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:51+00:00",
+   "checked_at": "2026-12-10T19:40:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5423,7 +5514,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-09T17:55:51+00:00"
+   "last_success_at": "2026-12-10T19:40:46+00:00"
   },
   {
    "id": "kehot",
@@ -5436,7 +5527,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-09T17:55:54+00:00",
+   "checked_at": "2026-12-10T19:40:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6426,7 +6517,7 @@
     }
    ],
    "total": 207,
-   "last_success_at": "2026-12-09T17:55:54+00:00"
+   "last_success_at": "2026-12-10T19:40:49+00:00"
   }
  ],
  "browser_checks": {
