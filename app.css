@@ -1035,6 +1035,29 @@ body:has(.tts) { padding-bottom: 7rem; }
   font-weight: 650;
 }
 .tree-time-all-sum small { grid-area: years; font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tree-time-undated {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "name years"
+    "meta bar";
+  column-gap: .45rem;
+  row-gap: .12rem;
+  align-items: center;
+  padding: .42rem .65rem .42rem 1.7rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-2);
+  background: color-mix(in srgb, var(--paper) 55%, var(--card));
+}
+.tree-time-undated .tree-time-name { font-weight: 650; color: var(--ink); }
+@media (min-width: 640px) {
+  .tree-time-undated {
+    grid-template-columns: minmax(7rem, 13rem) auto 1fr minmax(6rem, 9rem);
+    grid-template-areas: "name years meta bar";
+    padding: .4rem .8rem .4rem 2.1rem;
+  }
+}
+
 .tree-time-panel { padding: .4rem .65rem .65rem; background: color-mix(in srgb, var(--paper) 72%, var(--card)); }
 .tree-time-sub { margin: .15rem 0 .2rem; }
 .tree-time-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: var(--r1, 6px); overflow: hidden; background: var(--card); }

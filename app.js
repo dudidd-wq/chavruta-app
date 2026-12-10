@@ -4295,6 +4295,13 @@ function treeTimeSection(T, Y) {
     });
     list.append(det);
   }
+  if (Y && Y.undated) {
+    list.append(h("div", { class: "tree-time-undated", role: "note" },
+      h("b", { class: "tree-time-name" }, "לא מתוארך"),
+      h("small", { class: "tree-time-yrs" }, "לפי דור, בדפי הספרים"),
+      h("span", { class: "tree-time-meta" }, treeTimeFmt(Y.undated) + " יחידות"),
+      treeTimeScale(Y.undated, Math.max(maxU, Y.undated))));
+  }
   treeTimeExclusive(list, "details.tree-time-gen");
   wrap.append(list);
   if (dated) {
@@ -4309,7 +4316,6 @@ function treeTimeSection(T, Y) {
       allPanel.append(treeTimeDecadeList(Y, all, Math.max(1, ...all.map(x => x[1])), {}));
     });
     wrap.append(allDet);
-    if (Y.undated) wrap.append(h("p", { class: "muted tree-time-note" }, treeTimeFmt(Y.undated) + " יחידות בלי שנה מופיעות בדפי הספרים."));
   }
   return wrap;
 }
