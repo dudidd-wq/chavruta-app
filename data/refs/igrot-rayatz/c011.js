@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c011",{"schema":1,"slug":"igrot-rayatz","chunk":"c011","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanakh:Proverbs:17:17"],"rows":[[9100300800,25549,"","",3035,3047,0,0,3,3,1,-1,0,-1,"משלי יז , יז",""]]});

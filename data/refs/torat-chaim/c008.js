@@ -1,0 +1,1 @@
+window.__D("refs/torat-chaim/c008",{"schema":1,"slug":"torat-chaim","chunk":"c008","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tz:1a"],"rows":[[2300680139,8514,"","",522,534,6,0,3,2,0,89,9500010001,-1,"בתיקונים דאא",""]]});

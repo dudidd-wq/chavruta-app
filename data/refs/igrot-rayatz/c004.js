@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c004",{"schema":1,"slug":"igrot-rayatz","chunk":"c004","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["dh:צהר תעשה לתיבה"],"rows":[[9100100314,25063,"","",2352,2371,12,0,3,5,0,-1,0,24188,"בד\"ה צהר תעשה לתיבה",""]]});

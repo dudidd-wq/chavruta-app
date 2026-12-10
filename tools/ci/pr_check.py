@@ -178,7 +178,7 @@ def _read_chunk(path: Path):
 
 
 def check_book_catalog() -> None:
-    """The editions shelf refuses to render if catalog.links does not cover every series volume."""
+    """The editions shelf and עץ וזמן drop the catalog unless every volume link matches a tree volume and a source identity."""
     tree = _read_chunk(ROOT / "data/tree.js")
     catalog = _read_chunk(ROOT / "data/book-catalog.js")
     nbooks = len(tree["books"])
@@ -195,6 +195,9 @@ def check_book_catalog() -> None:
     links = catalog.get("links")
     if not isinstance(links, list):
         raise SystemExit("book-catalog links must be an array")
+    authors = catalog.get("bookAuthors") or [b[0] for b in tree["books"]]
+    source_keys = catalog.get("bookSourceKeys") or []
+    scans = catalog.get("bookScans") or []
     seen = set()
     for item in links:
         if not (isinstance(item, list) and len(item) >= 3 and isinstance(item[0], int) and isinstance(item[1], int)):
@@ -205,6 +208,29 @@ def check_book_catalog() -> None:
         if (si, vi) in seen:
             raise SystemExit(f"book-catalog has a duplicate link for {si}:{vi}")
         seen.add((si, vi))
+        ids = item[2]
+        if not isinstance(ids, list):
+            raise SystemExit(f"book-catalog link {si}:{vi} ids must be an array")
+        series = tree["series"][si]
+        volume = series["vols"][vi]
+        meta = volume[3] if isinstance(volume, list) and len(volume) > 3 and isinstance(volume[3], dict) else None
+        hb = re.match(r"^hb:([0-9]{1,8})$", (volume[2] if isinstance(volume, list) and len(volume) > 2 else "") or "")
+        if meta:
+            identity = meta.get("source_key") if meta.get("confirmed") else None
+        else:
+            identity = ("h:" + hb.group(1)) if hb else None
+        def _ok(b: int) -> bool:
+            if not isinstance(b, int) or b < 0 or b >= nbooks or authors[b] != series.get("r") or not identity:
+                return False
+            keys = source_keys[b] if b < len(source_keys) else None
+            if isinstance(keys, list) and identity in keys:
+                return True
+            return bool(identity.startswith("h:") and b < len(scans) and identity[2:] in (scans[b] or []))
+        if any(not _ok(b) for b in ids):
+            raise SystemExit(
+                f"book-catalog link {si}:{vi} ({series.get('n')}) identity {identity!r} "
+                f"is missing from the linked books' source keys (editions shelf / עץ וזמן will drop the catalog)"
+            )
     missing = [
         f"{si}:{vi}"
         for si, series in enumerate(tree["series"])

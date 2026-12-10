@@ -1,0 +1,1 @@
+window.__D("refs/pirush-hamilot/c003",{"schema":1,"slug":"pirush-hamilot","chunk":"c003","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["zohar:3:30a"],"rows":[[2400650453,8457,"","",1728,1743,6,0,3,2,0,102,9520012019,-1,"בזהר פ' קרח דלא",""]]});

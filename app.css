@@ -953,6 +953,108 @@ body:has(.tts) { padding-bottom: 7rem; }
 .tree-col{columns:2 14rem;column-gap:1.5rem;margin:.25rem 0 .75rem;padding-inline-start:1.1rem;font-size:.9rem}
 .tree-col li{break-inside:avoid;margin:.1rem 0}
 
+/* ציר זמן בעץ וזמן — סיכום דורות, פתיחה לפי דרישה */
+.tree-time { margin: .45rem 0 1rem; }
+.tree-time-slot { margin: 0 0 .55rem; }
+.tree-time .sec-h { margin: 0 0 .15rem; }
+.tree-time .sec-h h2 { font-size: 1.12rem; margin: 0; }
+.tree-time-note { max-width: 46rem; margin: 0 0 .45rem; font-size: .86rem; }
+.tree-time-gens {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--r2);
+  background: var(--card);
+  overflow: hidden;
+}
+.tree-time-gen + .tree-time-gen,
+.tree-time-list > li + li,
+.tree-time-book + .tree-time-book,
+.tree-time-sub .tree-time-gen + .tree-time-gen { border-top: 1px solid var(--rule); }
+.tree-time-all {
+  margin-top: .5rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--r2);
+  background: var(--card);
+}
+.tree-time-row,
+.tree-time-all-sum {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  grid-template-areas:
+    "chv dot name years"
+    "chv dot meta bar";
+  column-gap: .45rem;
+  row-gap: .12rem;
+  align-items: center;
+  padding: .42rem .65rem .42rem .5rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+}
+.tree-time-row::-webkit-details-marker,
+.tree-time-all-sum::-webkit-details-marker { display: none; }
+.tree-time-row::before,
+.tree-time-all-sum::before {
+  content: "▸";
+  grid-area: chv;
+  color: var(--ink-3);
+  font-size: .72em;
+  line-height: 1;
+}
+.tree-time-gen[open] > .tree-time-row::before,
+.tree-time-dec[open] > .tree-time-row::before,
+.tree-time-book[open] > .tree-time-row::before,
+.tree-time-all[open] > .tree-time-all-sum::before { content: "▾"; }
+.tree-time-row:hover,
+.tree-time-all-sum:hover { background: color-mix(in srgb, var(--accent-soft, var(--rule)) 55%, transparent); }
+.tree-time-row .dot { grid-area: dot; }
+.tree-time-name { grid-area: name; font-size: .95rem; line-height: 1.25; font-weight: 650; min-width: 0; }
+.tree-time-yrs { grid-area: years; font-size: .75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tree-time-meta { grid-area: meta; font-size: .75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; min-width: 0; }
+.tree-time-scale {
+  grid-area: bar;
+  display: block;
+  height: .34rem;
+  background: var(--rule);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: .08rem;
+}
+.tree-time-scale i {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  background: var(--accent, currentColor);
+  border-radius: 99px;
+}
+.tree-time-all-sum {
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "chv name years";
+  font-weight: 650;
+}
+.tree-time-all-sum small { grid-area: years; font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tree-time-panel { padding: .4rem .65rem .65rem; background: color-mix(in srgb, var(--paper) 72%, var(--card)); }
+.tree-time-sub { margin: .15rem 0 .2rem; }
+.tree-time-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: var(--r1, 6px); overflow: hidden; background: var(--card); }
+.tree-time-list + .tree-time-list { border-top: 0; border-radius: 0 0 var(--r1, 6px) var(--r1, 6px); }
+.tree-time-chips { display: flex; flex-wrap: wrap; gap: .35rem; max-height: 9rem; overflow: auto; }
+.tree-time-clip { max-height: min(40vh, 16rem); overflow: auto; }
+.tree-time-ulist { list-style: none; margin: 0; padding: 0; }
+.tree-time-ulist li { padding: .35rem 0; border-bottom: 1px dotted var(--rule); }
+.tree-time-ulist li:last-child { border-bottom: 0; }
+.tree-time-links { margin: .45rem 0 0; }
+.tree-time-more { margin: .4rem 0 0; font-size: .86rem; }
+@media (min-width: 640px) {
+  .tree-time-row {
+    grid-template-columns: auto auto minmax(7rem, 13rem) auto 1fr minmax(6rem, 9rem);
+    grid-template-areas: "chv dot name years meta bar";
+    padding: .4rem .8rem;
+  }
+  .tree-time-scale { margin-top: 0; height: .4rem; }
+  .tree-time-name { font-size: 1rem; }
+}
 
 /* ===== עמוד פרשה ושער האתר (רכיבי הכרטיסים עצמם — ב־tools/site/design.css) ===== */
 .main.parsha { max-width: 56rem; }
@@ -1577,6 +1679,29 @@ body.source-reader-docked { overflow: auto; }
 .ft-corr-item { line-height: 1.55; }
 .ft-corr-tag { display: inline-block; margin-inline-start: .45em; padding: 0 .4em; border-radius: 4px; font: 600 11px/1.6 var(--sans); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); vertical-align: middle; }
 .ft-corr-tag-hyp { background: color-mix(in srgb, var(--ink-2, #666) 12%, transparent); color: var(--ink-2, #555); font-weight: 500; }
+/* מקורות וקשרים v2 — חלקים מתויגים, תג השערה, הצג עוד, נגישות ונייד */
+.ft-sources > summary { display: block; min-height: 44px; padding: 8px 0; box-sizing: border-box; border-radius: 4px; }
+.ft-sources > summary:focus-visible, .ft-src-more:focus-visible, .ft-src-item a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.ft-src-sec { margin: 0 0 1.2em; min-width: 0; }
+.ft-src-sec .ft-corr-h { margin-top: .6em; }
+.ft-src-count { font: 500 .85rem/1 var(--sans); color: var(--ink-2); }
+.ft-src-item { overflow-wrap: anywhere; line-height: 1.6; }
+.ft-src-item a { display: inline-block; min-height: 40px; line-height: 40px; padding-block: 0; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ft-src-item a:hover { text-decoration-thickness: 2px; }
+.ft-src-item small.muted { color: var(--ink-3); }
+.ft-src-ext { color: var(--ink-2); }
+.ft-src-empty { font-size: .9rem; color: var(--ink-3); }
+.ft-src-badge-row { display: flex; flex-wrap: wrap; gap: .4em; align-items: baseline; }
+.ft-src-badge { display: inline-block; padding: 0 .55em; border: 1px solid currentColor; border-radius: 999px; font: 700 12px/1.7 var(--sans); background: var(--warn-soft); color: var(--warn); }
+.ft-src-hyp .ft-corr-tag-hyp { font-size: 12px; color: var(--ink-2); }
+.ft-src-more { min-height: 40px; min-width: 40px; margin-top: .3em; }
+.ft-src-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 480px) {
+  .ft-related { margin-inline: 0; }
+  .ft-related-list { padding-inline-start: 1em; }
+  .ft-src-more { width: 100%; }
+}
+@media (forced-colors: active) { .ft-src-badge { border: 1px solid CanvasText; background: Canvas; color: CanvasText; } }
 .ft-he-layer .ft-he-body { margin-top: 10px; }
 .ft-he-layer .ft-he-text { margin: 0 0 12px; font: var(--reading-weight, 400) var(--fs-body, 19px)/var(--lh, 1.85) var(--serif); color: var(--ink); text-align: justify; text-justify: inter-word; text-align-last: start; }
 .ft-he-layer .ft-he-text p { margin: 0 0 .85em; }
@@ -1803,3 +1928,19 @@ a.ft-cite { color: var(--accent); text-decoration: underline; text-underline-off
   .ft-stage.is-split .ft-body { max-width: var(--reading-measure, 68ch); margin: 0 auto; }
   .ft-stage.is-split .ft-scan { position: static; max-height: none; width: 100%; min-height: 55dvh; }
 }
+.ft-src-low { margin-inline-start: .3em; padding: 0 .4em; border: 1px dashed var(--ink-3, #777); border-radius: 4px; font: 500 11px/1.6 var(--sans); color: var(--ink-2); white-space: nowrap; }
+@media (forced-colors: active) { .ft-src-low { border-color: CanvasText; color: CanvasText; } }
+
+/* ---- חיפוש: בורר טקסט דיגיטלי / סריקות / הכול ותווית ״סריקה״ ---- */
+.src-bar { margin: .4rem 0 .6rem; }
+.src-bar .fchip { min-height: 2.2rem; }
+.src-badge { display: inline-block; padding: 0 .45rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .72rem; line-height: 1.5; color: var(--ink-3); background: var(--paper-2); white-space: nowrap; }
+.books-digital { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 0 0 1.6rem; padding: .9rem 1.1rem; background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: var(--r3); }
+.books-digital .btn { min-height: 44px; display: inline-flex; align-items: center; }
+.books-card > small.books-digital-badge { color: var(--accent); font-weight: 600; }
+.ft-icon { display: inline-flex; vertical-align: middle; }
+.ft-icon svg { width: 1.05em; height: 1.05em; }
+.books-digital-only { margin: 2rem 0; }
+
+.ft-gate-tag { font-size: .85rem; opacity: .75; }
+.ft-gate-note { margin-block: 1rem; }

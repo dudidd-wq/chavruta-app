@@ -50,11 +50,24 @@ def main() -> int:
                 raise SystemExit(f"expected at least 12 shelf cards for the Rebbe, got {n}")
             if failed.count():
                 raise SystemExit("editions shelf showed a load-error message")
+            # Regression: a book with a digital edition must open it from the editions shelf.
+            page.goto(BASE + "index.html#/read?tab=editions&q=%D7%9C%D7%A7%D7%95%D7%98%D7%99+%D7%AA%D7%95%D7%A8%D7%94", wait_until="domcontentloaded")
+            card = page.locator(".books-card", has_text="לקוטי תורה").first
+            card.wait_for(state="visible", timeout=30000)
+            if not card.locator(".books-digital-badge").count():
+                raise SystemExit("editions shelf card for a digital book lacks the digital-edition badge")
+            card.click()
+            link = page.locator(".books-digital a.btn")
+            link.first.wait_for(state="visible", timeout=30000)
+            if "#/read/likkutei-torah" not in (link.first.get_attribute("href") or ""):
+                raise SystemExit("digital edition button does not point at the in-site reader")
+            link.first.click()
+            page.locator(".ft-toc").first.wait_for(state="visible", timeout=30000)
         finally:
             browser.close()
     if errors:
         raise SystemExit("page errors: " + " | ".join(errors))
-    print(f"shelf_smoke ok: {n} cards")
+    print(f"shelf_smoke ok: {n} cards, digital edition opens from the shelf")
     return 0
 
 

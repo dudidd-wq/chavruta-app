@@ -150,8 +150,8 @@
     if (host && host.classList.contains("tools")) host.insertBefore(b, host.firstChild); else if (host) { b.style.marginInlineStart = "auto"; host.appendChild(b); }
     else { b.className = "chs-fab on chs-btn"; document.body.appendChild(b); }
   }
-  /* הזמנה לבחירת סגנון בביקור ראשון: בזרימת העמוד (שורת .h-after שאחרי הפתיח ופרשת השבוע), לא שכבה צפה,
-     כדי שלעולם לא תסתיר תוכן. נפרדת מ״סביבת לימוד״ (העדפות הקריאה) שיושבת באותה שורה. */
+  /* הזמנה לבחירת סגנון בביקור ראשון: בזרימת העמוד, בשורת .h-after בסוף השער (אחרי המדורים), לא שכבה צפה,
+     כדי שלעולם לא תסתיר תוכן ולא תדחק את הכניסות המרכזיות. נפרדת מ״סביבת לימוד״ שיושבת באותה שורה. */
   function dismissToast() {
     document.querySelectorAll(".chs-invite").forEach(function (n) { n.remove(); });
     var s = CS.read(); if (!s.seen) { s.seen = true; try { localStorage.setItem(CS.key, JSON.stringify(s)); } catch (e) {} }
@@ -159,9 +159,14 @@
   function maybeToast() {
     var s = CS.read(), view = document.getElementById("view");
     if (s.seen || !view || view.querySelector(".chs-invite")) return;
-    var lead = view.querySelector(".h-lead"); if (!lead) return;
+    if (!view.querySelector(".h-lead")) return;
     var row = view.querySelector(".h-after");
-    if (!row) { row = el("div", { class: "h-after" }); lead.insertAdjacentElement("afterend", row); }
+    if (!row) {
+      row = el("div", { class: "h-after" });
+      var after = view.querySelector(".study-shelf") || view.querySelector(".h-entries") || view.querySelector(".h-lead");
+      if (after) after.insertAdjacentElement("afterend", row);
+      else view.appendChild(row);
+    }
     var box = el("aside", { class: "chs-invite no-print", "aria-labelledby": "chs-invite-h" },
       '<div><h2 id="chs-invite-h">סגנון האתר</h2><p>אפשר לבחור לחברותא מראה וצבע משלכם: קלאסי, מגזין, אור ועומק או גילוי.</p></div>' +
       '<div class="chs-invite-a"><button type="button" class="btn y">לבחירת סגנון</button><button type="button" class="linkbtn n">לא עכשיו</button></div>');
@@ -178,7 +183,9 @@
     var old = view.querySelector(".chs-start"), s = CS.read(), hero = view.querySelector(".h-entries") || view.querySelector(".h-lead") || view.querySelector(".h-hero");
     if (s.style !== "discovery" || !hero) { if (old) old.remove(); return; }
     if (old) return;
-    var wk = view.querySelector(".h-week h2 a[href*='parsha'], .h-week h2 a[href*='biurim'], .pc.is-week h3 a"), wkName = wk ? wk.textContent.trim() : "", wkHref = wk ? wk.getAttribute("href") : "#/biurim";
+    var wk = view.querySelector("a.h-week[href*='parsha'], a.h-week[href*='daily'], .h-week h2 a[href*='parsha'], .h-week h2 a[href*='biurim'], .pc.is-week h3 a");
+    var nameEl = view.querySelector(".h-week-t");
+    var wkName = nameEl ? nameEl.textContent.trim() : (wk ? wk.textContent.trim() : ""), wkHref = wk ? wk.getAttribute("href") : "#/biurim";
     var box = el("section", { class: "chs-start no-print", "aria-labelledby": "chs-start-h" });
     box.innerHTML = '<h2 id="chs-start-h">מאיפה מתחילים?</h2><div class="chs-start-grid">' +
       '<a class="chs-go" href="#/daily"><span><b>יש לי 5 דקות</b><small>לימוד יומי: תניא, תורה אור ולקוטי תורה</small></span><i aria-hidden="true">←</i></a>' +

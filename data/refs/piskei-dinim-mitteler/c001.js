@@ -1,0 +1,1 @@
+window.__D("refs/piskei-dinim-mitteler/c001",{"schema":1,"slug":"piskei-dinim-mitteler","chunk":"c001","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["shas:Yevamot:37b"],"rows":[[8157790004,57707,"","",879,889,1,0,2,3,1,-1,0,-1,"יבמות ל\"ז:",""]]});

@@ -1,0 +1,1 @@
+window.__D("refs/maamarei-admur-hazaken-col/c015",{"schema":1,"slug":"maamarei-admur-hazaken-col","chunk":"c015","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["shelah:דף ו, ד"],"rows":[[9410041209,-1,"","",1013,1020,7,0,1,2,5,-1,0,-1,"של\"ה וד",""]]});

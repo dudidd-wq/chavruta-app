@@ -1288,9 +1288,9 @@
   },
   "f086bd4f2851adc6": {
     "cls": "מקור",
-    "why": "העמוד מזהה את אדמו״ר הריי״צ ואת מאמרי הקריאה והקדושה; הכותרת ושדה השפה מציינים פורטוגזית. נוסח התיאור באנגלית מתייחס גם לתרגום אנגלי, ולכן התקציר נשאר טיוטה עד בירור בבקרה נפרדת.",
-    "checked_at": "2026-10-29T06:12:40+00:00",
-    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=P-CHASD.S"
+    "why": "שני כרכים של מאמרי אדמו״ר הריי״צ; הכותרת ושדה השפה מציינים מהדורה בפורטוגזית. העמוד נפתח מחדש, והתקציר נשען על פרטי המהדורה בפורטוגזית בלבד, בלי הטענה לתרגום אנגלי שמופיעה בתיאור החנות.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=P-CHASD.S",
+    "checked_at": "2026-11-26T13:31:00+00:00"
   },
   "e70522b396ac45f8": {
     "cls": "מקור",
@@ -1396,9 +1396,9 @@
   },
   "3500d121c59f4a68": {
     "cls": "מקור",
-    "why": "קונטרס של אדמו״ר הרש״ב; העמוד המקורי מתאר עימוד מחודש והערות, ומופיע במדור החדשים לאוקטובר.",
-    "checked_at": "2026-10-29T06:12:40+00:00",
-    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-HATE"
+    "why": "קונטרס התפילה מאת אדמו״ר הרש״ב, במהדורה עברית בת 58 עמודים. העמוד נפתח מחדש; אין בו טענה לעימוד מחודש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-HATE",
+    "checked_at": "2026-11-26T13:31:00+00:00"
   },
   "2977cf1b425f599b": {
     "cls": "ביאור",
@@ -1630,9 +1630,9 @@
   },
   "6cc66fb4322c659b": {
     "cls": "גיליון",
-    "why": "העמוד המקורי נפתח ומזהה גיליון 2079 לחיי שרה; תאריך הגיליון המיועד 6.11 נפרד מגילוי 4.11.",
-    "checked_at": "2026-11-04T06:53:04+00:00",
-    "source_url": "https://www.chabad.org.il/Magazines/Articles.asp?CategoryID=5175"
+    "why": "העמוד המקורי מזהה גיליון שיחת השבוע 2079 לפרשת חיי שרה; תאריך הגיליון המיועד 6.11 נפרד ממועד הגילוי ב־4.11. אושר לפרסום.",
+    "source_url": "https://www.chabad.org.il/Magazines/Articles.asp?CategoryID=5175",
+    "checked_at": "2026-11-26T13:31:00+00:00"
   },
   "073d7df6dd88f3d9": {
     "cls": "לא רלוונטי",
@@ -2241,5 +2241,550 @@
     "why": "חדשות ואירוע: חנוכת גן ילדים על שם הרבי בקלינינגרד. אין פרסום כתוב של מקור או ביאור. העמוד נפתח (WebFetch; חסום ב-Cloudflare לתיבה).",
     "source_url": "https://anash.org/kaliningrad-dedicates-new-preschool-named-for-the-rebbe/",
     "checked_at": "2026-11-25T13:15:00+00:00"
+  },
+  "ceedd6b8e77962de": {
+    "cls": "מקור",
+    "why": "קובץ הערות התמימים ואנ״ש 770, גיליון ו (תריג), ויצא תשפ״ז: בראשו מענה של הרבי בפרסום ראשון ותרגום דבר מלכות ויצא תשנ״ב, ואחריו הערות. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28328.htm",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "23bbcf4d17ba230d": {
+    "cls": "מקור",
+    "why": "קובץ היכל המלך חוברת י״ח: קטעי שיחות, י״ג אגרות ושבעים מענות של הרבי, מרביתם בפרסום ראשון. הכתבה מ־6.11.2026 (כ״ו חשון) ונמצאה לראשונה היום. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28254.htm",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "153bd1dd4cd02409": {
+    "cls": "מקור",
+    "why": "תשורה (PDF) ובה אגרות קודש, מענות והגהות של הרבי בנוגע להדפסת שארית יהודה ושדי חמד בקה״ת — לפי המפרסם בפרסום ראשון. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28329.htm",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "14cb6381fa31e731": {
+    "cls": "מקור",
+    "why": "קובץ דברי משיח השבועי: הנחה בלתי מוגהת מהתוועדות ש״פ וישלח ח״י כסלו תשמ״ג (שנת האמירה), ותוספת יחידות בפרסום ראשון. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28330.htm",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "d804c7abfae098ea": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על פתיחת שבוע צמאה בבנייני האומה — התוועדויות, הופעות ויריד ספרים: חדשות ואירועים, לא פרסום כתוב. העמוד נפתח (WebFetch).",
+    "source_url": "https://anash.org/yud-tes-kislev-celebrations-open-at-tzama-chassidus-week/",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "0c267c0010b1d41a": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על פעילות חינוכית בחדר בקינגסטון לי״ד כסלו — חדשות ואירועים, לא פרסום כתוב. העמוד נפתח (WebFetch).",
+    "source_url": "https://anash.org/kingston-talmidim-follow-clues-to-the-rebbes-chuppah/",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "f9074f851dcf8a63": {
+    "cls": "לא רלוונטי",
+    "why": "סרטון הסבר על י״ט כסלו (Aryeh Weinstein) — וידאו/שיעור, לא פרסום כתוב. העמוד נפתח.",
+    "source_url": "https://www.chabad.org/article.asp?aid=7630997",
+    "checked_at": "2026-11-26T13:20:00+00:00"
+  },
+  "9a4d09951d8e7f9b": {
+    "cls": "לא רלוונטי",
+    "why": "מדור דעה (Opinion): התכתבות כללית בין משפיע לחבר ליטאי על דרך חסידות חב״ד; לא נאמר שהיא מבארת מאמר, שיחה או מכתב מסוים. הדף חסום (Cloudflare) גם מהמחשב; נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus/",
+    "checked_at": "2026-11-27T13:20:00+00:00"
+  },
+  "4ed9f189186e3f82": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור זיכרונות (Here's My Story) על הצגת י״ט כסלו של ילדים ותשובת הרבי; זיכרונות אינם בתחום. הדף חסום (Cloudflare) גם מהמחשב; נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/the-rebbe-read-our-basement-play-about-the-alter-rebbes-arrest/",
+    "checked_at": "2026-11-27T13:20:00+00:00"
+  },
+  "c8e4d35749bc0bd4": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות/אירועים: רשימת התוועדויות י״ט כסלו בקהילות. הדף חסום (Cloudflare) גם מהמחשב; נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/yud-tes-kislev-farbrengens-in-crown-heights-and-beyond/",
+    "checked_at": "2026-11-27T13:20:00+00:00"
+  },
+  "fb0835109cd0c7a8": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחת וישב מלקוטי שיחות חלק ג׳ במסגרת SIE Weekly; אומת בשער ה־PDF.",
+    "source_url": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "53c3b69130e3f10b": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כוישב לקוטי שיחות חלק ג׳, ונשמר כרשומה המזוהה fb0835109cd0c7a8.",
+    "duplicate_of": "fb0835109cd0c7a8",
+    "checked_at": "2026-11-29T13:10:00+00:00",
+    "source_url": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view"
+  },
+  "8a9b8b9c7385a586": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) למאמר ד״ה פדה בשלום נפשי שנאמר בי״ט כסלו תשכ״ו, מתוך קונטרס י״ט כסלו. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־3-), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/11/28/17-kuntres-19-kislev-the-power-of-chassidim-3/",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "985b55b8ea6a410f": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת היסטוריה על שלושה בתי כנסת חסידיים בטבריה; אינה פרסום מקור או ביאור של מאמר, שיחה או מכתב מסוימים. הדף נפתח.",
+    "source_url": "https://www.chabad.org/article.asp?aid=7632435",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "71df1301afd75474": {
+    "cls": "גיליון",
+    "why": "קובץ הערות התמימים ואנ״ש 770, גיליון ז (תריד), וישלח תשפ״ז: קטע דבר מלכות ש״פ וישלח תשנ״ב והערות, כולל הערה בחסידות על המשך תרס״ו; בלי פרסום ראשון. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28334.htm",
+    "checked_at": "2026-11-29T13:10:00+00:00"
+  },
+  "65a632d87e02a04c": {
+    "cls": "מקור",
+    "why": "באישור דודי (29.11): מהדורת ״תניא השלם״ הועלתה לרשת ללא תשלום באתר לה״ק וב־Chabad.ai, ונכנסת כמקור. דף לה״ק נפתח.",
+    "source_url": "https://anash.org/after-selling-out-80000-copies-tanya-hasholeim-goes-online/",
+    "checked_at": "2026-11-29T13:18:00+00:00"
+  },
+  "cd336dccec41c312": {
+    "cls": "לא רלוונטי",
+    "why": "פרק פודקאסט (Conversations in Chassidus, פרק 19) עם הרב ישראל נח ליפסקער על לימוד מאמרי אדה״ז; שיחה מוקלטת ב־YouTube/Spotify, לא פרסום כתוב. הדף נפתח.",
+    "source_url": "https://anash.org/chassidus-podcast-marks-one-year-with-conversation-on-the-alter-rebbe/",
+    "checked_at": "2026-11-30T13:05:00+00:00"
+  },
+  "326f52cfc8c6c773": {
+    "cls": "לא רלוונטי",
+    "why": "שידור חי של התוועדות י״ט כסלו עם הרב גלוכובסקי ברחובות; התוועדות/אירוע, לא פרסום כתוב. הדף נפתח.",
+    "source_url": "https://anash.org/live-yud-tes-kislev-farbrengen-with-rabbi-gluckowsky/",
+    "checked_at": "2026-11-30T13:05:00+00:00"
+  },
+  "a2504147f2024af3": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת זיכרונות של ד״ר וייס על התוועדות י״ט כסלו תשל״ח; זיכרונות וחדשות, לא מקור או ביאור. הדף נפתח.",
+    "source_url": "https://anash.org/dr-weiss-recalls-the-19-kislev-farbrengen-after-heart-attack/",
+    "checked_at": "2026-11-30T13:05:00+00:00"
+  },
+  "4735ef790598c26b": {
+    "cls": "לא רלוונטי",
+    "why": "חלק ב של התכתבות כללית על דרך חב״ד ועבודה פנימית (הרב חיים חזן וידיד ליטאי); דיון כללי שאינו מבאר מאמר, שיחה או מכתב מסוימים, כמו חלק א שסווג כך. הדף נפתח.",
+    "source_url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-2/",
+    "checked_at": "2026-11-30T13:05:00+00:00"
+  },
+  "02fa640388a317fb": {
+    "cls": "לא רלוונטי",
+    "why": "הודעה על סעודה והתוועדות י״ט כסלו בכולל קראון הייטס עם הרב יוסף העלער; אירוע/התוועדות. הדף נפתח.",
+    "source_url": "https://anash.org/today-kolel-farbrengen-with-harav-heller-2/",
+    "checked_at": "2026-11-30T13:05:00+00:00"
+  },
+  "ea2b8567c9af6ef5": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: סט אור התפילה (ביאור התפילה לפי תורת החסידות, ליקוט של הרב אלפרוביץ); ספר קיים, ואינו ביאור של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA.S",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "e2ffddf40bad4b22": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר קומיקס על יהודי בצבא האדום; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EJ-INTHN",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "cd911d3fb5578083": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: אור התפילה כרך ה (אשרי); ספר קיים, ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA5",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "ccf3edea4bfc2326": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: סידור מאויר לילדים; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EP-SIDDPB",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "c9c1d77b5adb4990": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ליקוט נושאי על שידוכים מתורת רבותינו; ספר קיים, ולא פרסום חדש של מאמר מסוים או ביאור לו.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-SOULB",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "b74d515494a8a644": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: סידור עם תרגום אנגלי מבאר; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EP-STHEET.L",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "b320fdeccfbc2a61": {
+    "cls": "כפול",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: מהדורת תניא השלם (2 כרכים), שכבר נכנסה כמקור ב־29.11 במפתח 65a632d87e02a04c (עלייתה לרשת).",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HAR-LIKUATH1.S",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "b1acc06d9cfea285": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: שני כרכי מאמרי באתי לגני של הרבי (לה״ק); ספר קיים, לא פרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRE-BOSI.SB",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "afb045c99febecc1": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרך בסדרת אור התפילה (נפתחו דפי הסט וכרכים א, ה); ספר קיים, ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA2",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "ad285ac2433708e8": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרך בסדרת אור התפילה (נפתחו דפי הסט וכרכים א, ה); ספר קיים, ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA4",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "9933440773c9c432": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר המאמרים מועדים — י״ט כסלו וחנוכה (לה״ק); כרך קיים בסדרה, ואין בדף אינדיקציה לפרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRE-SMM19KC",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "810ff21f9eda40ff": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרטיס מתקפל של סדר ברכות (נפתח דף המוצר CA-BIRKS.MINI); אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=CA-BIRKS.MINI",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "7ff146ed201c3f26": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ליקוט ותרגום של דברי הרבי על שבע מצוות בני נח (Sichos In English); ספר קיים ולא פרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERE-TOPE",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "73600269bf8b2ddb": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר תמונות לילדים; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HC-BEDI",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "73394c023b1579c4": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ליקוט מתורת הרבי בנושא התקשרות עם הוספות, בהוצאת חב״ד ויסקונסין; ספר קיים, ולא פרסום חדש של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRE-ODAV",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "5ce1b9d394bdb9c2": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: מחזור מאויר לילדים; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EP-MACHHH",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "59e6d41165a8be63": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: שולחן ערוך אדמו״ר הזקן הלכות תפילין עם ביאור דברי שלום; חיבור הלכתי, אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HAR-SHULODS2",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "4cce69fce538f89b": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרטיס מתקפל של סדר ברכות (נפתח דף המוצר CA-BIRKS.MINI); אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=CA-BIRKM.M",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "476b60b45d586fd5": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: אור התפילה כרך א; ספר קיים, ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA1",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "2f7b0b5b81cc5e78": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרך בסדרת אור התפילה (נפתחו דפי הסט וכרכים א, ה); ספר קיים, ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA3",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "2e29a614684f6c9a": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרטיס מתקפל של סדר ברכות (נפתח דף המוצר CA-BIRKS.MINI); אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=CA-BIRKM.MINI",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "1af37d6b70d817f0": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: תולדות חב״ד בארצות הברית; ספר היסטוריה, אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HH-TOLDCAB",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "0bf2badb7401809a": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר של הרב Dovid Vigler המבוסס על מאמר הרש״ב ״וידעתו״ (מוסקבה תרנ״ו); ספר קיים, ואין בדף אינדיקציה לפרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERR-VEYO",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "0a4c927d067d9080": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרטיס מתקפל של סדר ברכות (נפתח דף המוצר CA-BIRKS.MINI); אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=CA-BIRKS.M",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "04fc564011a31109": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת, רשימה חודשית של ספרים קיימים במחירים מוזלים, ולא הודעה על פרסום חדש. כרטיס מתקפל של סדר ברכות (נפתח דף המוצר CA-BIRKS.MINI); אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=CA-BIRKS.L",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "77a4cb1c98df06a3": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על התוועדות י״ט כסלו בכולל עם הרב יוסף העלער; התוועדות/חדשות, לא פרסום כתוב. הדף נפתח.",
+    "source_url": "https://anash.org/hundreds-pack-the-kolel-for-harav-hellers-yud-tes-kislev-farbrengen/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "9627136153048329": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה וגלריה על אירועי שבוע צמאה בבנייני האומה (התוועדויות, הופעת ניגונים, יריד ספרים); חדשות ואירועים. הדף נפתח.",
+    "source_url": "https://anash.org/tens-of-thousands-celebrate-chassidus-with-music-and-farbrengens/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "901b9ae6db12272d": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על כינוס י״ט כסלו במוסקבה עם הרב בערל לזר; חדשות ואירוע. הדף נפתח.",
+    "source_url": "https://anash.org/3000-sing-the-alter-rebbes-niggunim-in-moscow/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "0a039cc434bf9e54": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על ההתוועדות המרכזית של י״ט כסלו ב־770; התוועדות/חדשות. הדף נפתח.",
+    "source_url": "https://anash.org/lively-farbrengens-mark-rosh-hashana-lchassidus-in-770/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "6f9c0cd2e3f29f03": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור אישי על ישועה אחרי חברותא שבועית בתניא (JNet); סיפור/חדשות, לא מקור או ביאור. הדף נפתח.",
+    "source_url": "https://anash.org/yud-tes-kislev-miracle-after-a-year-of-teaching-tanya/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "6dbb23560d67e249": {
+    "cls": "לא רלוונטי",
+    "why": "הודעה על השלמת הפודקאסט Tanya Life של הרב Shlomie Naparstek; פודקאסט/שיעורים מוקלטים. הדף נפתח.",
+    "source_url": "https://anash.org/are-you-a-bit-fatigued-when-learning-tanya/",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "c9d6be205181a30e": {
+    "cls": "מקור",
+    "why": "קובץ דברי משיח השבועי: הנחה בלתי מוגהת משיחות ה״יחידות״ הכללית אור לכ״ב כסלו תשמ״ג (שנת האמירה), שלוש השיחות לאורחים בדפוס לראשונה, ותוספות בפרסום ראשון. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28343.htm",
+    "checked_at": "2026-12-01T13:20:00+00:00"
+  },
+  "cb097248a46fe48a": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לשיחת וישב תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-; גרסאות קודמות באתר מ־6.12.2025 ומ־14.12.2024 לפי חיפוש באתר), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/01/vayeishev-5752-france-is-refined-the-world-is-refined-2/",
+    "checked_at": "2026-12-02T13:15:00+00:00"
+  },
+  "deb0ce51d071a820": {
+    "cls": "לא רלוונטי",
+    "why": "חלק ג של התכתבות כללית על דרך חב״ד ועבודה פנימית (הרב חיים חזן וידיד ליטאי, מכתבים 7–9); דיון כללי שאינו מבאר מאמר, שיחה או מכתב מסוימים, כמו חלקים א–ב שסווגו כך. הדף נפתח.",
+    "source_url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-3/",
+    "checked_at": "2026-12-02T13:15:00+00:00"
+  },
+  "c81b476107b54b16": {
+    "cls": "לא רלוונטי",
+    "why": "קטלוג מעודכן של ספרי קה״ת עם מחירים (שירות לגולשים לקראת ה׳ טבת); רשימת ספרים קיימים ולא פרסום חדש של מקור, ביאור או גיליון. העמוד נפתח.",
+    "source_url": "https://www.hageula.com/news/press/28346.htm",
+    "checked_at": "2026-12-02T13:15:00+00:00"
+  },
+  "96d0c63ddffa6c1a": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: השקת אתר ארכיון הקלטות של שיעורים והתוועדויות של הרב זלמן בראס (zalmanbaras.org); שיעורים בעל־פה והקלטות אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/talmidim-launch-shiurim-archive-of-rabbi-zalman-baras/",
+    "checked_at": "2026-12-02T13:15:00+00:00"
+  },
+  "527d42947b09c826": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: כתבה על התוועדות קהילתית לי״ט כסלו בסידני; התוועדויות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/sydney-celebrates-yud-tes-kislev-with-community-farbrengen/",
+    "checked_at": "2026-12-02T13:15:00+00:00"
+  },
+  "6519cb067f2dca27": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: כתבה על התוועדות י״ט כסלו במבצר פטר ופאול בסנקט פטרבורג; התוועדויות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/historic-celebration-held-at-alter-rebbes-prison-fortress/",
+    "checked_at": "2026-12-03T13:15:00+00:00"
+  },
+  "0d3c68e682f9cdd6": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות על סדרת סרטוני YouTube Shorts (Tanya Infographics) על תניא; וידאו אינו פרסום כתוב, והמאמרים ב-Substack הם פרויקט קיים ולא פרסום חדש מסוים. הדף נפתח.",
+    "source_url": "https://anash.org/scroll-on-youtube-and-watch-the-plot-of-tanya-unfold/",
+    "checked_at": "2026-12-03T13:15:00+00:00"
+  },
+  "7ac4b5f2c41bc208": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: התוועדות י״ט כסלו מקוונת לילדי שלוחים (MyShliach) עם הרב Elie Estrin; התוועדויות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/air-force-chaplain-joins-800-kids-in-global-farbrengen/",
+    "checked_at": "2026-12-03T13:15:00+00:00"
+  },
+  "4d144d14f0f75b8f": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: סדרת וובינרים (Zoom והקלטות) של Merkos Chinuch Office על שנים־עשר הפסוקים למחנכים; שיעורים בעל־פה והקלטות אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/educators-learn-the-rebbes-chinuch-methods-for-the-classroom/",
+    "checked_at": "2026-12-03T13:15:00+00:00"
+  },
+  "76b45307b3eb807d": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות: כתבה על התוועדות י״ט כסלו בקהילת קינגסטון (פנסילבניה), כולל סיום והתחלת תניא ודברים בעל־פה; התוועדויות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/kingston-celebrated-yud-tes-kislev-with-grand-farbrengen/",
+    "checked_at": "2026-12-04T13:10:00+00:00"
+  },
+  "e4f81438ab15e790": {
+    "cls": "לא רלוונטי",
+    "why": "חלק ד (אחרון) של התכתבות כללית על דרך חב״ד ועבודה פנימית (הרב חיים חזן וידיד ליטאי, מכתבים 11–12); דיון כללי שאינו מבאר מאמר, שיחה או מכתב מסוימים, כמו חלקים א–ג שסווגו כך. הדף נפתח.",
+    "source_url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-4/",
+    "checked_at": "2026-12-04T13:10:00+00:00"
+  },
+  "422354dba7c39220": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שתי שיחות חנוכה מלקוטי שיחות חלק ג׳ במסגרת SIE Weekly; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "f2d4aa9668a3e0cc": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת חנוכה של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 422354dba7c39220.",
+    "duplicate_of": "422354dba7c39220",
+    "source_url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "1eaf68fdf65d373a": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על התוועדות י״ט כסלו לילדים; אינה פרסום כתוב של מקור או ביאור.",
+    "source_url": "https://anash.org/oregons-statewide-farbrengen-had-something-special-for-the-kids/",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "3a312f1878e621c5": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור על מענה של הרבי לבחור; זיכרונות וסיפורים אינם נכנסים למדור, והפריט אינו עוסק במאמר, שיחה או מכתב מסוים.",
+    "source_url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
+    "checked_at": "2026-12-05T16:30:00+00:00"
+  },
+  "63b256f5f013da7b": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחה לפרשת מקץ מלקוטי שיחות חלק ג׳ (עמ׳ 819–822) במסגרת SIE Weekly, לצד המקור ביידיש; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "f05ac52139664ee6": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת מקץ של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 63b256f5f013da7b.",
+    "duplicate_of": "63b256f5f013da7b",
+    "source_url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "6d042fd93689212d": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לשיחת מקץ (חנוכה) תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע הועלה ב־12.2025), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "49c1f3cf504096b0": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור חסידי (The Weekly Farbrengen) על ר׳ אהרן מדוקשיץ והמהר״ש; סיפורים וזיכרונות אינם נכנסים למדור, והפריט אינו מבאר מאמר, שיחה או מכתב מסוים. הדף נפתח.",
+    "source_url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+    "checked_at": "2026-12-06T13:15:00+00:00"
+  },
+  "ed180757b0e64c70": {
+    "cls": "לא רלוונטי",
+    "why": "ספר ילדים מאויר לחנוכה (סיפור על טנק מבצעים); אינו מקור או ביאור של מאמר/שיחה/מכתב. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EC-MITZTLUC",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "d71d906ba9f3ceb1": {
+    "cls": "כפול",
+    "why": "גיליון בני היכלא #7 לכסלו תשפ״ז, אותו פרסום שכבר נכנס למדור ב־23.11 לפי כתבת Anash (מפתח a9fd1dc8cad9251f). דף המוצר נפתח (186 עמ׳, עברית).",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HO-BNEIH7",
+    "checked_at": "2026-12-07T13:20:00+00:00",
+    "duplicate_of": "a9fd1dc8cad9251f"
+  },
+  "cd863d8e0630a143": {
+    "cls": "לא רלוונטי",
+    "why": "ספר אישי־השראתי (מסע אישי של המחבר); אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-LITTBBF",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "c20deb9337086e3c": {
+    "cls": "לא רלוונטי",
+    "why": "קובץ סיפורים, אמרות וזיכרונות מליובאוויטש של פעם (Wellsprings Press); זיכרונות וסיפורים אינם נכנסים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-ASIH",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "8d0e151665d4578e": {
+    "cls": "מקור",
+    "why": "הדפסה חוזרת של קונטרס של הרבי מקה״ת (קונטרס סיום והכנסת ספר תורה, הוצאה מחודשת של מהדורת תשנ״ב). לפי הנחיית דודי מ־7.12.2026 הדפסות חוזרות כאלה נכנסות כמקור. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-SIYU",
+    "checked_at": "2026-12-07T16:25:00+00:00",
+    "previous_url": "https://www.hebrewbooks.org/40520"
+  },
+  "6cc5d2c31fdc6bbe": {
+    "cls": "לא רלוונטי",
+    "why": "ספר על מבנה האישיות (A Guide for the Entangled, כרך 2); אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EM-TENK",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "239f04227f5a9c96": {
+    "cls": "לא רלוונטי",
+    "why": "חוברת קומיקס היסטורית על האחים מסלאוויטא; סיפור, לא מקור או ביאור. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EJ-INKAI",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "20b29efab0b35464": {
+    "cls": "לא רלוונטי",
+    "why": "ספר הדרכה לאישה היהודית עם סיפורים אישיים ועצות מעשיות; אינו מבאר מאמר, שיחה או מכתב מסוים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-FALL",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "1b4c254181d13fd5": {
+    "cls": "לא רלוונטי",
+    "why": "מדריך הלכתי ל־39 המלאכות; ספר הלכה, לא מקור או ביאור של מאמר/שיחה/מכתב. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EL-LEKOSK",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "05a3a50d9666a2c4": {
+    "cls": "לא רלוונטי",
+    "why": "סיפורים מהמשפיע ר׳ מענדל פוטרפאס לנוער; סיפורים אינם נכנסים. דף המוצר נפתח.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EY-MASHRMF",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "3825cb5bf2222988": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על חמש התוועדויות בווינה לכבוד י״ט כסלו; חדשות והתוועדויות אינן נכנסות. הדף נפתח.",
+    "source_url": "https://anash.org/vienna-hosted-crown-heights-rabbi-for-five-farbrengens/",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "04652d882ebe5532": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על כינוס 2,000 חברי כוללי תפארת זקנים לפני חנוכה; חדשות ואירועים אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/2000-seniors-celebrate-growth-of-the-rebbes-kolel-network/",
+    "checked_at": "2026-12-07T13:20:00+00:00"
+  },
+  "69ebfa8dd398d0a9": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על התוועדויות ואירועי י״ט כסלו בקהילות שונות; אינה פרסום כתוב של מאמר או ביאור. העמוד נפתח.",
+    "source_url": "https://anash.org/chassidus-celebrations-spread-across-the-jewish-spectrum/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
+  },
+  "67e11d22af0679ab": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על קבוצת WhatsApp שמקריאה מכתבים באנגלית בהודעות קוליות; הקלטה ויוזמת הפצה, לא פרסום כתוב חדש (סדרת המכתבים עצמה כבר במדור). העמוד נפתח.",
+    "source_url": "https://anash.org/new-initiative-brings-the-rebbes-english-letters-to-whatsapp/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
+  },
+  "1f387ccb884c92c7": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לקונטרס חנוכה תשנ״ב. פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע הועלה ב־12.2025), נכנס לפי הנוהג. העמוד נפתח.",
+    "source_url": "https://dvarmalchus770.org/2026/12/07/18-kuntres-chanukah-5752-2/",
+    "checked_at": "2026-12-08T13:10:00+00:00"
+  },
+  "88e338e7b44fdf16": {
+    "cls": "מקור",
+    "why": "קובץ דברי משיח השבועי לקראת ש״פ מקץ תשפ״ז, לרגל ארבעים שנה לה׳ טבת: הנחה בלתי מוגהת ויומן משיחות ה׳–ז׳ טבת תשמ״ז, חלק ראשון (תדפיס מדברי משיח תשמ״ז ח״ב שבדפוס; לפי הערה בפתח הדבר השיחות נדפסו אצלם לקראת מקץ תשפ״ד ונדפסות שוב בתיקונים), והוספה מחלוקת הדולרים כ״ו כסלו תשמ״ז, חלקה בדפוס לראשונה. העמוד וה־PDF נפתחו.",
+    "source_url": "https://www.hageula.com/news/press/28371.htm",
+    "checked_at": "2026-12-09T13:05:00+00:00"
+  },
+  "b08b89eb7569def8": {
+    "cls": "מקור",
+    "why": "הכרעת דודי (9.12.2026): נכנס כמקור, אף שזו כתבה ביוגרפית. בכתבה מכתב ברכות של אדמו״ר הריי״צ מכ״ח אדר תרצ״ז למתפללי בית הכנסת אהבת אחים צמח צדק נוסח האר״י ולרב אליהו סימפסון, שלפי הכתבה אינו באגרות קודש וב״חסיד נאמן״ ומתפרסם לראשונה; וכן הוספה בכתב יד קודשו של הרבי במכתב תשובה לר׳ אליהו, שמתפרסמת לראשונה. העמוד נפתח (WebFetch).",
+    "source_url": "https://anash.org/the-chossid-who-kept-the-rebbes-secrets/",
+    "checked_at": "2026-12-09T15:55:00+00:00"
+  },
+  "a10280a5e286c7e9": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על התוועדות אחדות י״ט כסלו בבית ליובאוויטש במנצ׳סטר; חדשות/התוועדות. העמוד נפתח (WebFetch).",
+    "source_url": "https://anash.org/manchester-marked-yud-tes-kislev-with-unity-farbrengen/",
+    "checked_at": "2026-12-09T13:05:00+00:00"
   }
 }

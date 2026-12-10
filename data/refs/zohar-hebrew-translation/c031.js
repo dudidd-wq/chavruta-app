@@ -1,0 +1,1 @@
+window.__D("refs/zohar-hebrew-translation/c031",{"schema":1,"slug":"zohar-hebrew-translation","chunk":"c031","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanakh:Daniel:5:25"],"rows":[[9522012365,-1,"","",1247,1258,0,0,3,3,1,-1,0,-1,"דניאל ה, כה",""]]});

@@ -1,0 +1,1 @@
+window.__D("refs/igrot-rayatz/c000",{"schema":1,"slug":"igrot-rayatz","chunk":"c000","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tz:107b"],"rows":[[9100100043,24792,"","",339,357,6,0,3,2,0,89,9500010107,-1,"להתיקונים הבע\"ל. ב",""]]});

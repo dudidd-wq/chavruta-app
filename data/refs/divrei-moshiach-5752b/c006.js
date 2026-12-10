@@ -1,0 +1,1 @@
+window.__D("refs/divrei-moshiach-5752b/c006",{"schema":1,"slug":"divrei-moshiach-5752b","chunk":"c006","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["yerushalmi:Avodah Zarah:2"],"rows":[[9200030580,59523,"","",2053,2066,2,0,3,3,1,-1,0,-1,"ירוש' ע\"ז פ\"ב",""]]});
