@@ -1,6 +1,6 @@
 {
  "seen": [
-  "content:7a538c40ecff6d4f",
+  "content:ae5534da8bb5d1ff",
   "https://chabadzoom.co.il/series#content",
   "https://chabadzoom.co.il/us",
   "https://chabadzoom.co.il/talk",
@@ -28,7 +28,6 @@
   "https://chabadzoom.co.il/talk?cat=64",
   "https://chabadzoom.co.il/talk?cat=66",
   "https://chabadzoom.co.il/talk?cat=67",
-  "https://chabadzoom.co.il/talk?_speaker=243",
   "https://chabadzoom.co.il/talk?_speaker=240",
   "https://chabadzoom.co.il/talk?_speaker=2",
   "https://chabadzoom.co.il/talk?_speaker=4",
@@ -570,6 +569,8 @@
   "https://chabadzoom.co.il/accessibility",
   "https://chabadzoom.co.il/cookie-policy",
   "https://chabadzoom.co.il/tos",
+  "content:7a538c40ecff6d4f",
+  "https://chabadzoom.co.il/talk?_speaker=243",
   "content:c243a2a4fbda11fe",
   "content:c5e9e3299e4ed2b9",
   "content:a09ab446dc727e85",
@@ -593,6 +594,6 @@
   "content:8fa62ed7b23cbbca",
   "content:1488b43eb1baf5fe"
  ],
- "updated": "2026-12-01T13:18:51+00:00",
- "count": 570
+ "updated": "2026-12-10T19:40:04+00:00",
+ "count": 569
 }

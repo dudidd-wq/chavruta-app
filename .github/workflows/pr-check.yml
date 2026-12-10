@@ -34,6 +34,14 @@ jobs:
       - name: Shared content counts stay consistent across sections
         run: python tools/app/content_counts.py --app-root . --check
 
+      - name: OCR quality gate (a series that fails must be marked scan-only)
+        run: python tools/quality/ocr_gate.py --check --workers 2
+
+      - name: OCR accuracy gate (word errors vs. stored independent transcriptions; warns only, decisions flip display)
+        run: |
+          pip install --quiet rapidfuzz==3.14.7
+          python tools/quality/ocr_accuracy.py --check
+
       - name: Syntax-check JavaScript
         run: |
           node --check status.js
@@ -61,7 +69,14 @@ jobs:
           sleep 1
           node --check personalize.js
           node --check personalize-head.js
+          node --check mobile.js
           python tests/theme_smoke.py http://127.0.0.1:8765/
 
       - name: Editions shelf smoke test (local tree and catalog)
         run: python tests/shelf_smoke.py http://127.0.0.1:8765/
+
+      - name: Mobile reader smoke test (390/360 clean reader, 1280 desktop unchanged)
+        run: python tests/mobile_smoke.py http://127.0.0.1:8765/
+
+      - name: Digital-edition links smoke test (every digital text opens the in-site reader)
+        run: python tests/links_smoke.py http://127.0.0.1:8765/

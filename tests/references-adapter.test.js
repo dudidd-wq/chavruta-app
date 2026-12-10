@@ -142,4 +142,23 @@ const m = R.mergeItems([R.normalizeItem({ label: "A", target: "tanya/1", note: "
 eq(m.length, 1); eq(m[0].label, "A"); eq(m[0].note, "3, 7"); eq(m[0].conf, 3); eq(m[0].url, "https://x.org/");
 eq(R.mergeItems(null, undefined), []);
 
+// ---- reference links open the digital text, never a scan ----
+eq(R.textViewHref("#/read/torat-menachem/1402920101"), "#/read/torat-menachem/1402920101?view=text");
+eq(R.textViewHref("#/read/torat-menachem/1402920101?mode=read"), "#/read/torat-menachem/1402920101?mode=read&view=text");
+eq(R.textViewHref("#/read/tanya/5?view=scan&mode=read"), "#/read/tanya/5?mode=read&view=text", "view=scan replaced by view=text");
+eq(R.textViewHref("#/read/tanya/5?view=split"), "#/read/tanya/5?view=text", "split replaced too");
+eq(R.textViewHref(R.textViewHref("#/read/tanya/5")), "#/read/tanya/5?view=text", "idempotent");
+eq(R.textViewHref("#/tree/k"), "#/tree/k", "non-reader hashes untouched"); eq(R.textViewHref("https://x.org/a"), "https://x.org/a");
+eq(R.isScanUrl("https://hebrewbooks.org/25035"), true); eq(R.isScanUrl("https://beta.hebrewbooks.org/pagefeed/hebrewbooks_org_25035_7.pdf"), true);
+eq(R.isScanUrl("https://archive.org/details/x"), true); eq(R.isScanUrl("https://drive.google.com/file/d/1/view"), true);
+eq(R.isScanUrl("https://www.col.org.il/x/book.pdf#page=3"), true); eq(R.isScanUrl("https://www.sefaria.org/Psalms.1.1"), false);
+eq(R.normalizeItem({ label: "תניא", url: "https://hebrewbooks.org/25035" }).url, null, "generic scan URL is not linked");
+eq(R.normalizeItem({ label: "תניא", url: "https://hebrewbooks.org/25035", target: "tanya/5" }).target, { series: "tanya", id: "5" }, "digital target kept");
+eq(R.normalizeItem({ label: "תהלים", url: "https://www.sefaria.org/Psalms.1.1" }).url, "https://www.sefaria.org/Psalms.1.1");
+eq(R.normalizeItem({ label: "x", url: "https://hebrewbooks.org/1" }) !== null, true, "label-only item stays as plain text");
+// a resolved row with a digital target links to the reader; its row never carries a scan URL
+const okRow = { srcNid: 1, status: "ok", tSlug: "torat-menachem", tNid: 1402920101, key: "node:torat-menachem:1402920101", label: 'ד"ה זה די"א ניסן', noteId: "#0", noteLabel: "21", conf: 3, type: "" };
+const okItem = R.outgoingItems([okRow])[0];
+eq(okItem.target, { series: "torat-menachem", id: "1402920101" }); eq(okItem.url, null);
+
 console.log("references-adapter tests ok");

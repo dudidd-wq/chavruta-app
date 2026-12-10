@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:19:51+00:00",
+ "generated_at": "2026-12-10T19:41:04+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T13:18:40+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:40+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T13:18:40+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T13:18:40+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,10 +82,25 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:40+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "title": "חג הסוכות-שמיני עצרת – ה'תש\"ג",
+     "url": "https://www.kehot.org/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "date": "2026-12-10",
+     "first_seen": "2026-12-10T19:39:51+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "title": "חג הסוכות-שמיני עצרת – ה'תש\"ג",
+     "url": "https://www.kehot.org/Content/kuntreisim/12/10/2026/-7-5703.pdf",
+     "date": "2026-12-10",
+     "first_seen": "2026-12-10T19:39:51+00:00"
+    },
     {
      "id": "/Content/kuntreisim/9/22/2026/-7-5680.pdf",
      "title": "מאמרי למען דעת, ורוח אלקים מרחפת פר\"ת",
@@ -101,8 +116,8 @@
      "first_seen": "2026-10-20T07:59:26+00:00"
     }
    ],
-   "total": 132,
-   "last_success_at": "2026-12-01T13:18:40+00:00"
+   "total": 133,
+   "last_success_at": "2026-12-10T19:39:51+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -115,7 +130,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-01T13:18:41+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -133,12 +148,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:41+00:00",
+   "checked_at": "2026-12-10T19:39:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-01T13:18:41+00:00"
+   "last_success_at": "2026-12-10T19:39:51+00:00"
   },
   {
    "id": "chassidut_org",
@@ -152,12 +167,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:42+00:00",
+   "checked_at": "2026-12-10T19:39:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-01T13:18:42+00:00"
+   "last_success_at": "2026-12-10T19:39:52+00:00"
   },
   {
    "id": "biurim",
@@ -171,7 +186,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:43+00:00",
+   "checked_at": "2026-12-10T19:39:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -225,7 +240,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:18:43+00:00"
+   "last_success_at": "2026-12-10T19:39:53+00:00"
   },
   {
    "id": "hm_monsey",
@@ -239,7 +254,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:45+00:00",
+   "checked_at": "2026-12-10T19:39:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -247,33 +262,65 @@
      "id": "https://heichalmenachemmonsey.org/?p=7899",
      "title": "לעבן מיט די פרשה על פי חסידות – הרב אשר פרקש (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/reb_osher_forkosh_weekly/",
-     "date": "Tue, 24 Nov 2026 18:00:35 +0000",
-     "blurb": "ויאבק איש עמו: די ערשטע תורה פון דעם אלטן רבין נאך פעטערבורג (פרשת וישלח – י”ט כסלו תשפ”ז) מקורות: שיחת י”ט כסלו תרצ”ג; ד”ה כמים הפנים תרל”ט; שיחת שבת וישב תשכ”א וישכם לבן בבוקר:...",
+     "date": "Wed, 09 Dec 2026 18:00:35 +0000",
+     "blurb": "דער קץ פון פרשת מקץ (פרשת מקץ – חנוכה תשפ”ז) מקורות: של”ה הקדוש פרשתינו; שיחת פרשת מקץ תנש”א; לקוטי שיחות חלק ט”ו מקץ, א דמות דיוקנו של אביו: די חשיבות פון זעהן פני הצדיק...",
      "first_seen": "2026-10-18T04:51:34+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9269",
      "title": "המשך בשעה שהקדימו תער”ב חלק ג [מאמרים נז-צג] – הרב לימא וילהעלם (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/ayen_beis_vol_3_shiurim/",
-     "date": "Tue, 24 Nov 2026 04:30:37 +0000",
+     "date": "Tue, 08 Dec 2026 04:30:37 +0000",
      "blurb": "כל יום שני 9:45-10:45 בערב להמשך תער”ב חלק ראשון לחצו כאן להמשך תער”ב חלק שני לחצו כאן להורדת השיעורים בפורמט MP3 לחצו כאן להורדת חוברת המאמרים: “ראה אנכי”, “שופטים ושוטרים”, “כי תצא” לחצו כאן...",
      "first_seen": "2026-10-18T04:51:34+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10178",
+     "title": "תורה אור: ד”ה ת”ר מצות נר חנוכה [קטע ד”ה והנה ענין העלת המדות]  – הרב חיים שלום דייטש (כו כסלו תשפז)",
+     "url": "https://heichalmenachemmonsey.org/26_kislev_5787/",
+     "date": "Sun, 06 Dec 2026 22:53:54 +0000",
+     "blurb": "תורה אור – מקץ, דף 66 במסגרת שיעורו השבועי – בשידור חי – כל יום ראשון 2:15-1:15 אחה”צ להורדת המאמר לחצו כאן",
+     "first_seen": "2026-12-08T13:01:38+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9896",
      "title": "תורה אור-לקוטי תורה – הרב לימא ווילהעלם {לשמיעה בלבד} (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/likutei_torah_lima/",
-     "date": "Sun, 22 Nov 2026 19:00:23 +0000",
-     "blurb": "שיעור שבועי שנמסר ב’היכל התורה – תפארת דוד’, עירמאנט כל יום ראשון 1:30-12:30 שיעור 13: מאמר ד”ה ויאבק איש עמו [פרשת וישלח, דף כו] – אך ברא הקב”ה קליפות שנלחמים עם הקדושה? ואיך מבטלים...",
+     "date": "Sun, 06 Dec 2026 19:00:23 +0000",
+     "blurb": "שיעור שבועי שנמסר ב’היכל התורה – תפארת דוד’, עירמאנט כל יום ראשון 1:30-12:30 שיעור 14: מאמר ד”ה ת”ר מצות נר חנוכה {קטע ד”ה והנה ענין העלת המדות} [פרשת מקץ, דף 66] – ——————-? (כ”ו...",
      "first_seen": "2026-10-18T04:51:34+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=10091",
      "title": "המשך יו”ט של ר”ה תרס”ו – הרב משה אליהו גוראריה (מתעדכן)",
      "url": "https://heichalmenachemmonsey.org/5666_moshe_gurary_monsey/",
-     "date": "Fri, 20 Nov 2026 04:45:50 +0000",
-     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 3 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת ויצא תשפ”ז) 2 – ד”ה יו”ט של ר”ה...",
+     "date": "Fri, 04 Dec 2026 04:45:50 +0000",
+     "blurb": "כל ליל שישי 11:00-10:00 להורדת חוברת המאמרים: “יו”ט של ר”ה”, “זה היום”, “שובה ישראל” לחצו כאן 5 – ד”ה יו”ט של ר”ה תרס”ו (ליל שישי פרשת וישב תשפ”ז) 4 – ד”ה יו”ט של ר”ה...",
      "first_seen": "2026-11-12T12:40:50+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10174",
+     "title": "שלש דרגות בניסי חנוכה באחדות השם ובעבודת האדם (כ”ב כסלו תשפ”ז) – הרב יוסף קליין [לשמיעה בלבד]",
+     "url": "https://heichalmenachemmonsey.org/22_kislev_5787/",
+     "date": "Thu, 03 Dec 2026 04:30:52 +0000",
+     "blurb": "שיעור שנמסר כהכנה לחנוכה בספר התניא בבית מדרש ד’מאדא – מאנסי, מידי יום רביעי",
+     "first_seen": "2026-12-04T05:12:37+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10163",
+     "title": "התוועדות י”ט כסלו תשפ”ז – הרב מרדכי שיין",
+     "url": "https://heichalmenachemmonsey.org/20_kislev_5787/",
+     "date": "Mon, 30 Nov 2026 04:30:52 +0000",
+     "blurb": "לכבוד יומא דהילולא של כ”ק המגיד ממעזריטש נ”ע – י”ט כסלו תקל”ג וחג הגאולה של כ”ק אדמו”ר הזקן נ”ע, בעל התניא והשו”ע – י”ט כסלו תקנ”ט",
+     "first_seen": "2026-12-04T05:12:37+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10169",
+     "title": "התוועדות המרכזית ליל י”ט כסלו תשפ”ז – הרב יוסף קליין",
+     "url": "https://heichalmenachemmonsey.org/19_kislev_5787/",
+     "date": "Sun, 29 Nov 2026 04:30:44 +0000",
+     "blurb": "לכבוד יומא דהילולא של כ”ק המגיד ממעזריטש נ”ע – י”ט כסלו תקל”ג וחג הגאולה של כ”ק אדמו”ר הזקן נ”ע, בעל התניא והשו”ע – י”ט כסלו תקנ”ט באולם טאשנאד, בארגון “היכל מנחם” – מאנסי",
+     "first_seen": "2026-12-04T05:12:37+00:00"
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9775",
@@ -333,7 +380,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:18:45+00:00"
+   "last_success_at": "2026-12-10T19:39:56+00:00"
   },
   {
    "id": "hiskashrus",
@@ -347,7 +394,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:46+00:00",
+   "checked_at": "2026-12-10T19:39:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -430,7 +477,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:18:46+00:00"
+   "last_success_at": "2026-12-10T19:39:57+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -444,10 +491,18 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:48+00:00",
+   "checked_at": "2026-12-10T19:39:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "c67d0253-9a72-4e55-aabf-229a69755ff2",
+     "title": "מאמר ד\"ה וכל העם רואים תרס\"ה - חלק ט\"ז",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Thu, 03 Dec 2026 04:00:00 -0500",
+     "blurb": "היחס בין רצון לשכל ג׳ אופנים",
+     "first_seen": "2026-12-04T05:12:40+00:00"
+    },
     {
      "id": "fef8f406-8985-4916-8f8e-5ada3d65ec27",
      "title": "מאמר ד\"ה מזמור לתודה תשי\"ז - סיכום",
@@ -666,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-01T13:18:48+00:00"
+   "last_success_at": "2026-12-10T19:39:59+00:00"
   },
   {
    "id": "chabadzoom",
@@ -680,10 +735,17 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:50+00:00",
+   "checked_at": "2026-12-10T19:40:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "content:ae5534da8bb5d1ff",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chabadzoom.co.il/series",
+     "date": "",
+     "first_seen": "2026-12-03T03:47:45+00:00"
+    },
     {
      "id": "content:7a538c40ecff6d4f",
      "title": "עדכון בתוכן הדף",
@@ -895,8 +957,8 @@
      "first_seen": "2026-10-18T04:51:41+00:00"
     }
    ],
-   "total": 570,
-   "last_success_at": "2026-12-01T13:18:50+00:00"
+   "total": 569,
+   "last_success_at": "2026-12-10T19:40:01+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -910,7 +972,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:51+00:00",
+   "checked_at": "2026-12-10T19:40:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -918,12 +980,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-11-27",
+     "date": "2026-12-09",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-01T13:18:51+00:00"
+   "last_success_at": "2026-12-10T19:40:04+00:00"
   },
   {
    "id": "avita",
@@ -937,7 +999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:53+00:00",
+   "checked_at": "2026-12-10T19:40:06+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -955,7 +1017,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:53+00:00",
+   "checked_at": "2026-12-10T19:40:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -977,7 +1039,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-01T13:18:53+00:00"
+   "last_success_at": "2026-12-10T19:40:06+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -991,16 +1053,40 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:55+00:00",
+   "checked_at": "2026-12-10T19:40:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5728",
+     "title": "18) Kuntres Chanukah, 5752",
+     "url": "https://dvarmalchus770.org/2026/12/07/18-kuntres-chanukah-5752-2/",
+     "date": "Mon, 07 Dec 2026 15:18:07 +0000",
+     "blurb": "The lofty level of the Chanukah lights, as explained in the teachings of Chassidus, is connected with the self-sacrifice of the Maccabees, and through this they succeeded to impact and “light up” the public domain (reshus harabim). We see this in the mitzvah of Chanukah candles, which are intended to publicize the miracle specifically in the public […]",
+     "first_seen": "2026-12-07T16:42:05+00:00"
+    },
+    {
+     "id": "http://dvarmalchus770.org/?p=5727",
+     "title": "Miketz (Chanukah) 5752: Oil and the Annointed One",
+     "url": "https://dvarmalchus770.org/2026/12/05/miketz-chanukah-5752-oil-and-the-annointed-one-2/",
+     "date": "Sun, 06 Dec 2026 01:18:00 +0000",
+     "blurb": "Chanukah commemorates and publicizes the miracle of the oil which lasted for eight days. Oil is unique in that it is an edible substance, but it is never consumed alone. We add oil to foods, and it enhances them, but oil by itself is harmful to a person. Thus, it is demands explanation why the festival of […]",
+     "first_seen": "2026-12-06T13:28:06+00:00"
+    },
+    {
+     "id": "http://dvarmalchus770.org/?p=5716",
+     "title": "Vayeishev 5752: France is Refined, the World is Refined",
+     "url": "https://dvarmalchus770.org/2026/12/01/vayeishev-5752-france-is-refined-the-world-is-refined-2/",
+     "date": "Tue, 01 Dec 2026 23:09:00 +0000",
+     "blurb": "The Rebbe begins this sicha by restating that we are the final generation of exile and, thus automatically, the first generation of Geuloh, because “we have already finished all matters of the avodah and are already standing ready for the true and complete Geuloh through Moshiach Tzidkeinu immediately.” There is, however, a question from some quarters: […]",
+     "first_seen": "2026-12-02T13:05:27+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5717",
      "title": "17) Kuntres 19 Kislev: The Power of Chassidim",
      "url": "https://dvarmalchus770.org/2026/11/28/17-kuntres-19-kislev-the-power-of-chassidim-3/",
      "date": "Sat, 28 Nov 2026 23:09:00 +0000",
-     "blurb": "This maamor, originally spoken on Yud Tes Kislev 5726, is based on the familiar posuk “Podah v’sholom nafshi“, but it provides a completely different perspective than the maamor released a week earlier (for 10-14 Kislev, 5752). Here, the Rebbe explains according to the words of our Sages that Hashem states: “whoever labors in Torah and […]",
+     "blurb": "This maamor is based on the familiar posuk “Podah v’sholom nafshi“, but it provides a completely different perspective than the maamor released a week earlier (for 10-14 Kislev, 5752). Here, the Rebbe explains according to the words of our Sages that Hashem states: “whoever labors in Torah and in acts of Kindness (Gemilus Chassodim) and […]",
      "first_seen": "2026-11-29T12:59:16+00:00"
     },
     {
@@ -1165,7 +1251,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:18:55+00:00"
+   "last_success_at": "2026-12-10T19:40:07+00:00"
   },
   {
    "id": "soulwords",
@@ -1179,7 +1265,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:56+00:00",
+   "checked_at": "2026-12-10T19:40:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1249,7 +1335,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-01T13:18:56+00:00"
+   "last_success_at": "2026-12-10T19:40:09+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1263,10 +1349,24 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:58+00:00",
+   "checked_at": "2026-12-10T19:40:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "date": "",
+     "first_seen": "2026-12-06T13:28:09+00:00"
+    },
+    {
+     "id": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+     "date": "",
+     "first_seen": "2026-12-05T13:18:22+00:00"
+    },
     {
      "id": "https://drive.google.com/file/d/1EOB_sMxIbMvM8CKTvpbi87qKlwIlHdre/view",
      "title": "Download",
@@ -1359,8 +1459,8 @@
      "first_seen": "2026-10-18T04:51:48+00:00"
     }
    ],
-   "total": 121,
-   "last_success_at": "2026-12-01T13:18:58+00:00"
+   "total": 123,
+   "last_success_at": "2026-12-10T19:40:10+00:00"
   },
   {
    "id": "pls",
@@ -1374,7 +1474,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:18:59+00:00",
+   "checked_at": "2026-12-10T19:40:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1572,7 +1672,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-01T13:18:59+00:00"
+   "last_success_at": "2026-12-10T19:40:11+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1586,7 +1686,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:01+00:00",
+   "checked_at": "2026-12-10T19:40:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1620,7 +1720,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-01T13:19:01+00:00"
+   "last_success_at": "2026-12-10T19:40:13+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1634,15 +1734,22 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:02+00:00",
+   "checked_at": "2026-12-10T19:40:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
     {
+     "id": "https://theweeklysicha.org/episode/tws-vayeishev-87",
+     "title": "tws vayeishev 87",
+     "url": "https://theweeklysicha.org/episode/tws-vayeishev-87",
+     "date": "2026-12-10T06:00:24.946Z",
+     "first_seen": "2026-12-05T13:18:26+00:00"
+    },
+    {
      "id": "https://theweeklysicha.org/episode/tws-vayishlach-87",
      "title": "tws vayishlach 87",
      "url": "https://theweeklysicha.org/episode/tws-vayishlach-87",
-     "date": "2026-12-01T04:00:22.950Z",
+     "date": "2026-12-08T05:00:44.113Z",
      "first_seen": "2026-11-26T13:10:59+00:00"
     },
     {
@@ -1716,8 +1823,8 @@
      "first_seen": "2026-10-18T04:51:53+00:00"
     }
    ],
-   "total": 122,
-   "last_success_at": "2026-12-01T13:19:02+00:00"
+   "total": 123,
+   "last_success_at": "2026-12-10T19:40:14+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1731,13 +1838,102 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:03+00:00",
+   "checked_at": "2026-12-10T19:40:16+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10049",
+     "title": "Day #6: The Shema That Shook Times Square - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10049",
+     "date": "Wed, 9 Dec 2026 15:00:00 -0500",
+     "blurb": "A Jewish Hostage Made a Promise in Captivity. Thousands of Jewish Teenagers Helped Him Fulfill the Dream",
+     "first_seen": "2026-12-10T19:40:16+00:00"
+    }
+   ],
    "latest": [
     {
+     "id": "https://www.theyeshiva.net/item/10049",
+     "title": "Day #6: The Shema That Shook Times Square - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10049",
+     "date": "Wed, 9 Dec 2026 15:00:00 -0500",
+     "blurb": "A Jewish Hostage Made a Promise in Captivity. Thousands of Jewish Teenagers Helped Him Fulfill the Dream",
+     "first_seen": "2026-12-10T19:40:16+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10063",
+     "title": "Can We Talk About the Secret of Our Generation? - Wednesday: Maamar Yafeh Sha'ah Achas #13",
+     "url": "https://www.theyeshiva.net/item/10063",
+     "date": "Wed, 9 Dec 2026 08:00:00 -0500",
+     "blurb": "Masturbation, Pornography, and the Bliss We Forgot View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10063",
+     "first_seen": "2026-12-09T17:55:22+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10048",
+     "title": "Day #5: Stop Asking the World for Permission to Be Yourself - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10048",
+     "date": "Tue, 8 Dec 2026 15:00:00 -0500",
+     "blurb": "Before Moses Could Liberate the Nation, He Had to Liberate Himself",
+     "first_seen": "2026-12-09T13:03:21+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10062",
+     "title": "When Religion Replaces G-d: The Chanukah Battle We're Still Fighting - Women's Miketz/Chanukah Class",
+     "url": "https://www.theyeshiva.net/item/10062",
+     "date": "Tue, 8 Dec 2026 09:30:00 -0500",
+     "blurb": "The Life I Never Knew I Was Missing: Mistaking the Boundaries of My Captivity for the Boundaries of Reality Why does Pharaoh add a startling detail when recounting his dream to Joseph—that after the seven emaciated cows devoured the seven beautiful cows, they remained just as emaciated as before? In a psychologically penetrating interpretation, the holy Kozhnitzer Maggid uncovers one of the most unsettling truths about the human experience: We can spend our entire lives in emotional exile without ever knowing we are in exile. Our seven divine emotions—our innate capacity for love, awe, harmony, courage, gratitude, intimacy, and surrender—can become consumed by our survival mechanisms, insecurities, and defenses. We build careers, raise families, earn validation, and function effectively, yet remain emotionally starved. Like a chick inside an egg, we mistake the boundaries of our captivity for the boundaries of reality. Only when the shell begins to crack do we discover how much of our inner life has been swallowed up. The greatest tragedy is not merely that we have lost access to our inner bliss, but that we no longer know what we have lost. This is also the deeper spiritual battle of Chanukah. In the Chassidic understanding, the Greeks sought to sever the intimate relationship between the Jew and the Divine, reducing Torah to an intellectual experience rather than an embodied encounter with infinity. We can spend our lives studying the map without ever visiting the destinati",
+     "first_seen": "2026-12-09T13:03:21+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10047",
+     "title": "Day #4: When Heaven Needed a Plumber - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10047",
+     "date": "Mon, 7 Dec 2026 15:00:00 -0500",
+     "blurb": "You Don't Have to Know How to Solve the Entire Problem. Just Do Your Part",
+     "first_seen": "2026-12-08T13:02:06+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10043",
+     "title": "When Even Hell Can't Help and Everything I Called Me Has to Go - Monday: Maamar Yafeh Sha'ah Achas #12",
+     "url": "https://www.theyeshiva.net/item/10043",
+     "date": "Mon, 7 Dec 2026 08:00:00 -0500",
+     "blurb": "Who Will Hold Me When Everything Unravels and There Is Nothing Left? What happens when the very “I” has been replace by fakeness? He described the experience of “Kaf Hakela.” I built a fake sense of I. Not just my emotions were hijacked; my very I is a fake. My very I has become a lie. I’m a junky for fake energy. Then I touch the edge of myself, the edge of existence, and my entire I evaporates into thin air; I am forced to give it up because it becomes unbearable. The pain destroys the very definition of self I had, and I give it up. And then, paradoxically, I can be newborn. G-d can reinvent me. In Class 12 of Yafeh Sha’ah Achas , Rabbi YY Jacobson brings the Mitteler Rebbe’s teaching into a conversation about narcissistic personality disorder, addiction, and dissociation. A person can spend years moving from one craving to the next because the next pursuit is the only place they know how to find energy. Beneath the activity, there may be no anxiety they can feel, no shame they can name, no grief they can reach. The self they built to survive has become the only self they recognize. This is the startling meaning of “even hell can’t help.” If Gehenom is the experience of finally feeling what you spent a lifetime avoiding, how can it reach you when you have lost access to the part of you that can feel? The Mitteler Rebbe gives us the unsettling image of a soul burned to ashes. Sometimes life becomes unbearable, and the identity that kept a person going can no longer carry th",
+     "first_seen": "2026-12-08T13:02:06+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10046",
+     "title": "Day #3: 80 Years Later: A Miracle in Auschwitz - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10046",
+     "date": "Sun, 6 Dec 2026 15:00:00 -0500",
+     "blurb": "Doctors Told Her She Would Never Become a Mother. Then She Visited the Death Camp",
+     "first_seen": "2026-12-07T13:06:21+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10045",
+     "title": "Day #2: The Miracle That Took 80 Years to Unfold - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10045",
+     "date": "Sat, 5 Dec 2026 18:00:00 -0500",
+     "blurb": "A Rabbi Invited a Survivor to Light the Menorah. What the Man Revealed Left Him Speechless",
+     "first_seen": "2026-12-06T13:28:14+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10044",
+     "title": "Day #1: The Rabbi Who Refused to Die - Chanukah 5787 - a Video a Day",
+     "url": "https://www.theyeshiva.net/item/10044",
+     "date": "Thu, 3 Dec 2026 20:00:00 -0500",
+     "blurb": "He Blew the Shofar for a Dying Woman. Three Years Later, She Would Become His Voice to the World",
+     "first_seen": "2026-12-04T05:12:57+00:00"
+    },
+    {
+     "id": "https://www.theyeshiva.net/item/10042",
+     "title": "Why Do We Betray the People We Love? - Women's Vayeishev Class",
+     "url": "https://www.theyeshiva.net/item/10042",
+     "date": "Tue, 1 Dec 2026 09:30:00 -0500",
+     "blurb": "What Did Yosef See In Her? A Teaching of the Maggid of Mezritch on the Deeper Longing Inside a Desire You Can't Resist This class was presented on Tuesday, Parshas Vayeishev, 21 Kislev, 5787, December 1, 2026. View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10042",
+     "first_seen": "2026-12-02T13:05:33+00:00"
+    },
+    {
      "id": "https://www.theyeshiva.net/item/10041",
-     "title": "The Day I Saw My Defenses Being Born, My Life Changed - Monday: Maamar Yafeh Sha'ah Achas #11",
+     "title": "The Day I Saw My Defenses Being Born, My Life Changed - Maamar Yafeh Sha'ah Achas #11",
      "url": "https://www.theyeshiva.net/item/10041",
      "date": "Mon, 30 Nov 2026 08:00:00 -0500",
      "blurb": "I Spent Years Asking Why I Couldn’t Feel G-d. Then I Saw that I Was Afraid to Feel In the eleventh class on the Mitteler Rebbe’s Yafeh Sha’ah Achas , Rabbi YY Jacobson describes one of the most transformative moments in his own life. He saw when some of his defenses formed, how thoroughly he had mistaken them for himself, and how much pain they had caused him and others. The same thing that once gave him pleasure could now feel like Gehenom because he could finally see what it cost. And as he allowed himself to feel that pain, he began to discover the freedom of a soul that could let those defenses go. This is the gift Avraham brought into the world. We can go through that process here, in this lifetime, especially when the ways we’ve learned to protect ourselves begin to fall apart. Why do we need those defenses in the first place? We need love, and when we don’t know how to receive it, we find substitutes and then feel ashamed that we needed love at all. Yet every day in the Shema, Hashem openly asks us to love Him. Rabbi Jacobson connects this to Pharaoh’s skinny cows, which swallow the fat cows whole. Our defenses can swallow years of Torah, davening, and farbrengens, leaving the deepest part of us untouched. The opening comes when we can look at the defenses Heaven allowed us to form with compassion, own the hurt they caused, and feel the pain we once had to avoid. Then the love of Hashem can become something we actually feel in our own nervous system. Gehenom and Gan Ed",
@@ -1753,7 +1949,7 @@
     },
     {
      "id": "https://www.theyeshiva.net/item/10039",
-     "title": "Hell and Paradise Are Simply the End of Denial - Thursday: Maamar Yafeh Sha'ah Achas #10",
+     "title": "Hell and Paradise Are Simply the End of Denial - Maamar Yafeh Sha'ah Achas #10",
      "url": "https://www.theyeshiva.net/item/10039",
      "date": "Thu, 26 Nov 2026 08:00:00 -0500",
      "blurb": "How the Ache of Our Generation Can Open Us to the Bliss of Redemption What if paradise vs. hell is the experience of re-experiencing your life, but this time without denial? The imagery of fire and snow, snakes and scorpions, gives form to something deeply personal. Your own choices and passions come back to you, and this time you feel them from the deepest truth of who you are. You see your preciousness, your capacity to love, and the divine presence within your human life. From that place, you relive the moments you went numb to get through something, the years you spent trying to win approval, and the choices in which you betrayed your soul. The pleasure that once helped you escape can return as pain of equal intensity. You can finally feel what you gave up for that pleasure. And that very pain allows you to purge the filth and move freely into the bliss of oneness. The Mitteler Rebbe takes this a step further. In His grace, Hashem gives us a chance to go through this purging and cleansing in our lifetime. That is the startling meaning in Avraham’s prayer for Gehenom in this world. A person can have everything that looks like success and still feel an ache inside. Sometimes that ache is truth banging on the walls of a life we built to feel secure. We can patch the crack and reach for another layer of control, or we can let it open and see what our defenses have kept us from feeling. What feels like Hashem peeling away our skin may be the loss of a mask we have worn so long",
@@ -1968,8 +2164,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1567,
-   "last_success_at": "2026-12-01T13:19:03+00:00"
+   "total": 1577,
+   "last_success_at": "2026-12-10T19:40:16+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -1983,16 +2179,121 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:07+00:00",
+   "checked_at": "2026-12-10T19:40:19+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:1OxF3Lg0lLA",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=1OxF3Lg0lLA",
+     "date": "2026-12-10T14:41:46+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-10T19:40:19+00:00"
+    }
+   ],
    "latest": [
     {
+     "id": "yt:video:1OxF3Lg0lLA",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=1OxF3Lg0lLA",
+     "date": "2026-12-10T14:41:46+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-10T19:40:19+00:00"
+    },
+    {
+     "id": "yt:video:rc-lhprY-K8",
+     "title": "Samach Vav Part 266: Atzilus is adamah l'elyon to A\"K, which is Ein Sof b'hasholah",
+     "url": "https://www.youtube.com/watch?v=rc-lhprY-K8",
+     "date": "2026-12-10T04:02:40+00:00",
+     "blurb": "Samach Vav p. 213-214: Atzilus is adamah l'elyon to A\"K, which is Ein Sof b'hasholah (borrowed), like \"water that has no end\" relative to the levels below it.",
+     "first_seen": "2026-12-09T16:02:02+00:00"
+    },
+    {
+     "id": "yt:video:VqhLcwzCdKk",
+     "title": "Samach Vav Part 265:",
+     "url": "https://www.youtube.com/watch?v=VqhLcwzCdKk",
+     "date": "2026-12-09T04:22:22+00:00",
+     "blurb": "Samach Vav p. 213-214: Malchus of ein sof itself is higher than, and makif over, A\"K and the general worlds. Whereas atik (which originates from the top of the kav, drawn from malchus of ein sof) is an ohr pnimi, pnimiyus A\"K, but is removed and separate. And atik of A\"K, its seven lower levels, radiates in all of A\"K, including arich of A\"K.",
+     "first_seen": "2026-12-08T15:29:35+00:00"
+    },
+    {
+     "id": "yt:video:UvcSC612_tA",
+     "title": "Samach Vav Part 264: Chochma of Atzilus and A'K are beriyah yesh m'ayin compared to sovev",
+     "url": "https://www.youtube.com/watch?v=UvcSC612_tA",
+     "date": "2026-12-08T03:49:49+00:00",
+     "blurb": "Samach Vav p. 213: Even Adam Kadmon is Beriyah d'klolus (in macrocosm) compared to Atzilus d'klolus (ohr ein sof pre-tzimtzum), created yesh m'ayin by malchus of Atzilus d'klolus. Atzilus, Asiyah d'klolus, is certainly yesh m'ayin. How then is Atzilus adamah l'elyon? Answer: Chochma of Atzilus and A\"K are beriyah yesh m'ayin compared to the true level of sovev (malchus of ein sof). In one maamar (Drush Gimmel Minei Adam) it appears that the containers (keilim) of A\"K are beriyah yesh m'ayin, but its energies (ohros) are the level of atzilus. But in a different discourse it states that A\"K in general, both its ohros and keilim, are yesh m'ayin compared to the core ohr ein sof. This is referring to the outer dimension of A\"K, called Ohr Kloli, Arich of all the worlds. Atzilus in A\"K is like Atik above the skull of A\"K, which originates from the top of the kav, drawn from malchus of ein sof.",
+     "first_seen": "2026-12-07T15:16:13+00:00"
+    },
+    {
+     "id": "yt:video:AVPRm9g-3TY",
+     "title": "Samach Vav Part 263: Atzilus - kinyan, ohr ein sof transferred as is from above atzilus",
+     "url": "https://www.youtube.com/watch?v=AVPRm9g-3TY",
+     "date": "2026-12-07T05:21:23+00:00",
+     "blurb": "Samach Vav p. 212-213: Atzilus is therefore called kinyan, which is indicative of an item that has not been created anew, but has moved from one domain to another, like property acquired and transferred from a seller to a buyer. Yet, in atzilus it's not quite like a kinyan, where the very item has remained the same. In contrast, in atzilus the energy is not as it was in its source, and yet it is not a new identity, just a revelation from a higher level. Question: why then is chochma of atzilus like yesh m'ayin (ha'chochma m'ayin t'motzei) from above atzilus?",
+     "first_seen": "2026-12-07T13:06:24+00:00"
+    },
+    {
+     "id": "yt:video:ZT09DqQZ2JM",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=ZT09DqQZ2JM",
+     "date": "2026-12-09T15:14:08+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-09T16:02:02+00:00"
+    },
+    {
+     "id": "yt:video:l2etLAa9IQk",
+     "title": "Ep. 616: What Is the Overall Message of Chanukah to Us Today?",
+     "url": "https://www.youtube.com/watch?v=l2etLAa9IQk",
+     "date": "2026-12-07T01:00:08+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-07T13:06:24+00:00"
+    },
+    {
+     "id": "yt:video:m4dADF8TN3k",
+     "title": "Chanukah. Tanya Chapter 37.07 Dynamics of Transforming the World",
+     "url": "https://www.youtube.com/watch?v=m4dADF8TN3k",
+     "date": "2026-12-06T03:00:07+00:00",
+     "blurb": "Chanukah. Tanya Chapter 37.07 Dynamics of Transforming the World The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman Goldstein • www.Chab",
+     "first_seen": "2026-12-05T13:18:31+00:00"
+    },
+    {
+     "id": "yt:video:3RekHh_g65s",
+     "title": "Samach Vav Part 262: Atzilus -- revealing the concealed divine above Atzilus",
+     "url": "https://www.youtube.com/watch?v=3RekHh_g65s",
+     "date": "2026-12-05T03:55:55+00:00",
+     "blurb": "Samach Vav p. 211-212: The two levels of souls -- of atzilus and biy\"a -- are called zerah adam (ma\"h) and zerah beheimah (ba\"n). Atzilus is called adam -- adamah l'elyon (resembling, like, similar to above), revealing the concealed divine above atzilus, allowing the hidden infinite light to be known in atzilus and below. Though it is not the same level as the actual hidden light, it is not a creation of a new personality, but a revelation of the very same hidden dimension, like the spirit of Moshe imparted to the elders.",
+     "first_seen": "2026-12-05T13:18:31+00:00"
+    },
+    {
+     "id": "yt:video:54EqkcBWR7c",
+     "title": "Samach Vav Part 261: Two levels in the souls of atzilus",
+     "url": "https://www.youtube.com/watch?v=54EqkcBWR7c",
+     "date": "2026-12-04T03:42:16+00:00",
+     "blurb": "Samach Vav p. 210-211: We see that many people naturally have bittul ha'yesh; it is easy for their hearts to be broken in the divine service of their bodies, performing mitzvos with innocent faith, without much contemplation and comprehension -- all due to their souls being rooted in malchus, where bittul ha'yesh is primary. By contrast, the primary service of ma\"h souls is the bittul of their souls, through contemplation and comprehension, deeply bonding with G-diness in a form of bittul b'metziyus. In sum, souls of ma\"h from z\"a relate to and are souls of atzilus, and therefore do not relate as much to yeshus and chumriyus; souls of ba\"n from malchus relate to and are souls of biy\"a, thus their avodah consists of bittul ha'yesh vha'chumri. Nevertheless, the souls of Dovid and Eliyahu were from atzilus, therefore their bodies were utterly subsumed in a state of bittul b'metziyus. These are the highest levels of ba\"n souls -- souls of malchus of atzilus -- who arrive at bittul b'metziyus through their effort of refining the yesh of their bodies. Unlike neshamos of ma\"h, whose bittul is higher than that of neshamos of ba\"n (in atzilus itself), like the difference between yechuda i'laah and yechuda ta'taah. Perhaps the difference between these two types of souls is: In neshamos of ba\"n their nara\"n (nefesh ruach neshama) is from biy\"a, and their atzilus dimension is cha\"y (chayei yechida). And this atzilus dimension radiates in the higher ba\"n souls. In neshamos of ma\"h, their ",
+     "first_seen": "2026-12-04T05:13:00+00:00"
+    },
+    {
+     "id": "yt:video:8IgmpANxJXI",
+     "title": "Samach Vav Part 260: The gestation process of a ba\"n soul enabling it to refine the body below",
+     "url": "https://www.youtube.com/watch?v=8IgmpANxJXI",
+     "date": "2026-12-03T04:18:13+00:00",
+     "blurb": "Samach Vav p. 210: The primary function of a ba\"n soul's gestation process above is also to develop its ability to refine its \"body\" (choimer) -- the soul's garments, which empowers it to refine the body upon its descent below.",
+     "first_seen": "2026-12-03T03:48:02+00:00"
+    },
+    {
+     "id": "yt:video:YZGwQoOePUI",
+     "title": "Samach Vav Part 259: Bittul of the body breaks the yesh, while bittul of the soul includes dignity",
+     "url": "https://www.youtube.com/watch?v=YZGwQoOePUI",
+     "date": "2026-12-02T03:52:28+00:00",
+     "blurb": "Samach Vav p. 209-210: Dovid's soul was from malchus, and his avodah manifested in purging the material body -- he was \"a broken and crushed heart,\" \"poor and needy.\" Bittul originating in the soul, while being a state of utter bittul b'metziyus, also contains an element (a sense) of dignity and exaltedness, as it was by Moshe, Joseph and Rashbi. Indeed, their elevated state is not due to a sense of their own greatness, but only due to their utter bittul to G-dliness, and thus their feeling of pride and exaltedness of the G-dliness within them. But bittul related to the body manifests only in the form of shiflus, without any sense of pride, to sublimate the ego and crassness of the yesh.",
+     "first_seen": "2026-12-01T22:36:51+00:00"
+    },
+    {
      "id": "yt:video:68y2mbV19Sc",
-     "title": "Samach Vav Part 258:",
+     "title": "Samach Vav Part 258: Difference between souls of of ma\"h and ba\"n. Eliyahu's body ascended to heaven",
      "url": "https://www.youtube.com/watch?v=68y2mbV19Sc",
      "date": "2026-12-01T04:18:19+00:00",
-     "blurb": "Samach Vav p. 209: The two levels of souls, sons and servants -- born from yichud zu\"n of atzilus, transmitted from yesod (tzaddik chai almin) into malchus where they gestate -- are masculine and feminine souls, souls of ma\"h primarily from z'\"a, like Moshe's soul (which gestated for seven months), and souls of ba\"n primarily from malchus, like Eliyahu's soul (which gestated for twelve months).",
+     "blurb": "Samach Vav p. 209: The primary function of the souls of ma\"h below (like Moshe) is the expression of their radiating souls, while their bodies are secondary and therefore do not conceal the soul. The souls of malchus, by contrast, have a relationship (engage) with (relate to) their bodies, and are therefore concealed by the bodies, and need avodah to refine the bodies to be in a state of bittul ha'yesh. This is true even regarding higher levels of souls of ba\"n, where the bodies are completely refined, like that of Eliyahu, to the point that his body became totally transformed into a spiritual entity like the body of an angel and ascended together with his soul, more refined than the body of Moshe, which required burial. Moshe's body was utterly sublimated due to the intense power of his soul (similar to the divine unity of Hashem echad from the top down), which we can say originated from the higher yichud of abba v'ima, and thus caused bittul b'metziyus of the body to be a container to G-dliness. And yet, his body still required burial, unlike Eliyahu whose body was totally refined. (In Etz Chaim we find that the bodies of the ten martyrs were like souls, since tzaddikim have the power to transform their bodies into spirit. These are also souls of ba\"n, but there are many levels in these souls, and even though their bodies are refined, they don't ascend to heaven like the body of Eliyahu.)",
      "first_seen": "2026-11-30T15:25:11+00:00"
     },
     {
@@ -2000,7 +2301,7 @@
      "title": "Samach Vav Part 257:Souls of ma\"h - oivdei Hashem b'nishmasam, souls of ba\"n - oivdei Hashem b'gufam",
      "url": "https://www.youtube.com/watch?v=3O0AWsuHrKg",
      "date": "2026-11-30T05:03:43+00:00",
-     "blurb": "Samach Vav p. 207-208: Souls of ma\"h primarily from z\"a -- which is \"sof olam ha'ain sof\" -- remain souls of atzilus even when they descend into biy\"a (like fish in the sea, in the inner dimension of malchus). Their primary avodah is to reveal the soul -- oivdei Hashem b'nishmasom, bittul b'metziyus. Souls of ba\"n primarily from malchus -- \"shoresh u'mokor d'biy\"a\" -- their primary avodah is to refine the body, oivdei Hashem b'gufam, bittul ha'yesh.",
+     "blurb": "Samach Vav p. 207-208: Souls of ma\"h primarily from z\"a -- which is \"sof olam ha'ain sof\" -- remain souls of atzilus even when they descend into biy\"a (like fish in the sea, in the inner dimension of malchus). Their primary avodah is to reveal the soul -- oivdei Hashem b'nishmasom, bittul b'metziyus. Souls of ba\"n are primarily from malchus -- \"shoresh u'mokor d'biy\"a, and their primary avodah is to refine the body, oivdei Hashem b'gufam, bittul ha'yesh.",
      "first_seen": "2026-11-30T12:59:09+00:00"
     },
     {
@@ -2008,7 +2309,7 @@
      "title": "Ep. 615: Yud-Tes Kislev: How Can Chassidus Change the World?",
      "url": "https://www.youtube.com/watch?v=lVb9Y2DflXc",
      "date": "2026-11-30T01:00:09+00:00",
-     "blurb": "",
+     "blurb": "Rabbi Jacobson will discuss the following topics: Yud-Tes Kislev — Rosh Hashana of Chassidus • What primary lessons do we learn from this day? 06:00 • What is Chassidus and what is its purpose? 06:00 • What is the significance of the Alter Rebbe telling us that he was freed when he said the psalm padah b'shalom nafshi? How does that impact our lives today? 18:21 • What message is the Alter Rebbe conveying in his letter Katanti that he wrote after his geulah? 25:22 • How does the Alter Rebbe’s liberation empower us to overcome our own financial, political and spiritual challenges? 22:30 • What is the correct way of learning Chassidus? 12:00 • What did the Alter Rebbe say about the role neginah (song and melody) plays in understanding Tanya? Did he say that Tanya without neginah is \"half the story\"? 28:40 • What were some of the Alter Rebbe’s revolutionary teachings, and how can they help us navigate today’s upheavals? 30:35 • How can Chassidus change the world and create a spiritual revolution, filling the world with Divine knowledge as the waters cover the sea? 30:35 • How does teshuva fit into the central theme of Tanya that each of us can, and should aspire to, be a benoni? 39:29 • What is the story of the Alter Rebbe's warning not to look at a particular manuscript of his, and then, after it was destroyed in a fire, his wondering where the Mitteler Rebbe's mesiras nefesh for Chassidus was? 44:50 • How do you explain the story of the Alter Rebbe moving the clock and in effe",
      "first_seen": "2026-11-30T12:59:09+00:00"
     },
     {
@@ -2429,7 +2730,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-01T13:19:07+00:00"
+   "last_success_at": "2026-12-10T19:40:19+00:00"
   },
   {
    "id": "neirot",
@@ -2443,7 +2744,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:07+00:00",
+   "checked_at": "2026-12-10T19:40:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2505,7 +2806,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:19:07+00:00"
+   "last_success_at": "2026-12-10T19:40:19+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2519,7 +2820,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:09+00:00",
+   "checked_at": "2026-12-10T19:40:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2613,7 +2914,7 @@
     }
    ],
    "total": 140,
-   "last_success_at": "2026-12-01T13:19:09+00:00"
+   "last_success_at": "2026-12-10T19:40:23+00:00"
   },
   {
    "id": "melukat",
@@ -2627,7 +2928,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:10+00:00",
+   "checked_at": "2026-12-10T19:40:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2689,7 +2990,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-01T13:19:10+00:00"
+   "last_success_at": "2026-12-10T19:40:24+00:00"
   },
   {
    "id": "daily_maamar",
@@ -2703,10 +3004,91 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:12+00:00",
+   "checked_at": "2026-12-10T19:40:25+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "cba11c8c-47e5-41a5-98f0-27c9f5c3d122",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/cfde66d7",
+     "date": "Thu, 10 Dec 2026 09:21:27 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 3. Reaching to the lowest!",
+     "first_seen": "2026-12-10T19:40:25+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "cba11c8c-47e5-41a5-98f0-27c9f5c3d122",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/cfde66d7",
+     "date": "Thu, 10 Dec 2026 09:21:27 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 3. Reaching to the lowest!",
+     "first_seen": "2026-12-10T19:40:25+00:00"
+    },
+    {
+     "id": "1c4ac90b-7621-4e1d-940b-b3d56fbe95a6",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 8",
+     "url": "https://share.transistor.fm/s/c6dd19ba",
+     "date": "Wed, 09 Dec 2026 09:13:49 -0500",
+     "blurb": "This episode covers from Chapter 12 through the end of the Maamar. Esav as the catalyst for Yaakov.",
+     "first_seen": "2026-12-09T16:02:09+00:00"
+    },
+    {
+     "id": "ef103578-602c-4aa0-a3ce-91f13964d226",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 7",
+     "url": "https://share.transistor.fm/s/068b3c67",
+     "date": "Tue, 08 Dec 2026 09:23:37 -0500",
+     "blurb": "This episode covers Chapter 11. To change we need the ground troops.",
+     "first_seen": "2026-12-08T15:29:40+00:00"
+    },
+    {
+     "id": "8de6d9f5-329e-452c-9c1f-dcb8c35da29a",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 6",
+     "url": "https://share.transistor.fm/s/03d76021",
+     "date": "Mon, 07 Dec 2026 09:30:11 -0500",
+     "blurb": "This episode covers from Chapter 9 through Chapter 10. To KNOW that which is not KNOWABLE!",
+     "first_seen": "2026-12-07T15:16:19+00:00"
+    },
+    {
+     "id": "fbf3155a-b390-44c0-a647-d5c842682e69",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 5",
+     "url": "https://share.transistor.fm/s/4ca29370",
+     "date": "Sun, 06 Dec 2026 09:23:45 -0500",
+     "blurb": "This episode covers from Chapter 7 through Chapter 8. Resolve and commitment come from DAAS. Intellect can defend good and evil. Daas is the problem and the solution.",
+     "first_seen": "2026-12-07T13:06:29+00:00"
+    },
+    {
+     "id": "8c7cffcf-5e61-451f-96f6-a9371a405dd5",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 4",
+     "url": "https://share.transistor.fm/s/5224e0d4",
+     "date": "Fri, 04 Dec 2026 09:21:20 -0500",
+     "blurb": "This episode covers Chapter 6. The danger of DAAS.",
+     "first_seen": "2026-12-05T13:18:35+00:00"
+    },
+    {
+     "id": "b2335cf4-419c-44fd-9dc3-a59a70cb91ed",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 3",
+     "url": "https://share.transistor.fm/s/09d0b054",
+     "date": "Thu, 03 Dec 2026 09:21:59 -0500",
+     "blurb": "This episode covers Chapter 5. The danger when love of Hashem is about you",
+     "first_seen": "2026-12-04T05:13:05+00:00"
+    },
+    {
+     "id": "cd521d6f-bd28-4657-ab6c-a4f4313335fe",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 2",
+     "url": "https://share.transistor.fm/s/a018bee5",
+     "date": "Wed, 02 Dec 2026 09:27:41 -0500",
+     "blurb": "This episode covers from Chapter 3 through Chapter 4. The broken vessels: How they broke, what broke,",
+     "first_seen": "2026-12-03T03:48:07+00:00"
+    },
+    {
+     "id": "ce212b65-efc5-4c20-a447-a8160db7bdd7",
+     "title": "Shabbos Parshas V’Yeishev 20 Kislev 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/9b14c257",
+     "date": "Tue, 01 Dec 2026 09:24:24 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 2. Why does the Torah tell us about Esav's family?",
+     "first_seen": "2026-12-01T22:36:58+00:00"
+    },
     {
      "id": "699892df-aa09-4f61-b855-25482000c9d7",
      "title": "Motzaei Sh”p Vayeitze 9/Ohr l’yud Kislev 5738 (B’Chedroi), Maamorim Melukatim Vol. 2– Episode 13",
@@ -3052,8 +3434,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 378,
-   "last_success_at": "2026-12-01T13:19:12+00:00"
+   "total": 387,
+   "last_success_at": "2026-12-10T19:40:25+00:00"
   },
   {
    "id": "wellsprings",
@@ -3067,7 +3449,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:13+00:00",
+   "checked_at": "2026-12-10T19:40:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3113,7 +3495,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-01T13:19:13+00:00"
+   "last_success_at": "2026-12-10T19:40:27+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3127,10 +3509,83 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:14+00:00",
+   "checked_at": "2026-12-10T19:40:28+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.10",
+     "title": "יום ה' פ' מקץ, אדר\"ח טבת – יום ו' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן 1) מצות נר חנוכה היא שבכל יום ויום מימי החנוכה מדליקים נר נוסף . וההוראה הנפלאה : כאשר יהודי מתבגר בעוד יום עליו להוסיף באור ולהדליק נר נוסף! ועד\"ז בנוגע אלו שהם בגיל מבוגר וכבר עברו ריבוי זמן שבו עסקו בתומ\"צ, עליהם לדעת, שדוקא להם ניתנה השליחות להוסיף עוד יותר ולהעלות בקודש, וה' נותן את הכחות הדרושים. 2) בחמישי דפ' מקץ מסופר שכאשר יעקב שלח את בניו לקנות מזון במצרים ברכם ואמר להם \"וא-ל שדי יתן לכם רחמים\". וההוראה : כאשר הולכים בשליחותו של ה' לדאוג עבור בנ\"י למזון גשמי או רוחני, ישנה ההבטחה ש\"א-ל שדי יתן לכם רחמים\", חן וחסד לפני מושל המדינה בכל מקום שבנ\"י נמצאים, שיעזור להם במזונם הגשמי והרוחני וכו'. ב' חלקים משיחת יום ה' פ' מקץ, כ\"ו כסלו ה'תשמ\"ה, לחברי הכולל \"תפארת זקנים - לוי יצחק\" ו\"חכמות נשים\" שיחיו, אחרי תפילת מנחה והדלקת נר ג' דחנוכה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=10-12-2026 Synopsis (1) The mitzvah of the Chanukah lights requires one to add another candle every night, which serves as a wondrous lesson: When a Jew grows older by another day, he must increase the light and add another candle. Similarly, those who are advanced in age and have already spent many years engaged in Torah and mitzvos must know that they in particular have been entrusted with the mission of increasing even more and continually ascending in holiness, and Hashem grants them the necessary strength to do it. (2) Chamishi of Parashas Miketz says that when Yaakov sent his sons to buy food in Egypt, he blessed them, “May G-d Almi-ghty grant you mercy befor",
+     "first_seen": "2026-12-10T19:40:28+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.10",
+     "title": "יום ה' פ' מקץ, אדר\"ח טבת – יום ו' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 10 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן 1) מצות נר חנוכה היא שבכל יום ויום מימי החנוכה מדליקים נר נוסף . וההוראה הנפלאה : כאשר יהודי מתבגר בעוד יום עליו להוסיף באור ולהדליק נר נוסף! ועד\"ז בנוגע אלו שהם בגיל מבוגר וכבר עברו ריבוי זמן שבו עסקו בתומ\"צ, עליהם לדעת, שדוקא להם ניתנה השליחות להוסיף עוד יותר ולהעלות בקודש, וה' נותן את הכחות הדרושים. 2) בחמישי דפ' מקץ מסופר שכאשר יעקב שלח את בניו לקנות מזון במצרים ברכם ואמר להם \"וא-ל שדי יתן לכם רחמים\". וההוראה : כאשר הולכים בשליחותו של ה' לדאוג עבור בנ\"י למזון גשמי או רוחני, ישנה ההבטחה ש\"א-ל שדי יתן לכם רחמים\", חן וחסד לפני מושל המדינה בכל מקום שבנ\"י נמצאים, שיעזור להם במזונם הגשמי והרוחני וכו'. ב' חלקים משיחת יום ה' פ' מקץ, כ\"ו כסלו ה'תשמ\"ה, לחברי הכולל \"תפארת זקנים - לוי יצחק\" ו\"חכמות נשים\" שיחיו, אחרי תפילת מנחה והדלקת נר ג' דחנוכה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=10-12-2026 Synopsis (1) The mitzvah of the Chanukah lights requires one to add another candle every night, which serves as a wondrous lesson: When a Jew grows older by another day, he must increase the light and add another candle. Similarly, those who are advanced in age and have already spent many years engaged in Torah and mitzvos must know that they in particular have been entrusted with the mission of increasing even more and continually ascending in holiness, and Hashem grants them the necessary strength to do it. (2) Chamishi of Parashas Miketz says that when Yaakov sent his sons to buy food in Egypt, he blessed them, “May G-d Almi-ghty grant you mercy befor",
+     "first_seen": "2026-12-10T19:40:28+00:00"
+    },
+    {
+     "id": "2026.12.9",
+     "title": "יום ד' פ' מקץ, כ\"ט כסלו – יום ה' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 09 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן אצל יוסף מודגש הענין ד\" לכתחילה אַריבער \" מן הקצה אל הקצה. ממצב של תכלית הירידה – ירידה למצרים, עבד ובבית אסורים, למצב של תכלית העלי' (הי' יכול להיות אז) – \"יצא למלוך \" כ\"מושל בכיפה\"! אלא שהי' רק \" משנה למלך\" כיון שזה הי' בזמן הגלות. וזה נעשה הוראה ונתינת כח לכל ישראל (שנקראים על שם יוסף – \"נוהג כצאן יוסף\"), שגם בזמן הגלות יהי' בדוגמת מעמדו ומצבו של יוסף בארץ מצרים, ואילו ענין הגלות יתבטא אך ורק בכך שאינו המלך עצמו כי אם \"משנה למלך\" בלבד. ובפשטות – \"מאן מלכי רבנן \" אשר עפ\"י פס\"ד שלהם נקבע אופן ההנהגה בעולם ויש לציית להם . וכמוזכר בנוגע לקיום פס\"ד המשנה \" עשה לך רב\" – אשר אין לחפש \"רב\" שיהי' נוח ומקובל ומתאים לרצונו, שכן אוי ואבוי ל\"רבנות\" שכזו... אלא \" עשה לך רב\" בדרך כפי' וקבלת עול , שזהו \"כלי\" אמיתי ומתאים לקבלת עול מלכות שמים, שעי\"ז זוכה לכל טוּב רוחני וגשמי. משיחת ליל ו' דחג הסוכות ה'תשמ\"ז, לאחרי תפילת ערבית ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=09-12-2026 Synopsis Yosef exemplifies the approach of lechatchilah ariber (rising above obstacles from the outset), from one extreme to the other: from the lowest possible descent (a slave imprisoned in Egypt) he rose to the highest possible ascent (ruler over the land). But he was only “ second to the king,” because this took place during the time of exile. This serves as a lesson and a source of strength for all Jews (who are called by Yosef’s name, as verse states, “He Who lead Yosef like flocks”): even during the time of exile, they should exemplify’s Yosef’s state in Egypt, with the fac",
+     "first_seen": "2026-12-09T13:03:33+00:00"
+    },
+    {
+     "id": "2026.12.8",
+     "title": "יום ג' פ' מקץ, כ\"ח כסלו – יום ד' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Tue, 08 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן חידושו של נס השמן דחנוכה על נס דומה שהי' אצל שרה (ורבקה) ש\" היו הנרות דולקות מערב שבת לערב שבת \": אצל שרה הי' הנס – הוספה איכותי בכח שמן, שהשמן לא נשרף כ\"כ מהר . ובנוגע לנס חנוכה מצינו כמה ביאורים: 1) גם שם הי' הנס שניתוסף באיכות השמן – שכל יום נשרף רק שמינית (ולפי\"ז זה אותו סוג נס שאצל שרה, אלא שבחנוכה זה הי' לח' ימים ולא ז'). אבל ביאור זה קשה, שלפי\"ז יוצא שבז' ימי חנוכה הי' חסר השיעור של \" חצי לוג \" שנצרך להדלקת המנורה. 2) שניתוסף כל יום בכמות השמן (שמצאו כל בוקר את הפך \"מלא כבתחילה\" וכיו\"ב). וא\"ז לא מצינו אצל שרה. אבל גם ביאור זה קשה דהרי ההדלקה צ\"ל ב\"שמן זית \" ולא ב\"שמן נס \". (ויצטרכו לבאר בדוחק שמספיק שיהי' לשמן התכונות של \"שמן זית\"). 3) ולכן י\"ל שהנס חנוכה הי' נס עצום שלא מצינו דוגמתו – ב' הפכיים בבת-אחת : מצד א' הי' כליון השמן, וביחד עם זה השמן לא נחסר ! משיחת \"זאת חנוכה\" ה'תשל\"ה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=08-12-2026 Synopsis The unique quality of the miracle of oil on Chanukah , compared to a similar miracle that occurred with Sarah (and Rivkah) whose “ candles burned from one Erev Shabbos until the next ” is as follows: In Sarah’s case, the miracle was a qualitative increase in the capacity of the oil, so that it did not burn as quickly . And regarding the miracle of Chanukah, we find several explanations: (1) Here, too, the miracle was a qualitative change in the oil, so that only 1/8 of it burned each day. (According to this explanation, it was the same type of miracle as Sarah’s, except that it last for 8 days ins",
+     "first_seen": "2026-12-08T13:02:18+00:00"
+    },
+    {
+     "id": "2026.12.7",
+     "title": "יום ב' פ' מקץ, כ\"ז כסלו – יום ג' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Mon, 07 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן יסוד כל מדינת ארצות-הברית קשור עם אמונה בה', ובתור בורא העולם ומנהיגו , ועד שמייסדי ובוני המדינה קבעו יו\"ט מיוחד כיום של נתינת תודה לה' על הצלתם וכו', ולאחרונה הכריזו מהבית שבו יושב מנהיג המדינה ע״ד ז׳ מצוות בני נח, ובמיוחד – אודות הדלקת מנורות חנוכה באופן בולט, גלוי לעין כל , ועל הסיוע לכל יהודי להעמיד מנורה בכל מקום שירצה ולהדליקה באופן ד\"פרסומי ניסא\" (והרי תוכן הענין דנרות חנוכה – תודה לה' על שהציל צדיקים מיד רשעים – הוא הוא כוונת מייסדי המדינה להציל צדיקים מיד רשעים), וממנו יראו וכן יעשו בכל קצוי מדינה זו ובכל המדינות, ובודאי יתן לו הקב\"ה שכרו, ואשרי חלקם של כל אלו שיסייעו לו בזה, ועליהם לדעת שאם ברצונם שיהי' \"כליא ריגלא דתרמדוהי\", שלא יהיו עוד \"מורדים\" במדינה, ה\"ז רק ע\"י שכל החינוך יהי' מיוסד על האמונה בבורא העולם ומנהיגו ומשגיח בהשגחה פרטית על כל פרט בכל זמן ובכל מקום! ד' חלקים משיחת יום א' פ' וישב, י\"ט כסלו ה'תשמ\"ז ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=07-12-2026 Synopsis The United States of America was founded on the basis of faith in G-d, as the Creator and Ruler of the world, to the extent that the founders established a holiday of thanksgiving to G-d for having saved them, etc. In recent years, the office of the president has issued proclamations concerning the Sevan Noachide Laws, and particularly about lighting Chanukah menorahs publicly and assisting Jews in putting menorahs wherever they wish and lighting them with pirsumei nisa. (Indeed, the essence of the Chanukah lights is to give thanks to Hashem for saving the right",
+     "first_seen": "2026-12-07T13:06:32+00:00"
+    },
+    {
+     "id": "2026.12.6",
+     "title": "יום א' פ' מקץ, כ\"ו כסלו – יום ב' דחנוכה, ה'תשפ\"ז",
+     "url": "",
+     "date": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן מצות נר חנוכה היא שמונה ימים אע\"פ שהיא קשורה עם נס שאירע עם המנורה שבביהמ\"ק שהיתה של שבעה נרות! כי לאחרי שעבר משך זמן של גזירות ולא יכלו להדליק המנורה בביהמ\"ק, נתן ה' תוספת כח להתגבר על החושך ע\"י ההוספה באור של \"נר מצוה\". וההוראה : כאשר יהודי מתבונן ורואה שנס חנוכה אירע בזמן שביהמ\"ק הי' קיים אבל עכשיו נמצאים בחושך הגלות וכו', הרי הוא יכול להבהל ח\"ו‏ – ‏אומרים לו שכמו בזמן נס חנוכה נתן הקב\"ה את הכחות הדרושים להתגבר על החושך שהי' אז, עד\"ז לאחרי החורבן יש ליהודי מצוה זו של נרות חנוכה, ובכ\"מ שהוא נמצא, יש לו את כל הכחות להאיר לא רק את ביתו פנימה אלא גם \"(על פתח ביתו) מבחוץ \", ע\"י האור של שמונה נרות ולא רק של שבעה נרות כבביהמ\"ק. ויתירה מזו: דוקא נרות חנוכה \" אינן בטלים לעולם \"! וע\"י קיום מצות נר חנוכה נזכה לראות את נרות ציון בביהמ\"ק בקרוב ממש. ב' חלקים משיחת כ\"ו כסלו ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=06-12-2026 Synopsis The mitzvah of the Chanukah lights continues for eight days, even though it is based on a miracle that occurred with the Menorah in the Beis Hamikdash, which had seven lamps. Becase after a period where they were unable to light the Menorah in the Beis Hamikdash, Hashem granted additional strength to overcome the darkness, by increasing the light of the “lamp of mitzvah.” T he lesson is as follows: When a Jew reflects and sees that the miracle of Chanukah occurred when the Beis Hamikdash stood, whereas we now find ourselves in the darkness of exile , etc., and he may become frightened chas v’shalom – he is told tha",
+     "first_seen": "2026-12-06T13:28:26+00:00"
+    },
+    {
+     "id": "2026.12.4",
+     "title": "יום ועש\"ק פ' וישב, כ\"ד כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 04 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן כשהוא מתאר את המעמד ומצב של בנ\"י ישראל לפני הנס חנוכה, כותב הרמב\"ם \"גזרו גזירות על ישראל ובטלו דתם ולא הניחו אותם לעסוק בתורה ובמצוות . . ( ומסיים :) ולחצום לחץ גדול \". ולכאו', איזה ערך יש לענין ד\"לחצום לחץ גדול\" לענין דביטול דתם וכו' שכותב לפנ\"ז?! אלא הכוונה ב\"לחץ\" היא לאותו לחץ שהגיע מהיוונים והמתייוונים, שצ\"ל \"ככל הגוים בית יהודה, נהי' כגוים\", וכאשר ישנו לחץ כזה, יכול לצאת בפועל שיטה כזאת בחינוך ר\"ל, שיש לחנך ילדים באופן שיהיו ככל הגוים ואפשר לחנכם בשמן בלתי טהור וכו', וכאשר החינוך הוא כך, אז גודל הילד להיות \"מתיוון\" ר\"ל (לפי שעה)! וענין זה קשה יותר משאר הגזירות. וכאשר מוסרים נפש להדליק ולחנך הילדים דוקא ב\"שמן טהור \", אז עומדים בלחץ ומנצחים את היוונים, אפי' ע\"י \"מעטים\" ו\"חלשים\", כי זהו רק בכמות ולא באיכות , מכיון שהם \" עוסקי תורתך \" – שתורה ויהדות זוהי כל מטרת חייהם ! משיחת יום ה' פ' וישב, כ\"ג כסלו ה'תש\"מ, אחרי תפילת מנחה (יום זה נקבע ל\"תענית שעות\" בקשר לביטול הגזירה האיומה של \"מיהו יהודי\") ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=04-12-2026 Synopsis Describing the situation of the Jewish people before the miracle of Chanukah, the Rambam writes: “…they issued decrees against the Jewish people, abolished their religion, and did not permit them to engage in Torah study and mitzvos... and they oppressed them greatly .” Seemingly, what significance does “pressuring them greatly” have compared to the abolition of their religion, etc.? The answer is that the pressure referred to here is the pressure of the Greeks’ and the Hellenists’ demands ",
+     "first_seen": "2026-12-04T05:13:07+00:00"
+    },
+    {
+     "id": "2026.12.3",
+     "title": "יום ה' פ' וישב, כ\"ג כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Thu, 03 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] הרי שמפרש\"י בפשוטם של כתובים ניתן ללמוד הוראה בחיי היום-יום : יכול להיות יהודי שבהעדר ידיעתו במהותה של התורה טוען הוא שאין לקשר תורה עם העולם ! כדי להתמודד עם העולם צריך לדעת לכתוב מאמרים יפים בעתונים... אבל להגיע ל\"וואַשינגטון\" ולומר לפלוני בן פלוני או לחבר בקונגרס וכיו\"ב שרב פסק שעליו לעשות כך כך – ה\"ז מופרך לגמרי..., התורה, טוען הוא, היא \" קדוש \", שייכת לבני - ישראל בלבד... ולומר שרב בישראל יש לו דיעה בנוגע לאיסור החזרת שטחים – ה\"ז בטלנות הגדולה ביותר , ועוד \" חילול ה' \"..! הנה יש לדעת ששיטה זו היא היפך התורה ! התורה היא הבעה\"ב על העולם , ואדרבה – התורה \" לא בשמים היא\" וניתנה למטה דוקא כדי שתהי' לה דיעה בענינים שלמטה ! ב' חלקים משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=03-12-2026 Synopsis (Continued.) Based on the above, from Rashi’s commentary according to the plain meaning of Scripture , we can derive a practical lesson for everyday life : There can be a Jew who, because he fails to understand the essence of Torah, argues that Torah is holy and pertains only to the Jewish people, and that it should not be tied to worldly matters . To deal with the world, he argues, one must to know how to write nice articles in the newspapers etc., but to go to Washington and tell a member of Congress or the like that a rabbi has issued a halachic ruling with regards to returning territories, and that the ruling must be followed, is foolhardy and a chillul Hashem . But one must understand that th",
+     "first_seen": "2026-12-03T03:48:09+00:00"
+    },
+    {
+     "id": "2026.12.2",
+     "title": "יום ד' פ' וישב, כ\"ב כסלו, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 02 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] ולפנ\"ז אומר רש\"י חידוש גדול יותר – כמה נוגע להקב\"ה כבודם של ישראל : כאשר גויים מסתובבים ומדברים בגנותו של נער יהודי א' בן י\"ז , אע\"פ 1) גם לדעתם לא הי' שום מעשה, 2) הם יודעים בעצמם שזוהי \" עלילה \" (או עכ\"פ מסתפקים בזה), 3) הם בעצמם היו \" שטופי זימה \" – אין הקב\"ה יכול לסבול את זה ו\"הביא . . סורחנם של אלו – \" כל העולם נהפך \" – שיפנו אליהם ולא אליו \"! והלימוד: כאשר יהודי קשור עם ה' נעשה הוא בעה\"ב על כל העולם ! לא רק פס\"ד של תורה משנה את הטבע (כמ\"ש בירושלמי וכו'), אלא גם כאשר \"עבד עברי\" הוא בצער (ולא על שיושב בבית הסוהר שלא בצדק , אלא) שמדברים בגנותו , או שיהודי מצטער באמת על זה שגוי חושב (ועאכו\"כ מדבר ועושה) על יהודי מה שלא צריך – \" הופך הקב\"ה את כל העולם \" כדי שיתחילו לדבר אודות \"סרחונם\" של ה\"סרוח\" ויפסיקו לדבר ע\"ד עלילה על יהודי . [המשך יבוא] משיחת מוצאי ש\"פ וישב, מבה\"ח טבת, שבת חנוכה ה'תש\"מ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=02-12-2026 Synopsis (Continued.) And before this, Rashi introduces an even greater novelty, showing Hashem’s concern for the honor of the Jewish people : When non-Jews go about speaking disparagingly of a single 17-year-old Jewish boy , even though (1) they themselves know that nothing happened; (2) they know it is a “ false accusation ” (or at least have doubts about its truth); and (3) they themselves are “ steeped in immorality ” – Hashem cannot tolerate it, and He therefore “brings the failings of these ones” and turns the entire world upside down so that people will divert their attention to them . Th",
+     "first_seen": "2026-12-02T13:06:02+00:00"
+    },
     {
      "id": "2026.12.1",
      "title": "יום ג' פ' וישב, כ\"א כסלו, ה'תשפ\"ז",
@@ -3476,8 +3931,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1442,
-   "last_success_at": "2026-12-01T13:19:14+00:00"
+   "total": 1450,
+   "last_success_at": "2026-12-10T19:40:28+00:00"
   },
   {
    "id": "learnchassidus",
@@ -3491,7 +3946,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:20+00:00",
+   "checked_at": "2026-12-10T19:40:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3504,7 +3959,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-01T13:19:20+00:00"
+   "last_success_at": "2026-12-10T19:40:34+00:00"
   },
   {
    "id": "simplychassidus",
@@ -3518,7 +3973,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:21+00:00",
+   "checked_at": "2026-12-10T19:40:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3545,7 +4000,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-01T13:19:21+00:00"
+   "last_success_at": "2026-12-10T19:40:34+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -3558,7 +4013,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:22+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3575,7 +4030,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:22+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3592,7 +4047,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:22+00:00",
+   "checked_at": "2026-12-10T19:40:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3619,7 +4074,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-01T13:19:22+00:00"
+   "last_success_at": "2026-12-10T19:40:36+00:00"
   },
   {
    "id": "lchaim",
@@ -3632,7 +4087,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:23+00:00",
+   "checked_at": "2026-12-10T19:40:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3715,7 +4170,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:19:23+00:00"
+   "last_success_at": "2026-12-10T19:40:37+00:00"
   },
   {
    "id": "one_point",
@@ -3728,7 +4183,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:24+00:00",
+   "checked_at": "2026-12-10T19:40:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3769,7 +4224,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:19:24+00:00"
+   "last_success_at": "2026-12-10T19:40:38+00:00"
   },
   {
    "id": "derher",
@@ -3782,7 +4237,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:26+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -3799,7 +4254,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:26+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3816,10 +4271,17 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:26+00:00",
+   "checked_at": "2026-12-10T19:40:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "https://dvarmalchus.com/Download/E3931BC8-9CC0-4EB1-B14B-62515953CC2A.pdf",
+     "title": "דבר מלכות · ויחי תשפ״ז",
+     "url": "https://dvarmalchus.com/Download/E3931BC8-9CC0-4EB1-B14B-62515953CC2A.pdf",
+     "date": "",
+     "first_seen": "2026-12-09T13:13:50+00:00"
+    },
     {
      "id": "https://dvarmalchus.com/Download/A51ECC3F-9F27-4118-87D2-10742583B482.pdf",
      "title": "דבר מלכות · מקץ תשפ״ז",
@@ -3920,7 +4382,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-01T13:19:26+00:00"
+   "last_success_at": "2026-12-10T19:40:39+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -3933,7 +4395,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:28+00:00",
+   "checked_at": "2026-12-10T19:40:41+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -3950,7 +4412,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:28+00:00",
+   "checked_at": "2026-12-10T19:40:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4011,8 +4473,8 @@
      "first_seen": "2026-10-22T05:10:29+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-12-01T13:19:28+00:00"
+   "total": 0,
+   "last_success_at": "2026-12-10T19:40:41+00:00"
   },
   {
    "id": "anash",
@@ -4025,10 +4487,171 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:29+00:00",
+   "checked_at": "2026-12-10T19:40:43+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1145795",
+     "title": "After 30 Years, the Rebbe’s Sefer Torah Mantel Returns to 770",
+     "url": "https://anash.org/after-30-years-the-rebbes-sefer-torah-mantel-returns-to-770/",
+     "date": "Wed, 09 Dec 2026 20:36:42 +0000",
+     "blurb": "A mantel of the Rebbe’s small Sefer Torah that had been missing for more than 30 years has recently resurfaced and made its way back to 770, where it once again dressed the Rebbe’s Sefer Torah.",
+     "first_seen": "2026-12-10T19:40:43+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1145795",
+     "title": "After 30 Years, the Rebbe’s Sefer Torah Mantel Returns to 770",
+     "url": "https://anash.org/after-30-years-the-rebbes-sefer-torah-mantel-returns-to-770/",
+     "date": "Wed, 09 Dec 2026 20:36:42 +0000",
+     "blurb": "A mantel of the Rebbe’s small Sefer Torah that had been missing for more than 30 years has recently resurfaced and made its way back to 770, where it once again dressed the Rebbe’s Sefer Torah.",
+     "first_seen": "2026-12-10T19:40:43+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1145188",
+     "title": "The Chossid Who Kept the Rebbe’s Secrets",
+     "url": "https://anash.org/the-chossid-who-kept-the-rebbes-secrets/",
+     "date": "Tue, 08 Dec 2026 22:32:41 +0000",
+     "blurb": "Harav Eliyahu Simpson served as a chozer for the Rebbe Rashab in Lubavitch, a gabbai for the Frierdiker Rebbe in America, and a shadar for the Rebbe. In honor of his 50th yahrtzeit on the fifth day of Chanukah, we present new information about his early years in America, including a newly discovered letter from the Frierdiker Rebbe.",
+     "first_seen": "2026-12-09T13:03:49+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1145159",
+     "title": "Manchester Marked Yud Tes Kislev With Unity Farbrengen",
+     "url": "https://anash.org/manchester-marked-yud-tes-kislev-with-unity-farbrengen/",
+     "date": "Tue, 08 Dec 2026 18:09:24 +0000",
+     "blurb": "An uplifting Achdus Yud Tes Kislev Farbrengen was held at Lubavitch House in Manchester, bringing together 200 people from across the wider Jewish community for an evening of unity, inspiration and celebration.",
+     "first_seen": "2026-12-09T13:03:49+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1143176",
+     "title": "Chassidus Celebrations Spread Across the Jewish Spectrum",
+     "url": "https://anash.org/chassidus-celebrations-spread-across-the-jewish-spectrum/",
+     "date": "Mon, 07 Dec 2026 22:59:19 +0000",
+     "blurb": "Across a wide range of Jewish communities, Yud Tes Kislev was marked with events, gatherings and farbrengens, bringing together Yidden from different backgrounds and sectors to celebrate the Rosh Hashanah of Chassidus.",
+     "first_seen": "2026-12-08T13:02:31+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142072",
+     "title": "New Initiative Brings the Rebbe’s English Letters to WhatsApp",
+     "url": "https://anash.org/new-initiative-brings-the-rebbes-english-letters-to-whatsapp/",
+     "date": "Mon, 07 Dec 2026 17:05:00 +0000",
+     "blurb": "A new WhatsApp group launched by R' Yechiel Kalmenson on Yud-Tes Kislev is bringing one of the Rebbe's new English letters to listeners every day, read aloud in a short voice note.",
+     "first_seen": "2026-12-08T13:02:31+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1144224",
+     "title": "Vienna Hosted Crown Heights Rabbi for Five Farbrengens",
+     "url": "https://anash.org/vienna-hosted-crown-heights-rabbi-for-five-farbrengens/",
+     "date": "Mon, 07 Dec 2026 02:10:00 +0000",
+     "blurb": "Over five days, Crown Heights' Rabbi Kalman Weinfeld led five farbrengens for different segments of Vienna’s Jewish community and met with two of the city’s leading rabbonim during a visit in honor of Yud Tes Kislev.",
+     "first_seen": "2026-12-07T13:06:45+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1143209",
+     "title": "2,000 Seniors Celebrate Growth of the Rebbe’s Kolel Network",
+     "url": "https://anash.org/2000-seniors-celebrate-growth-of-the-rebbes-kolel-network/",
+     "date": "Sun, 06 Dec 2026 22:28:43 +0000",
+     "blurb": "More than 2,000 members of Tiferes Zkeinim Levi Yitzchok gathered ahead of Chanukah, reviving a tradition from 770 and celebrating a kolel network that now brings 5,000 retirees together for daily Torah study.",
+     "first_seen": "2026-12-07T13:06:45+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=486030",
+     "title": "Let Them Drink, ‘Abi M’lernt Torah Ohr!’",
+     "url": "https://anash.org/let-them-drink-abi-mlernt-torah-ohr/",
+     "date": "Sat, 05 Dec 2026 22:21:00 +0000",
+     "blurb": "Having heard that the chassidim in Dokshitz gather to learn Torah Ohr while drinking 'punch liquor,' the Rebbe Maharash objected. But the next time R. Areh Dokshitzer came for yechidus , the Rebbe told him to resume.",
+     "first_seen": "2026-12-06T13:28:41+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1143120",
+     "title": "Oregon’s Statewide Farbrengen Had Something Special for the Kids",
+     "url": "https://anash.org/oregons-statewide-farbrengen-had-something-special-for-the-kids/",
+     "date": "Fri, 04 Dec 2026 17:45:00 +0000",
+     "blurb": "Shluchim families from as far as five hours away gathered in Portland for Oregon’s first statewide Yud Tes Kislev farbrengen. The children held their own using MyShliach’s Farbrengen in a Box.",
+     "first_seen": "2026-12-05T13:18:52+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1143385",
+     "title": "I Nearly Ran Into the Rebbe, But the Rebbe Saw the Bright Side",
+     "url": "https://anash.org/i-nearly-ran-into-the-rebbe-but-the-rebbe-saw-the-bright-side/",
+     "date": "Fri, 04 Dec 2026 14:05:00 +0000",
+     "blurb": "When bochur Shamai Ende nearly bumped into the Rebbe while rushing into 770 after waking up late for seder, he wrote to ask forgiveness and received a reply he never expected.",
+     "first_seen": "2026-12-05T13:18:52+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142806",
+     "title": "Kingston Celebrated Yud Tes Kislev with Grand Farbrengen",
+     "url": "https://anash.org/kingston-celebrated-yud-tes-kislev-with-grand-farbrengen/",
+     "date": "Fri, 04 Dec 2026 01:00:00 +0000",
+     "blurb": "The large Anash community of Kingston, PA, came together for a grand Yud Tes Kislev farbrengen, celebrating the Chag HaGeulah of the Alter Rebbe and the Rosh Hashanah of Chassidus.",
+     "first_seen": "2026-12-04T05:13:21+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1143117",
+     "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (4)",
+     "url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-4/",
+     "date": "Thu, 03 Dec 2026 22:49:54 +0000",
+     "blurb": "Over twelve letters, Rabbi Chaim Chazan , mashpia in Pomona, NY, and a Litvishe friend, explore the nature of Chabad Chassidus, questioning whether its approach of avodah pnimis is within reach of the average person in our times.",
+     "first_seen": "2026-12-04T05:13:21+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1141070",
+     "title": "Historic Celebration Held at Alter Rebbe’s Prison Fortress",
+     "url": "https://anash.org/historic-celebration-held-at-alter-rebbes-prison-fortress/",
+     "date": "Wed, 02 Dec 2026 23:12:00 +0000",
+     "blurb": "228 years after the Alter Rebbe was released from the Peter and Paul Fortress in St. Petersburg, hundreds of Yidden gathered inside the very same complex to celebrate his geulah with a grand, historic Chassidishe farbrengen.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142294",
+     "title": "Scroll on YouTube and Watch the Plot of Tanya Unfold",
+     "url": "https://anash.org/scroll-on-youtube-and-watch-the-plot-of-tanya-unfold/",
+     "date": "Wed, 02 Dec 2026 19:17:57 +0000",
+     "blurb": "“Tanya Infographics,” a new video series, guides viewers through the Alter Rebbe’s philosophical system in short, visual clips",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142095",
+     "title": "Air Force Chaplain Joins 800 Kids in Global Farbrengen",
+     "url": "https://anash.org/air-force-chaplain-joins-800-kids-in-global-farbrengen/",
+     "date": "Wed, 02 Dec 2026 14:01:00 +0000",
+     "blurb": "U.S. Air Force chaplain Rabbi Elie Estrin spoke to more than 800 young shluchim at MyShliach’s Yud Tes Kislev farbrengen about what it means to serve as soldiers in Hashem’s army.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142096",
+     "title": "Educators Learn the Rebbe’s Chinuch Methods for the Classroom",
+     "url": "https://anash.org/educators-learn-the-rebbes-chinuch-methods-for-the-classroom/",
+     "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "blurb": "How the Rebbe used the 12 Pesukim to build children’s confidence and teach them to persevere is the focus of a relaunched Merkos Chinuch Office series that drew hundreds of mechanchim and mechanchos.",
+     "first_seen": "2026-12-03T03:48:40+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1142071",
+     "title": "‘Is Chabad for Everyone?’ A Debate on Living Chassidus (3)",
+     "url": "https://anash.org/is-chabad-for-everyone-a-debate-on-living-chassidus-3/",
+     "date": "Wed, 02 Dec 2026 00:04:25 +0000",
+     "blurb": "Over twelve letters, Rabbi Chaim Chazan , mashpia in Pomona, NY, and a Litvishe friend, explore the nature of Chabad Chassidus, questioning whether its approach of avodah pnimis is within reach of the average person in our times.",
+     "first_seen": "2026-12-02T13:06:38+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1141034",
+     "title": "Talmidim Launch Shiurim Archive of Rabbi Zalman Baras",
+     "url": "https://anash.org/talmidim-launch-shiurim-archive-of-rabbi-zalman-baras/",
+     "date": "Tue, 01 Dec 2026 17:25:00 +0000",
+     "blurb": "",
+     "first_seen": "2026-12-01T22:37:16+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1141841",
+     "title": "Sydney Celebrates Yud Tes Kislev with Community Farbrengen",
+     "url": "https://anash.org/sydney-celebrates-yud-tes-kislev-with-community-farbrengen/",
+     "date": "Tue, 01 Dec 2026 16:57:35 +0000",
+     "blurb": "An evening of inspiration, achdus, nigunim, and dancing brought together members of the Sydney Jewish community to celebrate the Rosh Hashanah of Chassidus.",
+     "first_seen": "2026-12-01T22:37:16+00:00"
+    },
     {
      "id": "https://anash.org/?p=1140526",
      "title": "Hundreds Pack the Kolel for Harav Heller’s Seven-Hour Farbrengen",
@@ -4694,8 +5317,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 11,
-   "last_success_at": "2026-12-01T13:19:29+00:00"
+   "total": 3,
+   "last_success_at": "2026-12-10T19:40:43+00:00"
   },
   {
    "id": "collive",
@@ -4708,7 +5331,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:30+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4725,7 +5348,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:30+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4742,10 +5365,24 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:30+00:00",
+   "checked_at": "2026-12-10T19:40:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "https://www.hageula.com/news/press/28371.htm",
+     "title": "להורדה: הקובץ השבועי של \"דברי משיח\"",
+     "url": "https://www.hageula.com/news/press/28371.htm",
+     "date": "",
+     "first_seen": "2026-12-09T13:03:50+00:00"
+    },
+    {
+     "id": "https://www.hageula.com/news/press/28346.htm",
+     "title": "ימי ההכנה לה' טבת ארבעים שנה: קטלוג ספרי קה\"ת - מעודכן",
+     "url": "https://www.hageula.com/news/press/28346.htm",
+     "date": "",
+     "first_seen": "2026-12-01T22:37:17+00:00"
+    },
     {
      "id": "https://www.hageula.com/news/press/28343.htm",
      "title": "להורדה: הקובץ השבועי של \"דברי משיח\"",
@@ -4817,8 +5454,8 @@
      "first_seen": "2026-11-17T13:04:12+00:00"
     }
    ],
-   "total": 18,
-   "last_success_at": "2026-12-01T13:19:30+00:00"
+   "total": 17,
+   "last_success_at": "2026-12-10T19:40:44+00:00"
   },
   {
    "id": "abc770",
@@ -4831,7 +5468,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:32+00:00",
+   "checked_at": "2026-12-10T19:40:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4877,7 +5514,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-01T13:19:32+00:00"
+   "last_success_at": "2026-12-10T19:40:46+00:00"
   },
   {
    "id": "kehot",
@@ -4890,7 +5527,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-01T13:19:35+00:00",
+   "checked_at": "2026-12-10T19:40:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5189,6 +5826,86 @@
      "date": "",
      "catalog_month": "2026-11",
      "first_seen": "2026-11-06T12:05:34+00:00"
+    },
+    {
+     "id": "EC-MITZTLUC",
+     "title": "The Mitzvah Tank Light Up the City",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EM-TENK",
+     "title": "Ten Keys for Understanding Human Nature",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EO-LITTBBF",
+     "title": "Little Book of Big Faith (Nesenoff)",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EY-MASHRMF",
+     "title": "Stories from the Mashpia - Reb Mendel Futerfas",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EJ-INKAI",
+     "title": "Ink Against Iron #1 - Comics",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EO-ASIH",
+     "title": "As I Heard them - LeShema Ozen (Duchman)",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EL-LEKOSK",
+     "title": "Lekovod Shabbos Kodesh - An Overview of the 39 Melachos",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "HKU-SIYU",
+     "title": "Kuntres Siyum Vehachnosas Sefer Torah",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "HO-BNEIH7",
+     "title": "Bnei Heichala #7 (Kislev 5787)",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
+    },
+    {
+     "id": "EO-FALL",
+     "title": "Fall and Get Up Again (Kaplan)",
+     "url": "https://store.kehotonline.com/products.asp?dept=345",
+     "date": "",
+     "catalog_month": "2026-11",
+     "first_seen": "2026-12-07T13:06:51+00:00"
     },
     {
      "id": "HKU-HATE",
@@ -5799,8 +6516,8 @@
      "first_seen": "2026-10-22T05:10:35+00:00"
     }
    ],
-   "total": 197,
-   "last_success_at": "2026-12-01T13:19:35+00:00"
+   "total": 207,
+   "last_success_at": "2026-12-10T19:40:49+00:00"
   }
  ],
  "browser_checks": {
@@ -6189,7 +6906,7 @@
    "last_attempt_at": "2026-11-04T06:53:04+00:00"
   },
   "sie_weekly": {
-   "checked_at": "2026-11-29T13:10:00+00:00",
+   "checked_at": "2026-12-06T13:15:00+00:00",
    "items": [
     {
      "title": "SIE Weekly · Noach · Likkutei Sichos Volume 3",
@@ -6280,9 +6997,29 @@
      "sections": [
       "whatsnew"
      ]
+    },
+    {
+     "title": "SIE Weekly · Chanukah · Likkutei Sichos Volume 3",
+     "url": "https://drive.google.com/file/d/11yG69P50Gd9u-IYf99zSgy2E2O6TaUv4/view",
+     "lang": "en",
+     "first_seen": "2026-12-05T13:18:22+00:00",
+     "genre": "תרגום שיחה",
+     "sections": [
+      "whatsnew"
+     ]
+    },
+    {
+     "title": "SIE Weekly · Mikeitz · Likkutei Sichos Volume 3",
+     "url": "https://drive.google.com/file/d/17zK0VTdERTPg6SKcXMtxHJcnShZo2oTb/view",
+     "lang": "en",
+     "first_seen": "2026-12-06T12:58:54+00:00",
+     "genre": "תרגום שיחה",
+     "sections": [
+      "whatsnew"
+     ]
     }
    ],
-   "note": "נפתחה החוברת החדשה: וישב (20 עמ׳, לקוטי שיחות חלק ג׳ עמ׳ 805–810, מש״פ וישב תש״ך); שער ה־PDF מאמת את הפרטים."
+   "note": "נפתחה החוברת החדשה: מקץ (16 עמ׳, לקוטי שיחות חלק ג׳ עמ׳ 819–822, משיחת ש״פ וישב תש״ך, עם המקור ביידיש); שער ה־PDF מאמת את הפרטים."
   },
   "hiskashrus": {
    "checked_at": "2026-10-30T07:03:39+00:00",

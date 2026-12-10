@@ -35,6 +35,19 @@ EXPECT_ACTIVE = {"index.html#/home": "home", "index.html#/biur/N01": "learn", "i
 BARS_JS = """(expect) => {
   const out = { problems: [] }, P = m => out.problems.push(m);
   const vis = e => { if (!e) return false; const r = e.getBoundingClientRect(), cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.display !== 'none' && cs.visibility !== 'hidden'; };
+  // קורא נקי במסך צר (mobile.js): הסרגל העליון/התחתון של הקורא מחליפים את ניווט האתר — בודקים אותם במקום.
+  if (document.documentElement.classList.contains('m-reader')) {
+    out.items = 0; out.active = expect || null;
+    if (!vis(document.querySelector('.m-top'))) P('mobile reader top bar not visible');
+    if (!vis(document.querySelector('.m-bot'))) P('mobile reader bottom bar not visible');
+    for (const b of document.querySelectorAll('.m-top .m-btn, .m-bot .m-btn, .m-src-btn')) {
+      const r = b.getBoundingClientRect();
+      if (r.height < 44 || r.width < 44) P('mobile reader control < 44px: ' + (b.getAttribute('aria-label') || b.textContent.trim()) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height));
+      if (r.right > innerWidth + 1 || r.left < -1) P('mobile reader control off-screen: ' + b.textContent.trim());
+      if (!(b.getAttribute('aria-label') || b.textContent.trim())) P('mobile reader control without accessible name');
+    }
+    return out;
+  }
   const bar = document.querySelector('.bottombar');
   if (!vis(bar)) P('bottom bar not visible');
   const items = [...document.querySelectorAll('#bn > .bn-i')];
