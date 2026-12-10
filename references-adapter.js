@@ -126,7 +126,8 @@
         out.push({
           srcNid: r[ci.src_nid], srcUnit: r[ci.src_unit], noteId: str(r[ci.note_id]), noteLabel: str(r[ci.note_label]),
           type: idx.types[r[ci.type]] || "other", key, conf: r[ci.conf], status: idx.statuses[r[ci.status]] || "unresolved",
-          tSlug: ts >= 0 ? (idx.slugs[ts] || null) : null, tNid: r[ci.t_nid] > 0 ? r[ci.t_nid] : 0, label: str(r[ci.label])
+          tSlug: ts >= 0 ? (idx.slugs[ts] || null) : null, tNid: r[ci.t_nid] > 0 ? r[ci.t_nid] : 0, label: str(r[ci.label]),
+          sefaria: "sefaria" in ci ? str(r[ci.sefaria]) : ""
         });
       }
     } catch (_) { /* partial result */ }
@@ -137,6 +138,15 @@
   const SA_PART = { "Orach Chaim": "Orach Chayim", "Yoreh Deah": "Yoreh De'ah", "Even HaEzer": "Even HaEzer", "Choshen Mishpat": "Choshen Mishpat" };
   const RABBAH_OK = /^[A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Rabbah$|^Pirkei DeRabbi Eliezer$/;
   const NUMS = /^\d{1,4}(?::\d{1,4}){0,2}$/;
+  /** Packed `sefaria` path (English, e.g. Mishneh_Torah,_Repentance.3.4) → Sefaria URL, or null if empty/unsafe. */
+  const SEF_PATH = /^[A-Za-z][A-Za-z0-9_']*(?:,_[A-Za-z][A-Za-z0-9_']*)*(?:\.\d+[a-z]?(?:-\d+[a-z]?)?)*$/;
+  function sefariaUrl(ref) {
+    try {
+      const s = String(ref || "").trim();
+      if (!s || s.length > 200 || !SEF_PATH.test(s)) return null;
+      return SEFARIA + encodeURIComponent(s).replace(/%2C/g, ",") + "?lang=he";
+    } catch (_) { return null; }
+  }
   /** Canonical key → Sefaria URL, only for well-formed keys of types Sefaria hosts (null otherwise: rambam names are too irregular). */
   function canonicalUrl(key) {
     try {
@@ -164,7 +174,8 @@
       try {
         if (nids && !nids.has(r.srcNid)) continue;
         const target = r.status === "ok" && r.tSlug && r.tNid ? { series: r.tSlug, id: String(r.tNid) } : null;
-        const url = target ? null : canonicalUrl(r.key);
+        // key-based URLs keep their existing form (tanakh, shas, sa:…); the sefaria column fills rambam / sa-admur.
+        const url = target ? null : (canonicalUrl(r.key) || sefariaUrl(r.sefaria));
         const it = normalizeItem({
           label: r.label || r.key, target, url, kind: r.noteId || r.noteLabel ? "note" : "marei-makom",
           note: r.noteId ? cnote(r.noteLabel) : "", conf: r.conf, type: TYPE_HE[r.type] || "", key: r.key
@@ -248,5 +259,5 @@
     return [...map.values()].map(it => { it.note = it.notes.join(", "); return it; });
   }
 
-  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonicalUrl, TYPE_HE };
+  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonicalUrl, sefariaUrl, TYPE_HE };
 });

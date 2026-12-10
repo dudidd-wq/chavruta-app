@@ -41,7 +41,7 @@ const rawChunk = {
 };
 const rows = R.parseChunk(rawChunk, idx);
 eq(rows.length, 7, "junk and bad key rows dropped");
-eq(rows[0], { srcNid: 3401310006, srcUnit: 2754, noteId: "e12", noteLabel: "12", type: "tanakh", key: "tanakh:Psalms:119:92", conf: 3, status: "canonical", tSlug: null, tNid: 0, label: "תהלים קיט, צב" });
+eq(rows[0], { srcNid: 3401310006, srcUnit: 2754, noteId: "e12", noteLabel: "12", type: "tanakh", key: "tanakh:Psalms:119:92", conf: 3, status: "canonical", tSlug: null, tNid: 0, label: "תהלים קיט, צב", sefaria: "" });
 eq(rows[1].tSlug, "etz-chaim"); eq(rows[1].tNid, 9501500002); eq(rows[1].status, "ok");
 eq(R.parseChunk(null, idx), []); eq(R.parseChunk({ rows: "x" }, idx), []); eq(R.parseChunk(rawChunk, null), []);
 eq(R.parseChunk({ cols: ["a"], rows: [[1]] }, idx), [], "missing required columns");
@@ -75,6 +75,41 @@ eq(R.canonicalUrl("sa:Yoreh Deah:84"), "https://www.sefaria.org/Shulchan_Arukh,_
 for (const bad of ["rambam:תשובה:3:4", "midrash:Tanchuma:1:2", "tanakh:Psalms", "tanakh:../x:1:1", "shas:Yoma:76", "sa-admur:Orach Chaim:242:2", "node:tanya:1", "", null, undefined, 5])
   eq(R.canonicalUrl(bad), null, "no link for " + bad);
 assert.ok(!R.canonicalUrl("tanakh:Ps\"><script>:1:1"));
+
+// ---- sefaria column (rambam / sa-admur); key-based URLs stay first ----
+eq(R.sefariaUrl("Mishneh_Torah,_Repentance.3.4"), "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4?lang=he");
+eq(R.sefariaUrl("Shulchan_Arukh_HaRav,_Talmud_Torah.2.9"), "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Talmud_Torah.2.9?lang=he");
+eq(R.sefariaUrl("Shulchan_Arukh_HaRav,_Orach_Chaim.98"), "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Orach_Chaim.98?lang=he");
+eq(R.sefariaUrl("Shulchan_Arukh,_Yoreh_De'ah.240.9"), "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.240.9?lang=he");
+eq(R.sefariaUrl("Mishneh_Torah,_Leavened_and_Unleavened_Bread.7.4"), "https://www.sefaria.org/Mishneh_Torah,_Leavened_and_Unleavened_Bread.7.4?lang=he");
+eq(R.sefariaUrl("Mishneh_Torah,_Shofar,_Sukkah_and_Lulav.2.6"), "https://www.sefaria.org/Mishneh_Torah,_Shofar,_Sukkah_and_Lulav.2.6?lang=he");
+eq(R.sefariaUrl("Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.8"), "https://www.sefaria.org/Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.8?lang=he");
+for (const bad of ["", "   ", null, undefined, "rambam:תשובה:3:4", "../etc", "https://evil.test/x", "Mishneh Torah", "Mishneh_Torah,<script>", "foo/bar", "a?x=1", "a#frag", 5])
+  eq(R.sefariaUrl(bad), null, "reject " + bad);
+
+const COLS2 = COLS.concat("sefaria");
+const rawChunk2 = {
+  schema: 1, slug: "tanya", chunk: "c000", cols: COLS2,
+  keys: ["rambam:תשובה:3:4", "sa-admur:תלמוד תורה:2:9", "sa:Orach Chaim:455", "node:etz-chaim:9501500002", "tanakh:Psalms:119:92"],
+  rows: [
+    [3401310010, 2758, "e1", "1", 5, 9, 8, 0, 3, 3, 1, -1, 0, -1, "רמב\"ם הל' תשובה פ\"ג ה\"ד", "Mishneh_Torah,_Repentance.3.4"],
+    [3401310010, 2758, "e2", "2", 10, 20, 9, 1, 3, 3, 1, -1, 0, -1, "הל' ת\"ת לאדה\"ז פ\"ב ה\"ט", "Shulchan_Arukh_HaRav,_Talmud_Torah.2.9"],
+    [3401310010, 2758, "", "", 21, 30, 9, 2, 3, 3, 1, -1, 0, -1, "בשו\"ע או\"ח סי' תנ\"ה", "Shulchan_Arukh,_Orach_Chaim.455"],
+    [3401310006, 2754, "", "", 30, 40, 7, 3, 3, 2, 0, 0, 9501500002, -1, "בע\"ח", "Mishneh_Torah,_Repentance.3.4"],
+    [3401310010, 2758, "e3", "3", 40, 50, 0, 4, 3, 3, 1, -1, 0, -1, "תהלים קיט, צב", "javascript:alert(1)"],
+    [3401310010, 2758, "e4", "4", 50, 60, 8, 0, 2, 3, 1, -1, 0, -1, "רמב\"ם בלי נתיב", ""]
+  ]
+};
+const rows2 = R.parseChunk(rawChunk2, idx);
+eq(rows2[0].sefaria, "Mishneh_Torah,_Repentance.3.4");
+const out2 = R.outgoingItems(rows2, new Set([3401310010, 3401310006]));
+eq(out2[0].url, "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4?lang=he", "rambam from sefaria col");
+eq(out2[0].target, null);
+eq(out2[1].url, "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Talmud_Torah.2.9?lang=he", "sa-admur from sefaria col");
+eq(out2[2].url, "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.455?lang=he", "sa: key mapping wins over sefaria col");
+eq(out2[3].target, { series: "etz-chaim", id: "9501500002" }); eq(out2[3].url, null, "internal reader link is not replaced by sefaria");
+eq(out2[4].url, "https://www.sefaria.org/Psalms.119.92?lang=he", "bad sefaria col ignored; key still maps");
+eq(out2[5].url, null, "rambam with empty sefaria col stays unlinkable");
 
 // ---- incoming (refs-in) ----
 const entries = [[2, 3401310008, 2756, "1269", 3, 10], [1, 4001381309, -1, "", 2, 11], [2, 3401310008, 2756, "7", 1, 10], [9, 1, 1, "", 3, 0], "junk", [0, 0, 0, "", 3, 0]];

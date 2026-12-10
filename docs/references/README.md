@@ -24,7 +24,7 @@
 - `start`, `end`: טווח הציון בטקסט הרגיל המנורמל של ההערה או של גוף הפסקה. הנרמול מסיר תגיות HTML ואת תוכן `<sup>`, מסיר ניקוד, ממיר ״ ל־" ו־׳ ל־', ומכווץ רווחים לרווח אחד. הפונקציה היא `strip()` ב־`tools/refs/extract.py`.
 - `label`: לשון הציון עצמו, עד 60 תווים, למשל `זח"ג רפח, ב`. זו לא העתקה של טקסט המקור.
 - `sefaria`: נתיב ספריא באנגלית (למשל `Mishneh_Torah,_Repentance.3.4`), או מחרוזת ריקה. נוסף מ-P3 לרמב״ם ולשו״ע/שו״ע הרב. כתובת מלאה: `https://www.sefaria.org/<sefaria>`.
-  - פאנל המקורות (PR #288) בונה קישורי ספריא מ-`key` בלבד, ב-`canonicalUrl`. לכן מפתחות `sa:Orach Chaim:…` / `sa:Yoreh Deah:…` כבר נפתחים בספריא (בפורמט `Shulchan_Arukh,_Orach_Chayim.…?lang=he`). מפתחות `rambam:` ו-`sa-admur:` עדיין בלי קישור בפאנל, עד עדכון UI קטן שיקרא את עמודת `sefaria` (בלי לשנות את מבנה הנתונים).
+  - פאנל המקורות בונה קישור מ-`canonicalUrl(key)` כשאפשר (`sa:Orach Chaim` וכו'), ואחרת מעמודת `sefaria` התקינה: `https://www.sefaria.org/<sefaria>?lang=he`. כך נפתחים גם `rambam:` ו-`sa-admur:`. קישור פנימי לקורא גובר על ספריא.
 - `type`: אינדקס ל־`types`. הערכים: `tanakh, shas, yerushalmi, mishna, tosefta, midrash, zohar, kabbalah, rambam, halacha, tanya, chassidus, maamar, igrot, sichot, other`.
 - `key`: אינדקס ל־`keys` של אותו חלק. זה **היעד הקנוני** (פירוט בטבלה הבאה).
 - `conf`: רמת הביטחון.
