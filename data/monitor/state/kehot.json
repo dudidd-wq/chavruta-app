@@ -22,6 +22,7 @@
   "HKU-SIYU",
   "HO-BNEIH7",
   "EO-FALL",
+  "YO-CHASEM",
   "HKU-HATE",
   "HRM-TOLD",
   "ERR-TRAC",
@@ -188,7 +189,6 @@
   "HRE-SMM19KC",
   "HAR-SHULODS2",
   "HH-TOLDCAB",
-  "HP-ORHA.S",
   "HC-BEDI",
   "EJ-INTHN",
   "HP-ORHA1",
@@ -207,6 +207,8 @@
   "CA-BIRKS.L",
   "CA-BIRKM.MINI",
   "CA-BIRKM.M",
+  "CA-BIRKM.L",
+  "HP-ORHA.S",
   "HO-BNEIH6",
   "S-STH.AM",
   "S-TEHI.L",
@@ -244,6 +246,6 @@
   "HP-ORHA11",
   "HP-STH.PFNT"
  ],
- "updated": "2026-12-10T19:41:04+00:00",
- "count": 207
+ "updated": "2026-12-11T13:10:12+00:00",
+ "count": 208
 }
