@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:50:59+00:00",
+ "generated_at": "2026-12-12T19:38:54+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-11T20:49:45+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:45+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-11T20:49:45+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-11T20:49:45+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:45+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-11T20:49:45+00:00"
+   "last_success_at": "2026-12-12T19:37:44+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-11T20:49:46+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:46+00:00",
+   "checked_at": "2026-12-12T19:37:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-11T20:49:46+00:00"
+   "last_success_at": "2026-12-12T19:37:44+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:47+00:00",
+   "checked_at": "2026-12-12T19:37:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-11T20:49:47+00:00"
+   "last_success_at": "2026-12-12T19:37:45+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:48+00:00",
+   "checked_at": "2026-12-12T19:37:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:49:48+00:00"
+   "last_success_at": "2026-12-12T19:37:46+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,7 +246,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:50+00:00",
+   "checked_at": "2026-12-12T19:37:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -372,7 +372,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:49:50+00:00"
+   "last_success_at": "2026-12-12T19:37:48+00:00"
   },
   {
    "id": "hiskashrus",
@@ -386,7 +386,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:51+00:00",
+   "checked_at": "2026-12-12T19:37:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -469,7 +469,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:49:51+00:00"
+   "last_success_at": "2026-12-12T19:37:50+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -483,18 +483,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:53+00:00",
+   "checked_at": "2026-12-12T19:37:51+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "f4a9a997-b058-4bb5-9f40-c4e6c89525c2",
-     "title": "מאמר ד״ה ואתה ברחמיך הרבים תשי״ז (סיכום)",
-     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
-     "date": "Fri, 11 Dec 2026 04:00:00 -0500",
-     "blurb": "עמידה וישיבה בעבודת האדם ובהמשכת אלוקות",
-     "first_seen": "2026-12-11T20:49:53+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "f4a9a997-b058-4bb5-9f40-c4e6c89525c2",
@@ -730,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-11T20:49:53+00:00"
+   "last_success_at": "2026-12-12T19:37:51+00:00"
   },
   {
    "id": "chabadzoom",
@@ -744,7 +735,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:55+00:00",
+   "checked_at": "2026-12-12T19:37:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -967,7 +958,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-11T20:49:55+00:00"
+   "last_success_at": "2026-12-12T19:37:53+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -981,7 +972,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:57+00:00",
+   "checked_at": "2026-12-12T19:37:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -994,7 +985,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-11T20:49:57+00:00"
+   "last_success_at": "2026-12-12T19:37:55+00:00"
   },
   {
    "id": "avita",
@@ -1008,7 +999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:59+00:00",
+   "checked_at": "2026-12-12T19:37:57+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1026,7 +1017,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:49:59+00:00",
+   "checked_at": "2026-12-12T19:37:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1048,7 +1039,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-11T20:49:59+00:00"
+   "last_success_at": "2026-12-12T19:37:57+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1062,7 +1053,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:01+00:00",
+   "checked_at": "2026-12-12T19:37:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1260,7 +1251,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:50:01+00:00"
+   "last_success_at": "2026-12-12T19:37:59+00:00"
   },
   {
    "id": "soulwords",
@@ -1274,7 +1265,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:02+00:00",
+   "checked_at": "2026-12-12T19:38:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1344,7 +1335,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-11T20:50:02+00:00"
+   "last_success_at": "2026-12-12T19:38:00+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1358,10 +1349,53 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:04+00:00",
-   "status": "error",
-   "new": [],
+   "checked_at": "2026-12-12T19:38:01+00:00",
+   "status": "ok",
+   "new": [
+    {
+     "id": "content:4ccefe89af428355",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://shop.sie.org/pages/weekly",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    },
+    {
+     "id": "https://shop.sie.org/collections/all",
+     "title": "Browse all books",
+     "url": "https://shop.sie.org/collections/all",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    },
+    {
+     "id": "https://shop.sie.org/pages/library",
+     "title": "Find a book in the SIE Library",
+     "url": "https://shop.sie.org/pages/library",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "content:4ccefe89af428355",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://shop.sie.org/pages/weekly",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    },
+    {
+     "id": "https://shop.sie.org/collections/all",
+     "title": "Browse all books",
+     "url": "https://shop.sie.org/collections/all",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    },
+    {
+     "id": "https://shop.sie.org/pages/library",
+     "title": "Find a book in the SIE Library",
+     "url": "https://shop.sie.org/pages/library",
+     "date": "",
+     "first_seen": "2026-12-12T19:38:01+00:00"
+    },
     {
      "id": "content:a13befbe6a1331b8",
      "title": "עדכון בתוכן הדף",
@@ -1475,10 +1509,8 @@
      "first_seen": "2026-10-18T04:51:48+00:00"
     }
    ],
-   "total": 123,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://shop.sie.org/pages/weekly",
-   "last_success_at": "2026-12-11T13:09:19+00:00",
-   "retained": true
+   "total": 125,
+   "last_success_at": "2026-12-12T19:38:01+00:00"
   },
   {
    "id": "pls",
@@ -1492,7 +1524,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:05+00:00",
+   "checked_at": "2026-12-12T19:38:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1722,7 +1754,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-11T20:50:05+00:00"
+   "last_success_at": "2026-12-12T19:38:03+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1736,7 +1768,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:06+00:00",
+   "checked_at": "2026-12-12T19:38:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1770,7 +1802,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-11T20:50:06+00:00"
+   "last_success_at": "2026-12-12T19:38:04+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1784,7 +1816,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:08+00:00",
+   "checked_at": "2026-12-12T19:38:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1792,14 +1824,14 @@
      "id": "https://theweeklysicha.org/episode/tws-vayeishev-87",
      "title": "tws vayeishev 87",
      "url": "https://theweeklysicha.org/episode/tws-vayeishev-87",
-     "date": "2026-12-11T20:00:37.740Z",
+     "date": "2026-12-12T16:00:38.075Z",
      "first_seen": "2026-12-05T13:18:26+00:00"
     },
     {
      "id": "https://theweeklysicha.org/episode/tws-mikeitz-87",
      "title": "tws mikeitz 87",
      "url": "https://theweeklysicha.org/episode/tws-mikeitz-87",
-     "date": "2026-12-11T20:00:05.888Z",
+     "date": "2026-12-12T16:00:06.184Z",
      "first_seen": "2026-12-11T13:09:24+00:00"
     },
     {
@@ -1881,7 +1913,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-11T20:50:08+00:00"
+   "last_success_at": "2026-12-12T19:38:05+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1895,7 +1927,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:09+00:00",
+   "checked_at": "2026-12-12T19:38:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2229,7 +2261,7 @@
     }
    ],
    "total": 1579,
-   "last_success_at": "2026-12-11T20:50:09+00:00"
+   "last_success_at": "2026-12-12T19:38:06+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2243,41 +2275,24 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:12+00:00",
+   "checked_at": "2026-12-12T19:38:09+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "yt:video:ugoMVDVl_74",
-     "title": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World  Among Millions of Souls​",
-     "url": "https://www.youtube.com/watch?v=ugoMVDVl_74",
-     "date": "2026-12-11T18:47:55+00:00",
-     "blurb": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World Among Millions of Souls​ The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman ",
-     "first_seen": "2026-12-11T20:50:12+00:00"
-    },
-    {
-     "id": "yt:video:HBFHqNi_-xI",
-     "title": "Samach Vav Part 268: Atzilus is adamah l'elyon to A\"K",
-     "url": "https://www.youtube.com/watch?v=HBFHqNi_-xI",
-     "date": "2026-12-11T14:37:51+00:00",
-     "blurb": "Samach Vav p. 214-215: A\"K transmits below via a tzimtzum and parsa. The tzimtzum is a form of diminishment, not total concealment, and it does not fundamentally change the transmission. Parsa, on the other hand, \"thickens\" and changes the transmission, allowing the creation to receive the light. Atzilus therefore requires only a tzimtzum and no parsa, because the light of A\"K does not change in Atzilus; thus, it is adamah l'elyon compared to A\"K, which relates to Atzilus as an ohr kloli and arich. But compared to ohr ein sof above A\"K (pnimiyus, atik, of A\"K, which is beyond even the category of ohr kloli), chochma of Atzilus and even A\"K is called Beriyah yesh m'ayin.",
-     "first_seen": "2026-12-11T20:50:12+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
+     "id": "yt:video:HBFHqNi_-xI",
+     "title": "Samach Vav Part 268: Atzilus is adamah l'elyon to A\"K",
+     "url": "https://www.youtube.com/watch?v=HBFHqNi_-xI",
+     "date": "2026-12-12T03:45:44+00:00",
+     "blurb": "Samach Vav p. 214-215: A\"K transmits below via a tzimtzum and parsa. The tzimtzum is a form of diminishment, not total concealment, and it does not fundamentally change the transmission. Parsa, on the other hand, \"thickens\" and changes the transmission, allowing the creation to receive the light. Atzilus therefore requires only a tzimtzum and no parsa, because the light of A\"K does not change in Atzilus; thus, it is adamah l'elyon compared to A\"K, which relates to Atzilus as an ohr kloli and arich. But compared to ohr ein sof above A\"K (pnimiyus, atik, of A\"K, which is beyond even the category of ohr kloli), chochma of Atzilus and even A\"K is called Beriyah yesh m'ayin.",
+     "first_seen": "2026-12-11T20:50:12+00:00"
+    },
+    {
      "id": "yt:video:ugoMVDVl_74",
      "title": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World  Among Millions of Souls​",
      "url": "https://www.youtube.com/watch?v=ugoMVDVl_74",
      "date": "2026-12-11T18:47:55+00:00",
      "blurb": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World Among Millions of Souls​ The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman ",
-     "first_seen": "2026-12-11T20:50:12+00:00"
-    },
-    {
-     "id": "yt:video:HBFHqNi_-xI",
-     "title": "Samach Vav Part 268: Atzilus is adamah l'elyon to A\"K",
-     "url": "https://www.youtube.com/watch?v=HBFHqNi_-xI",
-     "date": "2026-12-11T14:37:51+00:00",
-     "blurb": "Samach Vav p. 214-215: A\"K transmits below via a tzimtzum and parsa. The tzimtzum is a form of diminishment, not total concealment, and it does not fundamentally change the transmission. Parsa, on the other hand, \"thickens\" and changes the transmission, allowing the creation to receive the light. Atzilus therefore requires only a tzimtzum and no parsa, because the light of A\"K does not change in Atzilus; thus, it is adamah l'elyon compared to A\"K, which relates to Atzilus as an ohr kloli and arich. But compared to ohr ein sof above A\"K (pnimiyus, atik, of A\"K, which is beyond even the category of ohr kloli), chochma of Atzilus and even A\"K is called Beriyah yesh m'ayin.",
      "first_seen": "2026-12-11T20:50:12+00:00"
     },
     {
@@ -2818,7 +2833,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-11T20:50:12+00:00"
+   "last_success_at": "2026-12-12T19:38:09+00:00"
   },
   {
    "id": "neirot",
@@ -2832,7 +2847,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:12+00:00",
+   "checked_at": "2026-12-12T19:38:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2894,7 +2909,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:50:12+00:00"
+   "last_success_at": "2026-12-12T19:38:09+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2908,7 +2923,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:15+00:00",
+   "checked_at": "2026-12-12T19:38:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3010,7 +3025,7 @@
     }
    ],
    "total": 141,
-   "last_success_at": "2026-12-11T20:50:15+00:00"
+   "last_success_at": "2026-12-12T19:38:13+00:00"
   },
   {
    "id": "melukat",
@@ -3024,7 +3039,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:16+00:00",
+   "checked_at": "2026-12-12T19:38:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3086,7 +3101,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-11T20:50:16+00:00"
+   "last_success_at": "2026-12-12T19:38:15+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3100,18 +3115,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:17+00:00",
+   "checked_at": "2026-12-12T19:38:16+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "08ce1087-8eaa-44c0-afa5-f7cde6fb6900",
-     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 2",
-     "url": "https://share.transistor.fm/s/c4282c54",
-     "date": "Fri, 11 Dec 2026 09:55:07 -0500",
-     "blurb": "This episode covers Chapter 4. How the tree of death brings greater life.",
-     "first_seen": "2026-12-11T20:50:17+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "08ce1087-8eaa-44c0-afa5-f7cde6fb6900",
@@ -3539,7 +3545,7 @@
     }
    ],
    "total": 388,
-   "last_success_at": "2026-12-11T20:50:17+00:00"
+   "last_success_at": "2026-12-12T19:38:16+00:00"
   },
   {
    "id": "wellsprings",
@@ -3553,7 +3559,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:19+00:00",
+   "checked_at": "2026-12-12T19:38:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3599,7 +3605,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-11T20:50:19+00:00"
+   "last_success_at": "2026-12-12T19:38:17+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3613,7 +3619,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:20+00:00",
+   "checked_at": "2026-12-12T19:38:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4035,7 +4041,7 @@
     }
    ],
    "total": 1451,
-   "last_success_at": "2026-12-11T20:50:20+00:00"
+   "last_success_at": "2026-12-12T19:38:18+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4049,7 +4055,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:25+00:00",
+   "checked_at": "2026-12-12T19:38:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4062,7 +4068,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-11T20:50:25+00:00"
+   "last_success_at": "2026-12-12T19:38:23+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4076,7 +4082,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:26+00:00",
+   "checked_at": "2026-12-12T19:38:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4103,7 +4109,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-11T20:50:26+00:00"
+   "last_success_at": "2026-12-12T19:38:23+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4116,7 +4122,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:27+00:00",
+   "checked_at": "2026-12-12T19:38:24+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4133,7 +4139,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:27+00:00",
+   "checked_at": "2026-12-12T19:38:24+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4150,7 +4156,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:27+00:00",
+   "checked_at": "2026-12-12T19:38:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4177,7 +4183,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-11T20:50:27+00:00"
+   "last_success_at": "2026-12-12T19:38:24+00:00"
   },
   {
    "id": "lchaim",
@@ -4190,7 +4196,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:28+00:00",
+   "checked_at": "2026-12-12T19:38:26+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4273,7 +4279,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:50:28+00:00"
+   "last_success_at": "2026-12-12T19:38:26+00:00"
   },
   {
    "id": "one_point",
@@ -4286,7 +4292,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:29+00:00",
+   "checked_at": "2026-12-12T19:38:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4327,7 +4333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:50:29+00:00"
+   "last_success_at": "2026-12-12T19:38:27+00:00"
   },
   {
    "id": "derher",
@@ -4340,7 +4346,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:31+00:00",
+   "checked_at": "2026-12-12T19:38:28+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4357,7 +4363,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:31+00:00",
+   "checked_at": "2026-12-12T19:38:28+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4374,7 +4380,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:31+00:00",
+   "checked_at": "2026-12-12T19:38:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4484,8 +4490,8 @@
      "first_seen": "2026-10-18T04:52:19+00:00"
     }
    ],
-   "total": 3,
-   "last_success_at": "2026-12-11T20:50:31+00:00"
+   "total": 2,
+   "last_success_at": "2026-12-12T19:38:28+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4498,7 +4504,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:33+00:00",
+   "checked_at": "2026-12-12T19:38:30+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4515,7 +4521,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:33+00:00",
+   "checked_at": "2026-12-12T19:38:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4577,7 +4583,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-11T20:50:33+00:00"
+   "last_success_at": "2026-12-12T19:38:30+00:00"
   },
   {
    "id": "anash",
@@ -4590,26 +4596,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:34+00:00",
+   "checked_at": "2026-12-12T19:38:31+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1146429",
-     "title": "Don’t Treat Your Seforim Like Jewelry",
-     "url": "https://anash.org/dont-treat-your-seforim-like-jewelry/",
-     "date": "Fri, 11 Dec 2026 14:03:00 +0000",
-     "blurb": "As chassidim looked to the Rebbe for instruction on celebrating Hei Teves, the Rebbe turned to the seforim themselves for the answer to how their victory should be celebrated.",
-     "first_seen": "2026-12-11T20:50:34+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1146176",
-     "title": "‘Let’s Talk Tanya’ Launches Free App as It Enters Fifth Year",
-     "url": "https://anash.org/lets-talk-tanya-launches-free-app-as-it-enters-fifth-year/",
-     "date": "Fri, 11 Dec 2026 14:02:00 +0000",
-     "blurb": "With thousands of daily learners from across the Jewish community, the popular Let’s Talk Tanya series by Rabbi Naftali Silberberg has launched a dedicated app for Apple and Android devices.",
-     "first_seen": "2026-12-11T20:50:34+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1146429",
@@ -5461,7 +5450,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-11T20:50:34+00:00"
+   "last_success_at": "2026-12-12T19:38:31+00:00"
   },
   {
    "id": "collive",
@@ -5474,7 +5463,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:35+00:00",
+   "checked_at": "2026-12-12T19:38:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5491,7 +5480,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:35+00:00",
+   "checked_at": "2026-12-12T19:38:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5508,7 +5497,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:35+00:00",
+   "checked_at": "2026-12-12T19:38:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5605,7 +5594,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-11T20:50:35+00:00"
+   "last_success_at": "2026-12-12T19:38:33+00:00"
   },
   {
    "id": "abc770",
@@ -5618,7 +5607,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:37+00:00",
+   "checked_at": "2026-12-12T19:38:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5664,7 +5653,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-11T20:50:37+00:00"
+   "last_success_at": "2026-12-12T19:38:34+00:00"
   },
   {
    "id": "kehot",
@@ -5677,7 +5666,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-11T20:50:39+00:00",
+   "checked_at": "2026-12-12T19:38:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6683,7 +6672,7 @@
     }
    ],
    "total": 208,
-   "last_success_at": "2026-12-11T20:50:39+00:00"
+   "last_success_at": "2026-12-12T19:38:37+00:00"
   }
  ],
  "browser_checks": {
