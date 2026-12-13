@@ -1,6 +1,6 @@
 window.CHAVRUTA_PROJECT_STATUS = {
-  "generated": "2026-12-13T08:04+02:00",
-  "generated_label": "13.12.2026, 08:04 שעון ישראל",
+  "generated": "2026-12-13T14:06+02:00",
+  "generated_label": "13.12.2026, 14:06 שעון ישראל",
   "timezone": "Asia/Jerusalem",
   "coverage": {
     "rows": [
@@ -1209,7 +1209,7 @@ window.CHAVRUTA_PROJECT_STATUS = {
       "done": 10650,
       "total": 10650,
       "pct": 100.0,
-      "as_of": "12.12 19:00",
+      "as_of": "13.12 14:06",
       "status": "done",
       "status_label": "הסתיים",
       "note": "קודם דרך המנויים, והשארית ל־Sonnet בתוך התקרה שאושרה."
