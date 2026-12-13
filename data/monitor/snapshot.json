@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:38:54+00:00",
+ "generated_at": "2026-12-13T13:14:19+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:47+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:47+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:47+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:47+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-12T19:37:44+00:00"
+   "last_success_at": "2026-12-13T13:12:47+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:48+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:44+00:00",
+   "checked_at": "2026-12-13T13:12:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-12T19:37:44+00:00"
+   "last_success_at": "2026-12-13T13:12:48+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:45+00:00",
+   "checked_at": "2026-12-13T13:12:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-12T19:37:45+00:00"
+   "last_success_at": "2026-12-13T13:12:49+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:46+00:00",
+   "checked_at": "2026-12-13T13:12:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -231,8 +231,8 @@
      "first_seen": "2026-10-20T07:59:30+00:00"
     }
    ],
-   "total": 10,
-   "last_success_at": "2026-12-12T19:37:46+00:00"
+   "total": 0,
+   "last_success_at": "2026-12-13T13:12:50+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,7 +246,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:48+00:00",
+   "checked_at": "2026-12-13T13:12:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -372,7 +372,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:37:48+00:00"
+   "last_success_at": "2026-12-13T13:12:52+00:00"
   },
   {
    "id": "hiskashrus",
@@ -386,7 +386,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:50+00:00",
+   "checked_at": "2026-12-13T13:12:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -469,7 +469,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:37:50+00:00"
+   "last_success_at": "2026-12-13T13:12:54+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -483,7 +483,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:51+00:00",
+   "checked_at": "2026-12-13T13:12:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -721,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-12T19:37:51+00:00"
+   "last_success_at": "2026-12-13T13:12:55+00:00"
   },
   {
    "id": "chabadzoom",
@@ -735,7 +735,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:53+00:00",
+   "checked_at": "2026-12-13T13:12:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -958,7 +958,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-12T19:37:53+00:00"
+   "last_success_at": "2026-12-13T13:12:57+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -972,7 +972,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:55+00:00",
+   "checked_at": "2026-12-13T13:12:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -985,7 +985,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-12T19:37:55+00:00"
+   "last_success_at": "2026-12-13T13:12:59+00:00"
   },
   {
    "id": "avita",
@@ -999,7 +999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:57+00:00",
+   "checked_at": "2026-12-13T13:13:01+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1017,7 +1017,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:57+00:00",
+   "checked_at": "2026-12-13T13:13:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1039,7 +1039,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-12T19:37:57+00:00"
+   "last_success_at": "2026-12-13T13:13:01+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1053,10 +1053,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:37:59+00:00",
+   "checked_at": "2026-12-13T13:13:03+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5729",
+     "title": "Vayigash 5752: The World’s Limitations Are No Obstacle",
+     "url": "https://dvarmalchus770.org/2026/12/12/vayigash-5752-the-worlds-limitations-are-no-obstacle-2/",
+     "date": "Sat, 12 Dec 2026 23:18:00 +0000",
+     "blurb": "In our parsha we read about Yehuda approaching Yosef despite the fact that Yosef was second in command to Pharaoh (and not knowing this was really his brother). Yehuda fearlessly, but respectfully, demands that the youngest brother, Binyomin, be set free. Although he spoke respectfully, he did not ask permission to approach (as is customary) […]",
+     "first_seen": "2026-12-13T13:13:03+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5729",
+     "title": "Vayigash 5752: The World’s Limitations Are No Obstacle",
+     "url": "https://dvarmalchus770.org/2026/12/12/vayigash-5752-the-worlds-limitations-are-no-obstacle-2/",
+     "date": "Sat, 12 Dec 2026 23:18:00 +0000",
+     "blurb": "In our parsha we read about Yehuda approaching Yosef despite the fact that Yosef was second in command to Pharaoh (and not knowing this was really his brother). Yehuda fearlessly, but respectfully, demands that the youngest brother, Binyomin, be set free. Although he spoke respectfully, he did not ask permission to approach (as is customary) […]",
+     "first_seen": "2026-12-13T13:13:03+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5728",
      "title": "18) Kuntres Chanukah, 5752",
@@ -1251,7 +1268,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:37:59+00:00"
+   "last_success_at": "2026-12-13T13:13:03+00:00"
   },
   {
    "id": "soulwords",
@@ -1265,7 +1282,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:00+00:00",
+   "checked_at": "2026-12-13T13:13:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1335,7 +1352,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-12T19:38:00+00:00"
+   "last_success_at": "2026-12-13T13:13:04+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1349,32 +1366,25 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:01+00:00",
+   "checked_at": "2026-12-13T13:13:05+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "content:4ccefe89af428355",
+     "id": "content:941070c219c71a16",
      "title": "עדכון בתוכן הדף",
      "url": "https://shop.sie.org/pages/weekly",
      "date": "",
-     "first_seen": "2026-12-12T19:38:01+00:00"
-    },
-    {
-     "id": "https://shop.sie.org/collections/all",
-     "title": "Browse all books",
-     "url": "https://shop.sie.org/collections/all",
-     "date": "",
-     "first_seen": "2026-12-12T19:38:01+00:00"
-    },
-    {
-     "id": "https://shop.sie.org/pages/library",
-     "title": "Find a book in the SIE Library",
-     "url": "https://shop.sie.org/pages/library",
-     "date": "",
-     "first_seen": "2026-12-12T19:38:01+00:00"
+     "first_seen": "2026-12-13T13:13:05+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "content:941070c219c71a16",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://shop.sie.org/pages/weekly",
+     "date": "",
+     "first_seen": "2026-12-13T13:13:05+00:00"
+    },
     {
      "id": "content:4ccefe89af428355",
      "title": "עדכון בתוכן הדף",
@@ -1510,7 +1520,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-12T19:38:01+00:00"
+   "last_success_at": "2026-12-13T13:13:05+00:00"
   },
   {
    "id": "pls",
@@ -1524,7 +1534,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:03+00:00",
+   "checked_at": "2026-12-13T13:13:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1754,7 +1764,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-12T19:38:03+00:00"
+   "last_success_at": "2026-12-13T13:13:06+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1768,7 +1778,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:04+00:00",
+   "checked_at": "2026-12-13T13:13:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1802,7 +1812,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-12T19:38:04+00:00"
+   "last_success_at": "2026-12-13T13:13:07+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1816,7 +1826,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:05+00:00",
+   "checked_at": "2026-12-13T13:13:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1913,7 +1923,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-12T19:38:05+00:00"
+   "last_success_at": "2026-12-13T13:13:09+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1927,7 +1937,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:06+00:00",
+   "checked_at": "2026-12-13T13:13:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2261,7 +2271,7 @@
     }
    ],
    "total": 1579,
-   "last_success_at": "2026-12-12T19:38:06+00:00"
+   "last_success_at": "2026-12-13T13:13:10+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2275,24 +2285,24 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:09+00:00",
+   "checked_at": "2026-12-13T13:13:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
+    {
+     "id": "yt:video:ugoMVDVl_74",
+     "title": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World  Among Millions of Souls​",
+     "url": "https://www.youtube.com/watch?v=ugoMVDVl_74",
+     "date": "2026-12-13T03:00:08+00:00",
+     "blurb": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World Among Millions of Souls​ The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman ",
+     "first_seen": "2026-12-11T20:50:12+00:00"
+    },
     {
      "id": "yt:video:HBFHqNi_-xI",
      "title": "Samach Vav Part 268: Atzilus is adamah l'elyon to A\"K",
      "url": "https://www.youtube.com/watch?v=HBFHqNi_-xI",
      "date": "2026-12-12T03:45:44+00:00",
      "blurb": "Samach Vav p. 214-215: A\"K transmits below via a tzimtzum and parsa. The tzimtzum is a form of diminishment, not total concealment, and it does not fundamentally change the transmission. Parsa, on the other hand, \"thickens\" and changes the transmission, allowing the creation to receive the light. Atzilus therefore requires only a tzimtzum and no parsa, because the light of A\"K does not change in Atzilus; thus, it is adamah l'elyon compared to A\"K, which relates to Atzilus as an ohr kloli and arich. But compared to ohr ein sof above A\"K (pnimiyus, atik, of A\"K, which is beyond even the category of ohr kloli), chochma of Atzilus and even A\"K is called Beriyah yesh m'ayin.",
-     "first_seen": "2026-12-11T20:50:12+00:00"
-    },
-    {
-     "id": "yt:video:ugoMVDVl_74",
-     "title": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World  Among Millions of Souls​",
-     "url": "https://www.youtube.com/watch?v=ugoMVDVl_74",
-     "date": "2026-12-11T18:47:55+00:00",
-     "blurb": "Zos Chanukah. Tanya Chapter 37.08 Why G-d Divided the World Among Millions of Souls​ The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman ",
      "first_seen": "2026-12-11T20:50:12+00:00"
     },
     {
@@ -2833,7 +2843,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-12T19:38:09+00:00"
+   "last_success_at": "2026-12-13T13:13:12+00:00"
   },
   {
    "id": "neirot",
@@ -2847,7 +2857,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:09+00:00",
+   "checked_at": "2026-12-13T13:13:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2909,7 +2919,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:38:09+00:00"
+   "last_success_at": "2026-12-13T13:13:12+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2923,10 +2933,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:13+00:00",
+   "checked_at": "2026-12-13T13:13:15+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "a37c996b-b7fd-4853-a42c-bb9b24719eb3",
+     "title": "Mitteler Rebbe's Padah Beshalom part 8/10 שערי תשובה ד\"ה פדה בשלום (פרק ט-י)",
+     "url": "https://podcasters.spotify.com/pod/show/chassidus-explained/episodes/Mitteler-Rebbes-Padah-Beshalom-part-810---------e3u1ilk",
+     "date": "Sun, 13 Dec 2026 00:00:00 GMT",
+     "blurb": "Link to מאמר PDF⁠⁠⁠⁠ The מיטעלער רבי finishes explaining the power of יחידה, in that no war with the נפש הבהמית is required: Once the core of the נפש הבהמית is won over, automatically its רצון follows along. This explains how a איד, even sunk into the worst of קליפות, can do תשובה - his יחידה (which never took part in the עבירה) is expressed. In פרק י, the מיטעלער רבי parallels this discussion of השתוות with that of אהבת ישראל: There is אהבת ישראל on a level where a sacrifice has to be made, which means that the pain of what is being endured for one's friend is still felt, but on a level of השתוות, no pain is felt; only the pleasure of doing something for one's friend as much as the pleasure of doing something for oneself!",
+     "first_seen": "2026-12-13T13:13:15+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "a37c996b-b7fd-4853-a42c-bb9b24719eb3",
+     "title": "Mitteler Rebbe's Padah Beshalom part 8/10 שערי תשובה ד\"ה פדה בשלום (פרק ט-י)",
+     "url": "https://podcasters.spotify.com/pod/show/chassidus-explained/episodes/Mitteler-Rebbes-Padah-Beshalom-part-810---------e3u1ilk",
+     "date": "Sun, 13 Dec 2026 00:00:00 GMT",
+     "blurb": "Link to מאמר PDF⁠⁠⁠⁠ The מיטעלער רבי finishes explaining the power of יחידה, in that no war with the נפש הבהמית is required: Once the core of the נפש הבהמית is won over, automatically its רצון follows along. This explains how a איד, even sunk into the worst of קליפות, can do תשובה - his יחידה (which never took part in the עבירה) is expressed. In פרק י, the מיטעלער רבי parallels this discussion of השתוות with that of אהבת ישראל: There is אהבת ישראל on a level where a sacrifice has to be made, which means that the pain of what is being endured for one's friend is still felt, but on a level of השתוות, no pain is felt; only the pleasure of doing something for one's friend as much as the pleasure of doing something for oneself!",
+     "first_seen": "2026-12-13T13:13:15+00:00"
+    },
     {
      "id": "67cbcaf3-a42c-4268-93cb-0ca00150fc4b",
      "title": "Mitteler Rebbe's Padah Beshalom part 7/10 שערי תשובה ד\"ה פדה בשלום (פרק ח-ט)",
@@ -3024,8 +3051,8 @@
      "first_seen": "2026-10-18T04:52:00+00:00"
     }
    ],
-   "total": 141,
-   "last_success_at": "2026-12-12T19:38:13+00:00"
+   "total": 142,
+   "last_success_at": "2026-12-13T13:13:15+00:00"
   },
   {
    "id": "melukat",
@@ -3039,7 +3066,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:15+00:00",
+   "checked_at": "2026-12-13T13:13:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3101,7 +3128,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-12T19:38:15+00:00"
+   "last_success_at": "2026-12-13T13:13:17+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3115,7 +3142,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:16+00:00",
+   "checked_at": "2026-12-13T13:13:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3545,7 +3572,7 @@
     }
    ],
    "total": 388,
-   "last_success_at": "2026-12-12T19:38:16+00:00"
+   "last_success_at": "2026-12-13T13:13:18+00:00"
   },
   {
    "id": "wellsprings",
@@ -3559,7 +3586,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:17+00:00",
+   "checked_at": "2026-12-13T13:13:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3605,7 +3632,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-12T19:38:17+00:00"
+   "last_success_at": "2026-12-13T13:13:19+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3619,10 +3646,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:18+00:00",
+   "checked_at": "2026-12-13T13:13:20+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.13",
+     "title": "יום א' פ' ויגש, ג' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Sun, 13 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן הבחינה האם \"חנוכה\" פעל שינוי באדם היא במוצאי ואחרי ימי החנוכה, כשכבר לא מדליקים נרות חנוכה ולא אומרים \"על הנסים\" בתפלה וברהמ\"ז ומ\"מ ה\"ה ממשיך באותו \"שטורעם\" של ימי החנוכה. וזאת גם אם בכל יום ויום של ימי החנוכה הוסיף והדליק עוד נר אחד (וזה הי' ניכר בעיני בשר ) ‏–‏ \" מעלין בקודש \", והי' יכול לחשוב שכעת, לאחרי שהדליק כבר את כל השמונה נרות חנוכה, אפשר לו \"לנוח\" כבר..., ובפועל גם כשמגיע מוצאי זאת חנוכה ניכר בעיני בשר שממשיך להעלות בקודש ומתחיל עבודה נעלית עוד יותר. משיחת מוצאי \"זאת חנוכה\" ה'תשל\"ד ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=13-12-2026 Synopsis The test of whether Chanukah has changed a person comes at the end and after Chanukah, when he is no longer lighting the menorah or reciting V’al Hanissim in davening and bentching, and nevertheless he continues with the same enthusiasm and fervor that characterized the days of Chanukah. Although he added another candle every night , and one might therefore have thought that now, after having already lit all eight candles, he can finally rest, nevertheless in practice, even on the night after Zos Chanukah it is visible that he continues to ascend in holiness and begins an even higher level of service. Excerpt from sichah of Motzai Zos Chanukah 5734 For a transcript in English of the Sicha: https://thedailysicha.com/?date=13-12-2026",
+     "first_seen": "2026-12-13T13:13:20+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.13",
+     "title": "יום א' פ' ויגש, ג' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Sun, 13 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן הבחינה האם \"חנוכה\" פעל שינוי באדם היא במוצאי ואחרי ימי החנוכה, כשכבר לא מדליקים נרות חנוכה ולא אומרים \"על הנסים\" בתפלה וברהמ\"ז ומ\"מ ה\"ה ממשיך באותו \"שטורעם\" של ימי החנוכה. וזאת גם אם בכל יום ויום של ימי החנוכה הוסיף והדליק עוד נר אחד (וזה הי' ניכר בעיני בשר ) ‏–‏ \" מעלין בקודש \", והי' יכול לחשוב שכעת, לאחרי שהדליק כבר את כל השמונה נרות חנוכה, אפשר לו \"לנוח\" כבר..., ובפועל גם כשמגיע מוצאי זאת חנוכה ניכר בעיני בשר שממשיך להעלות בקודש ומתחיל עבודה נעלית עוד יותר. משיחת מוצאי \"זאת חנוכה\" ה'תשל\"ד ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=13-12-2026 Synopsis The test of whether Chanukah has changed a person comes at the end and after Chanukah, when he is no longer lighting the menorah or reciting V’al Hanissim in davening and bentching, and nevertheless he continues with the same enthusiasm and fervor that characterized the days of Chanukah. Although he added another candle every night , and one might therefore have thought that now, after having already lit all eight candles, he can finally rest, nevertheless in practice, even on the night after Zos Chanukah it is visible that he continues to ascend in holiness and begins an even higher level of service. Excerpt from sichah of Motzai Zos Chanukah 5734 For a transcript in English of the Sicha: https://thedailysicha.com/?date=13-12-2026",
+     "first_seen": "2026-12-13T13:13:20+00:00"
+    },
     {
      "id": "2026.12.11",
      "title": "יום ועש\"ק פ' מקץ, בדר\"ח טבת – יום ז' דחנוכה, ה'תשפ\"ז",
@@ -4040,8 +4084,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1451,
-   "last_success_at": "2026-12-12T19:38:18+00:00"
+   "total": 1452,
+   "last_success_at": "2026-12-13T13:13:20+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4055,7 +4099,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:23+00:00",
+   "checked_at": "2026-12-13T13:13:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4067,8 +4111,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-12-12T19:38:23+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-13T13:13:24+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4082,7 +4126,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:23+00:00",
+   "checked_at": "2026-12-13T13:13:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4109,7 +4153,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-12T19:38:23+00:00"
+   "last_success_at": "2026-12-13T13:13:24+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4122,7 +4166,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:24+00:00",
+   "checked_at": "2026-12-13T13:13:26+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4139,7 +4183,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:24+00:00",
+   "checked_at": "2026-12-13T13:13:26+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4156,7 +4200,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:24+00:00",
+   "checked_at": "2026-12-13T13:13:26+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4183,7 +4227,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-12T19:38:24+00:00"
+   "last_success_at": "2026-12-13T13:13:26+00:00"
   },
   {
    "id": "lchaim",
@@ -4196,7 +4240,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:26+00:00",
+   "checked_at": "2026-12-13T13:13:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4279,7 +4323,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:38:26+00:00"
+   "last_success_at": "2026-12-13T13:13:27+00:00"
   },
   {
    "id": "one_point",
@@ -4292,7 +4336,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:27+00:00",
+   "checked_at": "2026-12-13T13:13:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4333,7 +4377,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:38:27+00:00"
+   "last_success_at": "2026-12-13T13:13:28+00:00"
   },
   {
    "id": "derher",
@@ -4346,7 +4390,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:28+00:00",
+   "checked_at": "2026-12-13T13:13:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4363,7 +4407,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:28+00:00",
+   "checked_at": "2026-12-13T13:13:29+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4380,7 +4424,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:28+00:00",
+   "checked_at": "2026-12-13T13:13:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4491,7 +4535,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-12T19:38:28+00:00"
+   "last_success_at": "2026-12-13T13:13:29+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4504,7 +4548,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:30+00:00",
+   "checked_at": "2026-12-13T13:13:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4521,7 +4565,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:30+00:00",
+   "checked_at": "2026-12-13T13:13:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4583,7 +4627,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-12T19:38:30+00:00"
+   "last_success_at": "2026-12-13T13:13:31+00:00"
   },
   {
    "id": "anash",
@@ -4596,10 +4640,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:31+00:00",
+   "checked_at": "2026-12-13T13:13:32+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1146540",
+     "title": "Inside the Home of the Rebbe of Liadi",
+     "url": "https://anash.org/inside-the-home-of-the-rebbe-of-liadi/",
+     "date": "Sat, 12 Dec 2026 22:26:00 +0000",
+     "blurb": "In honor of the 147th yahrtzeit of Harav Chaim Shneur Zalman Schneerson of Liadi, From the Margins of Chabad History presents a rare childhood memoir of life in his chatzer, describing the delivery of Chasidus on Friday night, the Rebbe’s mysterious daily carriage rides, and private moments with him in his home.",
+     "first_seen": "2026-12-13T13:13:32+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1146540",
+     "title": "Inside the Home of the Rebbe of Liadi",
+     "url": "https://anash.org/inside-the-home-of-the-rebbe-of-liadi/",
+     "date": "Sat, 12 Dec 2026 22:26:00 +0000",
+     "blurb": "In honor of the 147th yahrtzeit of Harav Chaim Shneur Zalman Schneerson of Liadi, From the Margins of Chabad History presents a rare childhood memoir of life in his chatzer, describing the delivery of Chasidus on Friday night, the Rebbe’s mysterious daily carriage rides, and private moments with him in his home.",
+     "first_seen": "2026-12-13T13:13:32+00:00"
+    },
     {
      "id": "https://anash.org/?p=1146429",
      "title": "Don’t Treat Your Seforim Like Jewelry",
@@ -4618,7 +4679,7 @@
     },
     {
      "id": "https://anash.org/?p=1146171",
-     "title": "The Rebbe Saw Israel’s Future in Hi-Tech",
+     "title": "When the Rebbe Predicted Israel’s Future in Hi-Tech",
      "url": "https://anash.org/the-rebbe-saw-israels-future-in-hi-tech/",
      "date": "Fri, 11 Dec 2026 01:15:00 +0000",
      "blurb": "When future Bank of Israel Governor Moshe Mandelbaum asked the Rebbe for a bracha to finish his doctorate, he came away with an idea that made its way to the Knesset and advice that anticipated Israel’s rise in hi-tech.",
@@ -5449,8 +5510,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-12-12T19:38:31+00:00"
+   "total": 6,
+   "last_success_at": "2026-12-13T13:13:32+00:00"
   },
   {
    "id": "collive",
@@ -5463,7 +5524,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:33+00:00",
+   "checked_at": "2026-12-13T13:13:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5480,7 +5541,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:33+00:00",
+   "checked_at": "2026-12-13T13:13:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5497,8 +5558,8 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:33+00:00",
-   "status": "ok",
+   "checked_at": "2026-12-13T13:13:33+00:00",
+   "status": "error",
    "new": [],
    "latest": [
     {
@@ -5594,7 +5655,9 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-12T19:38:33+00:00"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hageula.com', port=443): Max retries exceeded with url: /news/press (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hage",
+   "last_success_at": "2026-12-12T19:38:33+00:00",
+   "retained": true
   },
   {
    "id": "abc770",
@@ -5607,7 +5670,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:34+00:00",
+   "checked_at": "2026-12-13T13:13:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5653,7 +5716,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-12T19:38:34+00:00"
+   "last_success_at": "2026-12-13T13:13:59+00:00"
   },
   {
    "id": "kehot",
@@ -5666,209 +5729,312 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-12T19:38:37+00:00",
+   "checked_at": "2026-12-13T13:14:01+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "EO-HIDDL1",
+     "title": "The Hidden Light #1 (Bereishit - Shemot)",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "EC-TORALK",
+     "title": "The Torah's Little Keepers",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HP-SIDDTT.B",
+     "title": "Siddur - Teach & Touch - Boys",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HP-SIDDTT.G",
+     "title": "Siddur - Teach & Touch - Girls",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HC-SHIRLAB.BWF",
+     "title": "Shir LaMaalot & Alef Bet (Framed Black Letters) Plush Toy",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HKU-BOSI",
+     "title": "Kuntres Bosi LeGani 5710",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "EAR-LESSITOLTF",
+     "title": "Lessons in Torah Ohr & Likkutei Torah: Festivals",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "ERE-LS1",
+     "title": "Likkutei Sichos - English #1 (Bereishis-Shmos-Vayikra)",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "ERE-LS2",
+     "title": "Likkutei Sichos - English #2 (Bamidbar-Dvarim)",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "ESE-CURT",
+     "title": "The Curtain Parted",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HAR-SHULODS4",
+     "title": "Shulchan Oruch Hilchos Tefillah, Im Biur Divrei Shalom",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HRR-SM79.1",
+     "title": "Sefer Hamaamorim 5679 Vol. 1",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HRR-SM79.2",
+     "title": "Sefer Hamaamorim 5679 Vol. 2",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HRR-SM60.N",
+     "title": "Sefer Hamaamorim 5660 - New Edition",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HRR-TORA.Y",
+     "title": "Toras Shalom - Sefer HaSichos (Yiddish)",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HP-ORHA12",
+     "title": "Or Hatfilah Vol. 12",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "HTZ-OT.S",
+     "title": "Or Hatorah - Tzemach Tzedek 42 Volumes",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "CA-KRIA.L",
+     "title": "Seder Krias Shma (Full Length) Large Trifold Card 6¼ x 11",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "EO-FORGE",
+     "title": "The Forgiveness Experiment",
+     "url": "https://store.kehotonline.com/products.asp?dept=342",
+     "date": "",
+     "catalog_month": "2026-08"
+    },
+    {
+     "id": "F-SHAAH.M",
+     "title": "Shaar HaBitachon - Gate of Trust - Compact Size, French Edition (Le Portail de la Confiance)",
+     "url": "https://store.kehotonline.com/products.asp?dept=338",
+     "date": "",
+     "catalog_month": "2026-04"
+    }
+   ],
    "latest": [
     {
-     "id": "HAR-LIKUATH1.S",
-     "title": "Likkutei Amarim Tanya HaSholeim, 2 Volume Set",
+     "id": "EO-HIDDL1",
+     "title": "The Hidden Light #1 (Bereishit - Shemot)",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "EP-STHEET.L",
-     "title": "Siddur with Explanatory English Translation, Standard Size",
+     "id": "EC-TORALK",
+     "title": "The Torah's Little Keepers",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "EO-SOULB",
-     "title": "Soulbound - How Matches are Made on High",
+     "id": "HP-SIDDTT.B",
+     "title": "Siddur - Teach & Touch - Boys",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HRE-SMM19KC",
-     "title": "Sefer Hamaamorim Moadim - Yud Tes Kislev & Chanukah",
+     "id": "HP-SIDDTT.G",
+     "title": "Siddur - Teach & Touch - Girls",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HAR-SHULODS2",
-     "title": "Shulchan Aruch Hilchos Tefillin, Biur Divrei Shalom",
+     "id": "HC-SHIRLAB.BWF",
+     "title": "Shir LaMaalot & Alef Bet (Framed Black Letters) Plush Toy",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HH-TOLDCAB",
-     "title": "Toldot Chabad B'Artzot Habrit 5660-5710",
+     "id": "HKU-BOSI",
+     "title": "Kuntres Bosi LeGani 5710",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HC-BEDI",
-     "title": "Bediyuk Kmo Imma - Just Like Mommy - Hebrew Edition",
+     "id": "EAR-LESSITOLTF",
+     "title": "Lessons in Torah Ohr & Likkutei Torah: Festivals",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "EJ-INTHN",
-     "title": "In the Nick of Time - Comics",
+     "id": "ERE-LS1",
+     "title": "Likkutei Sichos - English #1 (Bereishis-Shmos-Vayikra)",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HP-ORHA1",
-     "title": "Or Hatfilah Vol. 1",
+     "id": "ERE-LS2",
+     "title": "Likkutei Sichos - English #2 (Bamidbar-Dvarim)",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HP-ORHA3",
-     "title": "Or Hatfilah Vol. 3",
+     "id": "ESE-CURT",
+     "title": "The Curtain Parted",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HP-ORHA2",
-     "title": "Or Hatfilah Vol. 2",
+     "id": "HAR-SHULODS4",
+     "title": "Shulchan Oruch Hilchos Tefillah, Im Biur Divrei Shalom",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HP-ORHA4",
-     "title": "Or Hatfilah Vol. 4",
+     "id": "HRR-SM79.1",
+     "title": "Sefer Hamaamorim 5679 Vol. 1",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HP-ORHA5",
-     "title": "Or Hatfilah Vol. 5",
+     "id": "HRR-SM79.2",
+     "title": "Sefer Hamaamorim 5679 Vol. 2",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "ERE-TOPE",
-     "title": "To Perfect the World",
+     "id": "HRR-SM60.N",
+     "title": "Sefer Hamaamorim 5660 - New Edition",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "HRE-ODAV",
-     "title": "Od Avinu Chai",
+     "id": "HRR-TORA.Y",
+     "title": "Toras Shalom - Sefer HaSichos (Yiddish)",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "EP-MACHHH",
-     "title": "Machzor - High Holiday Prayer Book for Children",
+     "id": "HP-ORHA12",
+     "title": "Or Hatfilah Vol. 12",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "EP-SIDDPB",
-     "title": "Siddur - Prayer Book for Children",
+     "id": "HTZ-OT.S",
+     "title": "Or Hatorah - Tzemach Tzedek 42 Volumes",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
-     "id": "ERR-VEYO",
-     "title": "Ma'amar Veyodato Moskva (Moscow) 1896 - If G-d Is Good Why Can Life Be So Bad",
+     "id": "CA-KRIA.L",
+     "title": "Seder Krias Shma (Full Length) Large Trifold Card 6¼ x 11",
      "url": "https://store.kehotonline.com/products.asp?dept=346",
      "date": "",
      "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "HRE-BOSI.SB",
-     "title": "Sefer HaMaamorim Basi L'gani - 2 Volume Set",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKS.MINI",
-     "title": "Seder Birkos Hashachar Mini Trifold Card 2½ x 4½",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKS.M",
-     "title": "Seder Birkos Hashachar Medium Trifold Card 3½ x 6¼",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKS.L",
-     "title": "Seder Birkos Hashachar Large Trifold Card 6¼ x 11",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKM.MINI",
-     "title": "Seder Birkas Hamazon Mini Trifold Card 2½ x 4½",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKM.M",
-     "title": "Seder Birkas Hamazon Medium Trifold Card 3½ x 6¼",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-01T13:08:24+00:00"
-    },
-    {
-     "id": "CA-BIRKM.L",
-     "title": "Seder Birkas Hamazon Large Trifold Card 6¼ x 11",
-     "url": "https://store.kehotonline.com/products.asp?dept=346",
-     "date": "",
-     "catalog_month": "2026-12",
-     "first_seen": "2026-12-11T13:09:55+00:00"
+     "first_seen": "2026-12-13T13:14:01+00:00"
     },
     {
      "id": "EO-CHANCL",
@@ -6253,6 +6419,206 @@
      "date": "",
      "catalog_month": "2026-10",
      "first_seen": "2026-10-30T07:06:11+00:00"
+    },
+    {
+     "id": "HAR-LIKUATH1.S",
+     "title": "Likkutei Amarim Tanya HaSholeim, 2 Volume Set",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "EP-STHEET.L",
+     "title": "Siddur with Explanatory English Translation, Standard Size",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "EO-SOULB",
+     "title": "Soulbound - How Matches are Made on High",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HRE-SMM19KC",
+     "title": "Sefer Hamaamorim Moadim - Yud Tes Kislev & Chanukah",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HAR-SHULODS2",
+     "title": "Shulchan Aruch Hilchos Tefillin, Biur Divrei Shalom",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HH-TOLDCAB",
+     "title": "Toldot Chabad B'Artzot Habrit 5660-5710",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HC-BEDI",
+     "title": "Bediyuk Kmo Imma - Just Like Mommy - Hebrew Edition",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "EJ-INTHN",
+     "title": "In the Nick of Time - Comics",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HP-ORHA1",
+     "title": "Or Hatfilah Vol. 1",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HP-ORHA3",
+     "title": "Or Hatfilah Vol. 3",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HP-ORHA2",
+     "title": "Or Hatfilah Vol. 2",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HP-ORHA4",
+     "title": "Or Hatfilah Vol. 4",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HP-ORHA5",
+     "title": "Or Hatfilah Vol. 5",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "ERE-TOPE",
+     "title": "To Perfect the World",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HRE-ODAV",
+     "title": "Od Avinu Chai",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "EP-MACHHH",
+     "title": "Machzor - High Holiday Prayer Book for Children",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "EP-SIDDPB",
+     "title": "Siddur - Prayer Book for Children",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "ERR-VEYO",
+     "title": "Ma'amar Veyodato Moskva (Moscow) 1896 - If G-d Is Good Why Can Life Be So Bad",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "HRE-BOSI.SB",
+     "title": "Sefer HaMaamorim Basi L'gani - 2 Volume Set",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKS.MINI",
+     "title": "Seder Birkos Hashachar Mini Trifold Card 2½ x 4½",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKS.M",
+     "title": "Seder Birkos Hashachar Medium Trifold Card 3½ x 6¼",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKS.L",
+     "title": "Seder Birkos Hashachar Large Trifold Card 6¼ x 11",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKM.MINI",
+     "title": "Seder Birkas Hamazon Mini Trifold Card 2½ x 4½",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKM.M",
+     "title": "Seder Birkas Hamazon Medium Trifold Card 3½ x 6¼",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-01T13:08:24+00:00"
+    },
+    {
+     "id": "CA-BIRKM.L",
+     "title": "Seder Birkas Hamazon Large Trifold Card 6¼ x 11",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-11T13:09:55+00:00"
     },
     {
      "id": "HP-ORHA.S",
@@ -6671,8 +7037,8 @@
      "first_seen": "2026-10-22T05:10:35+00:00"
     }
    ],
-   "total": 208,
-   "last_success_at": "2026-12-12T19:38:37+00:00"
+   "total": 203,
+   "last_success_at": "2026-12-13T13:14:01+00:00"
   }
  ],
  "browser_checks": {
