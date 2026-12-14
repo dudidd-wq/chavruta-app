@@ -2840,5 +2840,150 @@
     "why": "נפתח דף המוצר YO-CHASEM בקה״ת (מחלקת What's New / November): כרך שמלקט 752 גיליונות של קטעים משיחות ומכתבי הרבי ואדמו״ר הריי״צ, בהדפסה מחודשת של משרד השלוחים; לפי הנחיית דודי מ־7.12.2026 הדפסות חוזרות נכנסות כמקור.",
     "source_url": "https://store.kehotonline.com/prodinfo.asp?number=YO-CHASEM",
     "checked_at": "2026-12-13T13:05:17+00:00"
+  },
+  "98f299d33bc0308a": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחת ויגש מלקוטי שיחות חלק ג׳ במסגרת SIE Weekly; אומת בשער ה־PDF.",
+    "source_url": "https://drive.google.com/file/d/17O63N9jZXxJK1b9iiS1uz_Z56sKXUO5O/view",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "37e9288cfb64d9df": {
+    "cls": "כפול",
+    "why": "קישור Download הכללי זוהה בקובץ המקורי כחוברת ויגש של SIE Weekly (לקוטי שיחות חלק ג׳), ונשמר כרשומה המזוהה 98f299d33bc0308a.",
+    "source_url": "https://drive.google.com/file/d/17O63N9jZXxJK1b9iiS1uz_Z56sKXUO5O/view",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "duplicate_of": "98f299d33bc0308a"
+  },
+  "0af9d319d07c90cc": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב (Dvar Malchus 770) לשיחת ש״פ ויגש תשנ״ב. העמוד נפתח (דרך המחשב, האתר חוסם את השרת); פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־2-, קובץ השמע מ־2024), נכנס לפי הנחיית דודי.",
+    "source_url": "https://dvarmalchus770.org/2026/12/12/vayigash-5752-the-worlds-limitations-are-no-obstacle-2/",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "59d260ecac13db8e": {
+    "cls": "ביאור",
+    "why": "כרך חדש (Sichos In English, פורסם בחנות SIE ב־28.11.2026): עשרה מאמרים מזוהים של אדמו״ר הזקן מתורה אור ולקוטי תורה על המועדים, עם תרגום וביאור רציף. נפתח דף המוצר.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EAR-LESSITOLTF",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "21f0cb836e430382": {
+    "cls": "מקור",
+    "why": "תרגום מלא חדש לאנגלית של לקוטי שיחות חלק א׳ (Sichos In English; פורסם בחנות SIE ב־2.12.2026). נפתח דף המוצר.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERE-LS1",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "182fec96b53ae166": {
+    "cls": "מקור",
+    "why": "תרגום מלא חדש לאנגלית של לקוטי שיחות חלק ב׳ (Sichos In English; פורסם בחנות SIE ב־2.12.2026). נפתח דף המוצר.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERE-LS2",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "4a55000c02007730": {
+    "cls": "מקור",
+    "why": "קונטרס של אדמו״ר הריי״צ בהוצאת קה״ת; הדפסות חוזרות של קונטרסי הרבי מקה״ת נכנסות כמקור (הנחיית דודי 7.12.2026). נפתח דף המוצר.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-BOSI",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "d09ca28b770ffe7a": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: תורת שלום – ספר השיחות לאדמו״ר הרש״ב; ספר קיים, ואין בדף אינדיקציה לפרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRR-TORA.Y",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "6b07ad427bf7fd3c": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר המאמרים עטר״ת כרך א׳ לאדמו״ר הרש״ב; המהדורה בשני כרכים קיימת מתשע״ט (מופיעה במבצע), ואין אינדיקציה לפרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRR-SM79.1",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "6075dfc811b7f6ef": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר המאמרים עטר״ת כרך ב׳ לאדמו״ר הרש״ב; המהדורה בשני כרכים קיימת מתשע״ט (מופיעה במבצע), ואין אינדיקציה לפרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRR-SM79.2",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "415aa18785aee6fd": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר המאמרים תר״ס (New Edition) לאדמו״ר הרש״ב; כרך קיים בסדרה, ואין בדף אינדיקציה לפרסום חדש עכשיו.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HRR-SM60.N",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "4c5114c49de63605": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: סט אור התורה לצמח צדק, 42 כרכים; סט קיים, לא פרסום חדש.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HTZ-OT.S",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "b1c96e67f769e445": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: שולחן ערוך אדמו״ר הזקן הלכות תפילה עם ביאור דברי שלום; חיבור הלכתי, אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HAR-SHULODS4",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "0a6ea12833d71d21": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: אור התפילה כרך יב (תפילת העמידה); ביאור התפילה בכלל ולא של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-ORHA12",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "a1214190ca6090cd": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: The Curtain Parted, מהדורה מורחבת של רעיונות שבועיים על הפרשה מתורת החסידות; אינו ביאור של מאמר, שיחה או מכתב מסוימים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ESE-CURT",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "1ce7b451b46aa309": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: The Hidden Light, רמזים וגימטריות בפרשה על פי דברי הרב לוי יצחק שניאורסון; אינו פרסום של מאמר או שיחה של אדמו״ר ואינו ביאור של מאמר מסוים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EO-HIDDL1",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "39ea905d6053c7fe": {
+    "cls": "לא רלוונטי",
+    "why": "מופיע בדף \"What's New / December\" של קה״ת (products.asp?dept=346), רשימה חודשית של ספרים במבצע, ולא הודעה על פרסום חדש. נפתח דף המוצר: ספר ילדים מאויר; אינו מהסוגים המותרים.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EC-TORALK",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "a28186ee190c27cb": {
+    "cls": "לא רלוונטי",
+    "why": "סידור לילדים (Teach & Touch); אינו פרסום מהסוגים המותרים במדור.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-SIDDTT.B",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "0a99a8ed2d62ca37": {
+    "cls": "לא רלוונטי",
+    "why": "סידור לילדים (Teach & Touch); אינו פרסום מהסוגים המותרים במדור.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HP-SIDDTT.G",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "59b300faee4acbb8": {
+    "cls": "לא רלוונטי",
+    "why": "צעצוע (Plush Toy); אינו פרסום כתוב.",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HC-SHIRLAB.BWF",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "3fe3aa5a6810ed28": {
+    "cls": "לא רלוונטי",
+    "why": "כרטיס סדר קריאת שמע; אינו פרסום מהסוגים המותרים במדור.",
+    "source_url": "https://store.kehotonline.com/products.asp?dept=346",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "cb78ed514f3fb877": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות ב־anash על הפצת מאמר של אדמו״ר הרש״ב באנגלית באוסטרליה; הכתבה עצמה אינה הפרסום, והעמוד חסום ב־Cloudflare גם מהמחשב, כך שלא נמצא קישור לטקסט המאמר.",
+    "source_url": "https://anash.org/rebbe-rashabs-miracles-maamar-printed-in-australia/",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "75421aeeddf3962b": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת זיכרונות ילדות מחצר הרב חיים שניאור זלמן מליאדי (לפי התיאור); זיכרונות אינם נכנסים.",
+    "source_url": "https://anash.org/inside-the-home-of-the-rebbe-of-liadi/",
+    "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "c393dca24b89e6fd": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור על פגישה עם הרבי וברכה; חדשות/זיכרונות, לא פרסום של מאמר, שיחה או מכתב.",
+    "source_url": "https://anash.org/the-rebbe-saw-israels-future-in-hi-tech/",
+    "checked_at": "2026-12-14T13:30:00+00:00"
   }
 }
