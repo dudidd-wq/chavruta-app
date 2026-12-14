@@ -970,5 +970,59 @@
     "source_url": "https://store.kehotonline.com/prodinfo.asp?number=YO-CHASEM",
     "checked_at": "2026-12-13T13:05:17+00:00",
     "verification": "נפתח דף המוצר בקה״ת ונבדק מול התיאור: מו״ל, שפה, עמודים, מספר הגיליונות ומבנה העמוד."
+  },
+  "98f299d33bc0308a": {
+    "he": "תרגום לאנגלית של שיחת ויגש מתוך לקוטי שיחות חלק ג׳, במסגרת SIE Weekly (PDF, 26 עמודים). שער החוברת מציין את עמודים 823–830 בכרך המקורי; השיחה, מאחרון של פסח תשכ״א, עוסקת בשאלה מדוע היציאה ממצרים ברכוש גדול חשובה מיציאה מוקדמת.",
+    "basis": "פתיחת הקובץ",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://drive.google.com/file/d/17O63N9jZXxJK1b9iiS1uz_Z56sKXUO5O/view",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "PDF המקור נפתח ב־14.12.2026: שער VAYIGASH, כרך 3 עמ׳ 823–830; מבוא: Adapted from a sichah delivered on Acharon Shel Pesach, 5721, על הרכוש הגדול ביציאת מצרים. 26 עמודים."
+  },
+  "0af9d319d07c90cc": {
+    "he": "ביאור באנגלית באתר Dvar Malchus 770 לשיחת שבת פרשת ויגש תשנ״ב. פותח בפניית יהודה ליוסף, ומציג שתי גישות להתמודדות עם העולם: להיות מוגבל בגבולותיו, או לעמוד מעליהם לגמרי, עם משל סעודת אחשורוש.",
+    "basis": "תוכן הדף",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://dvarmalchus770.org/2026/12/12/vayigash-5752-the-worlds-limitations-are-no-obstacle-2/",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "נפתח העמוד (פורסם 12.12.2026) דרך Edge במחשב; אומתו: Vayigash 5752; יהודה ויוסף; שתי הגישות (מוגבל בעולם / למעלה מהעולם); משל סעודת אחשורוש ומרדכי והמן."
+  },
+  "59d260ecac13db8e": {
+    "he": "כרך חדש בהוצאת Sichos In English (Weiss Edition): עשרה מאמרים של אדמו״ר הזקן מתורה אור ולקוטי תורה על המועדים, בלשון המקור לצד תרגום לאנגלית קטע אחר קטע וביאור רציף מאת הרב Eliyahu Touger, עם מבוא וסיכומי פרקים.",
+    "basis": "תיאור",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=EAR-LESSITOLTF",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "דף המוצר בקה״ת נפתח ב־14.12.2026 (784 עמ׳, עשרה מאמרים, Touger); בחנות SIE המוצר פורסם ב־28.11.2026."
+  },
+  "21f0cb836e430382": {
+    "he": "תרגום מלא לאנגלית של לקוטי שיחות חלק א׳, בהוצאת Sichos In English, בתרגום ובהערות של הרב Eliyahu Touger והרב Sholom Ber Wineberg. הכרך (904 עמודים) כולל שיחות על ספרי בראשית, שמות ויקרא.",
+    "basis": "תיאור",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERE-LS1",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "דף המוצר בקה״ת נפתח ב־14.12.2026 (Bereishis-Shmos-Vayikra, 904 עמ׳, Touger ו־Wineberg); בחנות SIE המוצר פורסם ב־2.12.2026."
+  },
+  "182fec96b53ae166": {
+    "he": "תרגום מלא לאנגלית של לקוטי שיחות חלק ב׳, בהוצאת Sichos In English, בתרגום ובהערות של הרב Eliyahu Touger והרב Sholom Ber Wineberg. הכרך (480 עמודים) כולל שיחות על ספרי במדבר ודברים, ומשלים את התורה.",
+    "basis": "תיאור",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=ERE-LS2",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "דף המוצר בקה״ת נפתח ב־14.12.2026 (Bamidbar-Dvarim, 480 עמ׳, Touger ו־Wineberg); בחנות SIE המוצר פורסם ב־2.12.2026."
+  },
+  "4a55000c02007730": {
+    "he": "קונטרס באתי לגני תש״י של אדמו״ר הריי״צ, בהוצאת קה״ת (52 עמודים, עברית). לפי תיאור המפרסם, המאמר בן עשרים פרקים ועוסק בתכלית הבריאה ובשליחות לעשות את העולם דירה לה׳.",
+    "basis": "תיאור",
+    "checked": true,
+    "drafted_at": "2026-12-14T13:30:00+00:00",
+    "source_url": "https://store.kehotonline.com/prodinfo.asp?number=HKU-BOSI",
+    "checked_at": "2026-12-14T13:30:00+00:00",
+    "verification": "דף המוצר נפתח ב־14.12.2026: Kuntres Bosi LeGani 5710, Rabbi Yosef Y. Schneersohn, 52 עמ׳, עשרים פרקים, תכלית הבריאה ודירה לה׳."
   }
 }
