@@ -1,5 +1,71 @@
 [
  {
+  "key": "d40de51531e7e10b",
+  "source": "הוצאת קה״ת (חנות)",
+  "source_id": "kehot",
+  "title": "The Living Jewish Series: Kosher",
+  "url": "https://store.kehotonline.com/products.asp?dept=346",
+  "lang": "he",
+  "blurb": "",
+  "medium": "text",
+  "first_seen": "2026-12-14T20:50:44+00:00"
+ },
+ {
+  "key": "180ae68b1129e400",
+  "source": "הוצאת קה״ת (חנות)",
+  "source_id": "kehot",
+  "title": "The Living Jewish Series: Shabbos",
+  "url": "https://store.kehotonline.com/products.asp?dept=346",
+  "lang": "he",
+  "blurb": "",
+  "medium": "text",
+  "first_seen": "2026-12-14T20:50:44+00:00"
+ },
+ {
+  "key": "ccada61d4e8d22d2",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "Tzemach Tzedek’s Historic Tallis Goes on Public Display",
+  "url": "https://anash.org/tzemach-tzedeks-historic-tallis-goes-on-public-display/",
+  "lang": "en",
+  "blurb": "More than 150 years after it was worn by the Tzemach Tzedek , his historic tallis has now been placed on public display in the exhibition room of the Rebbe’s Library ahead of Hei Teves. The tallis, which was found in a suitcase inside a closet in the Frierdiker Rebb e’s bedroom, is believed to be the very tallis of the Tzemach Tzedek, sent to the Rebbe Rashab by the chossid Reb Avrohom Chaim Rosenbaum .",
+  "medium": "news",
+  "first_seen": "2026-12-14T20:50:39+00:00"
+ },
+ {
+  "key": "ef75d50277b0b33a",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "Nyack Yeshiva Seforim Sale Invites the Community",
+  "url": "https://anash.org/nyack-yeshiva-seforim-sale-welcomes-the-community/",
+  "lang": "en",
+  "blurb": "In honor of Hey Teves – Didan Notzach – Nyack Yeshiva is preparing to host a grand Seforim Sale, bringing an extensive selection of seforim at special discounted prices to the greater Rockland County community.",
+  "medium": "news",
+  "first_seen": "2026-12-14T20:50:39+00:00"
+ },
+ {
+  "key": "e565edc3652e807e",
+  "source": "Dvar Malchus 770",
+  "source_id": "dvarmalchus770",
+  "title": "Didan Notzach and Geuloh",
+  "url": "https://dvarmalchus770.org/2026/12/14/didan-notzach-and-geuloh-3/",
+  "lang": "en",
+  "blurb": "Did the victory of the seforim case in Federal Court in fact bring about the final defeat of Napoleon and his war against Moshiach?",
+  "medium": "text",
+  "first_seen": "2026-12-14T20:49:57+00:00"
+ },
+ {
+  "key": "8c98de1759dff600",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "‘Didan Notzach’ in the Rebbe’s Own Words",
+  "url": "https://anash.org/didan-notzach-in-the-rebbes-own-words/",
+  "lang": "en",
+  "blurb": "Ahead of the 40th anniversary of Didan Notzach, a collection of the Rebbe’s sichos in English explore the significance of Hei Teves and how the victory of the seforim should be celebrated today.",
+  "medium": "news",
+  "first_seen": "2026-12-14T20:50:39+00:00"
+ },
+ {
   "key": "7e5e72bbc522a1ab",
   "source": "Anash.org",
   "source_id": "anash",

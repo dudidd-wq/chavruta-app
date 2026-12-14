@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:12:09+00:00",
+ "generated_at": "2026-12-14T20:51:04+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-14T13:10:51+00:00"
+   "last_success_at": "2026-12-14T20:49:42+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:51+00:00",
+   "checked_at": "2026-12-14T20:49:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-14T13:10:51+00:00"
+   "last_success_at": "2026-12-14T20:49:42+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:53+00:00",
+   "checked_at": "2026-12-14T20:49:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-14T13:10:53+00:00"
+   "last_success_at": "2026-12-14T20:49:44+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:54+00:00",
+   "checked_at": "2026-12-14T20:49:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:10:54+00:00"
+   "last_success_at": "2026-12-14T20:49:45+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,7 +246,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:56+00:00",
+   "checked_at": "2026-12-14T20:49:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -372,7 +372,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:10:56+00:00"
+   "last_success_at": "2026-12-14T20:49:47+00:00"
   },
   {
    "id": "hiskashrus",
@@ -386,7 +386,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:57+00:00",
+   "checked_at": "2026-12-14T20:49:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -469,7 +469,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:10:57+00:00"
+   "last_success_at": "2026-12-14T20:49:49+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -483,7 +483,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:10:59+00:00",
+   "checked_at": "2026-12-14T20:49:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -721,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-14T13:10:59+00:00"
+   "last_success_at": "2026-12-14T20:49:50+00:00"
   },
   {
    "id": "chabadzoom",
@@ -735,7 +735,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:02+00:00",
+   "checked_at": "2026-12-14T20:49:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -958,7 +958,7 @@
     }
    ],
    "total": 569,
-   "last_success_at": "2026-12-14T13:11:02+00:00"
+   "last_success_at": "2026-12-14T20:49:52+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -972,7 +972,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:04+00:00",
+   "checked_at": "2026-12-14T20:49:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -980,12 +980,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-14",
+     "date": "2026-12-11",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-14T13:11:04+00:00"
+   "last_success_at": "2026-12-14T20:49:54+00:00"
   },
   {
    "id": "avita",
@@ -999,7 +999,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:10+00:00",
+   "checked_at": "2026-12-14T20:49:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1017,7 +1017,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:10+00:00",
+   "checked_at": "2026-12-14T20:49:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1039,7 +1039,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-14T13:11:10+00:00"
+   "last_success_at": "2026-12-14T20:49:56+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1053,10 +1053,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:12+00:00",
+   "checked_at": "2026-12-14T20:49:57+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5730",
+     "title": "Didan Notzach and Geuloh",
+     "url": "https://dvarmalchus770.org/2026/12/14/didan-notzach-and-geuloh-3/",
+     "date": "Mon, 14 Dec 2026 15:18:19 +0000",
+     "blurb": "Did the victory of the seforim case in Federal Court in fact bring about the final defeat of Napoleon and his war against Moshiach?",
+     "first_seen": "2026-12-14T20:49:57+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5730",
+     "title": "Didan Notzach and Geuloh",
+     "url": "https://dvarmalchus770.org/2026/12/14/didan-notzach-and-geuloh-3/",
+     "date": "Mon, 14 Dec 2026 15:18:19 +0000",
+     "blurb": "Did the victory of the seforim case in Federal Court in fact bring about the final defeat of Napoleon and his war against Moshiach?",
+     "first_seen": "2026-12-14T20:49:57+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5729",
      "title": "Vayigash 5752: The World’s Limitations Are No Obstacle",
@@ -1259,7 +1276,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:11:12+00:00"
+   "last_success_at": "2026-12-14T20:49:57+00:00"
   },
   {
    "id": "soulwords",
@@ -1273,7 +1290,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:13+00:00",
+   "checked_at": "2026-12-14T20:49:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1343,7 +1360,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-14T13:11:13+00:00"
+   "last_success_at": "2026-12-14T20:49:59+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1357,7 +1374,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:14+00:00",
+   "checked_at": "2026-12-14T20:50:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1510,7 +1527,7 @@
     }
    ],
    "total": 126,
-   "last_success_at": "2026-12-14T13:11:14+00:00"
+   "last_success_at": "2026-12-14T20:50:00+00:00"
   },
   {
    "id": "pls",
@@ -1524,7 +1541,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:16+00:00",
+   "checked_at": "2026-12-14T20:50:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1754,7 +1771,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-14T13:11:16+00:00"
+   "last_success_at": "2026-12-14T20:50:01+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1768,7 +1785,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:19+00:00",
+   "checked_at": "2026-12-14T20:50:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1802,7 +1819,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-14T13:11:19+00:00"
+   "last_success_at": "2026-12-14T20:50:03+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1816,7 +1833,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:20+00:00",
+   "checked_at": "2026-12-14T20:50:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1913,7 +1930,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-14T13:11:20+00:00"
+   "last_success_at": "2026-12-14T20:50:04+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1927,7 +1944,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:21+00:00",
+   "checked_at": "2026-12-14T20:50:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2261,7 +2278,7 @@
     }
    ],
    "total": 1579,
-   "last_success_at": "2026-12-14T13:11:21+00:00"
+   "last_success_at": "2026-12-14T20:50:05+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2275,19 +2292,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:25+00:00",
+   "checked_at": "2026-12-14T20:50:09+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "yt:video:JjACdASSu7g",
-     "title": "Ep. 617: Hei Teves – 40 Years: What Are We Celebrating?",
-     "url": "https://www.youtube.com/watch?v=JjACdASSu7g",
-     "date": "2026-12-14T01:00:09+00:00",
+     "id": "yt:video:qaZh-BdUqbE",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=qaZh-BdUqbE",
+     "date": "2026-12-14T14:40:03+00:00",
      "blurb": "",
-     "first_seen": "2026-12-14T13:11:25+00:00"
+     "first_seen": "2026-12-14T20:50:09+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "yt:video:qaZh-BdUqbE",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=qaZh-BdUqbE",
+     "date": "2026-12-14T14:40:03+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-14T20:50:09+00:00"
+    },
     {
      "id": "yt:video:pbAaqxKK6-g",
      "title": "Samach Vav Part 269: Atzilus is adamah l'elyon even compared to the kav",
@@ -2858,7 +2883,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-14T13:11:25+00:00"
+   "last_success_at": "2026-12-14T20:50:09+00:00"
   },
   {
    "id": "neirot",
@@ -2872,7 +2897,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:25+00:00",
+   "checked_at": "2026-12-14T20:50:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2934,7 +2959,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:11:25+00:00"
+   "last_success_at": "2026-12-14T20:50:09+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2948,7 +2973,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:28+00:00",
+   "checked_at": "2026-12-14T20:50:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3058,7 +3083,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-14T13:11:28+00:00"
+   "last_success_at": "2026-12-14T20:50:18+00:00"
   },
   {
    "id": "melukat",
@@ -3072,7 +3097,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:29+00:00",
+   "checked_at": "2026-12-14T20:50:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3134,7 +3159,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-14T13:11:29+00:00"
+   "last_success_at": "2026-12-14T20:50:19+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3148,10 +3173,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:30+00:00",
+   "checked_at": "2026-12-14T20:50:20+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "91279b6d-fcd8-411d-be24-0ab0cf380264",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 4",
+     "url": "https://share.transistor.fm/s/9dd92b56",
+     "date": "Mon, 14 Dec 2026 09:15:31 -0500",
+     "blurb": "This episode covers from Chapter 6 through the end of the Maamar. The \"BAS\" rises to the top. Tzedakah is the key.",
+     "first_seen": "2026-12-14T20:50:20+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "91279b6d-fcd8-411d-be24-0ab0cf380264",
+     "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 4",
+     "url": "https://share.transistor.fm/s/9dd92b56",
+     "date": "Mon, 14 Dec 2026 09:15:31 -0500",
+     "blurb": "This episode covers from Chapter 6 through the end of the Maamar. The \"BAS\" rises to the top. Tzedakah is the key.",
+     "first_seen": "2026-12-14T20:50:20+00:00"
+    },
     {
      "id": "17d4f985-5bae-470d-9d6c-59ad8e47334d",
      "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 3",
@@ -3585,8 +3627,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 389,
-   "last_success_at": "2026-12-14T13:11:30+00:00"
+   "total": 390,
+   "last_success_at": "2026-12-14T20:50:20+00:00"
   },
   {
    "id": "wellsprings",
@@ -3600,7 +3642,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:32+00:00",
+   "checked_at": "2026-12-14T20:50:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3646,7 +3688,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-14T13:11:32+00:00"
+   "last_success_at": "2026-12-14T20:50:22+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3660,18 +3702,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:32+00:00",
+   "checked_at": "2026-12-14T20:50:23+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.14",
-     "title": "יום ב' פ' ויגש, ד' טבת, ה'תשפ\"ז",
-     "url": "",
-     "date": "Mon, 14 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן דובר לאחרונה אודות הקמת \"ספריות'\" בכ\"מ שיוכלו לעיין שם בספרים ולשאול ספרים ע\"מ לקרוא בבית. אבל מכיון שההגעה לספרי' כרוכה בכל אופן באיזה טירחא, ולכן יש גם להשתדל שלכ\"א יהיו בביתו ספרים משלו. וזוהי גם ההוראה לנשי ישראל, ה\"עקרת הבית\", אשר כמו שהן תובעות \"כלים נאים\" וכו', יתבעו גם שיהי' \"התנאה לפניו במצוות \" – שבבית יהיו כו\"כ ספרי קודש, ולהעמידם במקום מכובד וניכר מיד בכניסה לבית, שזהו \"תפארת בית\" האמיתי. אלא דבנוגע ל\"כלים נאים\" הרי ככל שהכלי הוא שלם יותר ה\"ה נאה יותר, אבל בנוגע לספרים יש להשתדל שיהיו קרועים מרוב שימוש עד שיצטרכו לקנות חדשים... ואין מזה סתירה לענין ה\"ספריות\", כי: א) צריך את הספרי' עד שלכ\"א יהיו בביתו ספרים משלו. ב) לא נראה שבכל בית יהיו את כל הספרים בתושב\"כ ותושבע\"פ... וע\"י כ\"ז יתוסף בלימוד התורה עד באופן ש\"מלאה הארץ דעה את ה'\". משיחת מוצש\"ק פ' וישלח, י\"ט כסלו ה'תשל\"ג ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=14-12-2026 Synopsis We’ve spoken recently about establishing libraries where people can read and borrow sefarim. But since going to a library still involves a certain amount of effort, efforts should also be made to ensure that everyone has sefarim of his own at home. And this is also the directive to the akeres habayis: Just as women insist upon having nice furniture in the home etc., they should also insist upon “Beautifying yourself before Him with mitzvos ” – that the home should be adorned with many sefarim, and they should be placed in a prominent location noticeable immediately upon entering the home. But there is a ",
-     "first_seen": "2026-12-14T13:11:32+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.14",
@@ -4107,7 +4140,7 @@
     }
    ],
    "total": 1453,
-   "last_success_at": "2026-12-14T13:11:32+00:00"
+   "last_success_at": "2026-12-14T20:50:23+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4121,7 +4154,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:38+00:00",
+   "checked_at": "2026-12-14T20:50:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4134,7 +4167,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-14T13:11:38+00:00"
+   "last_success_at": "2026-12-14T20:50:29+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4148,7 +4181,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:38+00:00",
+   "checked_at": "2026-12-14T20:50:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4175,7 +4208,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-14T13:11:38+00:00"
+   "last_success_at": "2026-12-14T20:50:30+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4188,7 +4221,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:40+00:00",
+   "checked_at": "2026-12-14T20:50:31+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4205,7 +4238,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:40+00:00",
+   "checked_at": "2026-12-14T20:50:31+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4222,7 +4255,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:40+00:00",
+   "checked_at": "2026-12-14T20:50:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4249,7 +4282,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-14T13:11:40+00:00"
+   "last_success_at": "2026-12-14T20:50:31+00:00"
   },
   {
    "id": "lchaim",
@@ -4262,24 +4295,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:41+00:00",
+   "checked_at": "2026-12-14T20:50:32+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "41041",
-     "title": "Mikeitz · 5787 · A weekly Chabad-Lubavitch publication with Torah teachings, articles and features.",
-     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1796504160249_nm75s_lchaim_1952.pdf",
-     "date": "2026-12-11T00:00:00.000Z",
-     "first_seen": "2026-12-14T13:11:41+00:00"
-    },
-    {
-     "id": "40949",
-     "title": "Vayeishev · 5787 · A weekly Chabad publication for Chanukah with Torah teachings, Rebbe letters, stories and community notices.",
-     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1796359957318_u9mrj_lchaim_1951.pdf",
-     "date": "2026-12-04T00:00:00.000Z",
-     "first_seen": "2026-12-14T13:11:41+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "41041",
@@ -4374,7 +4392,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:11:41+00:00"
+   "last_success_at": "2026-12-14T20:50:32+00:00"
   },
   {
    "id": "one_point",
@@ -4387,7 +4405,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:42+00:00",
+   "checked_at": "2026-12-14T20:50:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4428,7 +4446,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:11:42+00:00"
+   "last_success_at": "2026-12-14T20:50:34+00:00"
   },
   {
    "id": "derher",
@@ -4441,7 +4459,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:44+00:00",
+   "checked_at": "2026-12-14T20:50:36+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4458,7 +4476,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:44+00:00",
+   "checked_at": "2026-12-14T20:50:36+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4475,7 +4493,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:44+00:00",
+   "checked_at": "2026-12-14T20:50:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4586,7 +4604,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-14T13:11:44+00:00"
+   "last_success_at": "2026-12-14T20:50:36+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4599,7 +4617,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:46+00:00",
+   "checked_at": "2026-12-14T20:50:38+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4616,7 +4634,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:46+00:00",
+   "checked_at": "2026-12-14T20:50:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4678,7 +4696,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-14T13:11:46+00:00"
+   "last_success_at": "2026-12-14T20:50:38+00:00"
   },
   {
    "id": "anash",
@@ -4691,43 +4709,59 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:47+00:00",
+   "checked_at": "2026-12-14T20:50:39+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://anash.org/?p=1147452",
-     "title": "Sefer Torah Tour Honors Longtime Montreal Mechanech",
-     "url": "https://anash.org/sefer-torah-tour-honors-longtime-montreal-mechanech/",
-     "date": "Mon, 14 Dec 2026 03:45:00 +0000",
-     "blurb": "The family of Rabbi Yosie Wilansky AH is bringing the \"Alef Beis Sefer Torah\" to several cities in honor of his birthday, beginning in Baltimore. Participants can choose a letter or a word in the Torah.",
-     "first_seen": "2026-12-14T13:11:47+00:00"
+     "id": "https://anash.org/?p=1146798",
+     "title": "Tzemach Tzedek’s Historic Tallis Goes on Public Display",
+     "url": "https://anash.org/tzemach-tzedeks-historic-tallis-goes-on-public-display/",
+     "date": "Mon, 14 Dec 2026 17:57:00 +0000",
+     "blurb": "More than 150 years after it was worn by the Tzemach Tzedek , his historic tallis has now been placed on public display in the exhibition room of the Rebbe’s Library ahead of Hei Teves. The tallis, which was found in a suitcase inside a closet in the Frierdiker Rebb e’s bedroom, is believed to be the very tallis of the Tzemach Tzedek, sent to the Rebbe Rashab by the chossid Reb Avrohom Chaim Rosenbaum .",
+     "first_seen": "2026-12-14T20:50:39+00:00"
     },
     {
-     "id": "https://anash.org/?p=1147389",
-     "title": "The Rebbe Set the Stage for Hei Teves Two Years Earlier",
-     "url": "https://anash.org/the-rebbe-set-the-stage-for-hei-teves-two-years-earlier/",
-     "date": "Sun, 13 Dec 2026 23:59:53 +0000",
-     "blurb": "In a podcast interview ahead of 40 years since Hei Teves, Rabbi Dovid Dubov speaks about a lesser-known connection between the sefarim victory and the Rebbe's launch of Rambam study, the significance of the number 83, and what he witnessed outside the Rebbe's home every night of the case.",
-     "first_seen": "2026-12-14T13:11:47+00:00"
+     "id": "https://anash.org/?p=1147658",
+     "title": "Nyack Yeshiva Seforim Sale Invites the Community",
+     "url": "https://anash.org/nyack-yeshiva-seforim-sale-welcomes-the-community/",
+     "date": "Mon, 14 Dec 2026 16:55:58 +0000",
+     "blurb": "In honor of Hey Teves – Didan Notzach – Nyack Yeshiva is preparing to host a grand Seforim Sale, bringing an extensive selection of seforim at special discounted prices to the greater Rockland County community.",
+     "first_seen": "2026-12-14T20:50:39+00:00"
     },
     {
-     "id": "https://anash.org/?p=1147435",
-     "title": "Oholei Torah’s Rosh Moisad Delivers Weekly Moshiach Shiur",
-     "url": "https://anash.org/oholei-torahs-rosh-moisad-delivers-weekly-moshiach-shiur/",
-     "date": "Sun, 13 Dec 2026 23:55:00 +0000",
-     "blurb": "At Beis Medrash Oholei Torah's weekly Moshiach shiur, Rosh Moisad Rabbi Mendel Blau , who discusses who will build the Third Beis Hamikdash.",
-     "first_seen": "2026-12-14T13:11:47+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1147329",
-     "title": "Ohel Farbrengen to Mark 40 Years of Didan Notzach",
-     "url": "https://anash.org/ohel-farbrengen-to-mark-40-years-of-didan-notzach/",
-     "date": "Sun, 13 Dec 2026 22:35:00 +0000",
-     "blurb": "A grand Hei Teves farbrengen marking 40 years of Didan Notzach will be held at the Ohel on Monday night, featuring Rabbi Mendel Raskin , Rabbi Asi Spiegel , and Rabbi Levi Jacobson .",
-     "first_seen": "2026-12-14T13:11:47+00:00"
+     "id": "https://anash.org/?p=1147295",
+     "title": "‘Didan Notzach’ in the Rebbe’s Own Words",
+     "url": "https://anash.org/didan-notzach-in-the-rebbes-own-words/",
+     "date": "Mon, 14 Dec 2026 14:03:00 +0000",
+     "blurb": "Ahead of the 40th anniversary of Didan Notzach, a collection of the Rebbe’s sichos in English explore the significance of Hei Teves and how the victory of the seforim should be celebrated today.",
+     "first_seen": "2026-12-14T20:50:39+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1146798",
+     "title": "Tzemach Tzedek’s Historic Tallis Goes on Public Display",
+     "url": "https://anash.org/tzemach-tzedeks-historic-tallis-goes-on-public-display/",
+     "date": "Mon, 14 Dec 2026 17:57:00 +0000",
+     "blurb": "More than 150 years after it was worn by the Tzemach Tzedek , his historic tallis has now been placed on public display in the exhibition room of the Rebbe’s Library ahead of Hei Teves. The tallis, which was found in a suitcase inside a closet in the Frierdiker Rebb e’s bedroom, is believed to be the very tallis of the Tzemach Tzedek, sent to the Rebbe Rashab by the chossid Reb Avrohom Chaim Rosenbaum .",
+     "first_seen": "2026-12-14T20:50:39+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147658",
+     "title": "Nyack Yeshiva Seforim Sale Invites the Community",
+     "url": "https://anash.org/nyack-yeshiva-seforim-sale-welcomes-the-community/",
+     "date": "Mon, 14 Dec 2026 16:55:58 +0000",
+     "blurb": "In honor of Hey Teves – Didan Notzach – Nyack Yeshiva is preparing to host a grand Seforim Sale, bringing an extensive selection of seforim at special discounted prices to the greater Rockland County community.",
+     "first_seen": "2026-12-14T20:50:39+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147295",
+     "title": "‘Didan Notzach’ in the Rebbe’s Own Words",
+     "url": "https://anash.org/didan-notzach-in-the-rebbes-own-words/",
+     "date": "Mon, 14 Dec 2026 14:03:00 +0000",
+     "blurb": "Ahead of the 40th anniversary of Didan Notzach, a collection of the Rebbe’s sichos in English explore the significance of Hei Teves and how the victory of the seforim should be celebrated today.",
+     "first_seen": "2026-12-14T20:50:39+00:00"
+    },
     {
      "id": "https://anash.org/?p=1147452",
      "title": "Sefer Torah Tour Honors Longtime Montreal Mechanech",
@@ -5626,7 +5660,7 @@
     }
    ],
    "total": 9,
-   "last_success_at": "2026-12-14T13:11:47+00:00"
+   "last_success_at": "2026-12-14T20:50:39+00:00"
   },
   {
    "id": "collive",
@@ -5639,7 +5673,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:48+00:00",
+   "checked_at": "2026-12-14T20:50:40+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5656,7 +5690,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:48+00:00",
+   "checked_at": "2026-12-14T20:50:40+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5673,7 +5707,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:48+00:00",
+   "checked_at": "2026-12-14T20:50:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5770,7 +5804,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-14T13:11:48+00:00"
+   "last_success_at": "2026-12-14T20:50:40+00:00"
   },
   {
    "id": "abc770",
@@ -5783,7 +5817,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:50+00:00",
+   "checked_at": "2026-12-14T20:50:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5829,7 +5863,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-14T13:11:50+00:00"
+   "last_success_at": "2026-12-14T20:50:42+00:00"
   },
   {
    "id": "kehot",
@@ -5842,9 +5876,33 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-14T13:11:53+00:00",
+   "checked_at": "2026-12-14T20:50:44+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "EL-LIVIJK",
+     "title": "The Living Jewish Series: Kosher",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-14T20:50:44+00:00"
+    },
+    {
+     "id": "EL-LIVIJS",
+     "title": "The Living Jewish Series: Shabbos",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-14T20:50:44+00:00"
+    },
+    {
+     "id": "HO-SHIUBH66.4",
+     "title": "Shiurim Bechasidus - Hemshech 5666 Vol. 4",
+     "url": "https://store.kehotonline.com/products.asp?dept=340",
+     "date": "",
+     "catalog_month": "2026-06"
+    }
+   ],
    "latest": [
     {
      "id": "EO-HIDDL1",
@@ -5981,6 +6039,22 @@
      "date": "",
      "catalog_month": "2026-12",
      "first_seen": "2026-12-13T13:14:01+00:00"
+    },
+    {
+     "id": "EL-LIVIJK",
+     "title": "The Living Jewish Series: Kosher",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-14T20:50:44+00:00"
+    },
+    {
+     "id": "EL-LIVIJS",
+     "title": "The Living Jewish Series: Shabbos",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2026-12-14T20:50:44+00:00"
     },
     {
      "id": "EO-CHANCL",
@@ -6991,8 +7065,8 @@
      "first_seen": "2026-10-22T05:10:35+00:00"
     }
    ],
-   "total": 202,
-   "last_success_at": "2026-12-14T13:11:53+00:00"
+   "total": 204,
+   "last_success_at": "2026-12-14T20:50:44+00:00"
   }
  ],
  "browser_checks": {
