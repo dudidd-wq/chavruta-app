@@ -2985,5 +2985,95 @@
     "why": "סיפור על פגישה עם הרבי וברכה; חדשות/זיכרונות, לא פרסום של מאמר, שיחה או מכתב.",
     "source_url": "https://anash.org/the-rebbe-saw-israels-future-in-hi-tech/",
     "checked_at": "2026-12-14T13:30:00+00:00"
+  },
+  "349d5f5060c39c51": {
+    "cls": "מקור",
+    "why": "קובץ חדש של המכון להפצת תורתו של משיח: הנחות ויומן משיחות ה׳ טבת ושבעת ימי ההיקף תשמ״ז, תדפיס מתוך דברי משיח תשמ״ז ח״ב שבדפוס, בהיקף מורחב (208 עמ׳) לעומת החלק הראשון מ־9.12, עם הוספת שיחות ה׳ טבת תשמ״ח–תשנ״ב וקיץ תשמ״ה. נפתחו העמוד וה־PDF.",
+    "source_url": "https://www.hageula.com/news/press/28400.htm",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "8c98de1759dff600": {
+    "cls": "מקור",
+    "why": "קובץ חדש של ועד אור וחום ההתקשרות (כינוס השלוחים תשפ״ז): לקט קטעים משיחות ומענות הרבי על דידן נצח בתרגום לאנגלית של Sichos in English. נפתחו הכתבה וה־PDF.",
+    "source_url": "https://files.anash.org/uploads/2026/12/OrVeChom_Hei_Teves_Forty_Years.pdf",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "9deca22babf4976f": {
+    "cls": "מקור",
+    "why": "כרך חדש: תרגום לאנגלית עם ביאור של מאמר אדמו״ר הרש״ב ״ברוך שעשה נסים״ תרס״ד (Sichos in English, קה״ת). מקור כולל תרגום. נפתחה הכתבה.",
+    "source_url": "https://anash.org/rebbe-rashabs-miracles-maamar-printed-in-australia/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "3bc15ff1a5d32a47": {
+    "cls": "לא רלוונטי",
+    "why": "מגזין סיפורי/היסטורי של ועד תלמידי התמימים (רקע, עדויות ותמונות) לשיחת ה׳ טבת תשמ״ח; הקבצים הנלווים מלקטים שיחות שכבר נדפסו. לא פרסום מקור חדש ולא ביאור כתוב של שיחה מסוימת. נפתח דרך WebFetch.",
+    "source_url": "https://anash.org/new-magazine-reveals-how-the-rebbe-defined-hei-teves/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "7fb480d71bb9090d": {
+    "cls": "לא רלוונטי",
+    "why": "התוועדות בשידור חי (חדשות/אירוע).",
+    "source_url": "https://anash.org/ohel-farbrengen-to-mark-40-years-of-didan-notzach/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "20f75e8c67ebaa40": {
+    "cls": "לא רלוונטי",
+    "why": "התוועדות מרתון ה׳ טבת (חדשות/אירוע).",
+    "source_url": "https://anash.org/chief-rabbis-join-27-hour-hei-teves-marathon-farbrengen/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "6b11cfb0ec62fd32": {
+    "cls": "לא רלוונטי",
+    "why": "התוועדות בשידור חי (וידאו).",
+    "source_url": "https://anash.org/live-hei-teves-farbrengen-with-rabbi-osher-farkash/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "ccada61d4e8d22d2": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על הצגת טלית היסטורית.",
+    "source_url": "https://anash.org/tzemach-tzedeks-historic-tallis-goes-on-public-display/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "ef75d50277b0b33a": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על מכירת ספרים.",
+    "source_url": "https://anash.org/nyack-yeshiva-seforim-sale-welcomes-the-community/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "7e5e72bbc522a1ab": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות/אירוע (סיור ספר תורה).",
+    "source_url": "https://anash.org/sefer-torah-tour-honors-longtime-montreal-mechanech/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "4c828d6a7bbb0dff": {
+    "cls": "לא רלוונטי",
+    "why": "שיעור שבועי בעל־פה (חדשות על שיעור).",
+    "source_url": "https://anash.org/oholei-torahs-rosh-moisad-delivers-weekly-moshiach-shiur/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "5c8cf2d12a986064": {
+    "cls": "לא רלוונטי",
+    "why": "ראיון פודקאסט (Among Chassidim של Derher) עם זיכרונות וסיפורים. נפתח דרך WebFetch.",
+    "source_url": "https://anash.org/the-rebbe-set-the-stage-for-hei-teves-two-years-earlier/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "d40de51531e7e10b": {
+    "cls": "לא רלוונטי",
+    "why": "The Living Jewish Series: Kosher — ספר הדרכה מעשית בקה״ת, לא מאמר/שיחה/מכתב ולא ביאור.",
+    "source_url": "https://store.kehotonline.com/products.asp?dept=346",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "180ae68b1129e400": {
+    "cls": "לא רלוונטי",
+    "why": "The Living Jewish Series: Shabbos — ספר הדרכה מעשית בקה״ת, לא מאמר/שיחה/מכתב ולא ביאור.",
+    "source_url": "https://store.kehotonline.com/products.asp?dept=346",
+    "checked_at": "2026-12-15T13:20:00+00:00"
+  },
+  "e565edc3652e807e": {
+    "cls": "לא רלוונטי",
+    "why": "חיבור עיוני כללי (השערות על נפוליון, הקומוניזם ודידן נצח) שנשען בין השאר על שיחת וישב תשנ״ב, אך אינו ביאור של שיחה מסוימת; גם פרסום חוזר (קובץ v5784, מתשפ״ד). נפתח דרך WebFetch.",
+    "source_url": "https://dvarmalchus770.org/2026/12/14/didan-notzach-and-geuloh-3/",
+    "checked_at": "2026-12-15T13:20:00+00:00"
   }
 }
