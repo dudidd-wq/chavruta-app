@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:16:02+00:00",
+ "generated_at": "2026-12-16T00:22:12+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-15T13:14:47+00:00"
+   "last_success_at": "2026-12-16T00:20:56+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:47+00:00",
+   "checked_at": "2026-12-16T00:20:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-15T13:14:47+00:00"
+   "last_success_at": "2026-12-16T00:20:56+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:49+00:00",
+   "checked_at": "2026-12-16T00:20:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-15T13:14:49+00:00"
+   "last_success_at": "2026-12-16T00:20:58+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:50+00:00",
+   "checked_at": "2026-12-16T00:20:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:14:50+00:00"
+   "last_success_at": "2026-12-16T00:20:59+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,7 +246,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:52+00:00",
+   "checked_at": "2026-12-16T00:21:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -372,7 +372,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:14:52+00:00"
+   "last_success_at": "2026-12-16T00:21:01+00:00"
   },
   {
    "id": "hiskashrus",
@@ -386,7 +386,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:54+00:00",
+   "checked_at": "2026-12-16T00:21:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -469,7 +469,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:14:54+00:00"
+   "last_success_at": "2026-12-16T00:21:03+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -483,7 +483,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:56+00:00",
+   "checked_at": "2026-12-16T00:21:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -721,7 +721,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-15T13:14:56+00:00"
+   "last_success_at": "2026-12-16T00:21:05+00:00"
   },
   {
    "id": "chabadzoom",
@@ -735,7 +735,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:58+00:00",
+   "checked_at": "2026-12-16T00:21:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -972,7 +972,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-12-15T13:14:58+00:00"
+   "last_success_at": "2026-12-16T00:21:07+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -986,7 +986,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:14:59+00:00",
+   "checked_at": "2026-12-16T00:21:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -994,12 +994,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-15",
+     "date": "2026-12-11",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-15T13:14:59+00:00"
+   "last_success_at": "2026-12-16T00:21:09+00:00"
   },
   {
    "id": "avita",
@@ -1013,7 +1013,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:01+00:00",
+   "checked_at": "2026-12-16T00:21:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1031,7 +1031,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:01+00:00",
+   "checked_at": "2026-12-16T00:21:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1053,7 +1053,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-15T13:15:01+00:00"
+   "last_success_at": "2026-12-16T00:21:11+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1067,10 +1067,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:03+00:00",
+   "checked_at": "2026-12-16T00:21:13+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5731",
+     "title": "19) Kuntres Hey Teves, 5752: How to Give",
+     "url": "https://dvarmalchus770.org/2026/12/15/19-kuntres-hey-teves-5752-how-to-give-3/",
+     "date": "Tue, 15 Dec 2026 17:18:00 +0000",
+     "blurb": "The Kuntres printed for Hey Teves (ה’ טבת) in the year 5752 is a Chassidic Discourse the Rebbe said on parshas Vayigash, 5732, edited for publication under the supervision of the Rebbe himself. The discourse explains some deep concepts in Chassidus, which we will not attempt to explain here; rather, we will take one point in […]",
+     "first_seen": "2026-12-16T00:21:13+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "http://dvarmalchus770.org/?p=5731",
+     "title": "19) Kuntres Hey Teves, 5752: How to Give",
+     "url": "https://dvarmalchus770.org/2026/12/15/19-kuntres-hey-teves-5752-how-to-give-3/",
+     "date": "Tue, 15 Dec 2026 17:18:00 +0000",
+     "blurb": "The Kuntres printed for Hey Teves (ה’ טבת) in the year 5752 is a Chassidic Discourse the Rebbe said on parshas Vayigash, 5732, edited for publication under the supervision of the Rebbe himself. The discourse explains some deep concepts in Chassidus, which we will not attempt to explain here; rather, we will take one point in […]",
+     "first_seen": "2026-12-16T00:21:13+00:00"
+    },
     {
      "id": "http://dvarmalchus770.org/?p=5730",
      "title": "Didan Notzach and Geuloh",
@@ -1281,7 +1298,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:15:03+00:00"
+   "last_success_at": "2026-12-16T00:21:13+00:00"
   },
   {
    "id": "soulwords",
@@ -1295,7 +1312,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:05+00:00",
+   "checked_at": "2026-12-16T00:21:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1365,7 +1382,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-15T13:15:05+00:00"
+   "last_success_at": "2026-12-16T00:21:14+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1379,7 +1396,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:06+00:00",
+   "checked_at": "2026-12-16T00:21:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1546,7 +1563,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-15T13:15:06+00:00"
+   "last_success_at": "2026-12-16T00:21:15+00:00"
   },
   {
    "id": "pls",
@@ -1560,7 +1577,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:08+00:00",
+   "checked_at": "2026-12-16T00:21:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1790,7 +1807,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-15T13:15:08+00:00"
+   "last_success_at": "2026-12-16T00:21:17+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1804,7 +1821,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:09+00:00",
+   "checked_at": "2026-12-16T00:21:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1838,7 +1855,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-15T13:15:09+00:00"
+   "last_success_at": "2026-12-16T00:21:18+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1852,7 +1869,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:11+00:00",
+   "checked_at": "2026-12-16T00:21:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1949,7 +1966,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-15T13:15:11+00:00"
+   "last_success_at": "2026-12-16T00:21:19+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1963,10 +1980,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:12+00:00",
+   "checked_at": "2026-12-16T00:21:21+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10064",
+     "title": "Disguise: The Person I Became So You Would Love Me - Vayigash Women's Class",
+     "url": "https://www.theyeshiva.net/item/10064",
+     "date": "Tue, 15 Dec 2026 09:30:00 -0500",
+     "blurb": "\"I Am Yosef!\" Six Biblical Disguises, the Birth of Shame, and the Courage to Reclaim Our Authenticity Four of the most dramatic stories in the book of Bereishis revolve around disguise. Jacob disguises himself as Esau to receive his father's blessing; Leah takes Rachel's place to marry Jacob; Tamar conceals her identity to secure her future; and Joseph hides behind the garments of Egyptian royalty to gain the attention of his brothers. Then we have the two stories in which a garment becomes an instrument of deception: Yosef's tunic sent to his father, and his cloak used by his master's wife to prove misconduct. Drawing on a brilliant insight by Rabbi Jonathan Sacks, we discover the heartbreaking thread connecting these four narratives: only by becoming someone else could these individuals receive what they so desperately needed. But is this not the story of so many of our own lives? How much of ourselves did we have to conceal to secure love, attachment, validation, and safety? And what happens when the disguise becomes so deeply embedded in our personality that we must even disguise the fact that we are living in disguise? We may spend decades receiving affection for the very person we created out of fear that our real self was unworthy of love. The class traces this phenomenon back to the Garden of Eden, when Adam and Eve first experienced shame, covered themselves, and hid from G-d. The Hebrew word for garment, beged , shares its root with betrayal. Perhaps the deepest bet",
+     "first_seen": "2026-12-16T00:21:21+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10064",
+     "title": "Disguise: The Person I Became So You Would Love Me - Vayigash Women's Class",
+     "url": "https://www.theyeshiva.net/item/10064",
+     "date": "Tue, 15 Dec 2026 09:30:00 -0500",
+     "blurb": "\"I Am Yosef!\" Six Biblical Disguises, the Birth of Shame, and the Courage to Reclaim Our Authenticity Four of the most dramatic stories in the book of Bereishis revolve around disguise. Jacob disguises himself as Esau to receive his father's blessing; Leah takes Rachel's place to marry Jacob; Tamar conceals her identity to secure her future; and Joseph hides behind the garments of Egyptian royalty to gain the attention of his brothers. Then we have the two stories in which a garment becomes an instrument of deception: Yosef's tunic sent to his father, and his cloak used by his master's wife to prove misconduct. Drawing on a brilliant insight by Rabbi Jonathan Sacks, we discover the heartbreaking thread connecting these four narratives: only by becoming someone else could these individuals receive what they so desperately needed. But is this not the story of so many of our own lives? How much of ourselves did we have to conceal to secure love, attachment, validation, and safety? And what happens when the disguise becomes so deeply embedded in our personality that we must even disguise the fact that we are living in disguise? We may spend decades receiving affection for the very person we created out of fear that our real self was unworthy of love. The class traces this phenomenon back to the Garden of Eden, when Adam and Eve first experienced shame, covered themselves, and hid from G-d. The Hebrew word for garment, beged , shares its root with betrayal. Perhaps the deepest bet",
+     "first_seen": "2026-12-16T00:21:21+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10051",
      "title": "Day #8: The Man Who Traded Applause for Ecstasy - Chanukah 5787 - a Video a Day",
@@ -2296,8 +2330,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1579,
-   "last_success_at": "2026-12-15T13:15:12+00:00"
+   "total": 1580,
+   "last_success_at": "2026-12-16T00:21:21+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2311,10 +2345,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:15+00:00",
+   "checked_at": "2026-12-16T00:21:23+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:XEMh6p-wboM",
+     "title": "Samach Vav Part 271:",
+     "url": "https://www.youtube.com/watch?v=XEMh6p-wboM",
+     "date": "2026-12-15T14:53:00+00:00",
+     "blurb": "Samach Vav p. 216: The first revelation of the kav is in the ohr of chochma, while the keli of chochma is from sovev. Two opinions regarding the ohros (energies): 1. Seamless, shapeless. According to this, the kav is infinite, yet it measures the flow to be commensurate with the containers. 2. Contains the shapes of the sefiros, yet in a subtle form, shapeless compared to the sefiros in the containers. According to this, the kav is finite.",
+     "first_seen": "2026-12-16T00:21:23+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:XEMh6p-wboM",
+     "title": "Samach Vav Part 271:",
+     "url": "https://www.youtube.com/watch?v=XEMh6p-wboM",
+     "date": "2026-12-15T14:53:00+00:00",
+     "blurb": "Samach Vav p. 216: The first revelation of the kav is in the ohr of chochma, while the keli of chochma is from sovev. Two opinions regarding the ohros (energies): 1. Seamless, shapeless. According to this, the kav is infinite, yet it measures the flow to be commensurate with the containers. 2. Contains the shapes of the sefiros, yet in a subtle form, shapeless compared to the sefiros in the containers. According to this, the kav is finite.",
+     "first_seen": "2026-12-16T00:21:23+00:00"
+    },
     {
      "id": "yt:video:qaZh-BdUqbE",
      "title": "Samach Vav Part 270: Two opinions regarding the ohros: Shapeless or shaped with the sefiros",
@@ -2893,7 +2944,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-15T13:15:15+00:00"
+   "last_success_at": "2026-12-16T00:21:23+00:00"
   },
   {
    "id": "neirot",
@@ -2907,7 +2958,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:15+00:00",
+   "checked_at": "2026-12-16T00:21:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2969,7 +3020,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:15:15+00:00"
+   "last_success_at": "2026-12-16T00:21:23+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -2983,7 +3034,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:20+00:00",
+   "checked_at": "2026-12-16T00:21:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3093,7 +3144,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-15T13:15:20+00:00"
+   "last_success_at": "2026-12-16T00:21:30+00:00"
   },
   {
    "id": "melukat",
@@ -3107,7 +3158,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:21+00:00",
+   "checked_at": "2026-12-16T00:21:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3169,7 +3220,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-15T13:15:21+00:00"
+   "last_success_at": "2026-12-16T00:21:31+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3183,10 +3234,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:22+00:00",
+   "checked_at": "2026-12-16T00:21:33+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "1013d440-fbcc-49d9-92d4-708043ec02e0",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/7569ee83",
+     "date": "Tue, 15 Dec 2026 09:17:53 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 2. How to live \"the life\".",
+     "first_seen": "2026-12-16T00:21:33+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "1013d440-fbcc-49d9-92d4-708043ec02e0",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 1",
+     "url": "https://share.transistor.fm/s/7569ee83",
+     "date": "Tue, 15 Dec 2026 09:17:53 -0500",
+     "blurb": "This episode covers from Chapter 1 through Chapter 2. How to live \"the life\".",
+     "first_seen": "2026-12-16T00:21:33+00:00"
+    },
     {
      "id": "91279b6d-fcd8-411d-be24-0ab0cf380264",
      "title": "Shabbos Parshas Miketz Shabbos Chanuka 5727, Toras Menachem, Vol. 48 – Episode 4",
@@ -3628,8 +3696,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 390,
-   "last_success_at": "2026-12-15T13:15:22+00:00"
+   "total": 391,
+   "last_success_at": "2026-12-16T00:21:33+00:00"
   },
   {
    "id": "wellsprings",
@@ -3643,7 +3711,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:24+00:00",
+   "checked_at": "2026-12-16T00:21:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3689,7 +3757,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-15T13:15:24+00:00"
+   "last_success_at": "2026-12-16T00:21:34+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3703,10 +3771,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:25+00:00",
+   "checked_at": "2026-12-16T00:21:35+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.16",
+     "title": "יום ד' פ' ויגש, ו' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 16 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן ברביעי דפ' ויגש מסופר אודות ירידת יעקב למצרים (התחלת גלות מצרים) בפועל , שבמקום להיות \" בשלשלאות של ברזל \", בפועל היא היתה בכבוד מלכים של יוסף ה\" משנה למלך \" [ועוד יותר: אפי' פרעה לא עשה שום דבר בפועל בעצמו בלי יוסף ! עד שיוסף עשה משהו בניגוד לענינו של פרעה ‏–‏ הוא צוה למצריים למול את עצמם ! (כי המצריים, כעבדים של יוסף, היו מחוייבים במילה כדין עבדו של ישראל ‏–‏ נכסיו של ישראל וכו') ופרעה צוה שישמעו בקולו!] ושל פרעה . ובזה התגלה בפועל שכוונת הירידה היתה בשביל העלי' שעי\"ז. וההוראה: בנוגע לכל גלות צריך יהודי לדעת שהירידה היא רק בשביל העלי' שעי\"ז! משיחת מוצאי \"זאת חנוכה\" ה'תשמ\"א ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=16-12-2026 Synopsis Revi’i of Parashas Vayigash discusses Yaakov's descent to Egypt (which marked the beginning of exile). Instead of being brought down “ in iron chains ,” in practice, his descent took place with the royal honor accorded to him by Yosef, the viceroy of Egypt and by Pharaoh. (Moreover, Pharaoh himself did not do anything without Yosef , to the point that Yosef even did something contrary to Pharaoh's own interests – commanding the Egyptians to circumcise themselves . As explained, the reason is because as Yosef’s slaves – a Jew’s property – they had to be circumcised etc. And Pharaoh commanded them to obey Yosef) This revealed in practice that the purpose of the descent was the ascent that would result from it. Similarly, in every exile, a Jew must know that the descent is only for the sake of the ascent that wi",
+     "first_seen": "2026-12-16T00:21:35+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.16",
+     "title": "יום ד' פ' ויגש, ו' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 16 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן ברביעי דפ' ויגש מסופר אודות ירידת יעקב למצרים (התחלת גלות מצרים) בפועל , שבמקום להיות \" בשלשלאות של ברזל \", בפועל היא היתה בכבוד מלכים של יוסף ה\" משנה למלך \" [ועוד יותר: אפי' פרעה לא עשה שום דבר בפועל בעצמו בלי יוסף ! עד שיוסף עשה משהו בניגוד לענינו של פרעה ‏–‏ הוא צוה למצריים למול את עצמם ! (כי המצריים, כעבדים של יוסף, היו מחוייבים במילה כדין עבדו של ישראל ‏–‏ נכסיו של ישראל וכו') ופרעה צוה שישמעו בקולו!] ושל פרעה . ובזה התגלה בפועל שכוונת הירידה היתה בשביל העלי' שעי\"ז. וההוראה: בנוגע לכל גלות צריך יהודי לדעת שהירידה היא רק בשביל העלי' שעי\"ז! משיחת מוצאי \"זאת חנוכה\" ה'תשמ\"א ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=16-12-2026 Synopsis Revi’i of Parashas Vayigash discusses Yaakov's descent to Egypt (which marked the beginning of exile). Instead of being brought down “ in iron chains ,” in practice, his descent took place with the royal honor accorded to him by Yosef, the viceroy of Egypt and by Pharaoh. (Moreover, Pharaoh himself did not do anything without Yosef , to the point that Yosef even did something contrary to Pharaoh's own interests – commanding the Egyptians to circumcise themselves . As explained, the reason is because as Yosef’s slaves – a Jew’s property – they had to be circumcised etc. And Pharaoh commanded them to obey Yosef) This revealed in practice that the purpose of the descent was the ascent that would result from it. Similarly, in every exile, a Jew must know that the descent is only for the sake of the ascent that wi",
+     "first_seen": "2026-12-16T00:21:35+00:00"
+    },
     {
      "id": "2026.12.15",
      "title": "יום ג' פ' ויגש, יום הבהיר ה' טבת – \"דידן נצח\", ה'תשפ\"ז",
@@ -4148,8 +4233,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1454,
-   "last_success_at": "2026-12-15T13:15:25+00:00"
+   "total": 1455,
+   "last_success_at": "2026-12-16T00:21:35+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4163,7 +4248,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:30+00:00",
+   "checked_at": "2026-12-16T00:21:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4176,7 +4261,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-15T13:15:30+00:00"
+   "last_success_at": "2026-12-16T00:21:39+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4190,7 +4275,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:31+00:00",
+   "checked_at": "2026-12-16T00:21:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4217,7 +4302,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-15T13:15:31+00:00"
+   "last_success_at": "2026-12-16T00:21:40+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4230,7 +4315,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:32+00:00",
+   "checked_at": "2026-12-16T00:21:41+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4247,7 +4332,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:32+00:00",
+   "checked_at": "2026-12-16T00:21:41+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4264,7 +4349,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:32+00:00",
+   "checked_at": "2026-12-16T00:21:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4291,7 +4376,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-15T13:15:32+00:00"
+   "last_success_at": "2026-12-16T00:21:41+00:00"
   },
   {
    "id": "lchaim",
@@ -4304,7 +4389,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:33+00:00",
+   "checked_at": "2026-12-16T00:21:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4401,7 +4486,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:15:33+00:00"
+   "last_success_at": "2026-12-16T00:21:42+00:00"
   },
   {
    "id": "one_point",
@@ -4414,7 +4499,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:34+00:00",
+   "checked_at": "2026-12-16T00:21:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4455,7 +4540,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:15:34+00:00"
+   "last_success_at": "2026-12-16T00:21:44+00:00"
   },
   {
    "id": "derher",
@@ -4468,7 +4553,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:35+00:00",
+   "checked_at": "2026-12-16T00:21:45+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4485,7 +4570,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:35+00:00",
+   "checked_at": "2026-12-16T00:21:45+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4502,7 +4587,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:35+00:00",
+   "checked_at": "2026-12-16T00:21:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4613,7 +4698,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-15T13:15:35+00:00"
+   "last_success_at": "2026-12-16T00:21:45+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4626,7 +4711,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:37+00:00",
+   "checked_at": "2026-12-16T00:21:47+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4643,7 +4728,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:37+00:00",
+   "checked_at": "2026-12-16T00:21:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4705,7 +4790,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-15T13:15:37+00:00"
+   "last_success_at": "2026-12-16T00:21:47+00:00"
   },
   {
    "id": "anash",
@@ -4718,10 +4803,59 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:39+00:00",
+   "checked_at": "2026-12-16T00:21:48+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1148143",
+     "title": "Los Angeles Shuls Join for Central Hei Teves Farbrengen",
+     "url": "https://anash.org/los-angeles-shuls-join-for-central-hei-teves-farbrengen/",
+     "date": "Tue, 15 Dec 2026 23:22:29 +0000",
+     "blurb": "On Monday night, the combined Chabad shuls of Greater Los Angeles united for a grand Hey Teves Farbrengen at the Kanner Hall with Rabbi Ephraim Mintz.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147963",
+     "title": "Seforim Come to Life in a New Children’s Song",
+     "url": "https://anash.org/meet-the-singing-seforim-of-hei-teves/",
+     "date": "Tue, 15 Dec 2026 16:50:06 +0000",
+     "blurb": "In honor of Hei Teves and the 40th anniversary of Didan Notzach, Plastory presents a new original children's song celebrating the Rebbe's Mivtza Bayis Molei Seforim.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147276",
+     "title": "Swiss Publisher Releases New German Tanya",
+     "url": "https://anash.org/swiss-publisher-releases-new-german-tanya/",
+     "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+     "blurb": "As Chassidim around the world celebrate the 40th anniversary of Didan Notzach, a Jewish publishing house in Basel, Switzerland, is marking the occasion by opening the world of Tanya to a new generation of German-speaking Jews.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1148143",
+     "title": "Los Angeles Shuls Join for Central Hei Teves Farbrengen",
+     "url": "https://anash.org/los-angeles-shuls-join-for-central-hei-teves-farbrengen/",
+     "date": "Tue, 15 Dec 2026 23:22:29 +0000",
+     "blurb": "On Monday night, the combined Chabad shuls of Greater Los Angeles united for a grand Hey Teves Farbrengen at the Kanner Hall with Rabbi Ephraim Mintz.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147963",
+     "title": "Seforim Come to Life in a New Children’s Song",
+     "url": "https://anash.org/meet-the-singing-seforim-of-hei-teves/",
+     "date": "Tue, 15 Dec 2026 16:50:06 +0000",
+     "blurb": "In honor of Hei Teves and the 40th anniversary of Didan Notzach, Plastory presents a new original children's song celebrating the Rebbe's Mivtza Bayis Molei Seforim.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1147276",
+     "title": "Swiss Publisher Releases New German Tanya",
+     "url": "https://anash.org/swiss-publisher-releases-new-german-tanya/",
+     "date": "Tue, 15 Dec 2026 14:00:00 +0000",
+     "blurb": "As Chassidim around the world celebrate the 40th anniversary of Didan Notzach, a Jewish publishing house in Basel, Switzerland, is marking the occasion by opening the world of Tanya to a new generation of German-speaking Jews.",
+     "first_seen": "2026-12-16T00:21:48+00:00"
+    },
     {
      "id": "https://anash.org/?p=1147855",
      "title": "New Magazine Reveals How the Rebbe Defined Hei Teves",
@@ -5667,8 +5801,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 11,
-   "last_success_at": "2026-12-15T13:15:39+00:00"
+   "total": 12,
+   "last_success_at": "2026-12-16T00:21:48+00:00"
   },
   {
    "id": "collive",
@@ -5681,7 +5815,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:40+00:00",
+   "checked_at": "2026-12-16T00:21:50+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5698,7 +5832,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:40+00:00",
+   "checked_at": "2026-12-16T00:21:50+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5715,7 +5849,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:40+00:00",
+   "checked_at": "2026-12-16T00:21:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5819,7 +5953,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-15T13:15:40+00:00"
+   "last_success_at": "2026-12-16T00:21:50+00:00"
   },
   {
    "id": "abc770",
@@ -5832,7 +5966,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:41+00:00",
+   "checked_at": "2026-12-16T00:21:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5878,7 +6012,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-15T13:15:41+00:00"
+   "last_success_at": "2026-12-16T00:21:51+00:00"
   },
   {
    "id": "kehot",
@@ -5891,7 +6025,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-15T13:15:44+00:00",
+   "checked_at": "2026-12-16T00:21:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7057,7 +7191,7 @@
     }
    ],
    "total": 204,
-   "last_success_at": "2026-12-15T13:15:44+00:00"
+   "last_success_at": "2026-12-16T00:21:54+00:00"
   }
  ],
  "browser_checks": {
