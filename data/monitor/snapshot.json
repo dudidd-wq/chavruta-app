@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:08:01+00:00",
+ "generated_at": "2026-12-16T15:25:02+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-16T13:06:38+00:00",
+   "checked_at": "2026-12-16T15:23:05+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:38+00:00",
+   "checked_at": "2026-12-16T15:23:05+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-16T13:06:38+00:00",
+   "checked_at": "2026-12-16T15:23:05+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-16T13:06:38+00:00",
+   "checked_at": "2026-12-16T15:23:05+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:38+00:00",
+   "checked_at": "2026-12-16T15:23:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-16T13:06:38+00:00"
+   "last_success_at": "2026-12-16T15:23:05+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-16T13:06:39+00:00",
+   "checked_at": "2026-12-16T15:23:06+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:39+00:00",
+   "checked_at": "2026-12-16T15:23:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-16T13:06:39+00:00"
+   "last_success_at": "2026-12-16T15:23:06+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:41+00:00",
+   "checked_at": "2026-12-16T15:23:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-16T13:06:41+00:00"
+   "last_success_at": "2026-12-16T15:23:07+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:42+00:00",
+   "checked_at": "2026-12-16T15:23:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:06:42+00:00"
+   "last_success_at": "2026-12-16T15:23:08+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,8 +246,8 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:44+00:00",
-   "status": "ok",
+   "checked_at": "2026-12-16T15:23:10+00:00",
+   "status": "error",
    "new": [],
    "latest": [
     {
@@ -372,7 +372,9 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:06:44+00:00"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='heichalmenachemmonsey.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='hei",
+   "last_success_at": "2026-12-16T13:06:44+00:00",
+   "retained": true
   },
   {
    "id": "hiskashrus",
@@ -386,10 +388,25 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:46+00:00",
+   "checked_at": "2026-12-16T15:23:36+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "41728",
+     "title": "Vayigash · 5787 · Weekly Chabad Hebrew magazine for Parshat Vayigash with Torah essays, a Likutei Sichot discourse, a Rebbe letter, calendar entries and schedules.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797429064774_sq3nd_.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-16T15:23:36+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "41728",
+     "title": "Vayigash · 5787 · Weekly Chabad Hebrew magazine for Parshat Vayigash with Torah essays, a Likutei Sichot discourse, a Rebbe letter, calendar entries and schedules.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797429064774_sq3nd_.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-16T15:23:36+00:00"
+    },
     {
      "id": "40080",
      "title": "Vayishlach · 5787 · קונטרס שבועי לאנ\"ש חסידי חב\"ד לחיזוק ההתקשרות לכ\"ק אדמו\"ר רבי מנחם מענדל בהרה\"ק רלו\"י מליובאוויטש",
@@ -469,7 +486,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:06:46+00:00"
+   "last_success_at": "2026-12-16T15:23:36+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -483,7 +500,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:48+00:00",
+   "checked_at": "2026-12-16T15:23:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -721,7 +738,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-16T13:06:48+00:00"
+   "last_success_at": "2026-12-16T15:23:38+00:00"
   },
   {
    "id": "chabadzoom",
@@ -735,7 +752,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:54+00:00",
+   "checked_at": "2026-12-16T15:23:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -972,7 +989,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-12-16T13:06:54+00:00"
+   "last_success_at": "2026-12-16T15:23:40+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -986,7 +1003,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:55+00:00",
+   "checked_at": "2026-12-16T15:23:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -994,12 +1011,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-14",
+     "date": "2026-12-11",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-16T13:06:55+00:00"
+   "last_success_at": "2026-12-16T15:23:53+00:00"
   },
   {
    "id": "avita",
@@ -1013,7 +1030,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:57+00:00",
+   "checked_at": "2026-12-16T15:23:55+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1031,7 +1048,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:06:57+00:00",
+   "checked_at": "2026-12-16T15:23:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1053,7 +1070,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-16T13:06:57+00:00"
+   "last_success_at": "2026-12-16T15:23:55+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1067,7 +1084,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:00+00:00",
+   "checked_at": "2026-12-16T15:23:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1289,7 +1306,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:07:00+00:00"
+   "last_success_at": "2026-12-16T15:23:57+00:00"
   },
   {
    "id": "soulwords",
@@ -1303,7 +1320,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:01+00:00",
+   "checked_at": "2026-12-16T15:23:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1373,7 +1390,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-16T13:07:01+00:00"
+   "last_success_at": "2026-12-16T15:23:58+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1387,7 +1404,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:03+00:00",
+   "checked_at": "2026-12-16T15:24:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1554,7 +1571,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-16T13:07:03+00:00"
+   "last_success_at": "2026-12-16T15:24:00+00:00"
   },
   {
    "id": "pls",
@@ -1568,7 +1585,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:04+00:00",
+   "checked_at": "2026-12-16T15:24:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1798,7 +1815,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-16T13:07:04+00:00"
+   "last_success_at": "2026-12-16T15:24:01+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1812,7 +1829,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:09+00:00",
+   "checked_at": "2026-12-16T15:24:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1846,7 +1863,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-16T13:07:09+00:00"
+   "last_success_at": "2026-12-16T15:24:03+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1860,7 +1877,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:10+00:00",
+   "checked_at": "2026-12-16T15:24:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1957,7 +1974,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-16T13:07:10+00:00"
+   "last_success_at": "2026-12-16T15:24:04+00:00"
   },
   {
    "id": "theyeshiva",
@@ -1971,7 +1988,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:12+00:00",
+   "checked_at": "2026-12-16T15:24:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2313,7 +2330,7 @@
     }
    ],
    "total": 1580,
-   "last_success_at": "2026-12-16T13:07:12+00:00"
+   "last_success_at": "2026-12-16T15:24:06+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2327,10 +2344,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:16+00:00",
+   "checked_at": "2026-12-16T15:24:09+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:1eDu5GthG1Q",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=1eDu5GthG1Q",
+     "date": "2026-12-16T14:48:29+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-16T15:24:09+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:1eDu5GthG1Q",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=1eDu5GthG1Q",
+     "date": "2026-12-16T14:48:29+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-16T15:24:09+00:00"
+    },
     {
      "id": "yt:video:XEMh6p-wboM",
      "title": "Samach Vav Part 271: Ohr of chochma, and Atzilus in general, is adamah l'elyon to the kav",
@@ -2917,7 +2951,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-16T13:07:16+00:00"
+   "last_success_at": "2026-12-16T15:24:09+00:00"
   },
   {
    "id": "neirot",
@@ -2931,7 +2965,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:16+00:00",
+   "checked_at": "2026-12-16T15:24:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2993,7 +3027,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:07:16+00:00"
+   "last_success_at": "2026-12-16T15:24:09+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3007,7 +3041,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:19+00:00",
+   "checked_at": "2026-12-16T15:24:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3117,7 +3151,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-16T13:07:19+00:00"
+   "last_success_at": "2026-12-16T15:24:16+00:00"
   },
   {
    "id": "melukat",
@@ -3131,7 +3165,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:20+00:00",
+   "checked_at": "2026-12-16T15:24:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3193,7 +3227,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-16T13:07:20+00:00"
+   "last_success_at": "2026-12-16T15:24:17+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3207,10 +3241,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:22+00:00",
+   "checked_at": "2026-12-16T15:24:18+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "e229386f-e7d0-4306-be16-c6771e966c2d",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 2",
+     "url": "https://share.transistor.fm/s/949b0fd6",
+     "date": "Wed, 16 Dec 2026 09:23:33 -0500",
+     "blurb": "This episode covers from Chapter 3 through Chapter 4. Mitzrayim, The ultimate good life.",
+     "first_seen": "2026-12-16T15:24:18+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "e229386f-e7d0-4306-be16-c6771e966c2d",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 2",
+     "url": "https://share.transistor.fm/s/949b0fd6",
+     "date": "Wed, 16 Dec 2026 09:23:33 -0500",
+     "blurb": "This episode covers from Chapter 3 through Chapter 4. Mitzrayim, The ultimate good life.",
+     "first_seen": "2026-12-16T15:24:18+00:00"
+    },
     {
      "id": "1013d440-fbcc-49d9-92d4-708043ec02e0",
      "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 1",
@@ -3660,8 +3711,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 391,
-   "last_success_at": "2026-12-16T13:07:22+00:00"
+   "total": 392,
+   "last_success_at": "2026-12-16T15:24:18+00:00"
   },
   {
    "id": "wellsprings",
@@ -3675,7 +3726,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:24+00:00",
+   "checked_at": "2026-12-16T15:24:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3721,7 +3772,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-16T13:07:24+00:00"
+   "last_success_at": "2026-12-16T15:24:20+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3735,7 +3786,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:24+00:00",
+   "checked_at": "2026-12-16T15:24:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4189,7 +4240,7 @@
     }
    ],
    "total": 1455,
-   "last_success_at": "2026-12-16T13:07:24+00:00"
+   "last_success_at": "2026-12-16T15:24:21+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4203,7 +4254,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:30+00:00",
+   "checked_at": "2026-12-16T15:24:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4216,7 +4267,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-16T13:07:30+00:00"
+   "last_success_at": "2026-12-16T15:24:27+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4230,7 +4281,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:31+00:00",
+   "checked_at": "2026-12-16T15:24:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4257,7 +4308,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-16T13:07:31+00:00"
+   "last_success_at": "2026-12-16T15:24:27+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4270,7 +4321,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:32+00:00",
+   "checked_at": "2026-12-16T15:24:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4287,7 +4338,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:32+00:00",
+   "checked_at": "2026-12-16T15:24:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4304,7 +4355,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:32+00:00",
+   "checked_at": "2026-12-16T15:24:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4331,7 +4382,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-16T13:07:32+00:00"
+   "last_success_at": "2026-12-16T15:24:29+00:00"
   },
   {
    "id": "lchaim",
@@ -4344,10 +4395,25 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:33+00:00",
+   "checked_at": "2026-12-16T15:24:30+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "41730",
+     "title": "Vayigash · 5787 · A weekly Lubavitch publication with Rebbe teachings, articles on Jewish life and Torah portion commentary.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797429072510_3n7uu_lchaim_1953.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-16T15:24:30+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "41730",
+     "title": "Vayigash · 5787 · A weekly Lubavitch publication with Rebbe teachings, articles on Jewish life and Torah portion commentary.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797429072510_3n7uu_lchaim_1953.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-16T15:24:30+00:00"
+    },
     {
      "id": "41041",
      "title": "Mikeitz · 5787 · A weekly Chabad-Lubavitch publication with Torah teachings, articles and features.",
@@ -4441,7 +4507,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:07:33+00:00"
+   "last_success_at": "2026-12-16T15:24:30+00:00"
   },
   {
    "id": "one_point",
@@ -4454,7 +4520,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:35+00:00",
+   "checked_at": "2026-12-16T15:24:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4495,7 +4561,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:07:35+00:00"
+   "last_success_at": "2026-12-16T15:24:31+00:00"
   },
   {
    "id": "derher",
@@ -4508,7 +4574,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:36+00:00",
+   "checked_at": "2026-12-16T15:24:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4525,7 +4591,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:36+00:00",
+   "checked_at": "2026-12-16T15:24:33+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4542,7 +4608,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:36+00:00",
+   "checked_at": "2026-12-16T15:24:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4653,7 +4719,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-16T13:07:36+00:00"
+   "last_success_at": "2026-12-16T15:24:33+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4666,7 +4732,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:38+00:00",
+   "checked_at": "2026-12-16T15:24:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4683,26 +4749,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:38+00:00",
+   "checked_at": "2026-12-16T15:24:35+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.chabad.org/article.asp?aid=7743918",
-     "title": "Jewish News: Celebrating Festival of Jewish Books, All Chabad Chassidic Works Available in Print for the First Time By Tzali Reicher",
-     "url": "https://www.chabad.org/article.asp?aid=7743918",
-     "date": "Sat, 12 Dec 2026 12:00:00 EST",
-     "blurb": "",
-     "first_seen": "2026-12-16T13:07:38+00:00"
-    },
-    {
-     "id": "https://www.chabad.org/article.asp?aid=7739615",
-     "title": "Jewish News: Chabad.org Books Spread Rebbe’s Teachings in 8 Languages By Faygie Levy Holt",
-     "url": "https://www.chabad.org/article.asp?aid=7739615",
-     "date": "Sat, 12 Dec 2026 12:00:00 EST",
-     "blurb": "",
-     "first_seen": "2026-12-16T13:07:38+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.chabad.org/article.asp?aid=7743918",
@@ -4778,7 +4827,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-16T13:07:38+00:00"
+   "last_success_at": "2026-12-16T15:24:35+00:00"
   },
   {
    "id": "anash",
@@ -4791,19 +4840,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:39+00:00",
+   "checked_at": "2026-12-16T15:24:36+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://anash.org/?p=1147404",
-     "title": "Even at 50% Off, Seforim Are Not Affordable",
-     "url": "https://anash.org/even-at-50-off-seforim-are-not-affordable/",
-     "date": "Wed, 16 Dec 2026 00:50:00 +0000",
-     "blurb": "“A 50% discount may sound generous on paper, but the reality is that many bochurim simply cannot afford to spend large amounts of money on seforim.”",
-     "first_seen": "2026-12-16T13:07:39+00:00"
+     "id": "https://anash.org/?p=1148265",
+     "title": "Rare Seforim on Display at Hei Teves Exhibit in Montreal",
+     "url": "https://anash.org/rare-seforim-on-display-at-hei-teves-exhibit-in-montreal/",
+     "date": "Wed, 16 Dec 2026 14:04:00 +0000",
+     "blurb": "A handwritten copy of the Tzemach Tzedek’s Derech Mitzvosecha penned in Lubavitch and landmark editions of Tanya were among the rare seforim on display at Montreal Mesivta in honor of Hei Teves.",
+     "first_seen": "2026-12-16T15:24:36+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1148265",
+     "title": "Rare Seforim on Display at Hei Teves Exhibit in Montreal",
+     "url": "https://anash.org/rare-seforim-on-display-at-hei-teves-exhibit-in-montreal/",
+     "date": "Wed, 16 Dec 2026 14:04:00 +0000",
+     "blurb": "A handwritten copy of the Tzemach Tzedek’s Derech Mitzvosecha penned in Lubavitch and landmark editions of Tanya were among the rare seforim on display at Montreal Mesivta in honor of Hei Teves.",
+     "first_seen": "2026-12-16T15:24:36+00:00"
+    },
     {
      "id": "https://anash.org/?p=1147404",
      "title": "Even at 50% Off, Seforim Are Not Affordable",
@@ -5782,7 +5839,7 @@
     }
    ],
    "total": 11,
-   "last_success_at": "2026-12-16T13:07:39+00:00"
+   "last_success_at": "2026-12-16T15:24:36+00:00"
   },
   {
    "id": "collive",
@@ -5795,7 +5852,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:41+00:00",
+   "checked_at": "2026-12-16T15:24:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5812,7 +5869,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:41+00:00",
+   "checked_at": "2026-12-16T15:24:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5829,17 +5886,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:41+00:00",
+   "checked_at": "2026-12-16T15:24:37+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.hageula.com/news/press/28405.htm",
-     "title": "אוצר של אגרות והגהות יומנים ותמונות בפרסום ראשון: תשורה וישנפסקי להורדה",
-     "url": "https://www.hageula.com/news/press/28405.htm",
-     "date": "",
-     "first_seen": "2026-12-16T13:07:41+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.hageula.com/news/press/28405.htm",
@@ -5948,7 +5997,7 @@
     }
    ],
    "total": 16,
-   "last_success_at": "2026-12-16T13:07:41+00:00"
+   "last_success_at": "2026-12-16T15:24:37+00:00"
   },
   {
    "id": "abc770",
@@ -5961,7 +6010,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:43+00:00",
+   "checked_at": "2026-12-16T15:24:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6007,7 +6056,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-16T13:07:43+00:00"
+   "last_success_at": "2026-12-16T15:24:39+00:00"
   },
   {
    "id": "kehot",
@@ -6020,7 +6069,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-16T13:07:45+00:00",
+   "checked_at": "2026-12-16T15:24:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7186,7 +7235,7 @@
     }
    ],
    "total": 204,
-   "last_success_at": "2026-12-16T13:07:45+00:00"
+   "last_success_at": "2026-12-16T15:24:42+00:00"
   }
  ],
  "browser_checks": {
