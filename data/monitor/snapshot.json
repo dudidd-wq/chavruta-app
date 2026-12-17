@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:58:51+00:00",
+ "generated_at": "2026-12-17T13:07:44+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:31+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-17T10:57:40+00:00"
+   "last_success_at": "2026-12-17T13:06:31+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:32+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:40+00:00",
+   "checked_at": "2026-12-17T13:06:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-17T10:57:40+00:00"
+   "last_success_at": "2026-12-17T13:06:32+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:41+00:00",
+   "checked_at": "2026-12-17T13:06:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-17T10:57:41+00:00"
+   "last_success_at": "2026-12-17T13:06:33+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:43+00:00",
+   "checked_at": "2026-12-17T13:06:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:57:43+00:00"
+   "last_success_at": "2026-12-17T13:06:34+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,10 +246,34 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:44+00:00",
+   "checked_at": "2026-12-17T13:06:36+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10200",
+     "title": "התוועדות ה’ טבת תשפ”ז – הרב ישראל שמעון קלמנסון",
+     "url": "https://heichalmenachemmonsey.org/5_teves_5787/",
+     "date": "Wed, 16 Dec 2026 04:30:32 +0000",
+     "blurb": "לכבוד “דידן נצח” – ארבעים שנה – תשמ”ז-תשפ”ז יום בו יצא הפס”ד באופן גלוי לעיני כל העמים (בבית משפט הפדרלי) בנוגע לספרי וכתבי רבותינו נשיאינו שבספריית ליובאוויטש",
+     "first_seen": "2026-12-17T13:06:36+00:00"
+    },
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10203",
+     "title": "התוועדות זאת חנוכה תשפ”ז – הרב שמואל פעווזנער",
+     "url": "https://heichalmenachemmonsey.org/zos_chanuka_5787/",
+     "date": "Fri, 11 Dec 2026 04:30:28 +0000",
+     "blurb": ""
+    }
+   ],
    "latest": [
+    {
+     "id": "https://heichalmenachemmonsey.org/?p=10200",
+     "title": "התוועדות ה’ טבת תשפ”ז – הרב ישראל שמעון קלמנסון",
+     "url": "https://heichalmenachemmonsey.org/5_teves_5787/",
+     "date": "Wed, 16 Dec 2026 04:30:32 +0000",
+     "blurb": "לכבוד “דידן נצח” – ארבעים שנה – תשמ”ז-תשפ”ז יום בו יצא הפס”ד באופן גלוי לעיני כל העמים (בבית משפט הפדרלי) בנוגע לספרי וכתבי רבותינו נשיאינו שבספריית ליובאוויטש",
+     "first_seen": "2026-12-17T13:06:36+00:00"
+    },
     {
      "id": "https://heichalmenachemmonsey.org/?p=9269",
      "title": "המשך בשעה שהקדימו תער”ב חלק ג [מאמרים נז-צג] – הרב לימא וילהעלם (מתעדכן)",
@@ -372,7 +396,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:57:44+00:00"
+   "last_success_at": "2026-12-17T13:06:36+00:00"
   },
   {
    "id": "hiskashrus",
@@ -386,7 +410,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:46+00:00",
+   "checked_at": "2026-12-17T13:06:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -476,7 +500,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:57:46+00:00"
+   "last_success_at": "2026-12-17T13:06:38+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -490,26 +514,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:47+00:00",
+   "checked_at": "2026-12-17T13:06:40+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "a8dbaf40-a1cf-4b01-8bf4-9bf25bb62afb",
-     "title": "מאמר ד\"ה ויגש אליו תשל\"ו",
-     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
-     "date": "Wed, 16 Dec 2026 04:00:00 -0500",
-     "blurb": "רקע למאמרי ה׳ טבת. הגשת יהודה ליוסף, סמיכת גאולה לתפילה.",
-     "first_seen": "2026-12-17T10:57:47+00:00"
-    },
-    {
-     "id": "8396b1f0-cafb-454a-a7fe-cf7d090a5cce",
-     "title": "מאמר ד\"ה ואל מי תדמיוני תרס\"ה - חלק א",
-     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
-     "date": "Wed, 16 Dec 2026 04:00:00 -0500",
-     "blurb": "ביאור המשך העניינים, התחדשות בין רצון לשכל ובין שכל למדות ﻿",
-     "first_seen": "2026-12-17T10:57:47+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "a8dbaf40-a1cf-4b01-8bf4-9bf25bb62afb",
@@ -761,7 +768,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-17T10:57:47+00:00"
+   "last_success_at": "2026-12-17T13:06:40+00:00"
   },
   {
    "id": "chabadzoom",
@@ -775,7 +782,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:50+00:00",
+   "checked_at": "2026-12-17T13:06:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1012,7 +1019,7 @@
     }
    ],
    "total": 570,
-   "last_success_at": "2026-12-17T10:57:50+00:00"
+   "last_success_at": "2026-12-17T13:06:41+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1026,7 +1033,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:51+00:00",
+   "checked_at": "2026-12-17T13:06:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1034,12 +1041,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-15",
+     "date": "2026-12-11",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-17T10:57:51+00:00"
+   "last_success_at": "2026-12-17T13:06:44+00:00"
   },
   {
    "id": "avita",
@@ -1053,7 +1060,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:53+00:00",
+   "checked_at": "2026-12-17T13:06:46+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1071,7 +1078,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:53+00:00",
+   "checked_at": "2026-12-17T13:06:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1093,7 +1100,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T10:57:53+00:00"
+   "last_success_at": "2026-12-17T13:06:46+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1107,7 +1114,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:55+00:00",
+   "checked_at": "2026-12-17T13:06:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1329,7 +1336,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:57:55+00:00"
+   "last_success_at": "2026-12-17T13:06:48+00:00"
   },
   {
    "id": "soulwords",
@@ -1343,7 +1350,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:56+00:00",
+   "checked_at": "2026-12-17T13:06:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1413,7 +1420,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-17T10:57:56+00:00"
+   "last_success_at": "2026-12-17T13:06:49+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1427,7 +1434,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:57+00:00",
+   "checked_at": "2026-12-17T13:06:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1594,7 +1601,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-17T10:57:57+00:00"
+   "last_success_at": "2026-12-17T13:06:51+00:00"
   },
   {
    "id": "pls",
@@ -1608,18 +1615,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:57:59+00:00",
+   "checked_at": "2026-12-17T13:06:52+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "6ae9d1be-f5a4-41d6-84c6-6db54f22f2f8",
-     "title": "Chelek 30, Chanukah 2 - Rabbi Yaakov Moshe Wolberg",
-     "url": "https://sichaindepth.captivate.fm",
-     "date": "Wed, 16 Dec 2026 10:45:00 -0500",
-     "blurb": "Chelek 30, Chanukah 2 - Rabbi Yaakov Moshe Wolberg",
-     "first_seen": "2026-12-17T10:57:59+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "6ae9d1be-f5a4-41d6-84c6-6db54f22f2f8",
@@ -1855,7 +1853,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-17T10:57:59+00:00"
+   "last_success_at": "2026-12-17T13:06:52+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1869,7 +1867,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:00+00:00",
+   "checked_at": "2026-12-17T13:06:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1903,7 +1901,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T10:58:00+00:00"
+   "last_success_at": "2026-12-17T13:06:54+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1917,7 +1915,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:01+00:00",
+   "checked_at": "2026-12-17T13:06:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2014,7 +2012,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-17T10:58:01+00:00"
+   "last_success_at": "2026-12-17T13:06:55+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2028,18 +2026,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:03+00:00",
+   "checked_at": "2026-12-17T13:06:56+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.theyeshiva.net/item/10065",
-     "title": "Maybe G-d Doesn't Hate You - Maamar Yafeh Sha'ah Achas #14",
-     "url": "https://www.theyeshiva.net/item/10065",
-     "date": "Wed, 16 Dec 2026 08:00:00 -0500",
-     "blurb": "Hashem Will Never Take Revenge On You This is the fourteenth class in a series of classes on the Maamar (discourse) Yafeh Shaha Achas ( מאמר יפה שעה אחת ) by the Miteler Rebbe, published in Maamarei Admur Haemtzarei ( מאמרי אדמו\"ר האמצעי קונטריסים ). The class was presented by Rabbi YY Jacobson on Wednesday, Parshas Vayigash, 6 Teves, 5787, December 16, 2026. View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10065",
-     "first_seen": "2026-12-17T10:58:03+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.theyeshiva.net/item/10065",
@@ -2387,7 +2376,7 @@
     }
    ],
    "total": 1581,
-   "last_success_at": "2026-12-17T10:58:03+00:00"
+   "last_success_at": "2026-12-17T13:06:56+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2401,7 +2390,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:06+00:00",
+   "checked_at": "2026-12-17T13:06:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2999,7 +2988,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-17T10:58:06+00:00"
+   "last_success_at": "2026-12-17T13:06:59+00:00"
   },
   {
    "id": "neirot",
@@ -3013,7 +3002,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:06+00:00",
+   "checked_at": "2026-12-17T13:06:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3075,7 +3064,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:58:06+00:00"
+   "last_success_at": "2026-12-17T13:06:59+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3089,7 +3078,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:08+00:00",
+   "checked_at": "2026-12-17T13:07:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3199,7 +3188,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-17T10:58:08+00:00"
+   "last_success_at": "2026-12-17T13:07:02+00:00"
   },
   {
    "id": "melukat",
@@ -3213,7 +3202,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:10+00:00",
+   "checked_at": "2026-12-17T13:07:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3275,7 +3264,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-17T10:58:10+00:00"
+   "last_success_at": "2026-12-17T13:07:03+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3289,7 +3278,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:11+00:00",
+   "checked_at": "2026-12-17T13:07:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3751,7 +3740,7 @@
     }
    ],
    "total": 392,
-   "last_success_at": "2026-12-17T10:58:11+00:00"
+   "last_success_at": "2026-12-17T13:07:04+00:00"
   },
   {
    "id": "wellsprings",
@@ -3765,7 +3754,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:13+00:00",
+   "checked_at": "2026-12-17T13:07:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3811,7 +3800,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-17T10:58:13+00:00"
+   "last_success_at": "2026-12-17T13:07:05+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3825,18 +3814,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:13+00:00",
+   "checked_at": "2026-12-17T13:07:06+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.17",
-     "title": "יום ה' פ' ויגש, ז' טבת, ה'תשפ\"ז",
-     "url": "",
-     "date": "Thu, 17 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן 1) יש לעורר עוה\"פ על מה שדובר לאחרונה למנות \"משפיע\" בכל מקום ובכל חוג, ביהכנ\"ס או קבוצה – כפי שיחליטו בכל מקום (ועכ\"פ בתור נסיון ). וזה צ\"ל הן ברצון המשפיע והן ברצון הציבור, ו\"הקב\"ה עוזרו\" שיצליחו. ולהודיע לכאן עד יו\"ד שבט הבעל\"ט את שמות המשפיעים. 2) כל אלו שניתן להם הכשרון להשפיע בסביבתם עליהם לנצלו לשם שמים. וזהו א' הטעמים שלאחרונה חידשו את המנהג שבכל מקום יהי' משפיע לאנשים ומשפיעה לנשים, ובכ\"מ כבר עשו זאת ובכ\"מ צריך עוד זירוז וכו'. מכיון שיסוד כל התורה הוא \"ואהבת לרעך כמוך\", הרי מובן שהמשפיע והמשפיעה במיוחד צ\"ל חדורים באהבת ישראל. ולכן ידפיסו הוצאה מיוחדת של \"קונטרס אהבת ישראל\" ויחלקו אותו עם חתימה מיוחדת לכל אלו שכבר נתמנו למשפיעים ומשפיעות (וכמדובר כמ\"פ שכל הענינים בתורה שצריכים ללמוד כדי להגיע לאהבת ויראת ה' ואמונה בה' וכד', ובפרט כפי שנתבארו בתורת החסידות, מחוייבות בזה גם נשים ובנות). ולכן, למען הסדר, שכל אלו שנתמנו להיות משפיע/משפיעה ע\"י קהל, לפחות ג' אנשים/נשים, ימסרו שמותם וכתובתם למזכירות וישלחו להם את הקונטרס. ויה\"ר שההוספה ב\"כולנו כאחד\" יוסיף ב\"ברכנו אבינו\". 1) משיחת אור ליום ה', ר\"ח שבט ה'תשל\"ז 2) משיחת אור ליום ועש\"ק פ' ויק\"פ, כ\"ח אדר ה'תשל\"ז ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=17-12-2026 Synopsis (1) As discussed lately, a mashpia should be appointed in every place, community, shul, or group etc., to be chosen locally (at least on a trial basis ), by the agreement of both the mashpia and the community, and with Hashem’s help they will succeed. The names of the mashpi’im should be reported here by Yud Shevat. (2) Those ",
-     "first_seen": "2026-12-17T10:58:13+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.17",
@@ -4296,7 +4276,7 @@
     }
    ],
    "total": 1456,
-   "last_success_at": "2026-12-17T10:58:13+00:00"
+   "last_success_at": "2026-12-17T13:07:06+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4310,7 +4290,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:19+00:00",
+   "checked_at": "2026-12-17T13:07:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4323,7 +4303,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-17T10:58:19+00:00"
+   "last_success_at": "2026-12-17T13:07:10+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4337,7 +4317,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:20+00:00",
+   "checked_at": "2026-12-17T13:07:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4364,7 +4344,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-17T10:58:20+00:00"
+   "last_success_at": "2026-12-17T13:07:11+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4377,7 +4357,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:21+00:00",
+   "checked_at": "2026-12-17T13:07:12+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4394,7 +4374,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:21+00:00",
+   "checked_at": "2026-12-17T13:07:12+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4411,7 +4391,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:21+00:00",
+   "checked_at": "2026-12-17T13:07:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4438,7 +4418,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-17T10:58:21+00:00"
+   "last_success_at": "2026-12-17T13:07:12+00:00"
   },
   {
    "id": "lchaim",
@@ -4451,7 +4431,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:22+00:00",
+   "checked_at": "2026-12-17T13:07:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4555,7 +4535,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:58:22+00:00"
+   "last_success_at": "2026-12-17T13:07:13+00:00"
   },
   {
    "id": "one_point",
@@ -4568,7 +4548,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:23+00:00",
+   "checked_at": "2026-12-17T13:07:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4609,7 +4589,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:58:23+00:00"
+   "last_success_at": "2026-12-17T13:07:15+00:00"
   },
   {
    "id": "derher",
@@ -4622,7 +4602,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:24+00:00",
+   "checked_at": "2026-12-17T13:07:16+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4639,7 +4619,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:24+00:00",
+   "checked_at": "2026-12-17T13:07:16+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4656,7 +4636,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:24+00:00",
+   "checked_at": "2026-12-17T13:07:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4767,7 +4747,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T10:58:24+00:00"
+   "last_success_at": "2026-12-17T13:07:16+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4780,7 +4760,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:26+00:00",
+   "checked_at": "2026-12-17T13:07:18+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4797,7 +4777,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:26+00:00",
+   "checked_at": "2026-12-17T13:07:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4875,7 +4855,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T10:58:26+00:00"
+   "last_success_at": "2026-12-17T13:07:18+00:00"
   },
   {
    "id": "anash",
@@ -4888,50 +4868,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:27+00:00",
+   "checked_at": "2026-12-17T13:07:19+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1148843",
-     "title": "Inside Likkutei Sichos: What Makes the Rebbe’s Derech Halimud Unique?",
-     "url": "https://anash.org/inside-likkutei-sichos-what-makes-the-rebbes-derech-halimud-unique/",
-     "date": "Thu, 17 Dec 2026 01:43:00 +0000",
-     "blurb": "In a two-part series, Rabbi Binyomin Bitton explores how Likkutei Sichos came to be, the Rebbe’s personal involvement in its preparation, and what makes the Rebbe’s derech halimud so unique.",
-     "first_seen": "2026-12-17T10:58:27+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1147742",
-     "title": "What Are We Supposed to Do With All These Seforim?",
-     "url": "https://anash.org/what-are-we-supposed-to-do-with-all-these-seforim/",
-     "date": "Wed, 16 Dec 2026 21:54:00 +0000",
-     "blurb": "Now that Hei Teves is behind us and our bookshelves are a little fuller, what are we meant to do with all those seforim? Rabbi Chaim A. Chazan explores why the Rebbe went to such lengths to publish them and how one maamar can open the door to hundreds more.",
-     "first_seen": "2026-12-17T10:58:27+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1148565",
-     "title": "Thousands Celebrate 40 Years of Didan Notzach at 770 Farbrengen",
-     "url": "https://anash.org/thousands-celebrate-40-years-of-didan-notzach-at-770-farbrengen/",
-     "date": "Wed, 16 Dec 2026 20:48:43 +0000",
-     "blurb": "As tens of thousands of Chassidim worldwide celebrated 40 years of Didan Notzach, a massive crowd of Anash, shluchim and guests packed 770 for the central Hei Teves farbrengen.",
-     "first_seen": "2026-12-17T10:58:27+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1148432",
-     "title": "Rare Bichel From Mitteler Rebbe’s Time Arrives on Hei Teves",
-     "url": "https://anash.org/rare-bichel-from-mitteler-rebbes-lifetime-arrives-on-hei-teves/",
-     "date": "Wed, 16 Dec 2026 17:52:54 +0000",
-     "blurb": "A rare bichel containing several previously unpublished maamorim of the Alter Rebbe was presented to the Rebbe’s Library on Hei Teves by Rabbi Moshe Orenshtein and a group of 70 talmidim from Netanya.",
-     "first_seen": "2026-12-17T10:58:27+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=1148368",
-     "title": "Landmark Mesivta Shas and Major Seforim Sets",
-     "url": "https://anash.org/landmark-mesivta-shas-and-major-seforim-sets/",
-     "date": "Wed, 16 Dec 2026 17:35:19 +0000",
-     "blurb": "Hey Teves Book Fair: Celebrate Didan Notzach by expanding your Torah library with exceptional savings on Mesivta Shas, Rambam Hamevuar, Tur Shulchan Aruch, and other major seforim sets, with free delivery in Crown Heights, Brooklyn, and Lakewood.",
-     "first_seen": "2026-12-17T10:58:27+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1148843",
@@ -5959,7 +5898,7 @@
     }
    ],
    "total": 12,
-   "last_success_at": "2026-12-17T10:58:27+00:00"
+   "last_success_at": "2026-12-17T13:07:19+00:00"
   },
   {
    "id": "collive",
@@ -5972,7 +5911,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:29+00:00",
+   "checked_at": "2026-12-17T13:07:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5989,7 +5928,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:29+00:00",
+   "checked_at": "2026-12-17T13:07:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6006,7 +5945,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:29+00:00",
+   "checked_at": "2026-12-17T13:07:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6117,7 +6056,7 @@
     }
    ],
    "total": 16,
-   "last_success_at": "2026-12-17T10:58:29+00:00"
+   "last_success_at": "2026-12-17T13:07:20+00:00"
   },
   {
    "id": "abc770",
@@ -6130,7 +6069,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:30+00:00",
+   "checked_at": "2026-12-17T13:07:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6176,7 +6115,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T10:58:30+00:00"
+   "last_success_at": "2026-12-17T13:07:22+00:00"
   },
   {
    "id": "kehot",
@@ -6189,7 +6128,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T10:58:33+00:00",
+   "checked_at": "2026-12-17T13:07:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7355,7 +7294,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-17T10:58:33+00:00"
+   "last_success_at": "2026-12-17T13:07:25+00:00"
   }
  ],
  "browser_checks": {
