@@ -1,5 +1,22 @@
 {
  "series": {
+  "avodas-halevi": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.005,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0434,
+    "shortlines": 0.0236,
+    "sub": 0.0068,
+    "unk": 0.0271
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "2f584cb3c9"
+  },
   "benaos-deshe": {
    "metrics": {
     "badfin": 0.0022,
@@ -19,6 +36,23 @@
    ],
    "status": "fail",
    "v": "19dcd9a360"
+  },
+  "chana-ariel": {
+   "metrics": {
+    "badfin": 0.0001,
+    "badpages": 0.005,
+    "dup": 0.0,
+    "junk": 0.0,
+    "latin": 0.0,
+    "mojibake": 0.0,
+    "score": 0.0432,
+    "shortlines": 0.0358,
+    "sub": 0.0074,
+    "unk": 0.0257
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "46c2573f39"
   },
   "derech-mitzvotecha": {
    "metrics": {
@@ -1735,7 +1769,7 @@
     "latin": 0.0022,
     "mojibake": 0.0,
     "score": 0.0254,
-    "shortlines": 0.1964,
+    "shortlines": 0.1965,
     "sub": 0.0015,
     "unk": 0.0121
    },
