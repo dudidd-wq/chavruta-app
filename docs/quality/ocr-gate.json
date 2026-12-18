@@ -1709,6 +1709,23 @@
    "status": "pass",
    "v": "86358a1f7f"
   },
+  "torat-menachem-sk-5710-5717": {
+   "metrics": {
+    "badfin": 0.0004,
+    "badpages": 0.0,
+    "dup": 0.06,
+    "junk": 0.0002,
+    "latin": 0.0002,
+    "mojibake": 0.0,
+    "score": 0.015,
+    "shortlines": 0.2697,
+    "sub": 0.001,
+    "unk": 0.0112
+   },
+   "reasons": [],
+   "status": "pass",
+   "v": "4468ce2276"
+  },
   "torat-menachem-sk-5718-5729": {
    "metrics": {
     "badfin": 0.0005,
