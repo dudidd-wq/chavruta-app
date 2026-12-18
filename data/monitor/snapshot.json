@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:07:44+00:00",
+ "generated_at": "2026-12-18T10:33:56+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T13:06:31+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:31+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T13:06:31+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T13:06:31+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:31+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-17T13:06:31+00:00"
+   "last_success_at": "2026-12-18T10:32:23+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-17T13:06:32+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:32+00:00",
+   "checked_at": "2026-12-18T10:32:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-17T13:06:32+00:00"
+   "last_success_at": "2026-12-18T10:32:23+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:33+00:00",
+   "checked_at": "2026-12-18T10:32:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-17T13:06:33+00:00"
+   "last_success_at": "2026-12-18T10:32:24+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:34+00:00",
+   "checked_at": "2026-12-18T10:32:25+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -231,8 +231,8 @@
      "first_seen": "2026-10-20T07:59:30+00:00"
     }
    ],
-   "total": 10,
-   "last_success_at": "2026-12-17T13:06:34+00:00"
+   "total": 0,
+   "last_success_at": "2026-12-18T10:32:25+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,25 +246,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:36+00:00",
+   "checked_at": "2026-12-18T10:32:27+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10200",
-     "title": "התוועדות ה’ טבת תשפ”ז – הרב ישראל שמעון קלמנסון",
-     "url": "https://heichalmenachemmonsey.org/5_teves_5787/",
-     "date": "Wed, 16 Dec 2026 04:30:32 +0000",
-     "blurb": "לכבוד “דידן נצח” – ארבעים שנה – תשמ”ז-תשפ”ז יום בו יצא הפס”ד באופן גלוי לעיני כל העמים (בבית משפט הפדרלי) בנוגע לספרי וכתבי רבותינו נשיאינו שבספריית ליובאוויטש",
-     "first_seen": "2026-12-17T13:06:36+00:00"
-    },
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10203",
-     "title": "התוועדות זאת חנוכה תשפ”ז – הרב שמואל פעווזנער",
-     "url": "https://heichalmenachemmonsey.org/zos_chanuka_5787/",
-     "date": "Fri, 11 Dec 2026 04:30:28 +0000",
-     "blurb": ""
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://heichalmenachemmonsey.org/?p=10200",
@@ -396,7 +380,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:06:36+00:00"
+   "last_success_at": "2026-12-18T10:32:27+00:00"
   },
   {
    "id": "hiskashrus",
@@ -410,7 +394,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:38+00:00",
+   "checked_at": "2026-12-18T10:32:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -500,7 +484,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:06:38+00:00"
+   "last_success_at": "2026-12-18T10:32:29+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -514,7 +498,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:40+00:00",
+   "checked_at": "2026-12-18T10:32:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -768,7 +752,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-17T13:06:40+00:00"
+   "last_success_at": "2026-12-18T10:32:31+00:00"
   },
   {
    "id": "chabadzoom",
@@ -782,10 +766,39 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:41+00:00",
+   "checked_at": "2026-12-18T10:32:33+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "content:de779afa6750f15f",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chabadzoom.co.il/series",
+     "date": "",
+     "first_seen": "2026-12-18T10:32:33+00:00"
+    },
+    {
+     "id": "https://chabadzoom.co.il/workshop/%d7%99%d7%95%d7%a1%d7%a3-%d7%95%d7%99%d7%94%d7%95%d7%93%d7%94",
+     "title": "יוסף ויהודה",
+     "url": "https://chabadzoom.co.il/workshop/%d7%99%d7%95%d7%a1%d7%a3-%d7%95%d7%99%d7%94%d7%95%d7%93%d7%94",
+     "date": "",
+     "first_seen": "2026-12-18T10:32:33+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "content:de779afa6750f15f",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chabadzoom.co.il/series",
+     "date": "",
+     "first_seen": "2026-12-18T10:32:33+00:00"
+    },
+    {
+     "id": "https://chabadzoom.co.il/workshop/%d7%99%d7%95%d7%a1%d7%a3-%d7%95%d7%99%d7%94%d7%95%d7%93%d7%94",
+     "title": "יוסף ויהודה",
+     "url": "https://chabadzoom.co.il/workshop/%d7%99%d7%95%d7%a1%d7%a3-%d7%95%d7%99%d7%94%d7%95%d7%93%d7%94",
+     "date": "",
+     "first_seen": "2026-12-18T10:32:33+00:00"
+    },
     {
      "id": "content:fccdb5f96ad350d0",
      "title": "עדכון בתוכן הדף",
@@ -1018,8 +1031,8 @@
      "first_seen": "2026-10-18T04:51:41+00:00"
     }
    ],
-   "total": 570,
-   "last_success_at": "2026-12-17T13:06:41+00:00"
+   "total": 571,
+   "last_success_at": "2026-12-18T10:32:33+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1033,7 +1046,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:44+00:00",
+   "checked_at": "2026-12-18T10:32:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1041,12 +1054,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-11",
+     "date": "2026-12-15",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-17T13:06:44+00:00"
+   "last_success_at": "2026-12-18T10:32:35+00:00"
   },
   {
    "id": "avita",
@@ -1060,7 +1073,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:46+00:00",
+   "checked_at": "2026-12-18T10:32:37+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1078,7 +1091,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:46+00:00",
+   "checked_at": "2026-12-18T10:32:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1100,7 +1113,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T13:06:46+00:00"
+   "last_success_at": "2026-12-18T10:32:37+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1114,7 +1127,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:48+00:00",
+   "checked_at": "2026-12-18T10:32:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1336,7 +1349,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:06:48+00:00"
+   "last_success_at": "2026-12-18T10:32:39+00:00"
   },
   {
    "id": "soulwords",
@@ -1350,7 +1363,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:49+00:00",
+   "checked_at": "2026-12-18T10:32:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1420,7 +1433,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-17T13:06:49+00:00"
+   "last_success_at": "2026-12-18T10:32:40+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1434,7 +1447,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:51+00:00",
+   "checked_at": "2026-12-18T10:32:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1601,7 +1614,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-17T13:06:51+00:00"
+   "last_success_at": "2026-12-18T10:32:41+00:00"
   },
   {
    "id": "pls",
@@ -1615,7 +1628,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:52+00:00",
+   "checked_at": "2026-12-18T10:32:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1853,7 +1866,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-17T13:06:52+00:00"
+   "last_success_at": "2026-12-18T10:32:42+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1867,7 +1880,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:54+00:00",
+   "checked_at": "2026-12-18T10:32:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1901,7 +1914,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T13:06:54+00:00"
+   "last_success_at": "2026-12-18T10:32:43+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1915,7 +1928,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:55+00:00",
+   "checked_at": "2026-12-18T10:32:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2012,7 +2025,7 @@
     }
    ],
    "total": 124,
-   "last_success_at": "2026-12-17T13:06:55+00:00"
+   "last_success_at": "2026-12-18T10:32:45+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2026,16 +2039,33 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:56+00:00",
+   "checked_at": "2026-12-18T10:32:46+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10066",
+     "title": "The Crushing Pain That Leads Us Home - Thursday: Maamar Yafeh Sha'ah Achas #15",
+     "url": "https://www.theyeshiva.net/item/10066",
+     "date": "Thu, 17 Dec 2026 08:00:00 -0500",
+     "blurb": "Finding the Deepest Connection Beneath the Profound Struggles of Our Generation In this class, we explored two levels of both Gehennom and Gan Eden. At the first level, the soul’s core remains intact, but it has become entangled with experiences and energies that hijack its life. The fire of Gehennom is the moment of truth: a sudden disclosure of what our choices really were. The more intense the false passion and the deeper the betrayal of self, the more painful that recognition can be. It is not G-d taking revenge; it is the pain of seeing clearly what we have created. Even so, that pain can cleanse us. When we acknowledge what happened and let go of what has been weighing us down, the release itself becomes a taste of paradise. There is a deeper level, beyond even the soul’s experience of spiritual light and vitality. Light and spiritual energy are profound, but they are still an experience—something we receive and feel. The soul’s deepest longing is for the essence, for its Source, beyond anything the self can possess or describe. At that level, paradise is not more pleasure or even more spiritual experience; it is the self’s surrender and return to the Divine essence that was always present. The class connects this longing with the intense inner struggle of our generation: when a person feels crushed or emptied out, the response is not to conclude that life was a mistake, but to seek the essence beneath the pain and discover that the deepest self is bound up with Hashem.",
+     "first_seen": "2026-12-18T10:32:46+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10066",
+     "title": "The Crushing Pain That Leads Us Home - Thursday: Maamar Yafeh Sha'ah Achas #15",
+     "url": "https://www.theyeshiva.net/item/10066",
+     "date": "Thu, 17 Dec 2026 08:00:00 -0500",
+     "blurb": "Finding the Deepest Connection Beneath the Profound Struggles of Our Generation In this class, we explored two levels of both Gehennom and Gan Eden. At the first level, the soul’s core remains intact, but it has become entangled with experiences and energies that hijack its life. The fire of Gehennom is the moment of truth: a sudden disclosure of what our choices really were. The more intense the false passion and the deeper the betrayal of self, the more painful that recognition can be. It is not G-d taking revenge; it is the pain of seeing clearly what we have created. Even so, that pain can cleanse us. When we acknowledge what happened and let go of what has been weighing us down, the release itself becomes a taste of paradise. There is a deeper level, beyond even the soul’s experience of spiritual light and vitality. Light and spiritual energy are profound, but they are still an experience—something we receive and feel. The soul’s deepest longing is for the essence, for its Source, beyond anything the self can possess or describe. At that level, paradise is not more pleasure or even more spiritual experience; it is the self’s surrender and return to the Divine essence that was always present. The class connects this longing with the intense inner struggle of our generation: when a person feels crushed or emptied out, the response is not to conclude that life was a mistake, but to seek the essence beneath the pain and discover that the deepest self is bound up with Hashem.",
+     "first_seen": "2026-12-18T10:32:46+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10065",
      "title": "Maybe G-d Doesn't Hate You - Maamar Yafeh Sha'ah Achas #14",
      "url": "https://www.theyeshiva.net/item/10065",
      "date": "Wed, 16 Dec 2026 08:00:00 -0500",
-     "blurb": "Hashem Will Never Take Revenge On You This is the fourteenth class in a series of classes on the Maamar (discourse) Yafeh Shaha Achas ( מאמר יפה שעה אחת ) by the Miteler Rebbe, published in Maamarei Admur Haemtzarei ( מאמרי אדמו\"ר האמצעי קונטריסים ). The class was presented by Rabbi YY Jacobson on Wednesday, Parshas Vayigash, 6 Teves, 5787, December 16, 2026. View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10065",
+     "blurb": "G-d Is Not Taking Revenge; Your Soul Is Just Too Real to Live a Lie What are Gan Eden and Gehenom? We often imagine reward and punishment as the actions of a human king: please him, and he rewards you; anger him, and he takes revenge. But that picture does not capture our relationship with Hashem. The distance between Creator and creation is infinite, and Hashem is not an agitated ruler trying to get even. In the class’s Chassidic framing, paradise and hell are not arbitrary prizes or penalties imposed from outside. They are the full experience of what we have made of our lives. A mitzvah’s deepest reward is the mitzvah itself: the relationship with Hashem, the alignment with what is real, and the self-transcendence that comes with it. There is nothing greater to add to that—not a trophy, a fortune, or some separate pleasure. And the pain of sin is not revenge from above; it is the experience of having betrayed real connection for something false and temporary. Holiness is life rooted in real Divine energy. Klipah conceals that reality and makes everything seem interchangeable. Gan Eden and Gehenom reveal where our choices have led: toward connection with Source, or away from it. Your soul is so real, so pure, and so deeply connected to Hashem that it cannot make peace with falsehood. When we live in a way that betrays what is real in us, the soul rejects that betrayal. It may feel like pain, inner conflict, or a kind of spiritual nausea—as though the soul is vomiting somethi",
      "first_seen": "2026-12-17T10:58:03+00:00"
     },
     {
@@ -2375,8 +2405,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1581,
-   "last_success_at": "2026-12-17T13:06:56+00:00"
+   "total": 1582,
+   "last_success_at": "2026-12-18T10:32:46+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2390,10 +2420,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:59+00:00",
+   "checked_at": "2026-12-18T10:32:48+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:OgXrAqIwlcA",
+     "title": "Samach Vav Part 273: Infinite and finite energy are the roots of the natural and supernatural order",
+     "url": "https://www.youtube.com/watch?v=OgXrAqIwlcA",
+     "date": "2026-12-18T04:06:11+00:00",
+     "blurb": "Samach Vav p. 216-217: [End of discourse 19: Answer to the question asked at the beginning of the discourse:] The two tracks of Divine energy -- infinite and finite -- are the roots of the two ways that govern the universe: The natural and the supernatural order. Finite energy (the kav) sources the natural order of creation; because the kav resembles its luminary source (m'ayn ha'maor), which is ayn sof, nature is unwavering and consistent, expressing the koach ha'ayn sof. Infinite energy is the source of the supernatural order, which expresses ayn sof even more. Tishrei is the Rosh Hashana of the natural order. Nissan, the month of geulah, is the Rosh (Chadoshim) of the supernatural order.",
+     "first_seen": "2026-12-18T10:32:48+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:OgXrAqIwlcA",
+     "title": "Samach Vav Part 273: Infinite and finite energy are the roots of the natural and supernatural order",
+     "url": "https://www.youtube.com/watch?v=OgXrAqIwlcA",
+     "date": "2026-12-18T04:06:11+00:00",
+     "blurb": "Samach Vav p. 216-217: [End of discourse 19: Answer to the question asked at the beginning of the discourse:] The two tracks of Divine energy -- infinite and finite -- are the roots of the two ways that govern the universe: The natural and the supernatural order. Finite energy (the kav) sources the natural order of creation; because the kav resembles its luminary source (m'ayn ha'maor), which is ayn sof, nature is unwavering and consistent, expressing the koach ha'ayn sof. Infinite energy is the source of the supernatural order, which expresses ayn sof even more. Tishrei is the Rosh Hashana of the natural order. Nissan, the month of geulah, is the Rosh (Chadoshim) of the supernatural order.",
+     "first_seen": "2026-12-18T10:32:48+00:00"
+    },
     {
      "id": "yt:video:1eDu5GthG1Q",
      "title": "Samach Vav Part 272: A\"K and certainly Atzilus, compared to pre-tzimtzum ohr ein sof is yesh m'ayin",
@@ -2988,7 +3035,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-17T13:06:59+00:00"
+   "last_success_at": "2026-12-18T10:32:48+00:00"
   },
   {
    "id": "neirot",
@@ -3002,7 +3049,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:06:59+00:00",
+   "checked_at": "2026-12-18T10:32:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3064,7 +3111,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:06:59+00:00"
+   "last_success_at": "2026-12-18T10:32:48+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3078,7 +3125,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:02+00:00",
+   "checked_at": "2026-12-18T10:32:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3188,7 +3235,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-17T13:07:02+00:00"
+   "last_success_at": "2026-12-18T10:32:52+00:00"
   },
   {
    "id": "melukat",
@@ -3202,7 +3249,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:03+00:00",
+   "checked_at": "2026-12-18T10:32:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3264,7 +3311,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-17T13:07:03+00:00"
+   "last_success_at": "2026-12-18T10:32:53+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3278,10 +3325,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:04+00:00",
+   "checked_at": "2026-12-18T10:32:54+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "efbfd8e1-fda7-49ef-bf81-cdc8a910d021",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 3",
+     "url": "https://share.transistor.fm/s/5d6c1667",
+     "date": "Thu, 17 Dec 2026 11:22:41 -0500",
+     "blurb": "This episode covers from Chapter 5 through the end of the Maamar. Understanding 147 years of Yaakov in comparison of the 70 years of Dovid.",
+     "first_seen": "2026-12-18T10:32:54+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "efbfd8e1-fda7-49ef-bf81-cdc8a910d021",
+     "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 3",
+     "url": "https://share.transistor.fm/s/5d6c1667",
+     "date": "Thu, 17 Dec 2026 11:22:41 -0500",
+     "blurb": "This episode covers from Chapter 5 through the end of the Maamar. Understanding 147 years of Yaakov in comparison of the 70 years of Dovid.",
+     "first_seen": "2026-12-18T10:32:54+00:00"
+    },
     {
      "id": "e229386f-e7d0-4306-be16-c6771e966c2d",
      "title": "Shabbos Parshas VaYechi, Yud Alef Teves 5727, Toras Menachem, Vol. 48 – Episode 2",
@@ -3739,8 +3803,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 392,
-   "last_success_at": "2026-12-17T13:07:04+00:00"
+   "total": 393,
+   "last_success_at": "2026-12-18T10:32:54+00:00"
   },
   {
    "id": "wellsprings",
@@ -3754,7 +3818,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:05+00:00",
+   "checked_at": "2026-12-18T10:32:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3800,7 +3864,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-17T13:07:05+00:00"
+   "last_success_at": "2026-12-18T10:32:55+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3814,10 +3878,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:06+00:00",
+   "checked_at": "2026-12-18T10:32:56+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.18",
+     "title": "יום ועש\"ק פ' ויגש, ח' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 18 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן מהפסוק בתחילת פ' ויגש \" ויגש אליו יהודה \" לומדים שאסור להפסיק בין גאולה (יוסף) לתפלה (יהודה). ויה\"ר שיקויים בנו שלא יהא הפסק בין התפלה שהתפללנו עכשיו \"את צמח דוד עבדך מהרה תצמיח\" וכיו\"ב, לגאולה האמיתית והשלימה , וממשיכים תיכף ומיד למעמד ומצב דחיים נצחיים (פ' ויחי), שלא בערך יותר מקכ\"ז שנה של יעקב‏ – ‏ שכאו\"א , אנשים נשים וטף, של דורנו זה, דור האחרון של גלות ודור הראשון של גאולה , זוכה תיכף ומיד להמשיך את חייו בחיים נצחיים ! ועוד . משיחת זאת חנוכה ה'תשנ\"ב ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=18-12-2026 Synopsis From the verse (at the beginning of Parashas Vayigash), “ Yehudah approached him ,” we learn that there must be no interruption between the blessing for redemption (Yosef) and tefillah (Yehudah). Similarly, may it be Hashem’s will that there be no interruption between our tefillah just now (asking Hashem to “Cause the sprout of David Your servant to flourish speedily” etc.) and the true and complete Redemption . May we proceed immediately to a state of eternal life (Parashas Vayechi), infinitely beyond Yaakov’s 127 years, for every man, woman, and child of our generation – the last generation of exile and the first generation of Redemption . Excerpt from sichah of Zos Chanukah 5752 For a transcript in English of the Sicha: https://thedailysicha.com/?date=18-12-2026 לע”נ ר' יצחק ב\"ר שמעלקא ע\"ה רוס ליום היארצייט שלו ח' טבת . ת.נ.צ.ב.ה. נדבת בנו ר' יעקב לייב שמעלקא שי' רוס",
+     "first_seen": "2026-12-18T10:32:56+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.18",
+     "title": "יום ועש\"ק פ' ויגש, ח' טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 18 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן מהפסוק בתחילת פ' ויגש \" ויגש אליו יהודה \" לומדים שאסור להפסיק בין גאולה (יוסף) לתפלה (יהודה). ויה\"ר שיקויים בנו שלא יהא הפסק בין התפלה שהתפללנו עכשיו \"את צמח דוד עבדך מהרה תצמיח\" וכיו\"ב, לגאולה האמיתית והשלימה , וממשיכים תיכף ומיד למעמד ומצב דחיים נצחיים (פ' ויחי), שלא בערך יותר מקכ\"ז שנה של יעקב‏ – ‏ שכאו\"א , אנשים נשים וטף, של דורנו זה, דור האחרון של גלות ודור הראשון של גאולה , זוכה תיכף ומיד להמשיך את חייו בחיים נצחיים ! ועוד . משיחת זאת חנוכה ה'תשנ\"ב ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=18-12-2026 Synopsis From the verse (at the beginning of Parashas Vayigash), “ Yehudah approached him ,” we learn that there must be no interruption between the blessing for redemption (Yosef) and tefillah (Yehudah). Similarly, may it be Hashem’s will that there be no interruption between our tefillah just now (asking Hashem to “Cause the sprout of David Your servant to flourish speedily” etc.) and the true and complete Redemption . May we proceed immediately to a state of eternal life (Parashas Vayechi), infinitely beyond Yaakov’s 127 years, for every man, woman, and child of our generation – the last generation of exile and the first generation of Redemption . Excerpt from sichah of Zos Chanukah 5752 For a transcript in English of the Sicha: https://thedailysicha.com/?date=18-12-2026 לע”נ ר' יצחק ב\"ר שמעלקא ע\"ה רוס ליום היארצייט שלו ח' טבת . ת.נ.צ.ב.ה. נדבת בנו ר' יעקב לייב שמעלקא שי' רוס",
+     "first_seen": "2026-12-18T10:32:56+00:00"
+    },
     {
      "id": "2026.12.17",
      "title": "יום ה' פ' ויגש, ז' טבת, ה'תשפ\"ז",
@@ -4275,8 +4356,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1456,
-   "last_success_at": "2026-12-17T13:07:06+00:00"
+   "total": 1457,
+   "last_success_at": "2026-12-18T10:32:56+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4290,7 +4371,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:10+00:00",
+   "checked_at": "2026-12-18T10:33:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4302,8 +4383,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-12-17T13:07:10+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-18T10:33:01+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4317,7 +4398,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:11+00:00",
+   "checked_at": "2026-12-18T10:33:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4344,7 +4425,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-17T13:07:11+00:00"
+   "last_success_at": "2026-12-18T10:33:01+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4357,7 +4438,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:12+00:00",
+   "checked_at": "2026-12-18T10:33:03+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4374,7 +4455,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:12+00:00",
+   "checked_at": "2026-12-18T10:33:03+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4391,7 +4472,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:12+00:00",
+   "checked_at": "2026-12-18T10:33:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4418,7 +4499,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-17T13:07:12+00:00"
+   "last_success_at": "2026-12-18T10:33:03+00:00"
   },
   {
    "id": "lchaim",
@@ -4431,10 +4512,25 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:13+00:00",
+   "checked_at": "2026-12-18T10:33:04+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "41960",
+     "title": "Vayigash · 5787 · Weekly Chabad-Lubavitch publication with Torah teachings, stories, and community features.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797573210518_6dl84_lchaim_1953.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-18T10:33:04+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "41960",
+     "title": "Vayigash · 5787 · Weekly Chabad-Lubavitch publication with Torah teachings, stories, and community features.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1797573210518_6dl84_lchaim_1953.pdf",
+     "date": "2026-12-18T00:00:00.000Z",
+     "first_seen": "2026-12-18T10:33:04+00:00"
+    },
     {
      "id": "41730",
      "title": "Vayigash · 5787 · A weekly Lubavitch publication with Rebbe teachings, articles on Jewish life and Torah portion commentary.",
@@ -4535,7 +4631,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:07:13+00:00"
+   "last_success_at": "2026-12-18T10:33:04+00:00"
   },
   {
    "id": "one_point",
@@ -4548,7 +4644,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:15+00:00",
+   "checked_at": "2026-12-18T10:33:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4589,7 +4685,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:07:15+00:00"
+   "last_success_at": "2026-12-18T10:33:05+00:00"
   },
   {
    "id": "derher",
@@ -4602,7 +4698,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:16+00:00",
+   "checked_at": "2026-12-18T10:33:06+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4619,7 +4715,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:16+00:00",
+   "checked_at": "2026-12-18T10:33:06+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4636,10 +4732,39 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:16+00:00",
+   "checked_at": "2026-12-18T10:33:06+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://dvarmalchus.com/Download/095BEA12-859E-4BEF-BCE0-DC415DB963DF.pdf",
+     "title": "דבר מלכות · שמות תשפ״ז",
+     "url": "https://dvarmalchus.com/Download/095BEA12-859E-4BEF-BCE0-DC415DB963DF.pdf",
+     "date": "",
+     "first_seen": "2026-12-18T10:33:06+00:00"
+    },
+    {
+     "id": "https://dvarmalchus.com/Download/150FD130-0A1D-4F65-87DE-0BFF54A9C3F0.pdf",
+     "title": "דבר מלכות · וארא תשפ״ז",
+     "url": "https://dvarmalchus.com/Download/150FD130-0A1D-4F65-87DE-0BFF54A9C3F0.pdf",
+     "date": "",
+     "first_seen": "2026-12-18T10:33:06+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://dvarmalchus.com/Download/095BEA12-859E-4BEF-BCE0-DC415DB963DF.pdf",
+     "title": "דבר מלכות · שמות תשפ״ז",
+     "url": "https://dvarmalchus.com/Download/095BEA12-859E-4BEF-BCE0-DC415DB963DF.pdf",
+     "date": "",
+     "first_seen": "2026-12-18T10:33:06+00:00"
+    },
+    {
+     "id": "https://dvarmalchus.com/Download/150FD130-0A1D-4F65-87DE-0BFF54A9C3F0.pdf",
+     "title": "דבר מלכות · וארא תשפ״ז",
+     "url": "https://dvarmalchus.com/Download/150FD130-0A1D-4F65-87DE-0BFF54A9C3F0.pdf",
+     "date": "",
+     "first_seen": "2026-12-18T10:33:06+00:00"
+    },
     {
      "id": "https://dvarmalchus.com/Download/E3931BC8-9CC0-4EB1-B14B-62515953CC2A.pdf",
      "title": "דבר מלכות · ויחי תשפ״ז",
@@ -4746,8 +4871,8 @@
      "first_seen": "2026-10-18T04:52:19+00:00"
     }
    ],
-   "total": 2,
-   "last_success_at": "2026-12-17T13:07:16+00:00"
+   "total": 4,
+   "last_success_at": "2026-12-18T10:33:06+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4760,7 +4885,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:18+00:00",
+   "checked_at": "2026-12-18T10:33:08+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4777,7 +4902,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:18+00:00",
+   "checked_at": "2026-12-18T10:33:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4855,7 +4980,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-17T13:07:18+00:00"
+   "last_success_at": "2026-12-18T10:33:08+00:00"
   },
   {
    "id": "anash",
@@ -4868,10 +4993,27 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:19+00:00",
+   "checked_at": "2026-12-18T10:33:09+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1149083",
+     "title": "How the Rebbe Helped Bring 1,000 Nazis to Justice",
+     "url": "https://anash.org/how-the-rebbe-helped-bring-1000-nazis-to-justice/",
+     "date": "Thu, 17 Dec 2026 22:44:00 +0000",
+     "blurb": "After 20 years of hunting Nazis, Tuviah Friedman was ready to call it quits, but a 2:00 a.m. yechidus with the Rebbe kept him on the hunt for another 40 years, bringing some 1,000 more Nazis to justice.",
+     "first_seen": "2026-12-18T10:33:09+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1149083",
+     "title": "How the Rebbe Helped Bring 1,000 Nazis to Justice",
+     "url": "https://anash.org/how-the-rebbe-helped-bring-1000-nazis-to-justice/",
+     "date": "Thu, 17 Dec 2026 22:44:00 +0000",
+     "blurb": "After 20 years of hunting Nazis, Tuviah Friedman was ready to call it quits, but a 2:00 a.m. yechidus with the Rebbe kept him on the hunt for another 40 years, bringing some 1,000 more Nazis to justice.",
+     "first_seen": "2026-12-18T10:33:09+00:00"
+    },
     {
      "id": "https://anash.org/?p=1148843",
      "title": "Inside Likkutei Sichos: What Makes the Rebbe’s Derech Halimud Unique?",
@@ -4892,7 +5034,7 @@
      "id": "https://anash.org/?p=1148565",
      "title": "Thousands Celebrate 40 Years of Didan Notzach at 770 Farbrengen",
      "url": "https://anash.org/thousands-celebrate-40-years-of-didan-notzach-at-770-farbrengen/",
-     "date": "Wed, 16 Dec 2026 20:48:43 +0000",
+     "date": "Wed, 16 Dec 2026 18:11:43 +0000",
      "blurb": "As tens of thousands of Chassidim worldwide celebrated 40 years of Didan Notzach, a massive crowd of Anash, shluchim and guests packed 770 for the central Hei Teves farbrengen.",
      "first_seen": "2026-12-17T10:58:27+00:00"
     },
@@ -5897,8 +6039,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 12,
-   "last_success_at": "2026-12-17T13:07:19+00:00"
+   "total": 9,
+   "last_success_at": "2026-12-18T10:33:09+00:00"
   },
   {
    "id": "collive",
@@ -5911,7 +6053,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:20+00:00",
+   "checked_at": "2026-12-18T10:33:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5928,7 +6070,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:20+00:00",
+   "checked_at": "2026-12-18T10:33:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5945,8 +6087,8 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:20+00:00",
-   "status": "ok",
+   "checked_at": "2026-12-18T10:33:10+00:00",
+   "status": "error",
    "new": [],
    "latest": [
     {
@@ -6056,7 +6198,9 @@
     }
    ],
    "total": 16,
-   "last_success_at": "2026-12-17T13:07:20+00:00"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hageula.com', port=443): Max retries exceeded with url: /news/press (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hage",
+   "last_success_at": "2026-12-17T13:07:20+00:00",
+   "retained": true
   },
   {
    "id": "abc770",
@@ -6069,7 +6213,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:22+00:00",
+   "checked_at": "2026-12-18T10:33:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6115,7 +6259,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-17T13:07:22+00:00"
+   "last_success_at": "2026-12-18T10:33:36+00:00"
   },
   {
    "id": "kehot",
@@ -6128,7 +6272,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-17T13:07:25+00:00",
+   "checked_at": "2026-12-18T10:33:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7294,7 +7438,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-17T13:07:25+00:00"
+   "last_success_at": "2026-12-18T10:33:38+00:00"
   }
  ],
  "browser_checks": {
