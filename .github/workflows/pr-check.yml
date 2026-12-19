@@ -54,12 +54,16 @@ jobs:
           node --check data/content-counts.js
           node --check data/text/map.js
           node --check sw.js
+          for f in tts/*.js; do node --check "$f" || exit 1; done
 
       - name: Daily deep-link unit tests
         run: node tests/daily-anchors.test.js
 
       - name: Sources panel references adapter unit tests
         run: node tests/references-adapter.test.js
+
+      - name: Pro-TTS engine integration unit tests
+        run: node tests/pro-tts.test.mjs
 
       - name: Personalization styles smoke test (each style loads without JS errors)
         run: |
