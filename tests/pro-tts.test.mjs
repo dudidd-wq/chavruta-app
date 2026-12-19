@@ -8,6 +8,7 @@ import { guardSpeech, assertSafeIPA } from '../tts/pro-guard.js';
 import { prepareSpeechForTTS } from '../tts/divine-tts.js';
 import { textToIPA } from '../tts/g2p.js';
 import * as bridge from '../tts/chavruta-pro-bridge.js';
+import { splitFollowText, followPauseChunks, lettersOf } from '../tts/tts-live-hl.js';
 
 // 1. Voices: 4 natural Hebrew voices (2 male, 2 female)
 assert.deepEqual(
@@ -58,12 +59,40 @@ for (let i = Math.floor(sr * 0.25); i < Math.floor(sr * 0.75); i++) padded[i] = 
 const trimmed = trimSilence(padded, sr);
 assert.ok(trimmed.length < padded.length * 0.75 && trimmed.length > sr * 0.48, `trimSilence trims edges: ${trimmed.length}`);
 
-// 5. Bridge exports
+// 5. Bridge exports (engine + live highlight)
 assert.equal(bridge.PRO_VERSION, '1.0.261');
 assert.equal(typeof bridge.createProSpeaker, 'function');
 assert.equal(typeof bridge.installAndTest, 'function');
 assert.equal(typeof bridge.enableCOI, 'function');
 assert.equal(typeof bridge.disableCOI, 'function');
 assert.ok(bridge.ERR_HE['pro-not-installed'], 'Hebrew error strings present');
+for (const fn of ['prepareLiveBlock', 'showLiveChunk', 'clearLiveChunks', 'restoreLiveBlocks']) {
+  assert.equal(typeof bridge[fn], 'function', `bridge.${fn} exported`);
+}
+assert.equal(bridge.LIVE_HL_PREFIX, 'chv-hl-');
+
+// 6. Live highlight: display split into ~2-line chunks never drops or adds characters
+const para = 'והנה כתיב וידעת היום והשבות אל לבבך כי הוי׳ הוא האלקים בשמים ממעל ועל הארץ מתחת אין עוד. ' +
+  'וצריך להבין, וכי תעלה על דעתך שיש אלקים נשרה במים מתחת לארץ, שצריך להזהיר כל כך והשבות אל לבבך? ' +
+  'אך הענין הוא, דכתיב לעולם הוי׳ דברך נצב בשמים, ופירש הבעל שם טוב ז״ל, כי דברך שאמרת יהי רקיע בתוך המים, תיבות ואותיות אלו הן נצבות ועומדות לעולם בתוך רקיע השמים.';
+const parts = splitFollowText(para, 44);
+assert.ok(parts.length >= 4, `long paragraph splits into several follow chunks (${parts.length})`);
+assert.equal(parts.join(''), para, 'follow chunks concatenate back to the display text');
+assert.ok(parts.every(p => lettersOf(p) > 0), 'no letter-free follow chunk');
+assert.deepEqual(splitFollowText('כותרת קצרה', 44), ['כותרת קצרה'], 'short block stays one chunk');
+
+// 7. Live highlight: prepared speech is sliced onto the display chunks; concatenation unchanged
+const follow = parts.map((text, i) => ({ id: `chv-hl-1-${i}`, letters: lettersOf(text), text }));
+const pauseList = [{ c: para.slice(0, 120), gap: 0.3 }, { c: para.slice(120), gap: 0.5 }];
+const sliced = followPauseChunks(pauseList, follow);
+assert.equal(sliced.map(x => x.c).join(''), para, 'sliced speech concatenates to the prepared text');
+const ids = [...new Set(sliced.map(x => x.hl?.id))];
+assert.ok(ids.length >= 3 && ids.every(id => /^chv-hl-1-\d+$/.test(id)), `slices carry follow chunk ids (${ids.join(',')})`);
+const order = sliced.map(x => Number(x.hl.id.split('-').pop()));
+assert.ok(order.every((v, i) => i === 0 || v >= order[i - 1]), 'chunk ids advance in reading order');
+assert.ok(Math.abs(sliced.reduce((a, x) => a + (x.gap || 0), 0) - 0.8) < 1e-9, 'original pause gaps preserved');
+const single = followPauseChunks([{ c: 'כותרת קצרה', gap: 0 }], [{ id: 'chv-hl-2-0', letters: 9 }]);
+assert.equal(single.length, 1);
+assert.equal(single[0].hl?.id, 'chv-hl-2-0', 'single-chunk block maps to its own id');
 
 console.log('pro-tts.test.mjs: ALL PASS');

@@ -65,6 +65,9 @@ jobs:
       - name: Pro-TTS engine integration unit tests
         run: node tests/pro-tts.test.mjs
 
+      - name: Pro-TTS live highlight inside the paragraph (desktop, mobile, dark)
+        run: python tests/pro_tts_live_hl.py http://127.0.0.1:8765/
+
       - name: Personalization styles smoke test (each style loads without JS errors)
         run: |
           pip install --quiet playwright==1.48.0
