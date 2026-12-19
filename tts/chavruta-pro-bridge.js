@@ -18,6 +18,23 @@ import {
   terminateBlue,
   ProSpeaker,
 } from './pro-voice.js';
+import { prepareChavrutaSpeech } from './chavruta-speech.js';
+
+export { prepareChavrutaSpeech };
+
+// מילון ניקוד משלים של חברותא (נבנה מטקסטים מנוקדים של חברותא: תניא, תומר דבורה, קונטרס ומעין).
+// משמש רק למילים ש־voc-lex של קודי לא מכיר, ורק כשאין ניקוד במקור ואין Phonikud.
+let chvLexP = null;
+export function loadChavrutaNikud() {
+  chvLexP ??= fetch(new URL('./chavruta-nikud.json', import.meta.url)).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  return chvLexP;
+}
+export function mergeLex(lex, extra) {
+  if (!extra) return lex;
+  if (!lex) return { uni: { ...extra }, bi: {}, tri: {} };
+  const uni = { ...extra, ...(lex.uni || {}) };
+  return { ...lex, uni };
+}
 import { PHONIKUD_MODEL } from './pro-files.js';
 import { isLowMem, resetCrashes } from './pro-checks.js';
 import {
@@ -206,7 +223,7 @@ export async function createProSpeaker(blocks, cleanFn, opts = {}, callbacks = {
     err.code = ready.reason;
     throw err;
   }
-  const lex = await loadVoclex();
+  const lex = mergeLex(await loadVoclex(), await loadChavrutaNikud());
   const speaker = new ProSpeaker({
     onSegment: callbacks.onSegment,
     onState: callbacks.onState,
@@ -218,7 +235,7 @@ export async function createProSpeaker(blocks, cleanFn, opts = {}, callbacks = {
   const follows = live ? prepareLiveBlocks(blocks) : null;
   const segments = blocks.map((el, i) => {
     const f = follows ? follows[i] : null;
-    return { el, parts: [cleanFn(el, opts.emph !== false)], hls: f && f.length ? [f] : null };
+    return { el, parts: [prepareChavrutaSpeech(cleanFn(el, false))], hls: f && f.length ? [f] : null };
   });
   speaker.load(
     segments,

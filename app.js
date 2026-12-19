@@ -2915,11 +2915,18 @@ const Tts = (() => {
     if (emph) t = expandAbbr(t);
     return t;
   }
+  // מנוע pro-tts: לא מוחקים סוגריים מרובעים (בהם יש טקסט אמיתי ומראי מקומות) ולא מריצים את פתיחת הקיצורים הישנה,
+  // שמורידה גרשיים וגרש (ארז"ל ← ארזל, לעבו' ← לעבו). ההכנה נעשית ב־tts/chavruta-speech.js ואחריה ב־tts-prep של קודי.
+  function cleanPro(el) {
+    const c = el.cloneNode(true);
+    c.querySelectorAll(".pcopy,sup,button,svg,[aria-hidden='true'],.no-print,script,style").forEach(n => n.remove());
+    return c.textContent.replace(/https?:\/\/\S+/g, " ").replace(/\s+/g, " ").trim();
+  }
   function collect(art) {
     const sel = "h1,h2,h3,h4,p,li,blockquote,tr";
     const all = [...art.querySelectorAll(sel)];
     return all.filter(e => !e.closest(".no-print,[hidden],.ft-notes,.ft-pgmark") && (e.tagName === "TR" ? !e.querySelector("tr,p,li") : !e.querySelector(sel)))
-      .filter(e => clean(e, false).length > 1);
+      .filter(e => cleanPro(e).length > 1);
   }
   function chunks(t) {
     const parts = t.match(/[^.!?:;]+[.!?:;]*/g) || [t], out = [];
@@ -3246,7 +3253,7 @@ const Tts = (() => {
     try {
       const speaker = await bridge.createProSpeaker(
         st.blocks,
-        clean,
+        cleanPro,
         { rate: st.rate, proVoice: st.proVoice, emph: st.emph, title: document.title, liveHighlight: true },
         {
           onSegment: (si, frac, q) => {
