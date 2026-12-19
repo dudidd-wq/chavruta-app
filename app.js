@@ -2899,6 +2899,8 @@ const Tts = (() => {
     follow: lsGet("chv-tts-follow") !== "0",
     hl: lsGet("chv-tts-hl") !== "0",
     proSpeaker: null,
+    liveBridge: null,
+    liveId: null,
     proArt: null,
     proEmph: null,
     installing: false,
@@ -2933,14 +2935,30 @@ const Tts = (() => {
     const vs = SS.getVoices();
     return vs.find(v => v.voiceURI === st.voice) || vs.find(v => /^he|^iw/i.test(v.lang)) || null;
   }
-  function mark(i) {
+  function mark(i, chunk) {
     st.i = i;
     st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
     const b = st.blocks[i]; if (!b) return;
     if (st.hl) b.classList.add("tts-cur");
-    const r = b.getBoundingClientRect(), top = st.host ? st.host.getBoundingClientRect().bottom + 12 : 90, bottom = st.host ? 80 : 110;
-    if (st.follow && (r.top < top || r.bottom > innerHeight - bottom)) b.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    // live highlight: follow the ~2-line chunk being spoken when it exists, otherwise the whole block
+    const t = chunk && chunk.isConnected ? chunk : b;
+    const r = t.getBoundingClientRect(), top = st.host ? st.host.getBoundingClientRect().bottom + 12 : 90, bottom = st.host ? 80 : 110;
+    if (st.follow && (r.top < top || r.bottom > innerHeight - bottom)) t.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     refresh();
+  }
+  /** Live highlight inside the paragraph (pro engine only): show the chunk q.hl.id that is spoken now. */
+  function liveChunk(b, q, si) {
+    const br = st.liveBridge;
+    if (!br || st.engine !== "pro") return null;
+    const id = q?.hl?.id;
+    if (!st.hl || !id) { br.clearLiveChunks(); return null; }
+    st.liveId = id;
+    return br.showLiveChunk(id, st.blocks[si] || b);
+  }
+  function clearLive() {
+    st.liveId = null;
+    if (st.liveBridge) st.liveBridge.restoreLiveBlocks();
+    else document.querySelectorAll(".hl-now").forEach(n => n.classList.remove("hl-now"));
   }
   function speakBlockWeb() {
     if (!webSupported) { stop(); return; }
@@ -3196,11 +3214,13 @@ const Tts = (() => {
       setNote(null);
       refresh();
       st.proSpeaker.play();
+      if (st.liveId && st.hl) st.liveBridge?.showLiveChunk(st.liveId, st.blocks[st.i]);
       return;
     }
 
     const bridge = await loadBridge();
     if (my !== st.gen || !st.open) return;
+    if (bridge) st.liveBridge = bridge;
     if (!bridge) {
       if (webSupported) { st.engine = "web"; playWeb(st.i); }
       else setNote("מנוע ההקראה אינו זמין בדפדפן הזה.");
@@ -3217,6 +3237,7 @@ const Tts = (() => {
     }
 
     releaseProSpeaker();
+    clearLive();
     st.paused = false;
     st.playing = true;
     setNote("מכין הקראה…");
@@ -3226,12 +3247,12 @@ const Tts = (() => {
       const speaker = await bridge.createProSpeaker(
         st.blocks,
         clean,
-        { rate: st.rate, proVoice: st.proVoice, emph: st.emph, title: document.title },
+        { rate: st.rate, proVoice: st.proVoice, emph: st.emph, title: document.title, liveHighlight: true },
         {
-          onSegment: (si) => {
+          onSegment: (si, frac, q) => {
             if (my !== st.gen || !st.open) return;
             setNote(null);
-            mark(si);
+            mark(si, liveChunk(null, q, si));
           },
           onState: (s) => {
             if (my !== st.gen || !st.open) return;
@@ -3244,12 +3265,14 @@ const Tts = (() => {
             st.playing = false;
             st.paused = false;
             st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
+            clearLive();
             refresh();
           },
           onError: (code) => {
             if (my !== st.gen || !st.open) return;
             st.playing = false;
             st.paused = false;
+            clearLive();
             refresh();
             setNote(bridge.ERR_HE[code] || `ההקראה נעצרה (${code}).`);
           },
@@ -3276,6 +3299,7 @@ const Tts = (() => {
   function playWeb(from) {
     if (!webSupported) return;
     releaseProSpeaker();
+    clearLive();
     SS.cancel(); st.gen++;
     st.blocks = collect(st.art);
     st.i = from ?? (st.i < st.blocks.length && st.paused ? st.i : startIndex());
@@ -3302,6 +3326,7 @@ const Tts = (() => {
     if (webSupported) SS.cancel();
     st.gen++; st.playing = false; st.paused = false;
     st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
+    clearLive();
     setNote(null);
     refresh();
   }
@@ -3353,6 +3378,7 @@ const Tts = (() => {
           lsSet("chv-tts-engine", "web");
           lsSet("chv-tts-voice", st.voice);
           releaseProSpeaker();
+          clearLive();
           if (st.playing) play(st.i);
         }
       }
@@ -3410,7 +3436,7 @@ const Tts = (() => {
         h("button", { class: "tts-b", type: "button", "aria-label": "סגור", onclick: close }, "✕")),
       h("div", { class: "tts-row tts-row2" }, ui.sel, ui.em,
         // תצוגה צרה (מובייל): הדגשת הפסקה הנקראת וגלילה אחריה — ברירת המחדל זהה להתנהגות הקיימת (שתיהן פעילות).
-        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.hl || null, onchange: e => { st.hl = e.target.checked; lsSet("chv-tts-hl", st.hl ? "1" : "0"); if (!st.hl) st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur")); else if (st.playing) mark(st.i); } }), "הדגשת הפסקה") : null,
+        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.hl || null, onchange: e => { st.hl = e.target.checked; lsSet("chv-tts-hl", st.hl ? "1" : "0"); if (!st.hl) { st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur")); st.liveBridge?.clearLiveChunks(); } else if (st.liveId && st.engine === "pro") st.liveBridge?.showLiveChunk(st.liveId, st.blocks[st.i]); else if (st.playing) mark(st.i); } }), "הדגשת הפסקה") : null,
         compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.follow || null, onchange: e => { st.follow = e.target.checked; lsSet("chv-tts-follow", st.follow ? "1" : "0"); } }), "גלילה אוטומטית") : null),
       ui.note, ui.panel);
     if (compact) bar.classList.add("tts-compact");

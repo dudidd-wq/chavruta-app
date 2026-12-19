@@ -935,6 +935,13 @@ article.biur .edn::after { content: "ביאור"; font-size: var(--fs-body); }
 .tts-panel-foot { font-size: .76rem; color: var(--ink-3); }
 .tts-panel-foot a { color: var(--accent); }
 .tts-cur { background: var(--hl); border-radius: 3px; box-shadow: 0 0 0 .25rem var(--hl); }
+/* הדגשה חיה בתוך הפסקה (tts-live-hl): הקטע (~2 שורות) שנקרא עכשיו מודגש בתוך הפסקה; הפסקה עצמה נשארת ברקע עדין. */
+span.hl-chunk { border-radius: 3px; }
+.hl-now { background: var(--hl); border-radius: 3px; box-shadow: 0 0 0 .15rem var(--hl), inset 0 -2px 0 var(--accent); transition: background-color .15s ease; }
+.tts-cur:has(.hl-now) { background: color-mix(in srgb, var(--hl) 32%, transparent); box-shadow: 0 0 0 .25rem color-mix(in srgb, var(--hl) 32%, transparent); }
+mark.sh .hl-now, .hl-now mark.sh { box-shadow: inset 0 -2px 0 var(--accent); }
+@media (prefers-reduced-motion: reduce) { .hl-now { transition: none; } }
+@media print { .hl-now { background: none; box-shadow: none; } }
 body:has(.tts) { padding-bottom: 7rem; }
 .tts-open svg { width: 1rem; height: 1rem; }
 @media print { .tts { display: none; } }
