@@ -2822,12 +2822,16 @@ async function topicChips(d, art) {
 }
 
 
-/* הקראה קולית — Web Speech API של הדפדפן (בלי שרת). קוראים בלוק אחר בלוק, מקטעים קצרים (דפדפנים חותכים הקראה ארוכה),
-   מסמנים את הבלוק הנקרא וגוללים אליו. "הטעמה": פתיחת קיצורים ברורים, הפסקה אחרי כותרות ובין משפטים, גובה קול לכותרות.
-   הקול הוא קול העברית שבמכשיר; הגייה אשכנזית אינה נתמכת בדפדפן. */
+/* הקראה קולית — מנוע pro-tts החדש (BlueV3 v1.0.261, הקראה רציפה ללא פערים, 4 קולות עבריים טבעיים,
+   ניתוח טקסט וניקוד, שמירה על שם השם, וניקוד משופר אופציונלי Phonikud), עם גיבוי נקי ל-Web Speech API. */
 const Tts = (() => {
   const SS = window.speechSynthesis;
-  // פתיחת ראשי תיבות וקיצורים: מילון + קידומות (ו, ב, ה, ל, מ, כ, ש, ד) + תבניות (שנים, סעיף, חלק, פרק).
+  const webSupported = !!(SS && window.SpeechSynthesisUtterance);
+  const proBrowserSupported = typeof WebAssembly === "object" && typeof Worker === "function" &&
+    typeof caches === "object" && !!(window.AudioContext || window.webkitAudioContext) && typeof BigInt64Array === "function";
+  const supported = proBrowserSupported || webSupported;
+
+  // פתיחת ראשי תיבות וקיצורים חב״דיים: מילון + קידומות (ו, ב, ה, ל, מ, כ, ש, ד) + תבניות (שנים, סעיף, חלק, פרק).
   const D = {
     "אדמו״ר": "אדמור", "אדה״ז": "אדמור הזקן", "אדה״ר": "אדם הראשון", "הרש״ב": "הרבי רבי שלום דובער", "הריי״צ": "הרבי רבי יוסף יצחק",
     "הצ״צ": "הצמח צדק", "הבעש״ט": "הבעל שם טוב", "מהר״ש": "רבי שמואל", "רש״י": "רשי", "הקב״ה": "הקדוש ברוך הוא", "ע״י": "על ידי",
@@ -2846,13 +2850,12 @@ const Tts = (() => {
     "ע״ש": "על שם", "ע״ז": "על זה", "ע״ג": "על גבי", "בד״כ": "בדרך כלל", "בכ״מ": "בכל מקום", "וש״נ": "ושאר מקומות", "ועוד״": "ועוד",
   };
   const PRE = "ובהלמכשד";
-  const isGem = w => /^[א-ת]{1,3}$/.test(w);
   const gem = w => { let n = 0; const m = { א:1,ב:2,ג:3,ד:4,ה:5,ו:6,ז:7,ח:8,ט:9,י:10,כ:20,ך:20,ל:30,מ:40,ם:40,נ:50,ן:50,ס:60,ע:70,פ:80,ף:80,צ:90,ץ:90,ק:100,ר:200,ש:300,ת:400 }; for (const c of w) n += m[c] || 0; return n; };
   function expandToken(raw) {
     let t = raw.replace(/["]/g, "״").replace(/[']/g, "׳");
-    t = t.replace(/^[״׳]+/, "").replace(/[״]+$/, "");              // סימני ציטוט בקצוות
+    t = t.replace(/^[״׳]+/, "").replace(/[״]+$/, "");
     if (D[t]) return D[t];
-    for (let k = 1; k <= 2 && k < t.length; k++) {                    // קידומות
+    for (let k = 1; k <= 2 && k < t.length; k++) {
       const p = t.slice(0, k), r = t.slice(k);
       if ([...p].every(c => PRE.includes(c)) && D[r]) return p + D[r];
     }
@@ -2860,14 +2863,48 @@ const Tts = (() => {
     if ((m = t.match(/^ס״([א-ת]{1,2})$/))) return "סעיף " + gem(m[1]);
     if ((m = t.match(/^פ״([א-ת]{1,2})$/))) return "פרק " + gem(m[1]);
     if ((m = t.match(/^ח״([א-ת])$/)) && m[1] !== "ו" && m[1] !== "ע") return "חלק " + gem(m[1]);
-    if ((m = t.match(/^[הבמלכש]?׳?(ת[א-ת]{0,3}״[א-ת])$/))) return m[1].replace("״", "");   // שנים: תשל״ז → תשלז
-    if (/״/.test(t)) return t.replace(/״/g, "");                      // ראשי תיבות אחרים: בלי גרשיים, שיקרא כמילה
+    if ((m = t.match(/^[הבמלכש]?׳?(ת[א-ת]{0,3}״[א-ת])$/))) return m[1].replace("״", "");
+    if (/״/.test(t)) return t.replace(/״/g, "");
     if (/׳$/.test(t) && t.length > 2) return t.replace(/׳$/, "");
     return t;
   }
   function expandAbbr(text) { return text.replace(/[א-ת"״׳']+/g, w => /[א-ת]/.test(w) ? expandToken(w) : w); }
-  const st = { open: false, blocks: [], i: 0, playing: false, bar: null, art: null, rate: +(lsGet("chv-tts-rate") || 0.95), voice: lsGet("chv-tts-voice") || "", emph: lsGet("chv-tts-emph") !== "0", follow: lsGet("chv-tts-follow") !== "0", hl: lsGet("chv-tts-hl") !== "0", host: null, onClose: null, compact: false, gen: 0 };
-  const supported = !!(SS && window.SpeechSynthesisUtterance);
+
+  const PRO_VOICES_FALLBACK = [
+    { id: "daniel", gender: "male", name: "אליהו" },
+    { id: "jonathan", gender: "male", name: "שמעון" },
+    { id: "yael", gender: "female", name: "רחל" },
+    { id: "noa", gender: "female", name: "שרה" },
+  ];
+  const savedProVoice = () => {
+    const v = lsGet("pro-voice");
+    return PRO_VOICES_FALLBACK.some(x => x.id === v) ? v : "daniel";
+  };
+
+  let bridgeP = null;
+  function loadBridge() {
+    if (!proBrowserSupported) return Promise.resolve(null);
+    bridgeP ??= import("./tts/chavruta-pro-bridge.js").catch(() => { bridgeP = null; return null; });
+    return bridgeP;
+  }
+
+  const st = {
+    open: false, blocks: [], i: 0, playing: false, paused: false,
+    bar: null, art: null, host: null, onClose: null, compact: false, gen: 0,
+    rate: +(lsGet("chv-tts-rate") || 1.0),
+    engine: proBrowserSupported ? (lsGet("chv-tts-engine") === "web" ? "web" : "pro") : "web",
+    proVoice: savedProVoice(),
+    voice: lsGet("chv-tts-voice") || "",
+    emph: lsGet("chv-tts-emph") !== "0",
+    follow: lsGet("chv-tts-follow") !== "0",
+    hl: lsGet("chv-tts-hl") !== "0",
+    proSpeaker: null,
+    proArt: null,
+    proEmph: null,
+    installing: false,
+    installAbort: null,
+    panelOpen: false,
+  };
 
   function clean(el, emph) {
     const c = el.cloneNode(true);
@@ -2891,11 +2928,13 @@ const Tts = (() => {
     if (cur.trim()) out.push(cur);
     return out.flatMap(s => { const r = []; while (s.length > 230) { let k = s.lastIndexOf(" ", 200); if (k < 60) k = 200; r.push(s.slice(0, k)); s = s.slice(k); } r.push(s); return r; });
   }
-  function pickVoice() {
+  function pickWebVoice() {
+    if (!webSupported) return null;
     const vs = SS.getVoices();
     return vs.find(v => v.voiceURI === st.voice) || vs.find(v => /^he|^iw/i.test(v.lang)) || null;
   }
   function mark(i) {
+    st.i = i;
     st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
     const b = st.blocks[i]; if (!b) return;
     if (st.hl) b.classList.add("tts-cur");
@@ -2903,7 +2942,8 @@ const Tts = (() => {
     if (st.follow && (r.top < top || r.bottom > innerHeight - bottom)) b.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     refresh();
   }
-  function speakBlock() {
+  function speakBlockWeb() {
+    if (!webSupported) { stop(); return; }
     const my = ++st.gen;
     if (st.i >= st.blocks.length) { stop(); return; }
     const el = st.blocks[st.i], head = /^H[1-4]$/.test(el.tagName);
@@ -2912,9 +2952,9 @@ const Tts = (() => {
     let k = 0;
     const next = () => {
       if (my !== st.gen || !st.playing) return;
-      if (k >= parts.length) { st.i++; setTimeout(() => { if (my === st.gen && st.playing) speakBlock(); }, st.emph ? (head ? 450 : 250) : 0); return; }
+      if (k >= parts.length) { st.i++; setTimeout(() => { if (my === st.gen && st.playing) speakBlockWeb(); }, st.emph ? (head ? 450 : 250) : 0); return; }
       const u = new SpeechSynthesisUtterance(parts[k++]);
-      const v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "he-IL";
+      const v = pickWebVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "he-IL";
       u.rate = st.rate; u.pitch = st.emph && head ? 1.12 : 1;
       u.onend = next;
       u.onerror = e => { if (e.error === "interrupted" || e.error === "canceled") return; st.playing = false; refresh(); };
@@ -2926,62 +2966,465 @@ const Tts = (() => {
     const idx = st.blocks.findIndex(b => b.getBoundingClientRect().top >= 60);
     return idx < 0 ? 0 : idx;
   }
-  function play(from) {
-    if (!supported) return;
-    SS.cancel(); st.gen++;
-    st.blocks = collect(st.art);
-    st.i = from ?? (st.i < st.blocks.length && st.paused ? st.i : startIndex());
-    st.paused = false; st.playing = true; refresh(); speakBlock();
-  }
-  function pause() { SS.cancel(); st.gen++; st.playing = false; st.paused = true; refresh(); }
-  function stop() { if (supported) SS.cancel(); st.gen++; st.playing = false; st.paused = false; st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur")); refresh(); }
-  function skip(d) { if (!st.blocks.length) st.blocks = collect(st.art); st.i = clamp(st.i + d, 0, st.blocks.length - 1); play(st.i); }
 
   let ui = {};
+  function setNote(content) {
+    if (!ui.note) return;
+    ui.note.replaceChildren();
+    if (!content) { ui.note.hidden = true; return; }
+    if (typeof content === "string") ui.note.textContent = content;
+    else if (Array.isArray(content)) ui.note.append(...content.filter(Boolean));
+    else ui.note.append(content);
+    ui.note.hidden = false;
+  }
   function refresh() {
     if (!st.bar) return;
     ui.pp.textContent = st.playing ? "⏸" : "▶";
     ui.pp.setAttribute("aria-label", st.playing ? "השהה הקראה" : "הפעל הקראה");
     ui.pos.textContent = st.blocks.length ? `${Math.min(st.i + 1, st.blocks.length)} / ${st.blocks.length}` : "";
   }
+
+  function releaseProSpeaker() {
+    if (st.proSpeaker) {
+      try { st.proSpeaker.stop(true); } catch { /* ignore */ }
+      st.proSpeaker = null;
+      st.proArt = null;
+      st.proEmph = null;
+    }
+  }
+
+  function showProSetupBanner(reason, bridge) {
+    const mb = bridge ? bridge.formatMB(bridge.packBytes()) : "105 MB";
+    const fallbackBtn = webSupported ? h("button", {
+      class: "tts-act tts-act-sec", type: "button",
+      onclick: () => {
+        st.engine = "web";
+        lsSet("chv-tts-engine", "web");
+        syncSelectValue();
+        setNote(null);
+        play(st.i);
+      }
+    }, "קול דפדפן (גיבוי)") : null;
+
+    if (reason === "not-installed") {
+      setNote([
+        h("span", { class: "tts-msg" }, `מנוע ההקראה החדש (4 קולות עבריים טבעיים, ללא שליחת טקסט לשרת) — התקנה חד-פעמית (~${mb}).`),
+        h("span", { class: "tts-acts" },
+          h("button", { class: "tts-act", type: "button", onclick: () => startInstall(bridge) }, `התקן והפעל (~${mb})`),
+          fallbackBtn)
+      ]);
+      return;
+    }
+    if (reason === "no-selftest") {
+      setNote([
+        h("span", { class: "tts-msg" }, "מנוע ההקראה מותקן במכשיר — נדרשת בדיקת מהירות קצרה לפני ההפעלה."),
+        h("span", { class: "tts-acts" },
+          h("button", { class: "tts-act", type: "button", onclick: () => startInstall(bridge) }, "בדוק והפעל"),
+          fallbackBtn)
+      ]);
+      return;
+    }
+    const coiBtn = (reason === "slow" && bridge?.isChromium?.() && !window.crossOriginIsolated) ? h("button", {
+      class: "tts-act", type: "button",
+      onclick: () => bridge.enableCOI()
+    }, "הפעל האצה (COI)") : null;
+    const msg = reason === "slow"
+      ? "המכשיר איטי מדי למנוע ההקראה החדש במצב הנוכחי."
+      : reason === "crashes"
+        ? "מנוע ההקראה נתקע פעמיים במכשיר הזה ונעצר זמנית."
+        : "מנוע ההקראה החדש אינו נתמך בדפדפן הזה.";
+    setNote([
+      h("span", { class: "tts-msg" }, msg),
+      h("span", { class: "tts-acts" }, coiBtn, fallbackBtn)
+    ]);
+  }
+
+  async function startInstall(bridge) {
+    if (st.installing) return;
+    bridge = bridge || await loadBridge();
+    if (!bridge) { setNote("לא ניתן לטעון את מנוע ההקראה."); return; }
+    st.installing = true;
+    st.installAbort = new AbortController();
+    const prog = h("progress", { class: "tts-prog", max: "100", value: "0" });
+    const lbl = h("span", { class: "tts-msg" }, "מתחיל התקנת מנוע ההקראה…");
+    const cancelBtn = h("button", {
+      class: "tts-act tts-act-sec", type: "button",
+      onclick: () => st.installAbort?.abort()
+    }, "ביטול");
+    setNote([lbl, prog, cancelBtn]);
+    try {
+      const res = await bridge.installAndTest(p => {
+        if (p.phase === "download") {
+          const pct = p.total ? Math.round((p.done / p.total) * 100) : 0;
+          prog.value = pct;
+          lbl.textContent = `מוריד קובצי קול… ${pct}% (${bridge.formatMB(p.done)} / ${bridge.formatMB(p.total)})`;
+        } else if (p.phase === "test") {
+          prog.removeAttribute("value");
+          lbl.textContent = typeof p.step === "string" ? p.step : "בודק מהירות במכשיר…";
+        }
+      }, st.installAbort.signal);
+      st.installing = false;
+      st.installAbort = null;
+      if (res && res.ok) {
+        setNote("מנוע ההקראה מוכן!");
+        if (st.panelOpen) renderPanel();
+        if (st.open) play(st.i);
+      } else {
+        showProSetupBanner(res?.reason || "slow", bridge);
+        if (st.panelOpen) renderPanel();
+      }
+    } catch (err) {
+      st.installing = false;
+      st.installAbort = null;
+      if (err?.name === "AbortError") {
+        showProSetupBanner("not-installed", bridge);
+      } else if (err?.code === "quota") {
+        setNote("אין מספיק מקום אחסון פנוי במכשיר להתקנת מנוע ההקראה.");
+      } else {
+        setNote("ההתקנה נכשלה: " + (err?.message || "שגיאת רשת"));
+      }
+      if (st.panelOpen) renderPanel();
+    }
+  }
+
+  async function renderPanel() {
+    if (!ui.panel) return;
+    ui.panel.replaceChildren(h("div", { class: "tts-msg" }, "טוען מצב מנוע…"));
+    const bridge = await loadBridge();
+    if (!bridge) {
+      ui.panel.replaceChildren(h("div", { class: "tts-msg" }, "מנוע pro-tts אינו נתמך בדפדפן הזה (פועל בגיבוי Web Speech)."));
+      return;
+    }
+    const [status, ready, isCoi] = await Promise.all([bridge.proStatus(), bridge.proReady(), bridge.coiEnabled()]);
+    const stRes = bridge.selfTestResult();
+    const threads = bridge.threadsNow();
+    const rows = [];
+
+    const summary = ready.ok
+      ? `מנוע pro-tts v${bridge.PRO_VERSION} פעיל · ${threads} ${threads === 1 ? "תהליכון" : "תהליכונים"}${stRes?.rtf ? ` · RTF ${stRes.rtf}` : ""}`
+      : status.pack
+        ? "החבילה מותקנת — ממתין לבדיקת מהירות."
+        : `החבילה אינה מותקנת (~${bridge.formatMB(bridge.packBytes())}).`;
+    rows.push(h("div", { class: "tts-panel-row" },
+      h("span", { class: "tts-msg" }, summary),
+      h("span", { class: "tts-acts" },
+        !status.pack
+          ? h("button", { class: "tts-act", type: "button", onclick: () => startInstall(bridge) }, "התקן חבילה")
+          : h("button", { class: "tts-act tts-act-sec", type: "button", onclick: () => startInstall(bridge) }, "בדיקה מחדש"),
+        status.pack
+          ? h("button", {
+              class: "tts-act tts-act-sec", type: "button",
+              onclick: async () => {
+                releaseProSpeaker();
+                await bridge.removePro();
+                setNote("חבילת מנוע ההקראה הוסרה מהמכשיר.");
+                renderPanel();
+              }
+            }, "הסר חבילה")
+          : null)));
+
+    // Optional Phonikud (308 MB) on non-low-memory devices
+    if (status.pack && !bridge.isLowMem()) {
+      const phMb = bridge.formatMB(bridge.PHONIKUD_SIZE);
+      rows.push(h("div", { class: "tts-panel-row" },
+        h("span", { class: "tts-msg" }, status.phonikud ? `ניקוד משופר (Phonikud) מותקן (${phMb})` : `ניקוד משופר (Phonikud, אופציונלי · ${phMb})`),
+        h("span", { class: "tts-acts" },
+          status.phonikud
+            ? h("label", { class: "tts-em" },
+                h("input", {
+                  type: "checkbox",
+                  checked: bridge.proPhonikudPrepass() || null,
+                  onchange: e => { bridge.setProPhonikudPrepass(e.target.checked); releaseProSpeaker(); }
+                }), "הפעל לפני הקראה")
+            : null,
+          status.phonikud
+            ? h("button", {
+                class: "tts-act tts-act-sec", type: "button",
+                onclick: async () => { await bridge.removePhonikud(); releaseProSpeaker(); renderPanel(); }
+              }, "הסר")
+            : h("button", {
+                class: "tts-act tts-act-sec", type: "button",
+                onclick: async () => {
+                  const prog = h("progress", { class: "tts-prog", max: "100", value: "0" });
+                  const lbl = h("span", { class: "tts-msg" }, "מוריד ניקוד משופר…");
+                  setNote([lbl, prog]);
+                  try {
+                    await bridge.installPhonikud((done, total) => {
+                      const pct = total ? Math.round((done / total) * 100) : 0;
+                      prog.value = pct;
+                      lbl.textContent = `מוריד ניקוד משופר… ${pct}% (${bridge.formatMB(done)} / ${bridge.formatMB(total)})`;
+                    });
+                    bridge.setProPhonikudPrepass(true);
+                    setNote("הניקוד המשופר הותקן.");
+                    releaseProSpeaker();
+                  } catch (e) {
+                    setNote("הורדת הניקוד המשופר נכשלה: " + (e?.message || ""));
+                  }
+                  renderPanel();
+                }
+              }, `התקן (${phMb})`))));
+    }
+
+    // COI acceleration toggle on Chromium
+    if (bridge.isChromium()) {
+      rows.push(h("div", { class: "tts-panel-row" },
+        h("span", { class: "tts-msg" }, isCoi || window.crossOriginIsolated ? "האצת ריבוי תהליכונים (COI) פעילה" : "האצת ריבוי תהליכונים (COI) כבויה"),
+        h("span", { class: "tts-acts" },
+          isCoi || window.crossOriginIsolated
+            ? h("button", { class: "tts-act tts-act-sec", type: "button", onclick: () => bridge.disableCOI() }, "כבה COI")
+            : h("button", { class: "tts-act tts-act-sec", type: "button", onclick: () => bridge.enableCOI() }, "הפעל COI"))));
+    }
+
+    rows.push(h("div", { class: "tts-panel-row tts-panel-foot" },
+      h("a", { href: bridge.LICENSE_URL, target: "_blank", rel: "noopener" }, "רישיון BlueV3 (OpenRAIL-M)")));
+
+    ui.panel.replaceChildren(...rows);
+  }
+
+  async function playPro(from) {
+    const my = ++st.gen;
+    if (webSupported) SS.cancel();
+    st.blocks = collect(st.art);
+    if (!st.blocks.length) { stop(); return; }
+    const target = from ?? (st.i < st.blocks.length && st.paused ? st.i : startIndex());
+    st.i = clamp(target, 0, st.blocks.length - 1);
+
+    // Resume existing paused ProSpeaker seamlessly if same article & options
+    if (from == null && st.paused && st.proSpeaker && st.proArt === st.art && st.proEmph === st.emph) {
+      st.paused = false;
+      st.playing = true;
+      setNote(null);
+      refresh();
+      st.proSpeaker.play();
+      return;
+    }
+
+    const bridge = await loadBridge();
+    if (my !== st.gen || !st.open) return;
+    if (!bridge) {
+      if (webSupported) { st.engine = "web"; playWeb(st.i); }
+      else setNote("מנוע ההקראה אינו זמין בדפדפן הזה.");
+      return;
+    }
+    const ready = await bridge.proReady();
+    if (my !== st.gen || !st.open) return;
+    if (!ready.ok) {
+      st.playing = false;
+      st.paused = false;
+      refresh();
+      showProSetupBanner(ready.reason, bridge);
+      return;
+    }
+
+    releaseProSpeaker();
+    st.paused = false;
+    st.playing = true;
+    setNote("מכין הקראה…");
+    refresh();
+
+    try {
+      const speaker = await bridge.createProSpeaker(
+        st.blocks,
+        clean,
+        { rate: st.rate, proVoice: st.proVoice, emph: st.emph, title: document.title },
+        {
+          onSegment: (si) => {
+            if (my !== st.gen || !st.open) return;
+            setNote(null);
+            mark(si);
+          },
+          onState: (s) => {
+            if (my !== st.gen || !st.open) return;
+            st.playing = s === "playing";
+            st.paused = s === "paused";
+            refresh();
+          },
+          onEnd: () => {
+            if (my !== st.gen || !st.open) return;
+            st.playing = false;
+            st.paused = false;
+            st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
+            refresh();
+          },
+          onError: (code) => {
+            if (my !== st.gen || !st.open) return;
+            st.playing = false;
+            st.paused = false;
+            refresh();
+            setNote(bridge.ERR_HE[code] || `ההקראה נעצרה (${code}).`);
+          },
+          onNotice: (msg) => {
+            if (my !== st.gen || !st.open) return;
+            setNote(msg);
+          },
+        }
+      );
+      if (my !== st.gen || !st.open) { speaker.stop(true); return; }
+      st.proSpeaker = speaker;
+      st.proArt = st.art;
+      st.proEmph = st.emph;
+      speaker.startAt(st.i);
+    } catch (err) {
+      if (my !== st.gen || !st.open) return;
+      st.playing = false;
+      st.paused = false;
+      refresh();
+      showProSetupBanner(err?.code || "load-failed", bridge);
+    }
+  }
+
+  function playWeb(from) {
+    if (!webSupported) return;
+    releaseProSpeaker();
+    SS.cancel(); st.gen++;
+    st.blocks = collect(st.art);
+    st.i = from ?? (st.i < st.blocks.length && st.paused ? st.i : startIndex());
+    st.paused = false; st.playing = true; refresh(); speakBlockWeb();
+  }
+
+  function play(from) {
+    if (!supported) return;
+    if (st.engine === "pro" && proBrowserSupported) playPro(from);
+    else playWeb(from);
+  }
+  function pause() {
+    if (st.proSpeaker && st.engine === "pro") {
+      st.proSpeaker.pause();
+      st.playing = false; st.paused = true; refresh();
+      return;
+    }
+    if (webSupported) SS.cancel();
+    st.gen++; st.playing = false; st.paused = true; refresh();
+  }
+  function stop() {
+    st.installAbort?.abort(); st.installAbort = null; st.installing = false;
+    releaseProSpeaker();
+    if (webSupported) SS.cancel();
+    st.gen++; st.playing = false; st.paused = false;
+    st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur"));
+    setNote(null);
+    refresh();
+  }
+  function skip(d) {
+    if (!st.blocks.length && st.art) st.blocks = collect(st.art);
+    if (!st.blocks.length) return;
+    if (st.proSpeaker && st.engine === "pro") {
+      st.proSpeaker.skip(d);
+      return;
+    }
+    st.i = clamp(st.i + d, 0, st.blocks.length - 1);
+    play(st.i);
+  }
+
+  function syncSelectValue() {
+    if (!ui.sel) return;
+    const want = st.engine === "pro" ? ("pro:" + st.proVoice) : ("web:" + st.voice);
+    if ([...ui.sel.options].some(o => o.value === want)) ui.sel.value = want;
+  }
+
   function buildBar(compact) {
-    const voices = () => SS.getVoices();
     ui.pp = h("button", { class: "tts-b", type: "button", onclick: () => st.playing ? pause() : play() }, "▶");
     ui.pos = h("span", { class: "tts-pos" });
-    ui.rate = h("input", { type: "range", min: "0.6", max: "1.5", step: "0.05", value: String(st.rate), "aria-label": "מהירות", oninput: e => { st.rate = +e.target.value; lsSet("chv-tts-rate", st.rate); ui.rl.textContent = st.rate.toFixed(2) + "×"; } });
-    ui.rl = h("span", { class: "tts-pos" }, st.rate.toFixed(2) + "×");
-    ui.sel = h("select", { "aria-label": "קול", onchange: e => { st.voice = e.target.value; lsSet("chv-tts-voice", st.voice); if (st.playing) play(st.i); } });
+    ui.rate = h("input", {
+      type: "range", min: "0.7", max: "1.5", step: "0.05", value: String(clamp(st.rate, 0.7, 1.5)), "aria-label": "מהירות",
+      oninput: e => {
+        st.rate = +e.target.value;
+        lsSet("chv-tts-rate", st.rate);
+        ui.rl.textContent = st.rate.toFixed(2) + "×";
+        if (st.proSpeaker && st.engine === "pro") st.proSpeaker.setRate(st.rate);
+      }
+    });
+    ui.rl = h("span", { class: "tts-pos" }, clamp(st.rate, 0.7, 1.5).toFixed(2) + "×");
+    ui.sel = h("select", {
+      "aria-label": "קול",
+      onchange: e => {
+        const val = e.target.value || "";
+        if (val.startsWith("pro:")) {
+          st.engine = "pro";
+          st.proVoice = val.slice(4);
+          lsSet("chv-tts-engine", "pro");
+          lsSet("pro-voice", st.proVoice);
+          loadBridge().then(b => b?.setProVoicePref?.(st.proVoice));
+          if (st.proSpeaker) st.proSpeaker.setVoice(st.proVoice);
+          else if (st.playing) play(st.i);
+        } else if (val.startsWith("web:")) {
+          st.engine = "web";
+          st.voice = val.slice(4);
+          lsSet("chv-tts-engine", "web");
+          lsSet("chv-tts-voice", st.voice);
+          releaseProSpeaker();
+          if (st.playing) play(st.i);
+        }
+      }
+    });
     const fill = () => {
-      const all = voices(), he = all.filter(v => /^he|^iw/i.test(v.lang)), other = all.filter(v => !he.includes(v));
       ui.sel.replaceChildren();
-      const opt = v => h("option", { value: v.voiceURI, selected: (st.voice ? v.voiceURI === st.voice : v === (he[0] || all[0])) || null }, v.name + " · " + v.lang);
-      if (he.length) ui.sel.append(h("optgroup", { label: "עברית" }, he.map(opt)));
-      if (other.length) ui.sel.append(h("optgroup", { label: "שפות אחרות" }, other.map(opt)));
-      if (!all.length) ui.sel.append(h("option", { value: "" }, "טוען קולות…"));
-      ui.note.hidden = he.length > 0 || !all.length;
+      if (proBrowserSupported) {
+        const proGrp = h("optgroup", { label: "מנוע ההקראה החדש (pro-tts)" },
+          PRO_VOICES_FALLBACK.map(v => h("option", {
+            value: "pro:" + v.id,
+            selected: (st.engine === "pro" && st.proVoice === v.id) || null
+          }, `${v.name} (${v.gender === "male" ? "גבר" : "אישה"})`)));
+        ui.sel.append(proGrp);
+      }
+      if (webSupported) {
+        const all = SS.getVoices(), he = all.filter(v => /^he|^iw/i.test(v.lang));
+        if (he.length) {
+          ui.sel.append(h("optgroup", { label: "קול דפדפן (גיבוי)" },
+            he.map(v => h("option", {
+              value: "web:" + v.voiceURI,
+              selected: (st.engine === "web" && st.voice === v.voiceURI) || null
+            }, v.name))));
+        } else if (!proBrowserSupported) {
+          ui.sel.append(h("option", { value: "web:" }, "קול דפדפן"));
+        }
+      }
+      syncSelectValue();
     };
-    ui.note = h("div", { class: "tts-note", hidden: true }, "לא נמצא קול עברי בדפדפן הזה. אפשר להתקין קול עברי בהגדרות המערכת (או לנסות Chrome / Edge / Safari).");
-    ui.em = h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.emph || null, onchange: e => { st.emph = e.target.checked; lsSet("chv-tts-emph", st.emph ? "1" : "0"); if (st.playing) play(st.i); } }), "הטעמה (פתיחת קיצורים והפסקות)");
+    ui.note = h("div", { class: "tts-note", hidden: true });
+    ui.panel = h("div", { class: "tts-panel", hidden: true });
+    ui.cfg = proBrowserSupported ? h("button", {
+      class: "tts-b tts-cfg", type: "button", "aria-label": "הגדרות מנוע הקראה", "aria-expanded": "false",
+      onclick: () => {
+        st.panelOpen = !st.panelOpen;
+        ui.panel.hidden = !st.panelOpen;
+        ui.cfg.setAttribute("aria-expanded", st.panelOpen ? "true" : "false");
+        if (st.panelOpen) renderPanel();
+      }
+    }, "⚙") : null;
+    ui.em = h("label", { class: "tts-em" }, h("input", {
+      type: "checkbox", checked: st.emph || null,
+      onchange: e => {
+        st.emph = e.target.checked;
+        lsSet("chv-tts-emph", st.emph ? "1" : "0");
+        releaseProSpeaker();
+        if (st.playing) play(st.i);
+      }
+    }), "הטעמה (פתיחת קיצורים והפסקות)");
     const bar = h("div", { class: "tts no-print", role: "region", "aria-label": "הקראה קולית" },
       h("div", { class: "tts-row" },
         h("button", { class: "tts-b", type: "button", "aria-label": "פסקה קודמת", onclick: () => skip(-1) }, "⏮"), ui.pp,
         h("button", { class: "tts-b", type: "button", "aria-label": "פסקה הבאה", onclick: () => skip(1) }, "⏭"),
         h("button", { class: "tts-b", type: "button", "aria-label": "עצור", onclick: stop }, "⏹"),
-        ui.pos, h("span", { class: "tts-sp" }), ui.rate, ui.rl,
+        ui.pos, h("span", { class: "tts-sp" }), ui.rate, ui.rl, ui.cfg,
         h("button", { class: "tts-b", type: "button", "aria-label": "סגור", onclick: close }, "✕")),
       h("div", { class: "tts-row tts-row2" }, ui.sel, ui.em,
         // תצוגה צרה (מובייל): הדגשת הפסקה הנקראת וגלילה אחריה — ברירת המחדל זהה להתנהגות הקיימת (שתיהן פעילות).
         compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.hl || null, onchange: e => { st.hl = e.target.checked; lsSet("chv-tts-hl", st.hl ? "1" : "0"); if (!st.hl) st.art?.querySelectorAll(".tts-cur").forEach(n => n.classList.remove("tts-cur")); else if (st.playing) mark(st.i); } }), "הדגשת הפסקה") : null,
-        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.follow || null, onchange: e => { st.follow = e.target.checked; lsSet("chv-tts-follow", st.follow ? "1" : "0"); } }), "גלילה אוטומטית") : null), ui.note);
+        compact ? h("label", { class: "tts-em" }, h("input", { type: "checkbox", checked: st.follow || null, onchange: e => { st.follow = e.target.checked; lsSet("chv-tts-follow", st.follow ? "1" : "0"); } }), "גלילה אוטומטית") : null),
+      ui.note, ui.panel);
     if (compact) bar.classList.add("tts-compact");
-    fill(); SS.addEventListener?.("voiceschanged", fill); setTimeout(fill, 400); setTimeout(fill, 1500);
+    fill();
+    if (webSupported) { SS.addEventListener?.("voiceschanged", fill); setTimeout(fill, 400); }
     return bar;
   }
   function open(art, opts) {
     if (!supported) return;
     const o = opts || {}, compact = !!o.host;
     st.art = art; st.host = o.host || null; st.onClose = typeof o.onClose === "function" ? o.onClose : null;
+    st.panelOpen = false;
     if (!st.bar || st.compact !== compact) { st.bar = buildBar(compact); st.compact = compact; }
+    if (ui.panel) { ui.panel.hidden = true; ui.cfg?.setAttribute("aria-expanded", "false"); }
     (st.host || document.body).append(st.bar); st.open = true; st.blocks = collect(art); st.i = 0; refresh();
   }
   function close() { stop(); st.bar?.remove(); const cb = st.onClose; st.open = false; st.art = null; st.host = null; st.onClose = null; if (cb) cb(); }

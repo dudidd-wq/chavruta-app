@@ -1,7 +1,7 @@
 /* Chavruta service worker: app-shell precache, network-first data, cache-first static assets. */
 "use strict";
 
-const CACHE_VERSION = "v18-ocr-acc-badge-20261205";
+const CACHE_VERSION = "v19-pro-tts-20261219";
 const SHELL_CACHE = "chavruta-shell-" + CACHE_VERSION;
 const ASSET_CACHE = "chavruta-assets-" + CACHE_VERSION;
 const DATA_CACHE = "chavruta-data-" + CACHE_VERSION;
@@ -129,6 +129,36 @@ async function cacheFirst(request, cacheName) {
   return response;
 }
 
+// Opt-in Cross-Origin Isolation (COI) for pro-tts multi-threaded WASM (only when 'pro-state'/'coi-device' is set).
+const COI_DEST = new Set(["document", "iframe", "worker", "sharedworker", "script"]);
+let coiDevice = null;
+async function isCoiEnabled() {
+  if (coiDevice === null) {
+    try {
+      coiDevice = (await caches.has("pro-state")) && !!(await (await caches.open("pro-state")).match("coi-device"));
+    } catch { coiDevice = false; }
+  }
+  return !!coiDevice;
+}
+function addCoiHeaders(response) {
+  if (!response || response.type === "opaque" || response.status === 0) return response;
+  const h = new Headers(response.headers);
+  h.set("Cross-Origin-Opener-Policy", "same-origin");
+  h.set("Cross-Origin-Embedder-Policy", "credentialless");
+  h.set("Cross-Origin-Resource-Policy", "same-origin");
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers: h });
+}
+function respondWithOptionalCoi(event, promise) {
+  if (!COI_DEST.has(event.request.destination)) { event.respondWith(promise); return; }
+  event.respondWith(Promise.all([promise, isCoiEnabled().catch(() => false)]).then(([r, on]) => {
+    if (!on) return r;
+    try { return addCoiHeaders(r); } catch { return r; }
+  }));
+}
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "coi-device") coiDevice = null;
+});
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
@@ -142,7 +172,7 @@ self.addEventListener("fetch", (event) => {
   if (url.pathname.endsWith("/sw.js")) return;
 
   if (isHtmlRequest(request, url)) {
-    event.respondWith(networkFirst(request, SHELL_CACHE));
+    respondWithOptionalCoi(event, networkFirst(request, SHELL_CACHE));
     return;
   }
   if (isTextRequest(url)) {
@@ -154,6 +184,6 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (isStaticAsset(url)) {
-    event.respondWith(cacheFirst(request, ASSET_CACHE));
+    respondWithOptionalCoi(event, cacheFirst(request, ASSET_CACHE));
   }
 });
