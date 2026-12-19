@@ -65,8 +65,6 @@ jobs:
       - name: Pro-TTS engine integration unit tests
         run: node tests/pro-tts.test.mjs
 
-      - name: Pro-TTS live highlight inside the paragraph (desktop, mobile, dark)
-        run: python tests/pro_tts_live_hl.py http://127.0.0.1:8765/
 
       - name: Personalization styles smoke test (each style loads without JS errors)
         run: |
@@ -87,3 +85,6 @@ jobs:
 
       - name: Digital-edition links smoke test (every digital text opens the in-site reader)
         run: python tests/links_smoke.py http://127.0.0.1:8765/
+
+      - name: Pro-TTS live highlight inside the paragraph (desktop, mobile, dark)
+        run: python tests/pro_tts_live_hl.py http://127.0.0.1:8765/
