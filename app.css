@@ -920,7 +920,20 @@ article.biur .edn::after { content: "ביאור"; font-size: var(--fs-body); }
 .tts select { max-width: 100%; min-width: 0; padding: .25rem .4rem; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: var(--r2); }
 .tts input[type=range] { accent-color: var(--accent); width: 7rem; }
 .tts-em { display: inline-flex; gap: .35rem; align-items: center; color: var(--ink-2); }
-.tts-note { font-size: .82rem; color: var(--ink-3); }
+.tts-note { font-size: .82rem; color: var(--ink-3); display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .65rem; direction: rtl; max-width: 100%; }
+.tts-note[hidden] { display: none; }
+.tts-msg { min-width: 0; overflow-wrap: anywhere; }
+.tts-acts { display: inline-flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.tts-act { font: inherit; font-size: .8rem; padding: .24rem .62rem; border-radius: 999px; border: 1px solid var(--accent-line); background: var(--accent); color: var(--paper); cursor: pointer; }
+.tts-act:hover { opacity: .92; }
+.tts-act-sec { background: var(--paper); color: var(--ink); border-color: var(--rule); }
+.tts-act-sec:hover { border-color: var(--accent-line); color: var(--accent); }
+.tts-prog { width: 10rem; max-width: 100%; accent-color: var(--accent); }
+.tts-panel { border-top: 1px solid var(--rule-2); padding-top: .45rem; display: flex; flex-direction: column; gap: .4rem; font-size: .82rem; direction: rtl; max-width: 100%; }
+.tts-panel[hidden] { display: none; }
+.tts-panel-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .65rem; }
+.tts-panel-foot { font-size: .76rem; color: var(--ink-3); }
+.tts-panel-foot a { color: var(--accent); }
 .tts-cur { background: var(--hl); border-radius: 3px; box-shadow: 0 0 0 .25rem var(--hl); }
 body:has(.tts) { padding-bottom: 7rem; }
 .tts-open svg { width: 1rem; height: 1rem; }
