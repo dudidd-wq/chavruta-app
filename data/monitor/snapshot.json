@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:08:38+00:00",
+ "generated_at": "2026-12-20T15:18:22+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:10+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:10+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-20T10:07:17+00:00"
+   "last_success_at": "2026-12-20T15:17:10+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:17+00:00",
+   "checked_at": "2026-12-20T15:17:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-20T10:07:17+00:00"
+   "last_success_at": "2026-12-20T15:17:11+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:19+00:00",
+   "checked_at": "2026-12-20T15:17:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-20T10:07:19+00:00"
+   "last_success_at": "2026-12-20T15:17:12+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:20+00:00",
+   "checked_at": "2026-12-20T15:17:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:07:20+00:00"
+   "last_success_at": "2026-12-20T15:17:13+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,7 +246,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:22+00:00",
+   "checked_at": "2026-12-20T15:17:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -380,7 +380,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:07:22+00:00"
+   "last_success_at": "2026-12-20T15:17:15+00:00"
   },
   {
    "id": "hiskashrus",
@@ -394,7 +394,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:24+00:00",
+   "checked_at": "2026-12-20T15:17:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -484,7 +484,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:07:24+00:00"
+   "last_success_at": "2026-12-20T15:17:17+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -498,7 +498,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:31+00:00",
+   "checked_at": "2026-12-20T15:17:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -752,7 +752,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-20T10:07:31+00:00"
+   "last_success_at": "2026-12-20T15:17:18+00:00"
   },
   {
    "id": "chabadzoom",
@@ -766,7 +766,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:33+00:00",
+   "checked_at": "2026-12-20T15:17:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1017,7 +1017,7 @@
     }
    ],
    "total": 571,
-   "last_success_at": "2026-12-20T10:07:33+00:00"
+   "last_success_at": "2026-12-20T15:17:20+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1031,7 +1031,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:36+00:00",
+   "checked_at": "2026-12-20T15:17:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1039,12 +1039,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-19",
+     "date": "2026-12-15",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-20T10:07:36+00:00"
+   "last_success_at": "2026-12-20T15:17:22+00:00"
   },
   {
    "id": "avita",
@@ -1058,7 +1058,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:38+00:00",
+   "checked_at": "2026-12-20T15:17:24+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1076,7 +1076,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:38+00:00",
+   "checked_at": "2026-12-20T15:17:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1098,7 +1098,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-20T10:07:38+00:00"
+   "last_success_at": "2026-12-20T15:17:24+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1112,18 +1112,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:40+00:00",
+   "checked_at": "2026-12-20T15:17:26+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "http://dvarmalchus770.org/?p=5732",
-     "title": "Vayechi 5752: Using Iron for Holiness",
-     "url": "https://dvarmalchus770.org/2026/12/19/vayechi-5752-using-iron-for-holiness-2/",
-     "date": "Sat, 19 Dec 2026 23:18:00 +0000",
-     "blurb": "Our parsha begins with the words “Vayechi Yaakov” (“Yaakov lived”). And although in the parsha we read about Yaakov’s passing, nonetheless our sages teach us that “Yaakov Avinu didn’t die — just as his children are alive, so too he is alive”. Explains the Rebbe: The life of Yaakov is eternal life through this that […]",
-     "first_seen": "2026-12-20T10:07:40+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "http://dvarmalchus770.org/?p=5732",
@@ -1351,7 +1342,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:07:40+00:00"
+   "last_success_at": "2026-12-20T15:17:26+00:00"
   },
   {
    "id": "soulwords",
@@ -1365,7 +1356,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:41+00:00",
+   "checked_at": "2026-12-20T15:17:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1435,7 +1426,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-20T10:07:41+00:00"
+   "last_success_at": "2026-12-20T15:17:27+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1449,7 +1440,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:42+00:00",
+   "checked_at": "2026-12-20T15:17:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1616,7 +1607,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-20T10:07:42+00:00"
+   "last_success_at": "2026-12-20T15:17:28+00:00"
   },
   {
    "id": "pls",
@@ -1630,7 +1621,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:44+00:00",
+   "checked_at": "2026-12-20T15:17:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1892,7 +1883,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-20T10:07:44+00:00"
+   "last_success_at": "2026-12-20T15:17:29+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1906,7 +1897,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:45+00:00",
+   "checked_at": "2026-12-20T15:17:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1940,7 +1931,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-20T10:07:45+00:00"
+   "last_success_at": "2026-12-20T15:17:31+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -1954,7 +1945,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:47+00:00",
+   "checked_at": "2026-12-20T15:17:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2058,7 +2049,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-20T10:07:47+00:00"
+   "last_success_at": "2026-12-20T15:17:32+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2072,7 +2063,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:48+00:00",
+   "checked_at": "2026-12-20T15:17:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2430,7 +2421,7 @@
     }
    ],
    "total": 1582,
-   "last_success_at": "2026-12-20T10:07:48+00:00"
+   "last_success_at": "2026-12-20T15:17:33+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2444,10 +2435,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:51+00:00",
+   "checked_at": "2026-12-20T15:17:37+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:Ab30jalXac0",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=Ab30jalXac0",
+     "date": "2026-12-20T15:15:39+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-20T15:17:37+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:Ab30jalXac0",
+     "title": "Samach Vav",
+     "url": "https://www.youtube.com/watch?v=Ab30jalXac0",
+     "date": "2026-12-20T15:15:39+00:00",
+     "blurb": "",
+     "first_seen": "2026-12-20T15:17:37+00:00"
+    },
     {
      "id": "yt:video:cRX_ENXF4uA",
      "title": "Chapter 37.09 Soul's Descent to Refine the Physical World",
@@ -3066,7 +3074,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-20T10:07:51+00:00"
+   "last_success_at": "2026-12-20T15:17:37+00:00"
   },
   {
    "id": "neirot",
@@ -3080,7 +3088,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:51+00:00",
+   "checked_at": "2026-12-20T15:17:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3142,7 +3150,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:07:51+00:00"
+   "last_success_at": "2026-12-20T15:17:37+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3156,7 +3164,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:57+00:00",
+   "checked_at": "2026-12-20T15:17:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3266,7 +3274,7 @@
     }
    ],
    "total": 142,
-   "last_success_at": "2026-12-20T10:07:57+00:00"
+   "last_success_at": "2026-12-20T15:17:40+00:00"
   },
   {
    "id": "melukat",
@@ -3280,7 +3288,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:58+00:00",
+   "checked_at": "2026-12-20T15:17:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3342,7 +3350,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-20T10:07:58+00:00"
+   "last_success_at": "2026-12-20T15:17:41+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3356,10 +3364,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:07:59+00:00",
+   "checked_at": "2026-12-20T15:17:42+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "8ecacba0-12e1-4841-acc7-1fa2a9cc809d",
+     "title": "Ohr L’Yom Gimmel P. Vayechi Asarah B’Teves Yehafech L’simcha, Maamorim Melukatim Vol. 2– Episode 2",
+     "url": "https://share.transistor.fm/s/1180427d",
+     "date": "Sun, 20 Dec 2026 09:25:40 -0500",
+     "blurb": "This episode covers from Chapter 4 through the end of the Maamar. How the 3 bring about the avodah of Yehudah",
+     "first_seen": "2026-12-20T15:17:42+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "8ecacba0-12e1-4841-acc7-1fa2a9cc809d",
+     "title": "Ohr L’Yom Gimmel P. Vayechi Asarah B’Teves Yehafech L’simcha, Maamorim Melukatim Vol. 2– Episode 2",
+     "url": "https://share.transistor.fm/s/1180427d",
+     "date": "Sun, 20 Dec 2026 09:25:40 -0500",
+     "blurb": "This episode covers from Chapter 4 through the end of the Maamar. How the 3 bring about the avodah of Yehudah",
+     "first_seen": "2026-12-20T15:17:42+00:00"
+    },
     {
      "id": "60ac67f1-d2b5-4739-9d6b-5d090e2002eb",
      "title": "Ohr L’Yom Gimmel P. Vayechi Asarah B’Teves Yehafech L’simcha, Maamorim Melukatim Vol. 2– Episode 1",
@@ -3833,8 +3858,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 394,
-   "last_success_at": "2026-12-20T10:07:59+00:00"
+   "total": 395,
+   "last_success_at": "2026-12-20T15:17:42+00:00"
   },
   {
    "id": "wellsprings",
@@ -3848,7 +3873,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:01+00:00",
+   "checked_at": "2026-12-20T15:17:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3894,7 +3919,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-20T10:08:01+00:00"
+   "last_success_at": "2026-12-20T15:17:44+00:00"
   },
   {
    "id": "daily_sicha",
@@ -3908,18 +3933,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:02+00:00",
+   "checked_at": "2026-12-20T15:17:45+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.20",
-     "title": "יום א' פ' ויחי, עשרה בטבת – יהפך לשמחה, ה'תשפ\"ז",
-     "url": "",
-     "date": "Sun, 20 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן מצינו דבר פלא, שזה שהעיר ירושלים בא (בעשרה בטבת) במצור ע\"י נבוכדנאצר – מתואר בפסוק [ביחזקאל] כ\" סמך מלך בבל אל ירושלים\" – תוכן שונה והפוך ! וההוראה: ובהקדם, שכבר בימי חזקיהו מלך יהודה הי' מצור על ירושלים ע\"י סנחריב מלך אשור– שהמצור אז הי' חמור בהרבה , הן מצד גודל הצבא שצר על ירושלים והן מצד המזל דישראל אז שהי' שייך שסנחריב ינצח ח\"ו באותו יום (אלא שבחסד עליון התעכב בנוב וכו'). ואעפ\"כ זה הסתיים בין-לילה בנצחון וגאולה ! (משא\"כ במצור של נבוכנאצר שהצבא הי' קטן יותר וגם לקח שנים עד שהובקעה העיר בפועל). הרי ש\" מצור \" יכול להתהפך ל\" סמך \" (וכמו מי המבול שהתחילו באופן שאם היו עושים תשובה היו אלו \" גשמי ברכה \"). ובכן: יהודי צריך לדעת שלמרות כל המאורעות בעולם וכו', הנה ה\"מפתח\" לגאולת כל העולם הוא בידו – כא' שיש בו ניצוץ של משיח, בחי' יחידה, בשלימות! משיחת יום ג' פ' ויחי, עשרה בטבת – יהפך לשמחה – ה'תשל\"ט ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=20-12-2026 Synopsis In the verse, “The King of Bavel besieged ( samach el ) Yerushalayim…,” the plain meaning of the word samach is “ supported ,” which connotes the opposite of a siege. This can be understood as follows: Yerushalayim had previously been besieged by Sancheriv, king of Assyria, in the days of Chizkiyahu, king of Yehudah. That siege was far more severe , both in the size of the enemy’s army, and in the mazal of the Jewish people, when Sancheriv could have been victorious that very day chas v’shalom (but by Hashem’s kindness he was delayed in Nov etc.), and instead it ended overnight in the delive",
-     "first_seen": "2026-12-20T10:08:02+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.20",
@@ -4395,7 +4411,7 @@
     }
    ],
    "total": 1458,
-   "last_success_at": "2026-12-20T10:08:02+00:00"
+   "last_success_at": "2026-12-20T15:17:45+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4409,7 +4425,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:07+00:00",
+   "checked_at": "2026-12-20T15:17:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4422,7 +4438,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-20T10:08:07+00:00"
+   "last_success_at": "2026-12-20T15:17:51+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4436,7 +4452,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:08+00:00",
+   "checked_at": "2026-12-20T15:17:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4463,7 +4479,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-20T10:08:08+00:00"
+   "last_success_at": "2026-12-20T15:17:51+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4476,7 +4492,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:09+00:00",
+   "checked_at": "2026-12-20T15:17:52+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4493,7 +4509,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:09+00:00",
+   "checked_at": "2026-12-20T15:17:52+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4510,7 +4526,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:09+00:00",
+   "checked_at": "2026-12-20T15:17:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4537,7 +4553,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-20T10:08:09+00:00"
+   "last_success_at": "2026-12-20T15:17:52+00:00"
   },
   {
    "id": "lchaim",
@@ -4550,7 +4566,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:10+00:00",
+   "checked_at": "2026-12-20T15:17:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4661,7 +4677,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:08:10+00:00"
+   "last_success_at": "2026-12-20T15:17:54+00:00"
   },
   {
    "id": "one_point",
@@ -4674,7 +4690,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:11+00:00",
+   "checked_at": "2026-12-20T15:17:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4715,7 +4731,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:08:11+00:00"
+   "last_success_at": "2026-12-20T15:17:55+00:00"
   },
   {
    "id": "derher",
@@ -4728,7 +4744,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:13+00:00",
+   "checked_at": "2026-12-20T15:17:56+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4745,7 +4761,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:13+00:00",
+   "checked_at": "2026-12-20T15:17:56+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4762,7 +4778,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:13+00:00",
+   "checked_at": "2026-12-20T15:17:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4887,7 +4903,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-20T10:08:13+00:00"
+   "last_success_at": "2026-12-20T15:17:56+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -4900,7 +4916,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:15+00:00",
+   "checked_at": "2026-12-20T15:17:58+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4917,7 +4933,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:15+00:00",
+   "checked_at": "2026-12-20T15:17:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4995,7 +5011,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-20T10:08:15+00:00"
+   "last_success_at": "2026-12-20T15:17:58+00:00"
   },
   {
    "id": "anash",
@@ -5008,26 +5024,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:16+00:00",
+   "checked_at": "2026-12-20T15:17:59+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1149171",
-     "title": "Huge Success at Nyack Yeshiva’s Seforim Sale",
-     "url": "https://anash.org/huge-success-at-nyack-yeshivas-seforim-sale/",
-     "date": "Sat, 19 Dec 2026 22:25:00 +0000",
-     "blurb": "Hundreds of Anash and others from the Monsey area visited the Chabad Yeshiva of Nyack on Hei Teves to purchase seforim at discounted rates and increase in Limud HaTorah.",
-     "first_seen": "2026-12-20T10:08:16+00:00"
-    },
-    {
-     "id": "https://anash.org/?p=827818",
-     "title": "Soup and Noodles Was Not What the Alter Rebbe Had In Mind",
-     "url": "https://anash.org/soup-and-noodles-was-not-what-the-alter-rebbe-had-in-mind/",
-     "date": "Sat, 19 Dec 2026 22:23:00 +0000",
-     "blurb": "Reb Yosef Yitzchok of Avrutch , son of the Tzemach Tzedek and son-in-law of Reb Yaakov Yisroel of Tcherkas , settled in Horonsteipel and visited Lubavitch from time to time. When he asked his father on one visit why in Chabad they didn't say all the zemiros, his father had a strong response.",
-     "first_seen": "2026-12-20T10:08:16+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1149171",
@@ -6103,7 +6102,7 @@
     }
    ],
    "total": 8,
-   "last_success_at": "2026-12-20T10:08:16+00:00"
+   "last_success_at": "2026-12-20T15:17:59+00:00"
   },
   {
    "id": "collive",
@@ -6116,7 +6115,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:17+00:00",
+   "checked_at": "2026-12-20T15:18:00+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6133,7 +6132,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:17+00:00",
+   "checked_at": "2026-12-20T15:18:00+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6150,17 +6149,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:17+00:00",
+   "checked_at": "2026-12-20T15:18:00+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.hageula.com/news/press/28403.htm",
-     "title": "ה' טבת ארבעים שנה: הצצה לספרים החדשים של \"קה\"ת\"",
-     "url": "https://www.hageula.com/news/press/28403.htm",
-     "date": "",
-     "first_seen": "2026-12-20T10:08:17+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.hageula.com/news/press/28403.htm",
@@ -6276,7 +6267,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-20T10:08:17+00:00"
+   "last_success_at": "2026-12-20T15:18:00+00:00"
   },
   {
    "id": "abc770",
@@ -6289,7 +6280,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:19+00:00",
+   "checked_at": "2026-12-20T15:18:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6335,7 +6326,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-20T10:08:19+00:00"
+   "last_success_at": "2026-12-20T15:18:02+00:00"
   },
   {
    "id": "kehot",
@@ -6348,7 +6339,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-20T10:08:22+00:00",
+   "checked_at": "2026-12-20T15:18:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7514,7 +7505,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-20T10:08:22+00:00"
+   "last_success_at": "2026-12-20T15:18:05+00:00"
   }
  ],
  "browser_checks": {
