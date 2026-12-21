@@ -384,7 +384,7 @@
     "last_attempt_at": "2026-11-04T06:53:04+00:00"
   },
   "sie_weekly": {
-    "checked_at": "2026-12-14T13:30:00+00:00",
+    "checked_at": "2026-12-21T13:15:00+00:00",
     "items": [
       {
         "title": "SIE Weekly · Noach · Likkutei Sichos Volume 3",
@@ -505,6 +505,14 @@
         "sections": [
           "whatsnew"
         ]
+      },
+      {
+        "title": "SIE Weekly · Vayechi · Likkutei Sichos Volume 3",
+        "url": "https://drive.google.com/file/d/1qRH8wpGsBnGLN43V7WOkzR1FE70dnEg_/view",
+        "lang": "en",
+        "first_seen": "2026-12-21T11:47:30+00:00",
+        "genre": "תרגום שיחה",
+        "sections": ["whatsnew"]
       }
     ],
     "note": "נפתחה החוברת החדשה: ויגש (26 עמ׳, לקוטי שיחות חלק ג׳ עמ׳ 823–830, משיחת אחרון של פסח תשכ״א); שער ה־PDF מאמת את הפרטים."
