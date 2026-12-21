@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c010",{"schema":1,"slug":"chana-ariel","chunk":"c010","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["node:tanya:3401310013"],"rows":[[9620300021,-1,"","",771,791,10,0,2,1,0,88,3401310013,2761,"תניא פ\"ח וח\"ט בפרקיו",""]]});

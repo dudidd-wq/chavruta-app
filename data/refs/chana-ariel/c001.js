@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c001",{"schema":1,"slug":"chana-ariel","chunk":"c001","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["zohar:1:116a"],"rows":[[9620100086,-1,"","",2968,2996,6,0,3,2,0,102,9520011244,-1,"מדרש הנעלם פ' וירא קי\"ו סע\"א",""]]});

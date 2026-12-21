@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c008",{"schema":1,"slug":"chana-ariel","chunk":"c008","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["shas:Arakhin:16b"],"rows":[[9620200263,-1,"","",715,728,1,0,3,3,1,-1,0,-1,"ערכין ט\"ז ע\"ב",""]]});

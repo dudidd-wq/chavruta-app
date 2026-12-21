@@ -1,0 +1,1 @@
+window.__D("refs/shaarei-avoda/c002",{"schema":1,"slug":"shaarei-avoda","chunk":"c002","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["zohar:3:30b"],"rows":[[9610100260,-1,"","",180,197,6,0,3,2,0,102,9520012021,-1,"בזוהר פ' שלח כי ב",""]]});
