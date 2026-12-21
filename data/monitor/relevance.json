@@ -3207,5 +3207,29 @@
     "why": "כתבת זיכרונות (Here's My Story) מפי טוביה פרידמן על יחידות אצל הרבי; אינה פרסום כתוב מהסוגים המותרים. העמוד נפתח.",
     "source_url": "https://anash.org/how-the-rebbe-helped-bring-1000-nazis-to-justice/",
     "checked_at": "2026-12-20T13:05:00+00:00"
+  },
+  "46337818be270782": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחת ויחי מלקוטי שיחות חלק ג׳ (עמ׳ 831–839) במסגרת SIE Weekly; אומת בשער ובפתיחת ה־PDF.",
+    "source_url": "https://drive.google.com/file/d/1qRH8wpGsBnGLN43V7WOkzR1FE70dnEg_/view",
+    "checked_at": "2026-12-21T13:15:00+00:00"
+  },
+  "f04958db70fe4075": {
+    "cls": "כפול",
+    "why": "כותרת גנרית 'Download' של חוברת SIE Weekly · Vayechi · Likkutei Sichos Volume 3 שזוהתה והוכנסה ב־browser_checks.json תחת המפתח 46337818be270782.",
+    "source_url": "https://drive.google.com/file/d/1qRH8wpGsBnGLN43V7WOkzR1FE70dnEg_/view",
+    "checked_at": "2026-12-21T13:15:00+00:00"
+  },
+  "4b12d52c1ae6ead4": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות ואירועים: דיווח על שבת והתוועדות בישיבה בפנמה, לא פרסום כתוב של מקור או ביאור.",
+    "source_url": "https://anash.org/baltimore-rosh-yeshiva-leads-14-hour-farbrengen-in-panama/",
+    "checked_at": "2026-12-21T13:15:00+00:00"
+  },
+  "934c2e86c764fb52": {
+    "cls": "לא רלוונטי",
+    "why": "חדשות ואירועים: דיווח על ההתוועדות המרכזית לה׳ טבת בכפר חב״ד, לא פרסום כתוב של מקור או ביאור.",
+    "source_url": "https://anash.org/thousands-celebrated-40th-hei-teves-at-central-farbrengen/",
+    "checked_at": "2026-12-21T13:15:00+00:00"
   }
 }
