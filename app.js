@@ -7024,7 +7024,7 @@ function ftSafe(html, prefix) {
     }
     to.append(el); add(node, el);
   } };
-  add(doc.body, frag); return frag;
+  add(doc.body, frag); return ftSeparateSups(frag);
 }
 /** טקסט העמוד: שורות בלי <p> הופכות לפסקאות — גם אחרי כותרת (סעיף א בראש המאמר) */
 function ftBlocks(html) {
@@ -7654,7 +7654,7 @@ async function ftDocView(main, s, t, i, q, ctx) {
     const pid = t.n[j][0];
     const marks = marksMap ? marksMap.get(pid) : null;
     const rawHtml = (readerNikudOn && marks) ? ftApplyNikudMarks(row[1] || "", marks) : (row[1] || "");
-    const html = ftCleanOcrHtml(rawHtml);
+    const html = ftPlainNotes(row, ftCleanOcrHtml(rawHtml)).html;
     textEl.replaceChildren(ftSafe(ftBlocks(html), "ft" + pid));
     const hlCur = q.get("hl");
     if (hlCur && typeof highlightWordsIn === "function") highlightWordsIn(sec, hlCur);
@@ -8381,14 +8381,130 @@ function ftApplyNikudMarks(rawHtml, marksStr) {
   return out.join("");
 }
 
+/* ---- הערות שוליים שנשמרו כמספרים רגילים בגוף הטקסט (תורת מנחם, אגרות קודש, שו"ת תורת שלום) ----
+   בחלק מהסדרות סימני ההערות נשמרו כספרות רגילות צמודות למילה ("להספד\"1."), ובלוק ההערות נשמר כרשומה אחת בלי מזהים —
+   ולכן המספרים הוצגו בגודל מלא ולא הפנו לשום מקום. כאן, בזמן התצוגה בלבד (הנתונים לא משתנים):
+   1) בלוק ההערות מפוצל להערות נפרדות לפי "N)" או "N " בתחילת פסקה, רק כשהמספור רצוף;
+   2) ספרה בגוף שהיא ההמשך המדויק של רצף ההפניות מוחלפת ב-<sup data-n="N">N</sup> ומקושרת כרגיל. */
+const FT_PN_MARK = /^\s*\*?(\d{1,3})(?:\s*\)|\s+(?=\S))/;
+const FT_PN_HEB = /[\u05D0-\u05EA]/, FT_PN_QUOTES = "\"'\u05F3\u05F4)]";
+function ftSplitBlobNotes(notes) {
+  const chunks = [];
+  for (const n of notes) {
+    const html = String((Array.isArray(n) ? n[2] : n) || "");
+    for (const c of html.split(/<\/?p\b[^>]*>|<br\s*\/?>|\n/i)) if (c.trim()) chunks.push(c.trim());
+  }
+  const lead = [], out = [];
+  for (const c of chunks) {
+    const plain = c.replace(/<[^>]+>/g, "");
+    const m = FT_PN_MARK.exec(plain);
+    if (m) {
+      // מסירים את הסימן עצמו מתחילת ה-HTML (הסימן מוצג בנפרד כ-"N)")
+      const hm = /^(\s*(?:<[^>]+>\s*)*)\*?(\d{1,3})((?:\s*(?:<[^>]+>\s*)*)(?:\)|\s))/i.exec(c);
+      const body = hm && hm[2] === m[1] ? c.slice(hm[0].length) : c;
+      out.push({ mark: m[1], html: body.trim() });
+    } else if (out.length) out[out.length - 1].html += "\n" + c;
+    else lead.push(c);
+  }
+  if (!out.length) return null;
+  for (let i = 1; i < out.length; i++) if (+out[i].mark !== +out[i - 1].mark + 1) return null;   // מספור לא רצוף — לא נוגעים
+  return { lead, notes: out };
+}
+function ftLinkPlainRefs(html, marks) {
+  const doc = new DOMParser().parseFromString("<body>" + String(html || "") + "</body>", "text/html");
+  const nodes = [];
+  // תחילת בלוק (פסקה/כותרת/שורה חדשה) — מספר שפותח בלוק, כמו מספר עמוד בכותרת, אינו צמוד למילה שלפניו
+  const BLOCK = /^(P|DIV|H[1-6]|LI|UL|OL|BLOCKQUOTE|SECTION|ARTICLE|TABLE|TR|TD|TH|PRE|DL|DT|DD)$/;
+  const startsBlock = tn => {
+    let nd = tn;
+    while (nd && nd !== doc.body) {
+      let ps = nd.previousSibling;
+      while (ps && ((ps.nodeType === 3 && !ps.nodeValue.trim()) || (ps.nodeType === 1 && ps.tagName === "BR"))) ps = ps.previousSibling;
+      if (ps) return false;
+      nd = nd.parentNode;
+      if (nd && nd.nodeType === 1 && BLOCK.test(nd.tagName)) return true;
+    }
+    return true;
+  };
+  const walk = nd => { for (const c of nd.childNodes) { if (c.nodeType === 3) nodes.push(c); else if (c.nodeType === 1 && !/^(SCRIPT|STYLE)$/.test(c.tagName)) walk(c); } };
+  walk(doc.body);
+  const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const first = +marks[0], last = +marks[marks.length - 1];
+  let prev = "", prevSig = "", expect = first, linked = 0;
+  for (const tn of nodes) {
+    if (startsBlock(tn)) { prev = ""; prevSig = ""; }
+    const s = tn.nodeValue; let i = 0, buf = "", changed = false; const frag = [];
+    while (i < s.length) {
+      const ch = s[i];
+      if (/\d/.test(ch)) {
+        let j = i; while (j < s.length && /\d/.test(s[j])) j++;
+        const run = s.slice(i, j), after = j < s.length ? s[j] : "";
+        const attached = prev !== "" && !/\s/.test(prev);
+        const boundary = after === "" || /[\s.,:;!?\])(\u05BE\u05C3"'\u05F3\u05F4\u2013\u2014-]/.test(after);
+        const prevOk = FT_PN_HEB.test(prev) || FT_PN_QUOTES.includes(prev) || ((prev === "." || prev === "," || prev === ":") && FT_PN_HEB.test(prevSig));
+        let hit = null;
+        if (attached && boundary && prevOk && expect <= last) {
+          if (+run === expect) hit = run;
+        }
+        if (hit) {
+          buf += '<sup data-n="' + hit + '">' + hit + "</sup>" + run.slice(hit.length);
+          changed = true; linked++; expect = +hit + 1;
+        } else buf += esc(run);
+        prev = run[run.length - 1]; prevSig = prev; i = j; continue;
+      }
+      buf += esc(ch);
+      if (!/\s/.test(ch) && !ftIsNiqqudChar(ch)) { prev = ch; prevSig = ch; }   // סימני ניקוד (Dicta) לא מנתקים את הספרה מהאות שלפניה
+      if (ch === "\n") { prev = ""; prevSig = ""; }
+      i++;
+    }
+    if (changed) { const span = doc.createElement("span"); span.innerHTML = buf; tn.replaceWith(...span.childNodes); }
+  }
+  return { html: doc.body.innerHTML, linked };
+}
+const FT_PN_CACHE = new WeakMap();
+/** מחזיר { html, notes } מוכנים לתצוגה; אם העמוד לא מתאים — המקור כמו שהוא */
+function ftPlainNotes(row, html) {
+  const notes = (row && row[2]) || [];
+  const orig = { html, notes };
+  if (!row || !notes.length || /<sup\b/i.test(html || "")) return orig;
+  if (notes.some(n => Array.isArray(n) && n[0])) return orig;   // הערות עם מזהים — המבנה הרגיל
+  const ck = FT_PN_CACHE.get(row); if (ck && ck.html0 === html) return ck;
+  let res = orig;
+  try {
+    const sp = ftSplitBlobNotes(notes);
+    if (sp) {
+      const marks = sp.notes.map(x => x.mark);
+      const lk = ftLinkPlainRefs(html, marks);
+      if (lk.linked) {
+        const nn = sp.lead.map(x => ["", "", x]);
+        for (const x of sp.notes) nn.push([x.mark, x.mark, x.html]);
+        res = { html: lk.html, notes: nn, html0: html };
+      }
+    }
+  } catch (e) { res = orig; }
+  FT_PN_CACHE.set(row, res);
+  return res;
+}
+/** שתי הפניות סמוכות (<sup>12</sup><sup>13</sup>) נראו כמספר אחד (1213) — מפרידים ביניהן בפסיק עילי */
+function ftSeparateSups(root) {
+  for (const s of root.querySelectorAll("sup")) {
+    const nx = s.nextSibling;
+    if (nx && nx.nodeType === 1 && nx.tagName === "SUP") {
+      const sep = document.createElement("span"); sep.className = "ft-ref-sep"; sep.setAttribute("aria-hidden", "true"); sep.textContent = ",";
+      s.after(sep);
+    }
+  }
+  return root;
+}
 function ftPage(t, j, row, marker) {
   const id = t.n[j][0], sec = h("section", { class: "ft-page", id: "ft-" + id, "aria-label": t.n[j][1] || "עמוד" });
   if (marker) sec.append(h("a", { class: "ft-pgmark", href: mkHash(["read", t.slug, String(id)]), title: "קישור לעמוד הזה" }, t.n[j][1]));
   if (!row) { sec.append(h("p", { class: "muted" }, "הטקסט של העמוד הזה אינו זמין.")); return sec; }
-  const html = ftCleanOcrHtml(row[1] || "");
+  const pn = ftPlainNotes(row, ftCleanOcrHtml(row[1] || ""));
+  const html = pn.html;
   if (ftPageIsGarbage(row[1] || "")) sec.classList.add("ft-page-empty");
   const pre = "ft" + id, text = h("div", { class: "ft-text" }); text.append(ftSafe(ftBlocks(html), pre)); sec.append(text);
-  const notes = row[2] || [];
+  const notes = pn.notes;
   if (notes.length) {
     const ol = h("div", { class: "ft-notes-l" });
     for (const [n, mark, html] of notes) {
