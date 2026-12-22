@@ -501,7 +501,8 @@ def find_sections_in(t, start, end, book_end=None):
     for rx, name in alias_rx:
         for m in re.finditer(rx, blob):
             found.append((start + m.start(), start + m.end(), name))
-    found.sort()
+    # longest section first at the same start: "שמיני עצרת" must win over its prefix "שמיני"
+    found.sort(key=lambda f: (f[0], -f[1], f[2]))
     return found
 
 
@@ -573,7 +574,11 @@ def split_loci(note):
             atoms.append((en + m.start(), "sicha", "ראש השנה"))
         for m in SICHA_NUM_RX.finditer(win):
             atoms.append((en + m.start(), "sicha_n", m.group(1)))
-        for pos, endp, sec in find_sections_in(t, st, win_end, book_end=en):
+        secs = find_sections_in(t, st, win_end, book_end=en)
+        for pos, endp, sec in secs:
+            # a shorter section starting inside a longer one ("שמיני" inside "שמיני עצרת") is not a separate locus
+            if any(p2 <= pos and endp <= e2 and (e2 - p2) > (endp - pos) for p2, e2, _ in secs):
+                continue
             if pos >= en - 12:
                 atoms.append((pos, "section", "לך לך" if sec == "לך" else sec))
         atoms.sort()
@@ -827,6 +832,43 @@ def oht_volume_matches(title, vol, section):
     return ok
 
 
+_OHT_PRINTED = None
+
+
+def oht_printed_pages():
+    """Printed-page map (tools/refs/vendor/oht_printed_pages.json, built by oht_printed_map.py)."""
+    global _OHT_PRINTED
+    if _OHT_PRINTED is None:
+        here = Path(__file__).resolve().parent
+        for cand in (here / "oht_printed_pages.json", here.parent / "vendor" / "oht_printed_pages.json"):
+            if cand.exists():
+                _OHT_PRINTED = json.loads(cand.read_text(encoding="utf-8"))
+                break
+        else:
+            _OHT_PRINTED = {}
+    return _OHT_PRINTED
+
+
+def resolve_oht_printed(page, vol, section, printed=None):
+    """Fallback for OHT page citations the scan-index lookup left missing/ambiguous.
+
+    Only when the citation names a sefer/parsha or a volume, and the printed page is unique among
+    the volumes that match it."""
+    printed = oht_printed_pages() if printed is None else printed
+    if not printed or not page or not (vol or section):
+        return None
+    hits = []
+    for title, pmap in printed.items():
+        if not oht_volume_matches(title, vol, section):
+            continue
+        nid = pmap.get(str(page))
+        if nid:
+            hits.append((title, nid))
+    if len({h[1] for h in hits}) != 1:
+        return None
+    return hits[0]
+
+
 def resolve_oht(oht, daf, vol, section, page=None, oht_pages=None):
     hits = []
     if daf:
@@ -908,9 +950,14 @@ def resolve_locus(locus, maps, oht, heads, ls_map, context):
             return {**locus, "status": st, "how": how, "target_id": pid, "slug": slug}
         return {**locus, "status": "no_locus", "how": f"{book} בלי דף", "target_id": None, "slug": slug}
     if book == "אור התורה":
+        page = (locus.get("pages") or [None])[0]
         pid, st, how = resolve_oht(oht, locus.get("daf"), locus.get("vol"), locus.get("section"),
-                                   page=(locus.get("pages") or [None])[0],
+                                   page=page,
                                    oht_pages=maps.get("oht_pages"))
+        if st != "ok" and page and not locus.get("daf"):
+            hit = resolve_oht_printed(page, locus.get("vol"), locus.get("section"))
+            if hit:
+                pid, st, how = hit[1], "ok", "OHT printed page"
         return {**locus, "status": st, "how": how, "target_id": pid, "slug": "or-hatorah-hb"}
     if book == "תניא":
         part, pk = tanya_part_and_perek(locus.get("window") or "", "")

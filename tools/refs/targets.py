@@ -15,6 +15,7 @@ class Resolver:
         self.T, self.units = pickle.load(open('/workspace/refs-extract/tree.pkl','rb'))
         self._zohar(); self._shaar_perek('etz-chaim','ec'); self._shaar_perek('pardes-rimonim','pardes'); self._tz()
         self._yearpage(); self._tm(); self._igrot(); self._dh()
+        self._kab_extra()
     # ---------- Kabbalah ----------
     def _zohar(self):
         sh=json.load(open('/workspace/news-20261130/chavruta/data/tree/kabbalah/sefaria/shape_Zohar.json'))
@@ -57,6 +58,61 @@ class Resolver:
                 nid=self.map_ec.get((int(p[1]),int(p[2]))); return ('etz-chaim',nid) if nid else None
             if p[0]=='pardes':
                 nid=self.map_pardes.get((int(p[1]),int(p[2]))); return ('pardes-rimonim',nid) if nid else None
+        except (ValueError,IndexError,AttributeError): return None
+        return self.kab_extra_node(p)
+    def _kab_extra(self):
+        """Exact structural maps for kabbalah works on the site that kab_node did not cover.
+
+        mikdash-melekh / ramaz-on-zohar: TOC leaves "דף X" per volume (daf level; the amud is not a node).
+        sefer-yetzirah: one node per chapter. shaar-hagilgulim: node k is הקדמה k for k<=36 (37-40 are
+        later additions, not mapped). sefer-habahir: node k is סימן k (1..200)."""
+        self.map_dafvol={}
+        for wid,slug in (('mm','mikdash-melekh'),('ramaz','ramaz-on-zohar')):
+            m={}
+            try: n=toc(slug)
+            except Exception: setattr(self,'map_'+wid,m); continue
+            for vi in kids(n,0):
+                mv=re.match(r'^Volume\s+(\S+)$',(n[vi][1] or '').strip())
+                vol=gem(mv.group(1)) if mv else None
+                if not vol: continue
+                for c in kids(n,vi):
+                    leaves=[c] if not kids(n,c) else list(kids(n,c))
+                    for lf in leaves:
+                        mt=re.match(r'^דף\s+(\S+)$',(n[lf][1] or '').strip())
+                        d=gem(mt.group(1)) if mt else None
+                        if d: m.setdefault((vol,d),n[lf][0])
+            setattr(self,'map_'+wid,m)
+        def numbered(slug,prefix):
+            out={}
+            try: n=toc(slug)
+            except Exception: return out
+            for i,r in enumerate(n):
+                if kids(n,i): continue
+                mt=re.match(r'^'+prefix+r'\s+(\S+)$',(r[1] or '').strip())
+                v=gem(mt.group(1)) if mt else None
+                if v: out.setdefault(v,r[0])
+            return out
+        self.map_yetzirah=numbered('sefer-yetzirah','פרק')
+        self.map_gilgulim=numbered('shaar-hagilgulim','פרק')
+        self.map_bahir=numbered('sefer-habahir','סימן')
+    def kab_extra_node(self,p):
+        try:
+            if p[0] in ('mm','ramaz') and len(p)==3:
+                md=re.match(r'^(\d+)[ab]$',p[2])
+                if not md: return None
+                slug='mikdash-melekh' if p[0]=='mm' else 'ramaz-on-zohar'
+                nid=getattr(self,'map_'+p[0]).get((int(p[1]),int(md.group(1))))
+                return (slug,nid) if nid else None
+            if p[0]=='yetzirah' and len(p)==3:
+                nid=self.map_yetzirah.get(int(p[1]))
+                return ('sefer-yetzirah',nid) if nid else None
+            if p[0]=='shaar_hagilgulim' and len(p)==2:
+                k=int(p[1])
+                nid=self.map_gilgulim.get(k) if 1<=k<=36 else None
+                return ('shaar-hagilgulim',nid) if nid else None
+            if p[0]=='bahir' and len(p)==2:
+                nid=self.map_bahir.get(int(p[1]))
+                return ('sefer-habahir',nid) if nid else None
         except (ValueError,IndexError,AttributeError): return None
         return None
     # ---------- year+page volumes ----------
