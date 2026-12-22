@@ -109,13 +109,49 @@ function chvStackTables(root) {
 /* חברותא · טעינת נתונים. הנתונים נטענים בתגיות <script> (data/*.js) ולכן עובדים גם מ־file:// וגם מכל אחסון סטטי. */
 const D = { chunks: {}, waiting: {}, loading: {}, loadedAt: {}, attempts: {} };
 window.__D = (name, obj) => { D.chunks[name] = obj; D.loadedAt[name] = Date.now(); const waiting = D.waiting[name] || []; D.waiting[name] = []; waiting.forEach(f => f(obj)); };
-function chunkFile(name) { return name.startsWith("b:") ? `data/b-${name.slice(2)}.js` : `data/${name}.js`; }
+function chunkFile(name) {
+  if (name.startsWith("b:")) return `data/b-${name.slice(2)}.js`;
+  if (name.startsWith("text/")) { const rb = dsRemoteTextBase(name.split("/")[1]); if (rb) return rb + "data/" + name + ".js"; }
+  return `data/${name}.js`;
+}
+/* ---- מפת הכתובות המרכזית (data/data-sources.json): שכבות כבדות במאגרים נפרדים ב־GitHub Pages ---- */
+const DS_FALLBACK = { nikud: "https://dudidd-wq.github.io/chavruta-nikud/", corr: "https://dudidd-wq.github.io/chavruta-corr/", text: "https://dudidd-wq.github.io/chavruta-text/" };
+const DS = { promise: null, cfg: null, remoteText: new Map() };
+const dsSlash = u => String(u || "").replace(/\/?$/, "/");
+function dsLoad() {
+  if (!DS.promise) DS.promise = fetch("data/data-sources.json", { cache: "no-cache" })
+    .then(r => (r.ok ? r.json() : null)).catch(() => null)
+    .then(j => {
+      DS.cfg = j && typeof j === "object" ? j : {};
+      const tx = DS.cfg.text;
+      if (tx && Array.isArray(tx.series)) for (const e of tx.series) {
+        const slug = typeof e === "string" ? e : e && e.slug;
+        if (slug) DS.remoteText.set(slug, { base: dsSlash((typeof e === "object" && e.base) || tx.base || DS_FALLBACK.text), entry: typeof e === "object" ? e : null });
+      }
+      return DS.cfg;
+    });
+  return DS.promise;
+}
+function dsBase(kind) {
+  const v = DS.cfg && DS.cfg[kind];
+  const b = typeof v === "string" ? v : v && v.base;
+  return dsSlash(b || DS_FALLBACK[kind]);
+}
+/** בסיס כתובת לסדרת טקסט שיושבת במאגר chavruta-text, או null לסדרה מקומית */
+function dsRemoteTextBase(slug) { const r = slug && DS.remoteText.get(slug); return r ? r.base : null; }
 function loadChunk(name) {
   if (name === "new" && D.chunks[name] && Date.now() - D.loadedAt[name] > 300000) { delete D.chunks[name]; delete D.loading[name]; }
   if (D.chunks[name]) return Promise.resolve(D.chunks[name]);
   if (D.loading[name]) return D.loading[name];
   const attempt = D.attempts[name] || 0; D.attempts[name] = attempt + 1;
   D.loading[name] = new Promise((res, rej) => {
+    if (/^text\/[^/]+\//.test(name) && !DS.cfg) { dsLoad().then(() => startChunkLoad(name, res, rej, attempt), () => startChunkLoad(name, res, rej, attempt)); return; }
+    startChunkLoad(name, res, rej, attempt);
+  });
+  return D.loading[name];
+}
+function startChunkLoad(name, res, rej, attempt) {
+  {
     const s = document.createElement("script"); let settled = false;
     const removeWaiter = () => { D.waiting[name] = (D.waiting[name] || []).filter(f => f !== accept); };
     const accept = obj => { if (settled) return; settled = true; clearTimeout(timer); removeWaiter(); s.onerror = s.onload = null; res(obj); };
@@ -137,13 +173,13 @@ function loadChunk(name) {
     if (name === "cite-resolutions" || name.startsWith("cite-text-") || name === "kab-citers" || name === "kabbalah" || name === "corr-links" || name === "cite-backlinks" || name.startsWith("refs/") || name.startsWith("refs-in/")) query.set("v", document.querySelector('script[src^="app.js?v="]')?.getAttribute("src")?.split("?v=")[1] || "cite");
     if (name.startsWith("text/")) query.set("v", typeof ftVersion === "function" ? ftVersion(name) : "text");
     if (attempt) query.set("retry", String(attempt));
-    const assetBase = (document.querySelector('meta[name="chavruta-asset-base"]') || {}).content || "";
-    s.src = assetBase + chunkFile(name) + (query.size ? "?" + query : ""); s.async = true;
+    const chunkSrc = chunkFile(name);
+    const assetBase = /^https?:\/\//.test(chunkSrc) ? "" : (document.querySelector('meta[name="chavruta-asset-base"]') || {}).content || "";
+    s.src = assetBase + chunkSrc + (query.size ? "?" + query : ""); s.async = true;
     s.onerror = fail;
     s.onload = () => { if (!settled) fail(); };
     document.head.append(s);
-  });
-  return D.loading[name];
+  }
 }
 
 const S = { core: null, nodes: new Map(), docs: new Map(), docList: [], links: null, selNode: null, edgesOut: new Map(), edgesIn: new Map() };
@@ -6819,7 +6855,13 @@ function ftVersion(name) {
 function ftReady() {
   if (!FT.ready) FT.ready = (async () => {
     try {
+      await dsLoad();
       FT.idx = await loadChunk("text/index");
+      try {
+        const have = new Set(FT.idx.series.map(x => x.slug)), add = [];
+        for (const [slug, r] of DS.remoteText) if (!have.has(slug) && r.entry && r.entry.title) { const e = { ...r.entry }; delete e.base; add.push(e); }
+        if (add.length) FT.idx = { ...FT.idx, series: FT.idx.series.concat(add) };
+      } catch (e) { console.warn("data-sources text", e); }
       const m = await loadChunk("text/map"); FT.ids = new Map();
       for (const [slug, deltas] of Object.entries(m)) { let v = 0; for (const d of deltas) { v += d; FT.ids.set(v, slug); } }
       try { FT.igr = await loadChunk("text/igr-map"); } catch (e) { FT.igr = {}; }
@@ -7912,6 +7954,71 @@ function loadCorrLinks() {
   return CORR_LINKS ? Promise.resolve(CORR_LINKS) : loadChunk("corr-links").then(d => (CORR_LINKS = d || { byNid: {} })).catch(() => (CORR_LINKS = { byNid: {} }));
 }
 
+/* ---- קורלציות (השערה) ממאגר chavruta-corr: 64 רסיסים לפי crc32(uid) % 64, נטענים לפי דרישה בפתיחת הפאנל בלבד ---- */
+const CORR_E5 = { index: null, shards: new Map(), idUid: null };
+const CORR_E5_PREFIXES = ["cl", "nid", "pdf", "hb", "tm"];
+function corrE5Load(path, name) {
+  return dsLoad().then(() => new Promise((res, rej) => {
+    if (D.chunks[name]) return res(D.chunks[name]);
+    const s = document.createElement("script");
+    const timer = setTimeout(() => { s.remove(); rej(new Error("timeout " + path)); }, 20000);
+    (D.waiting[name] = D.waiting[name] || []).push(obj => { clearTimeout(timer); res(obj); });
+    s.src = dsBase("corr") + path; s.async = true;
+    s.onerror = () => { clearTimeout(timer); s.remove(); rej(new Error("load " + path)); };
+    document.head.append(s);
+  }));
+}
+function corrE5Index() {
+  if (!CORR_E5.index) CORR_E5.index = corrE5Load("data/corr/index.js", "corr/index").catch(e => { CORR_E5.index = null; throw e; });
+  return CORR_E5.index;
+}
+function corrE5Shard(n) {
+  const nn = String(n).padStart(2, "0");
+  if (!CORR_E5.shards.has(nn)) CORR_E5.shards.set(nn, corrE5Load("data/corr/" + nn + ".js", "corr/" + nn).catch(e => { CORR_E5.shards.delete(nn); throw e; }));
+  return CORR_E5.shards.get(nn);
+}
+/** uid של יחידה לפי המזהה המספרי שלה בקורא (הקידומת cl/nid/pdf/hb/tm אינה ידועה מראש) */
+async function corrE5UidFor(id) {
+  const ix = await corrE5Index();
+  const R = window.ChavrutaRefs;
+  const shards = ix && ix.shards > 0 ? ix.shards : 64;
+  const crc = k => (R && R.crc32 ? R.crc32(k) : corrE5Crc(k));
+  for (const pre of CORR_E5_PREFIXES) {
+    const uid = pre + ":" + id;
+    const sh = await corrE5Shard(crc(uid) % shards);
+    if (sh && sh.byUid && sh.byUid[uid]) return { uid, list: sh.byUid[uid], ix };
+  }
+  return null;
+}
+const CORR_E5_CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+function corrE5Crc(str) {
+  const b = new TextEncoder().encode(String(str)); let c = 0xFFFFFFFF;
+  for (let i = 0; i < b.length; i++) c = CORR_E5_CRC[(c ^ b[i]) & 0xFF] ^ (c >>> 8);
+  return (c ^ 0xFFFFFFFF) >>> 0;
+}
+/** פריטי קורלציה ליחידה: [{label, target, meta, score}] או [] אם אין / המאגר לא זמין */
+async function corrE5Items(ids) {
+  const R = window.ChavrutaRefs; if (!R) return [];
+  try {
+    await ftReady();
+    let hit = null;
+    for (const id of ids) { hit = await corrE5UidFor(id); if (hit) break; }
+    if (!hit) return [];
+    const books = Array.isArray(hit.ix.books) ? hit.ix.books : [], out = [], seen = new Set(ids.map(String));
+    for (const e of hit.list) {
+      if (!Array.isArray(e) || typeof e[0] !== "string") continue;
+      const nid = e[0].split(":").slice(1).join(":");
+      if (!/^\d+$/.test(nid) || seen.has(nid)) continue; seen.add(nid);
+      const slug = FT.ids && FT.ids.get(+nid);
+      const book = books[e[3]] || (slug && ftSeries(slug) ? ftSeries(slug).title : "");
+      const score = typeof e[4] === "number" ? e[4] : null;
+      const it = R.normalizeItem({ label: book || "יחידה מקבילה", target: slug ? { series: slug, id: nid } : null, kind: "corr", meta: ["קורלציה", score != null ? "דמיון " + Math.round(score * 100) + "%" : ""].filter(Boolean).join(" · ") });
+      if (it) out.push(it);
+    }
+    return out;
+  } catch (e) { return []; }
+}
+
 let CITE_BACKLINKS = null;
 function loadCiteBacklinks() {
   return CITE_BACKLINKS ? Promise.resolve(CITE_BACKLINKS) : loadChunk("cite-backlinks").then(d => (CITE_BACKLINKS = d || { byKey: {} })).catch(() => (CITE_BACKLINKS = { byKey: {} }));
@@ -8080,7 +8187,7 @@ function ftRelated(t, target, opts) {
     const safe = p => Promise.resolve(p).catch(() => null);
     const pageNids = [...(o.body ? o.body.querySelectorAll(".ft-page[id]") : [])].map(e => +e.id.slice(3)).filter(n => n > 0);
     if (!pageNids.includes(id)) pageNids.push(id);
-    const layer = (await Promise.all([safe(typeof loadKabCiters === "function" ? loadKabCiters() : null), safe(loadCorrLinks()), safe(loadCiteBacklinks()), ftLoadRefsLayer(t, pageNids, id, o.docId || 0)]))[3] || { out: [], in: [] };
+    const [layer, corrE5] = await Promise.all([Promise.all([safe(typeof loadKabCiters === "function" ? loadKabCiters() : null), safe(loadCorrLinks()), safe(loadCiteBacklinks()), ftLoadRefsLayer(t, pageNids, id, o.docId || 0)]).then(a => a[3] || { out: [], in: [] }), corrE5Items([...new Set(pageNids.concat(ids))])]);
     try {
       const R = window.ChavrutaRefs;
       if (!R) throw new Error("no adapter");
@@ -8111,7 +8218,7 @@ function ftRelated(t, target, opts) {
         const it = R.normalizeItem({ label: [x.heading, x.book].filter(Boolean).join(" · "), target: x.slug ? { series: x.slug, id: x.nid ? String(x.nid) : "" } : null, kind: "dh", reason: "אותו ד״ה", meta: [x.rebbe, x.year].filter(Boolean).join(" · ") });
         if (it) hyps.push(it);
       }
-      const rel = R.mergeItems(hyps);
+      const rel = R.mergeItems(hyps, corrE5 || []);
       const parts = [];
       if (!outs.length && !ins.length && !rel.length) {
         parts.push(h("p", { class: "muted" }, "לא נמצאו הפניות או מאמרים מקבילים ליחידה הזו בנתונים שיש בידינו."));
@@ -8119,7 +8226,7 @@ function ftRelated(t, target, opts) {
         parts.push(
           ftRefSection("מקורות שהיחידה מזכירה", "הפניות מההערות ומגוף הטקסט של היחידה. מקור שיש בספרייה מקושר אליה; תנ״ך, ש״ס ועוד — לספריא; אחרת טקסט בלבד. ״זיהוי לא ודאי״ — הפענוח האוטומטי עמום.", outs),
           ftRefSection("מאמרים שמפנים לכאן", "הפניות בהערות של יחידות אחרות אל היחידה הזו, גם אם אין כאן הערות משלה.", ins),
-          ftRefSection("קשרים אפשריים", "קשר לפי התאמת כותרת או נושא — לא הפניה מפורשת. ייתכנו טעויות.", rel, true));
+          ftRefSection("קורלציות וקשרים אפשריים", "קורלציות שהמחשב הציע לפי דמיון תוכן (השערה), וקשרים לפי התאמת כותרת או נושא — לא הפניה מפורשת. ייתכנו טעויות.", rel, true));
       }
       parts.push(h("p", { class: "ft-related-note ft-src-foot" }, "הפניות לקבלה בעץ: ", h("a", { href: mkHash(["tree", "k"]) }, "עץ הקבלה"), "."));
       body.replaceChildren(...parts);
@@ -8197,13 +8304,14 @@ function ftPageIsGarbage(html) {
 
 /* ---- שכבת ניקוד חיצונית (כתיב מקורי שמור · chavruta-nikud sidecars) ---- */
 const FT_NIKUD_BASE = "https://dudidd-wq.github.io/chavruta-nikud/";
+const ftNikudBase = () => dsLoad().then(() => (DS.cfg && DS.cfg.nikud ? dsBase("nikud") : FT_NIKUD_BASE), () => FT_NIKUD_BASE);
 const FT_NIKUD_PREF_KEY = "chavruta-reader-nikud-v1";
 const FT_NIKUD_CACHE = { manifestPromise: null, manifest: null, chunks: new Map() };
 
 function ftNikudManifest() {
   if (FT_NIKUD_CACHE.manifest) return Promise.resolve(FT_NIKUD_CACHE.manifest);
   if (!FT_NIKUD_CACHE.manifestPromise) {
-    FT_NIKUD_CACHE.manifestPromise = fetch(FT_NIKUD_BASE + "manifest.json", { cache: "no-cache" })
+    FT_NIKUD_CACHE.manifestPromise = ftNikudBase().then(base => fetch(base + "manifest.json", { cache: "no-cache" }))
       .then(r => (r.ok ? r.json() : null))
       .then(j => { if (j && j.series) FT_NIKUD_CACHE.manifest = j; return FT_NIKUD_CACHE.manifest; })
       .catch(() => null);
@@ -8215,7 +8323,7 @@ async function ftNikudChunk(slug, chunkNum) {
   const cname = "c" + String(chunkNum).padStart(3, "0");
   const key = slug + "/" + cname;
   if (FT_NIKUD_CACHE.chunks.has(key)) return FT_NIKUD_CACHE.chunks.get(key);
-  const p = fetch(FT_NIKUD_BASE + "data/" + slug + "/" + cname + ".json.gz")
+  const p = ftNikudBase().then(base => fetch(base + "data/" + slug + "/" + cname + ".json.gz"))
     .then(async r => {
       if (!r.ok) return null;
       const buf = new Uint8Array(await r.arrayBuffer());
