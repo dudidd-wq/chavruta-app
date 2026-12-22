@@ -1,6 +1,6 @@
 window.CHAVRUTA_PROJECT_STATUS = {
-  "generated": "2026-12-21T21:03+02:00",
-  "generated_label": "21.12.2026, 21:03 שעון ישראל",
+  "generated": "2026-12-22T08:03+02:00",
+  "generated_label": "22.12.2026, 08:03 שעון ישראל",
   "timezone": "Asia/Jerusalem",
   "coverage": {
     "rows": [
