@@ -1988,3 +1988,30 @@ a.ft-cite { color: var(--accent); text-decoration: underline; text-underline-off
 .ft-gate-tag { font-size: .85rem; opacity: .75; }
 .ft-acc-tag { font-size: .8rem; padding: .1rem .5rem; border-radius: 999px; border: 1px solid color-mix(in srgb, #b7791f 55%, transparent); background: color-mix(in srgb, #f6e05e 22%, transparent); }
 .ft-gate-note { margin-block: 1rem; }
+
+/* ===== סינון לפי פסוק בפרשה (כפתורי פסוק + פס המצב מעל טבלת המקורות) ===== */
+.stageb.sb-filter { border-style: solid; }
+.stageb .sb-list.sb-click li { padding: 0; border-bottom: 0; display: block; }
+.stageb .sb-btn { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .5rem; width: 100%; text-align: start; padding: .42rem .6rem; margin: .12rem 0; border: 1px solid transparent; border-radius: var(--r3, 10px); transition: background .15s, border-color .15s; }
+.stageb .sb-btn:hover:not(:disabled) { background: var(--card); border-color: var(--accent-line); }
+.stageb .sb-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.stageb .sb-btn .sb-n { color: var(--accent); border-color: var(--accent-line); }
+.stageb .sb-btn .sb-n::after { content: " ←"; }
+.stageb .sb-btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.stageb .sb-btn[aria-pressed="true"] .sb-inc { color: var(--accent); }
+.stageb .sb-btn[aria-pressed="true"] .sb-n { background: var(--accent); color: var(--card); border-color: var(--accent); }
+.stageb .sb-btn[aria-pressed="true"] .sb-n::after { content: " ✓"; }
+.stageb .sb-btn:disabled .sb-n { color: var(--ink-3); }
+.stageb .sb-btn:disabled .sb-n::after { content: ""; }
+#sources, #stage-b { scroll-margin-top: calc(var(--top-h, 3.5rem) + 12px); }
+.vf-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .7rem; margin: .6rem 0 .2rem; padding: .5rem .8rem; border: 1px solid var(--accent-line); border-radius: var(--r3, 10px); background: var(--accent-soft); font-size: .92rem; }
+.vf-bar .vf-txt { flex: 1 1 auto; }
+.vf-bar .vf-clear { background: var(--card); border-color: var(--accent-line); color: var(--accent); font-weight: 600; cursor: pointer; }
+.vf-bar .vf-back { font-size: .84rem; color: var(--ink-2); }
+@media (max-width: 600px) {
+  .stageb.sb-filter { padding: .8rem .7rem .9rem; }
+  .stageb .sb-btn { padding: .5rem .45rem; }
+  .stageb .sb-btn .sb-n { margin-inline-start: auto; }
+  .vf-bar .vf-txt { flex-basis: 100%; }
+}
+

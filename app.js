@@ -5216,16 +5216,56 @@ VIEWS.parsha = async function (rest, q, ctx) {
   parshaPage(main, T, p);
   if (!ctx.keep) window.scrollTo(0, 0);
 };
-function stageBlock(sb, p) {
+/* ---------- סינון לפי פסוק: התאמת פסוק מרשימת הפסוקים לשורות מיפוי המקורות (שדה 7 = הפסוקים שהד״ה פותח בהם) ---------- */
+const vfTokens = vv => String(vv || "").split(/[;,]/).map(t => t.trim()).filter(Boolean);
+const vfNorm = s => String(s || "").replace(/[\u0591-\u05C7]/g, "").replace(/[״"'׳.,:;()\[\]־–-]/g, " ").replace(/\s+/g, " ").trim();
+const vfInc = s => vfNorm(s).replace(/\s+\S*ת[א-ת][א-ת]\S*$/, "").replace(/\s+(גו|וגו|כו)$/, "").trim();
+const vfKeys = x => [x.ref, x.book && !String(x.ref).startsWith(x.book + " ") ? x.book + " " + x.ref : null].filter(Boolean);
+const vfId = x => x.book + "|" + x.ref;
+/* לכל פסוק — קבוצת אינדקסי השורות שפותחות בו. פסוק חוזר (אותה פתיחה בכמה פסוקים, כמו ״כבשים בני שנה״ בנשא):
+   כשהמיפוי רשם את השורה רק תחת חלק מהפסוקים החוזרים, מצרפים גם שורות שפותחות באותן מילים ונרשמו תחת פסוק חוזר אחר. */
+function verseRowIndex(sb, rows) {
+  const all = [...(sb.stage || []), ...(sb.reeh || [])];
+  const map = new Map();
+  for (const x of all) {
+    const keys = vfKeys(x);
+    const hit = r => vfTokens(r[7]).some(t => keys.includes(t));
+    const idx = new Set(); rows.forEach((r, i) => { if (hit(r)) idx.add(i); });
+    if (idx.size < x.n) {
+      const inc = vfInc(x.incipit);
+      const grp = all.filter(y => vfInc(y.incipit) === inc);
+      if (grp.length > 1 && inc.length >= 4) {
+        const gc = new Set(grp.flatMap(vfKeys));
+        rows.forEach((r, i) => { if (!idx.has(i) && vfInc(r[3]).startsWith(inc) && vfTokens(r[7]).some(t => gc.has(t))) idx.add(i); });
+      }
+    }
+    map.set(vfId(x), idx);
+  }
+  return map;
+}
+function stageBlock(sb, p, vf) {
   if (!sb || (!sb.stage.length && !sb.reeh.length)) return null;
-  const li = x => h("li", null, h("span", { class: "sb-inc" }, "״" + x.incipit + "״"), " ", h("span", { class: "sb-ref" }, "— " + x.label), h("span", { class: "sb-n" }, x.n + (x.n === 1 ? " מאמר" : " מאמרים")));
+  const live = !!(vf && vf.enabled);
+  const li = x => {
+    const body = [h("span", { class: "sb-inc" }, "״" + x.incipit + "״"), " ", h("span", { class: "sb-ref" }, "— " + x.label)];
+    if (!live) return h("li", null, ...body, h("span", { class: "sb-n" }, x.n + (x.n === 1 ? " מאמר" : " מאמרים")));
+    const k = (vf.index.get(vfId(x)) || new Set()).size;
+    const btn = h("button", { type: "button", class: "sb-btn", "data-vf": vfId(x), "aria-pressed": "false", disabled: !k,
+      title: k ? "סינון המקורות שלמטה לפסוק " + x.label : "אין במקורות שלמטה יחידה שפותחת בפסוק זה",
+      onclick: () => vf.toggle(vfId(x), true) }, ...body,
+      h("span", { class: "sb-n" }, k ? k + (k === 1 ? " מקור" : " מקורות") : "אין מקור ממופה"));
+    return h("li", null, btn);
+  };
   const tor = sb.stage.filter(x => !x.haftarah), haf = sb.stage.filter(x => x.haftarah);
-  return h("section", { class: "stageb", id: "stage-b", "aria-labelledby": "sb-h" },
-    h("h2", { id: "sb-h" }, "בשלב ב׳"),
-    pageInfo(`פסוקים בפרשת ${p} שיש עליהם מאמרים בעץ הידע, ואינם בשרשראות שכבר התבארו. הביאור שלהם יבוא בשלב ב׳.`),
-    tor.length ? h("ul", { class: "sb-list" }, tor.map(li)) : null,
-    haf.length ? [h("p", { class: "sb-sub" }, "מן ההפטרה"), h("ul", { class: "sb-list" }, haf.map(li))] : null,
-    sb.reeh.length ? [h("p", { class: "sb-sub" }, "לאלול / הפטרת ראה"), h("p", { class: "sb-note" }, "פסוקים מן ההפטרה שנקראת גם בשבת ראה; מאמריהם נאמרו בעיקר לאלול ולשבת ראה."), h("ul", { class: "sb-list" }, sb.reeh.map(li))] : null,
+  const list = xs => h("ul", { class: "sb-list" + (live ? " sb-click" : "") }, xs.map(li));
+  return h("section", { class: "stageb" + (live ? " sb-filter" : ""), id: "stage-b", "aria-labelledby": "sb-h" },
+    h("h2", { id: "sb-h" }, live ? "סינון לפי פסוק בפרשה" : "פסוקים עם מאמרים בפרשה"),
+    live ? h("p", { class: "sb-lede" }, `פסוקים בפרשת ${p} שיש עליהם מאמרים בעץ הידע. לחיצה על פסוק מסננת את טבלת ״המקורות בעץ הידע״ שלמטה ומציגה רק את המאמרים והשיחות שפותחים בו; לחיצה חוזרת על אותו פסוק, או ״הצג הכול״, מחזירה את כל המקורות.`)
+      : h("p", { class: "sb-lede" }, `פסוקים בפרשת ${p} שיש עליהם מאמרים בעץ הידע.`),
+    pageInfo(`פסוקים בפרשת ${p} שיש עליהם מאמרים בעץ הידע, ואינם בשרשראות שכבר התבארו.`),
+    tor.length ? list(tor) : null,
+    haf.length ? [h("p", { class: "sb-sub" }, "מן ההפטרה"), list(haf)] : null,
+    sb.reeh.length ? [h("p", { class: "sb-sub" }, "לאלול / הפטרת ראה"), h("p", { class: "sb-note" }, "פסוקים מן ההפטרה שנקראת גם בשבת ראה; מאמריהם נאמרו בעיקר לאלול ולשבת ראה."), list(sb.reeh)] : null,
     sb.dropped && sb.dropped.length ? h("p", { class: "sb-note" }, "לא נמנו: " + sb.dropped.map(x => `${x.label} (״${x.incipit}״) — ${x.note}`).join("; ") + ".") : null);
 }
 function parshaPage(main, T, p) {
@@ -5234,16 +5274,26 @@ function parshaPage(main, T, p) {
   document.title = "פרשת " + p + " · חברותא";
   main.append(...parshaHead(p, {
     lede: chs.length ? null : "עוד אין ביאורים — כאן מיפוי המקורות.",
-    stats: [chs.length ? [chs.length, chs.length === 1 ? "שרשרת מבוארת" : "שרשראות מבוארות"] : null, D.nodes.length ? [D.nodes.length, "פריטי מקור"] : null, rows.length ? [rows.length, "מקורות במיפוי"] : null, [(T.stageb?.[p]?.stage || []).length, "פסוקים בשלב ב׳"]].filter(x => x && x[0]),
+    stats: [chs.length ? [chs.length, chs.length === 1 ? "שרשרת מבוארת" : "שרשראות מבוארות"] : null, D.nodes.length ? [D.nodes.length, "פריטי מקור"] : null, rows.length ? [rows.length, "מקורות במיפוי"] : null, [(T.stageb?.[p]?.stage || []).length, "פסוקים עם מאמרים"]].filter(x => x && x[0]),
     extra: [chs.length ? continueLink(p) : null, pageInfo(chs.length
       ? `${chs.length === 1 ? "ביאור אחד" : chs.length + " ביאורים"} על דברי רבותינו בפרשת ${p}, לפי סדר הפסוקים. כל ביאור הוא שרשרת מאמרים על פסוק אחד — מה אמר כל רבי, מדור לדור — ולצדו ״שרשרת הדורות״. כל ציטוט מקושר אל מקורו, ואפשר לעבור בין קריאה, קשרים וחקר בלחיצה.`
       : "מיפוי המקורות מעץ הידע: המאמרים, השיחות והאגרות שנאמרו על הפרשה או פותחים בפסוק ממנה.")] }));
   if (chs.length) libraryList(main);            // אותה רשימה של ספר הביאורים (reader.js)
-  main.append(stageBlock((T.stageb || {})[p], p));
+  const sb = (T.stageb || {})[p];
+  const vf = { enabled: rows.length > 0, rows, index: null, key: null, item: null, sec: null, toggle: null, set: null };
+  if (sb && vf.enabled) {
+    vf.index = verseRowIndex(sb, rows);
+    const items = [...(sb.stage || []), ...(sb.reeh || [])];
+    const q0 = new URLSearchParams((location.hash.split("?")[1]) || "");
+    const want = q0.get("verse");
+    if (want && items.some(x => vfId(x) === want) && vf.index.get(want)?.size) { vf.key = want; }
+    vf.item = k => items.find(x => vfId(x) === k) || null;
+  }
+  main.append(stageBlock(sb, p, vf));
   if (!rows.length) { main.append(parshaPager(p)); return; }
   main.append(h("div", { class: "sec-h", id: "sources" }, h("h2", null, "המקורות בעץ הידע"), h("span", { class: "tag" }, rows.length)),
     pageInfo(h("p", null, "היחידות מן העץ שנאמרו בשבת הפרשה, מסודרות תחתיה בספרים הערוכים לפי פרשות, או שהד״ה פותח בפסוק מן הפרשה או מן ההפטרה. המיפוי עדיין חלקי בסדרות שנמצאות רק בהיברובוקס (לקוטי שיחות א–כט, תורת מנחם תשמ״ב–תשנ״ב, שיחות קודש, אור התורה בראשית ועוד). ", h("a", { href: mkHash(["tree"]) }, "לעץ הידע כולו"))));
-  parshaSources(main, T, p, rows);
+  parshaSources(main, T, p, rows, vf.enabled && vf.index ? vf : null);
   main.append(h("p", { class: "sec-lede" }, h("a", { href: mkHash(["tree", "k", "p", p]) }, `מקורות הקבלה שמצוטטים במאמרים על פרשת ${p} (זהר, כתבי האריז״ל ועוד) ←`)));
   main.append(parshaPager(p));
 }
@@ -5276,7 +5326,7 @@ function howCell(how, vv, fill) {
     verses ? h("span", { class: "how-v" }, " " + verses) : null,
     fill ? h("div", { class: "how-fill" }, "זיהוי מורחב: " + fill) : null);
 }
-function parshaSources(main, T, p, rows) {
+function parshaSources(main, T, p, rows, vf) {
   const q = new URLSearchParams((location.hash.split("?")[1]) || "");
   const sel = new Set((q.get("how") || "").split(",").filter(k => HOW_BY[k]));
   let direct = q.get("direct") === "1";
@@ -5285,7 +5335,27 @@ function parshaSources(main, T, p, rows) {
   const nEst = rows.filter(r => r[9]).length;
   const box = h("div", { class: "how-results" });
   const bar = h("div", { class: "how-bar", role: "group", "aria-label": "סינון לפי איך שויך" });
-  const save = () => { const o = {}; if (sel.size) o.how = [...sel].join(","); if (direct) o.direct = "1"; quietHash(mkHash(["parsha", p], o)); };
+  const save = () => { const o = {}; if (sel.size) o.how = [...sel].join(","); if (direct) o.direct = "1"; if (vf && vf.key) o.verse = vf.key; quietHash(mkHash(["parsha", p], o)); };
+  let vbar = null;
+  if (vf) {
+    vbar = h("div", { class: "vf-bar", role: "status", "aria-live": "polite", hidden: !vf.key });
+    const syncBtns = () => { for (const b of document.querySelectorAll("#stage-b .sb-btn")) b.setAttribute("aria-pressed", b.dataset.vf === vf.key ? "true" : "false"); };
+    const drawVbar = () => {
+      const x = vf.key && vf.item(vf.key);
+      vbar.hidden = !x;
+      if (!x) { vbar.replaceChildren(); return; }
+      vbar.replaceChildren(
+        h("span", { class: "vf-txt" }, "מסונן לפי הפסוק ", h("b", null, "״" + x.incipit + "״"), " — " + x.label),
+        h("button", { type: "button", class: "fchip vf-clear", onclick: () => { vf.set(null, false); } }, "הצג הכול"),
+        h("a", { class: "vf-back", href: "#stage-b", onclick: e => { e.preventDefault(); $("#stage-b")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); } }, "חזרה לרשימת הפסוקים"));
+    };
+    vf.set = (k, scroll) => {
+      vf.key = k && vf.index.get(k)?.size ? k : null;
+      save(); syncBtns(); drawVbar(); draw();
+      if (scroll && vf.key) ($("#sources") || vbar).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    };
+    vf.toggle = (k, scroll) => vf.set(vf.key === k ? null : k, scroll && vf.key !== k);
+  }
   const drawBar = () => {
     bar.replaceChildren(
       h("span", { class: "how-lbl" }, "איך שויך:"),
@@ -5295,9 +5365,10 @@ function parshaSources(main, T, p, rows) {
   };
   const draw = () => {
     box.textContent = "";
-    const xs0 = rows.filter((r, i) => (!sel.size || kinds[i].some(k => sel.has(k))) && (!direct || !r[9]));
+    const vset = vf && vf.key ? vf.index.get(vf.key) : null;
+    const xs0 = rows.filter((r, i) => (!sel.size || kinds[i].some(k => sel.has(k))) && (!direct || !r[9]) && (!vset || vset.has(i)));
     box.append(h("p", { class: "muted how-count", "aria-live": "polite" }, xs0.length === rows.length ? `${rows.length.toLocaleString("he")} יחידות` : `${xs0.length.toLocaleString("he")} מתוך ${rows.length.toLocaleString("he")} יחידות`));
-    if (!xs0.length) { box.append(h("div", { class: "empty" }, "אין יחידות בסינון הזה.")); return; }
+    if (!xs0.length) { box.append(h("div", { class: "empty" }, vset ? "אין יחידות שפותחות בפסוק הזה בסינון ״איך שויך״ הנוכחי." : "אין יחידות בסינון הזה.")); return; }
     const by = new Map(); for (const x of xs0) (by.get(x[0]) || by.set(x[0], []).get(x[0])).push(x);
     for (const [r, xs] of [...by].sort((a, b) => a[0] - b[0])) {
       box.append(h("div", { class: "sec-h sub" }, h("h3", null, treeDot(r), " ", T.rebbeim[r] || "לא שויך"), h("span", { class: "tag mute" }, xs.length)));
@@ -5315,8 +5386,8 @@ function parshaSources(main, T, p, rows) {
   main.append(h("details", { class: "how-legend" }, h("summary", null, "מה פירוש ״איך שויך״?"),
     h("ul", null, HOW.filter(([k]) => cnt[k]).map(([, l, d]) => h("li", null, h("b", null, l), " — ", d)),
       nEst ? h("li", null, h("span", { class: "how-chip est" }, "קו מקווקו"), " — זיהוי מורחב: היחידה שויכה בכלל עקיף (למשל זיהוי הפסוק לפי מילות הפתיחה, או זמן האמירה לפי שורת המפתח), והשורה מתחת לסימן אומרת לפי מה.") : null)),
-    bar, box);
-  drawBar(); draw();
+    bar, vbar, box);
+  if (vf) { drawBar(); vf.set(vf.key, false); } else { drawBar(); draw(); }
 }
 
 /* ---------- מפות לפי מקום: מועדים, נ״ך לפי ספר, תחומים (build_app.py: build_places ← chavruta.tree_place) ---------- */
