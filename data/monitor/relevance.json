@@ -3231,5 +3231,17 @@
     "why": "חדשות ואירועים: דיווח על ההתוועדות המרכזית לה׳ טבת בכפר חב״ד, לא פרסום כתוב של מקור או ביאור.",
     "source_url": "https://anash.org/thousands-celebrated-40th-hei-teves-at-central-farbrengen/",
     "checked_at": "2026-12-21T13:15:00+00:00"
+  },
+  "66f153c8c8524e52": {
+    "cls": "מקור",
+    "why": "כרך שני בתרגום, עיבוד וביאור לאנגלית של המשך ע״ב (בשעה שהקדימו תרע״ב) מאת אדמו״ר הרש״ב בהוצאת Neirot (614 עמ׳, 14 מאמרים 18–31 מר״ה עד ויגש תרע״ג). הקובץ נפתח.",
+    "source_url": "https://neirot.com/wp-content/uploads/2026/12/Hemshech-Ayin-Beis-Volume-2.pdf",
+    "checked_at": "2026-12-22T13:05:00+00:00"
+  },
+  "ce3401ef8da56615": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על ריאיון פודקאסט וזיכרונות של מרת מריאשי גרונר על מכתבים שכתבה לרבי; פודקאסטים וזיכרונות אינם נכנסים. הדף נפתח.",
+    "source_url": "https://anash.org/writing-to-the-rebbe-through-every-stage-of-life/",
+    "checked_at": "2026-12-22T13:05:00+00:00"
   }
 }
