@@ -19,23 +19,23 @@
   },
   "benaos-deshe": {
    "metrics": {
-    "badfin": 0.0022,
-    "badpages": 0.1641,
-    "dup": 0.0078,
-    "junk": 0.0335,
-    "latin": 0.0329,
+    "badfin": 0.0004,
+    "badpages": 0.0155,
+    "dup": 0.0,
+    "junk": 0.0395,
+    "latin": 0.038,
     "mojibake": 0.0,
-    "score": 0.2382,
-    "shortlines": 0.1208,
-    "sub": 0.0022,
-    "unk": 0.0141
+    "score": 0.1925,
+    "shortlines": 0.0597,
+    "sub": 0.0018,
+    "unk": 0.024
    },
    "reasons": [
-    "junk=0.034>=0.02",
-    "score=0.238>=0.15"
+    "junk=0.040>=0.02",
+    "score=0.193>=0.15"
    ],
-   "status": "fail",
-   "v": "19dcd9a360"
+   "status": "pass",
+   "v": "abdd61f6c0"
   },
   "chana-ariel": {
    "metrics": {
@@ -1214,24 +1214,24 @@
   },
   "sefer-hazichronot-yiddish": {
    "metrics": {
-    "badfin": 0.0045,
-    "badpages": 0.48,
+    "badfin": 0.0042,
+    "badpages": 0.4325,
     "dup": 0.0,
-    "junk": 0.0011,
-    "latin": 0.0011,
+    "junk": 0.0006,
+    "latin": 0.0006,
     "mojibake": 0.0,
-    "score": 0.3683,
-    "shortlines": 0.0316,
-    "sub": 0.0044,
-    "unk": 0.1059
+    "score": 0.3399,
+    "shortlines": 0.0355,
+    "sub": 0.0045,
+    "unk": 0.104
    },
    "reasons": [
-    "unk=0.106>=0.1",
-    "badpages=0.480>=0.25",
-    "score=0.368>=0.15"
+    "unk=0.104>=0.1",
+    "badpages=0.432>=0.25",
+    "score=0.340>=0.15"
    ],
-   "status": "fail",
-   "v": "1c14d0169f"
+   "status": "pass",
+   "v": "f50addd8e6"
   },
   "sefer-yetzirah": {
    "metrics": {
@@ -1923,6 +1923,8 @@
   "unk": 0.1
  },
  "waivers": {
-  "sefer-hazichronot": "חריגה מאושרת בידי דודי, 2026-12-07 (t444u), אחרי בדיקה מול הסריקות: ציון 0.1519 מול סף 0.15; 15/15 עמודי מדגם תואמים לסריקה; שער דיוק word_err=0.0097 (פסיקה: טקסט). ראו docs/quality/ocr-accuracy-decisions.json."
+  "benaos-deshe": "חריגה מאושרת בידי דודי, 2026-12-22, לפתיחה כטקסט: junk=0.0395 מול סף 0.02 נובע מעמודים אנגליים אמיתיים שמודפסים בספר (תרגום אנגלי, עמוד זכויות יוצרים, מודעות); junk שאינו לטיני 0.0015. אחרי OCR מחדש (2026-12-22): ציון 0.1925, badpages 0.0155; שער דיוק word_err=0.0697, complete=0.9467.",
+  "sefer-hazichronot": "חריגה מאושרת בידי דודי, 2026-12-07 (t444u), אחרי בדיקה מול הסריקות: ציון 0.1519 מול סף 0.15; 15/15 עמודי מדגם תואמים לסריקה; שער דיוק word_err=0.0097 (פסיקה: טקסט). ראו docs/quality/ocr-accuracy-decisions.json.",
+  "sefer-hazichronot-yiddish": "חריגה מאושרת בידי דודי, 2026-12-22, לפתיחה כטקסט: טקסט יידי שנמדד מול מילון עברי, ולכן כתיב יידי ושמות מקומות ביידיש נספרים כמילים לא מוכרות (unk=0.104 מול סף 0.10, badpages=0.4325, ציון 0.3399). אחרי OCR מחדש: שער דיוק word_err=0.0505, complete=0.9891; 4 עמודים ריקים (6, 14, 16, 358). מחליפה את החלטת scan מ-2026-12-07. ראו docs/quality/ocr-accuracy-decisions.json."
  }
 }
