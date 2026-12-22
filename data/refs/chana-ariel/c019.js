@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c019",{"schema":1,"slug":"chana-ariel","chunk":"c019","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanakh:Ecclesiastes:7:8"],"rows":[[9620400127,-1,"","",892,902,0,0,3,3,1,-1,0,-1,"קהלת ז' ח'",""]]});

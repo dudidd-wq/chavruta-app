@@ -1,0 +1,1 @@
+window.__D("refs/torat-menachem-sk-5718-5729/c093",{"schema":1,"slug":"torat-menachem-sk-5718-5729","chunk":"c093","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanakh:Exodus:19:1"],"rows":[[9550141490,-1,"","",863,872,0,0,3,3,1,-1,0,-1,"שמות יט,א",""]]});

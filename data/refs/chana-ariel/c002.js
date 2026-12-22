@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c002",{"schema":1,"slug":"chana-ariel","chunk":"c002","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanya:שמות"],"rows":[[9620100169,-1,"","",86,129,10,0,1,1,4,-1,0,-1,"תניא שפעמים היתה מושלת הנפה\"א ולפעמים נפה\"ב",""]]});

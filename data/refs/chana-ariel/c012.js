@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c012",{"schema":1,"slug":"chana-ariel","chunk":"c012","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["dh:מ השם בהרכבה"],"rows":[[9620300101,-1,"","",2193,2210,12,0,1,4,5,-1,0,-1,"ד\"ה מ' השם בהרכבה",""]]});

@@ -1,0 +1,1 @@
+window.__D("refs/avodas-halevi/c018",{"schema":1,"slug":"avodas-halevi","chunk":"c018","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["ec:2:3"],"rows":[[9630200341,-1,"","",2805,2821,7,0,3,2,0,3,9501020003,-1,"בע\"ח שער א\"א פ\"ג",""]]});

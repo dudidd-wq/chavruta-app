@@ -1,0 +1,1 @@
+window.__D("refs/torat-menachem-sk-5718-5729/c074",{"schema":1,"slug":"torat-menachem-sk-5718-5729","chunk":"c074","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["shas:Rosh Hashanah:24a"],"rows":[[9550111431,-1,"","",968,976,1,0,3,3,1,-1,0,-1,"ר\"ה כד,א",""]]});

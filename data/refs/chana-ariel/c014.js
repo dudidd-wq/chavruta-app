@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c014",{"schema":1,"slug":"chana-ariel","chunk":"c014","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["zohar:2:130b"],"rows":[[9620300244,-1,"","",1293,1315,6,0,3,2,0,102,9520011707,-1,"זוה\"ק פ' בשלח דס\"ע ע\"ב",""]]});

@@ -1,0 +1,1 @@
+window.__D("refs/chana-ariel/c013",{"schema":1,"slug":"chana-ariel","chunk":"c013","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tz:1a"],"rows":[[9620300190,-1,"","",3074,3085,6,0,3,2,0,89,9500010001,-1,"בתיקונים אא",""]]});

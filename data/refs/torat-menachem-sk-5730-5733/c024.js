@@ -1,0 +1,1 @@
+window.__D("refs/torat-menachem-sk-5730-5733/c024",{"schema":1,"slug":"torat-menachem-sk-5730-5733","chunk":"c024","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["tanakh:Job:34:19"],"rows":[[9570031553,-1,"","",10,21,0,0,3,3,1,-1,0,-1,"איוב לד, יט",""]]});
