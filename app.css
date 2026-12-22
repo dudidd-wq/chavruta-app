@@ -1846,6 +1846,7 @@ body.source-reader-docked { overflow: auto; }
 .ft-q { display: block; color: var(--ink-3); font-size: .85em; text-align: start; margin-top: .3em; }
 .ft-ks { display: block; padding: .4em .8em; margin: .4em 0; border-inline-start: 3px solid var(--accent-line, var(--rule)); background: var(--paper-2); font-size: .92em; }
 .ft-text sup { line-height: 0; font-size: .62em; }
+.ft-ref-sep { font-size: .62em; line-height: 0; vertical-align: super; color: var(--accent); font-family: var(--sans); padding: 0 1px; }
 .ft-ref { color: var(--accent); text-decoration: none; font-family: var(--sans); padding: 0 1px; }
 .ft-notes { margin: 6px 0 4px; font: 14px/1.7 var(--serif); color: var(--ink-2); }
 .ft-notes summary { cursor: pointer; color: var(--ink-3); font: 13px/1.6 var(--sans); }
