@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "note": "מפת כתובות מרכזית לשכבות הנתונים של חברותא. שכבות כבדות יושבות במאגרים נפרדים ב-GitHub Pages; chavruta-app מחזיק קוד ועץ.",
+  "nikud": {
+    "base": "https://dudidd-wq.github.io/chavruta-nikud/",
+    "manifest": "manifest.json",
+    "format": "marks-only-v1 json.gz"
+  },
+  "corr": {
+    "base": "https://dudidd-wq.github.io/chavruta-corr/",
+    "manifest": "manifest.json",
+    "index": "data/corr/index.js",
+    "shard": "data/corr/{NN}.js",
+    "shards": 64,
+    "shardRule": "crc32(utf8(uid)) % 64",
+    "label": "hypothesis"
+  },
+  "text": {
+    "base": "https://dudidd-wq.github.io/chavruta-text/",
+    "manifest": "manifest.json",
+    "path": "data/text/{slug}/",
+    "series": [
+      {
+        "slug": "torat-menachem-sk-5742-5748",
+        "title": "תורת מנחם – שיחות קודש (לא מוגה) תשמ״ב–תשמ״ח (א–ב)",
+        "rebbe": "הרבי",
+        "gen": 7,
+        "batch": 8,
+        "root": 9580000000,
+        "pages": 16019,
+        "chars": 27409168,
+        "bytes": 50220818,
+        "chunks": 169,
+        "nodes": 16047,
+        "missing": 0,
+        "empty": 415,
+        "v": "0e7835b5a8",
+        "credit": "תורת מנחם – שיחות קודש (לא מוגה) תשמ״ב–תשמ״ח — מהדורה מקבילה להתוועדויות, מתוך סריקות השיחות הלא מוגהות ב־HebrewBooks (OCR מקומי, דצמבר 2026). © Kehot Publication Society. מוצג לשימוש לא מסחרי, בייחוס לקה״ת. מסומן כטקסט שמקורו ב־OCR; עותק דיגיטלי עדיף כשיהיה.",
+        "source": "https://www.hebrewbooks.org/",
+        "ocr": true
+      }
+    ]
+  },
+  "refs": {
+    "base": null,
+    "note": "שכבת ההפניות עדיין בתוך chavruta-app (data/refs, data/refs-in)"
+  }
+}
