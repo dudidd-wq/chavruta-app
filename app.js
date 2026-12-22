@@ -5267,9 +5267,10 @@ function parshaSources(main, T, p, rows) {
       box.append(h("div", { class: "sec-h sub" }, h("h3", null, treeDot(r), " ", T.rebbeim[r] || "לא שויך"), h("span", { class: "tag mute" }, xs.length)));
       const tb = h("tbody");
       xs.sort((a, b) => String(a[2]).localeCompare(String(b[2]), "he") || String(a[4] || "").localeCompare(String(b[4] || ""), "he") || pgNum(a[5]) - pgNum(b[5]));
-      for (const [, g, book, t0, y, pg, how, vv, url, fill] of xs) {
+      for (const [, g, book, t0, y, pg, how, vv, url, fill, text] of xs) {
         const t = treeT(t0);
-        tb.append(h("tr", null, h("td", null, treeSourceLink(t, url, { author: T.rebbeim[r], book, page: pg })), h("td", null, book), h("td", null, g), h("td", null, y), h("td", null, pg ? "ע׳ " + pg : ""), howCell(how, vv, fill)));
+        // מזהה טקסט מקומי מאומת (שדה 11, רשות): הכותרת פותחת את הקורא באתר, והסריקה נשארת כקישור משני
+        tb.append(h("tr", null, h("td", null, treeSourceLink(t, url, { author: T.rebbeim[r], book, page: pg, text: text || undefined })), h("td", null, book), h("td", null, g), h("td", null, y), h("td", null, pg ? "ע׳ " + pg : ""), howCell(how, vv, fill)));
       }
       box.append(h("div", { class: "tbl-wrap" }, h("table", { class: "tree-tbl" }, h("thead", null, h("tr", null, h("th", null, "כותרת / ד״ה"), h("th", null, "ספר"), h("th", null, "סוג"), h("th", null, "שנה"), h("th", null, "עמוד"), h("th", null, "איך שויך"))), tb)));
     }
