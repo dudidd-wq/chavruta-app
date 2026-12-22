@@ -677,8 +677,9 @@ def tanya_part_and_perek(w, pre=""):
 def _fold_sec(s):
     s = rp.norm_he(s or "")
     s = s.replace("בחוקותי", "בחקותי").replace("בחוקתי", "בחקותי")
-    s = s.replace("קורח", "קרח").replace("שמיני עצרת", "שמיני")
-    s = s.replace('שמע"צ', "שמיני").replace("ראש השנה", 'ר"ה')
+    s = s.replace("קורח", "קרח")
+    s = s.replace('שמע"צ', 'שמ"ע').replace("שמיני עצרת", 'שמ"ע').replace("ראש השנה", 'ר"ה')
+    s = s.replace('ואתחנו', 'ואתחנן')  # TOC typo in likkutei-torah ("פרשה ואתחנו")
     s = s.replace('דרושים לר"ה', 'ר"ה').replace('דרושי ר"ה', 'ר"ה')
     s = s.replace("כי תבוא", "תבא").replace("תבוא", "תבא")
     s = s.replace('שה"ש', "שיר השירים").replace('ש"ש', "שיר השירים")

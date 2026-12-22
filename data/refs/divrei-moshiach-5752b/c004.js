@@ -1,0 +1,1 @@
+window.__D("refs/divrei-moshiach-5752b/c004",{"schema":1,"slug":"divrei-moshiach-5752b","chunk":"c004","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["sk:5743:1"],"rows":[[9200030475,59418,"48","48",30,55,14,0,1,3,3,-1,0,-1,"שיחות קודש תשמ \" ג ח \" א ",""]]});
