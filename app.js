@@ -7600,11 +7600,53 @@ async function ftDocView(main, s, t, i, q, ctx) {
     const rows = new Map(); for (const c of loaded) for (const r of c.p) rows.set(r[0], r);
     return rows;
   };
+  const renderedPages = new Map();
+  let readerNikudOn = false;
+  const readerNikudNote = h("p", { class: "ft-related-note ft-nikud-note", hidden: true }, "ניקוד אוטומטי מאת Dicta (כתיב מקורי שמור). ייתכנו טעויות.");
+  body.prepend(readerNikudNote);
+  const paintPageNikud = (j, row, sec, marksMap) => {
+    if (!row || !sec) return;
+    const textEl = sec.querySelector(".ft-text");
+    if (!textEl) return;
+    const pid = t.n[j][0];
+    const marks = marksMap ? marksMap.get(pid) : null;
+    const rawHtml = (readerNikudOn && marks) ? ftApplyNikudMarks(row[1] || "", marks) : (row[1] || "");
+    const html = ftCleanOcrHtml(rawHtml);
+    textEl.replaceChildren(ftSafe(ftBlocks(html), "ft" + pid));
+    const hlCur = q.get("hl");
+    if (hlCur && typeof highlightWordsIn === "function") highlightWordsIn(sec, hlCur);
+  };
+  const applyReaderNikud = async (targetPages) => {
+    const entries = targetPages || [...renderedPages.values()];
+    if (!entries.length) return;
+    let marksMap = null;
+    if (readerNikudOn) {
+      const needChunks = [...new Set(entries.map(e => chunkOf(e.j)).filter(c => c >= 0))];
+      const loaded = await Promise.all(needChunks.map(c => ftNikudChunk(t.slug, c)));
+      if (!ctx.alive()) return;
+      marksMap = new Map();
+      for (const ch of loaded) {
+        if (ch && ch.p) {
+          for (const [k, v] of Object.entries(ch.p)) marksMap.set(Number(k), v);
+        }
+      }
+    }
+    for (const e of entries) paintPageNikud(e.j, e.row, e.sec, marksMap);
+  };
   const render = async (a, b, where, readyRows) => {
     const rows = readyRows || await loadRows(a, b);
     const frag = document.createDocumentFragment();
-    for (const j of docLeaves.slice(a, b)) frag.append(ftPage(t, j, rows.get(t.n[j][0]), docLeaves.length > 1));
+    const added = [];
+    for (const j of docLeaves.slice(a, b)) {
+      const row = rows.get(t.n[j][0]);
+      const sec = ftPage(t, j, row, docLeaves.length > 1);
+      const entry = { j, row, sec };
+      renderedPages.set(t.n[j][0], entry);
+      added.push(entry);
+      frag.append(sec);
+    }
     if (where < 0) before.after(frag); else after.before(frag);
+    if (readerNikudOn && added.length) await applyReaderNikud(added);
   };
   const sync = () => {
     before.hidden = from <= 0; before.textContent = "↑ " + Math.min(FT_WINDOW[1], from) + " עמודים קודמים";
@@ -7645,6 +7687,33 @@ async function ftDocView(main, s, t, i, q, ctx) {
   const heHost = h("div");
   main.append(nav(), heHost, ftRelated(t, target, { body, docId: t.n[d][0] }), ftCredit(s, t.n[target][0]));
   ftMafteiachLayer(s, t, d, nikudTools).then(el => { if (!ctx.alive()) return; if (el) heHost.replaceWith(el); else heHost.remove(); });
+  ftNikudManifest().then(mf => {
+    if (!ctx.alive() || !mf || !mf.series || !mf.series[t.slug]) return;
+    const readPref = () => { try { return localStorage.getItem(FT_NIKUD_PREF_KEY) === "1"; } catch (e) { return false; } };
+    const writePref = v => { try { localStorage.setItem(FT_NIKUD_PREF_KEY, v ? "1" : "0"); } catch (e) {} };
+    const btn = h("button", { type: "button", class: "btn sm ft-nikud-toggle ft-reader-nikud-toggle", "aria-pressed": "false", title: "הצג או הסתר ניקוד בטקסט הספר" });
+    const setLabel = (on, busy) => {
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.disabled = !!busy;
+      btn.replaceChildren(
+        h("span", { class: "ft-nikud-long" }, busy ? "טוען ניקוד…" : (on ? "הסתר ניקוד" : "הצג ניקוד")),
+        h("span", { class: "ft-nikud-short" }, busy ? "…" : "ניקוד")
+      );
+    };
+    const toggle = async on => {
+      readerNikudOn = !!on;
+      writePref(readerNikudOn);
+      readerNikudNote.hidden = !readerNikudOn;
+      setLabel(readerNikudOn, readerNikudOn);
+      await applyReaderNikud();
+      if (!ctx.alive()) return;
+      setLabel(readerNikudOn, false);
+    };
+    setLabel(false, false);
+    btn.addEventListener("click", () => toggle(!readerNikudOn));
+    nikudTools.prepend(btn);
+    if (readPref()) toggle(true);
+  });
   body.addEventListener("click", e => {
     const a = e.target.closest("a.ft-ref, a.ft-back"); if (!a) return;
     e.preventDefault(); const el = document.getElementById(a.dataset.note); if (!el) return;
@@ -8122,6 +8191,85 @@ function ftPageIsGarbage(html) {
   if (w3 <= 5 && n < 80) return true;
   if (heb / n < 0.28 && w3 < 15) return true;
   return false;
+}
+
+
+/* ---- שכבת ניקוד חיצונית (כתיב מקורי שמור · chavruta-nikud sidecars) ---- */
+const FT_NIKUD_BASE = "https://dudidd-wq.github.io/chavruta-nikud/";
+const FT_NIKUD_PREF_KEY = "chavruta-reader-nikud-v1";
+const FT_NIKUD_CACHE = { manifestPromise: null, manifest: null, chunks: new Map() };
+
+function ftNikudManifest() {
+  if (FT_NIKUD_CACHE.manifest) return Promise.resolve(FT_NIKUD_CACHE.manifest);
+  if (!FT_NIKUD_CACHE.manifestPromise) {
+    FT_NIKUD_CACHE.manifestPromise = fetch(FT_NIKUD_BASE + "manifest.json", { cache: "no-cache" })
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => { if (j && j.series) FT_NIKUD_CACHE.manifest = j; return FT_NIKUD_CACHE.manifest; })
+      .catch(() => null);
+  }
+  return FT_NIKUD_CACHE.manifestPromise;
+}
+
+async function ftNikudChunk(slug, chunkNum) {
+  const cname = "c" + String(chunkNum).padStart(3, "0");
+  const key = slug + "/" + cname;
+  if (FT_NIKUD_CACHE.chunks.has(key)) return FT_NIKUD_CACHE.chunks.get(key);
+  const p = fetch(FT_NIKUD_BASE + "data/" + slug + "/" + cname + ".json.gz")
+    .then(async r => {
+      if (!r.ok) return null;
+      const buf = new Uint8Array(await r.arrayBuffer());
+      if (buf.length >= 2 && buf[0] === 0x1f && buf[1] === 0x8b && typeof DecompressionStream === "function") {
+        const ds = new DecompressionStream("gzip");
+        const stream = new Blob([buf]).stream().pipeThrough(ds);
+        return await new Response(stream).json();
+      }
+      return JSON.parse(new TextDecoder("utf-8").decode(buf));
+    })
+    .catch(() => null);
+  FT_NIKUD_CACHE.chunks.set(key, p);
+  return p;
+}
+
+function ftApplyNikudMarks(rawHtml, marksStr) {
+  if (!rawHtml || !marksStr) return rawHtml || "";
+  const marks = marksStr.split("|");
+  let mi = 0;
+  const parts = String(rawHtml).split(/(<[^>]+>|&[A-Za-z0-9#]+;)/);
+  const out = [];
+  for (let pi = 0; pi < parts.length; pi++) {
+    const seg = parts[pi];
+    if (!seg) continue;
+    if ((seg[0] === "<" && seg[seg.length - 1] === ">") || (seg[0] === "&" && seg[seg.length - 1] === ";")) {
+      out.push(seg);
+      continue;
+    }
+    let buf = "";
+    for (let i = 0; i < seg.length; ) {
+      const code = seg.charCodeAt(i);
+      if (code >= 0x05D0 && code <= 0x05EA) {
+        let j = i + 1;
+        while (j < seg.length) {
+          const mc = seg.charCodeAt(j);
+          if (mc >= 0x0591 && mc <= 0x05C7) j++;
+          else break;
+        }
+        const mStr = mi < marks.length ? marks[mi] : "";
+        mi++;
+        if (j > i + 1) {
+          buf += seg.slice(i, j);
+        } else {
+          buf += seg[i];
+          if (mStr) buf += mStr;
+        }
+        i = j;
+      } else {
+        buf += seg[i];
+        i++;
+      }
+    }
+    out.push(buf);
+  }
+  return out.join("");
 }
 
 function ftPage(t, j, row, marker) {
