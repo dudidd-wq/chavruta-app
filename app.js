@@ -1092,6 +1092,17 @@ function sourcePDF(target, page = target?.page, zoom = "page-width") {
   if (target?.kind === "pdf") { const u = new URL(target.url); u.hash = `page=${Math.max(1, Number(page) || 1)}&toolbar=1&navpanes=0&zoom=${zoom}`; return u.href; }
   return "";
 }
+/* קובצי PDF ישירים (קה״ת, ספריית חב״ד ועוד): רוב השרתים אינם שולחים כותרות CORS, ודפדפני אנדרואיד
+   (וגם Chromium ללא תוסף PDF) אינם מציגים PDF בתוך iframe — לכן מנסים קודם לצייר ב־PDF.js,
+   ואם הקובץ חסום ל־CORS ובדפדפן אין תצוגת PDF מובנית, מציגים אותו במציג של Google Drive. */
+const SOURCE_PDF_MAX_BYTES = 80 * 1024 * 1024;
+function sourcePdfInlineMissing() {
+  if (navigator.pdfViewerEnabled === false) return true;
+  if (navigator.pdfViewerEnabled === true) return false;
+  return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+}
+function sourcePdfCleanUrl(url) { const u = new URL(url); u.hash = ""; return u.href; }
+function sourcePdfDriveViewer(url) { return "https://drive.google.com/viewerng/viewer?embedded=true&hl=iw&url=" + encodeURIComponent(sourcePdfCleanUrl(url)); }
 function sourceSection(value) { return typeof value === "string" && /^[A-Za-z][\w-]{0,79}$/.test(value) ? value : null; }
 function sourceReaderMode(target) { return target?.kind === "sefaria" || (sourceGateway() && ["library", "maamarim", "mafteiach"].includes(target?.kind)) ? "text" : ["pdf", "hebrewbooks", "drive"].includes(target?.kind) ? "scan" : ["web", "maamarim", "mafteiach"].includes(target?.kind) ? "web" : "excerpt"; }
 function sourceExcerpt(id, row) {
@@ -1165,6 +1176,7 @@ const SourceReader = {
     this.noteCleanup?.(); this.noteCleanup = null;
     for (const cleanup of this.pageNoteCleanups || []) cleanup(); this.pageNoteCleanups = [];
     const d = this.dialog; this.dialog = null; ++this.ticket; this.stop();
+    if (this.pdfDocs) { for (const doc of this.pdfDocs.values()) doc.destroy?.().catch?.(() => {}); this.pdfDocs.clear(); }
     if (this.onKey && typeof document.removeEventListener === "function") document.removeEventListener("keydown", this.onKey); this.onKey = null;
     d.close(); d.remove(); document.body.classList.remove("source-reader-open", "source-reader-docked");
     if (restore) {
@@ -1175,7 +1187,7 @@ const SourceReader = {
   },
   async open(info, opener, opts = {}) {
     this.close(false); this.info = { ...info }; this.docked = !!opts.docked; this.quote = info.quote || ""; this.findTerm = null; this.opener = opener || document.activeElement; this.openerHref = this.opener?.getAttribute("href"); this.pending = false; this.original = null;
-    this.position = { x: scrollX, y: scrollY }; this.anchor = captureAnchor(); this.page = 1; this.zoom = "page-width"; this.section = sourceSection(info.section); this.remoteData = null; this.remoteAll = false; this.providerParent = null;
+    this.pdfForceViewer = false; this.position = { x: scrollX, y: scrollY }; this.anchor = captureAnchor(); this.page = 1; this.zoom = "page-width"; this.section = sourceSection(info.section); this.remoteData = null; this.remoteAll = false; this.providerParent = null;
     this.target = sourceTarget(info.url, info.pdfPage, !!info.book); this.excerpts = (info.excerpts || []).filter(x => x.text);
     const otzar = isOtzarUrl(info.originalUrl || info.url);
     if (otzar && (!this.target || this.target.kind === "web" || this.target.kind === "pdf")) this.target = { kind: "link", provider: "אוצר החכמה" };
@@ -1341,6 +1353,18 @@ const SourceReader = {
       const next = h("button", { type: "button", class: "btn sm", disabled: this.page === 99999, onclick: () => change(this.page + 1) }, "הדף הבא");
       tools.append(prev, h("form", { onsubmit: e => { e.preventDefault(); change(Number(input.value)); } }, h("label", null, "דף בקובץ ", input), h("button", { type: "submit", class: "btn sm" }, "מעבר")), next);
     }
+    if (target.kind === "pdf") {
+      const input = h("input", { type: "number", min: "1", value: this.page, "aria-label": "מספר העמוד בקובץ" });
+      const total = h("span", { class: "sr-pdf-total" });
+      const sync = () => { const n = this.pdfDocPages || 0; input.value = this.page; if (n) input.max = n; prev.disabled = this.page <= 1; next.disabled = !!n && this.page >= n; total.textContent = n ? " מתוך " + n : ""; };
+      const change = p => { const n = this.pdfDocPages || 99999; if (Number.isSafeInteger(p) && p > 0 && p <= n) { this.page = p; this.renderScanFrame(); } sync(); };
+      const prev = h("button", { type: "button", class: "btn sm", onclick: () => change(this.page - 1) }, "העמוד הקודם");
+      const next = h("button", { type: "button", class: "btn sm", onclick: () => change(this.page + 1) }, "העמוד הבא");
+      const parts = [prev, h("form", { onsubmit: e => { e.preventDefault(); change(Number(input.value)); } }, h("label", null, "עמוד ", input), total, " ", h("button", { type: "submit", class: "btn sm" }, "מעבר")), next];
+      for (const part of parts) { part.classList.add("sr-pdf-pager"); part.hidden = true; }
+      this.pdfPager = parts;
+      this.pdfPagerSync = sync; tools.classList.add("sr-scan-pager"); tools.append(...parts);
+    } else { this.pdfPager = null; this.pdfPagerSync = null; }
     const zoom = h("select", { "aria-label": "הגדלת צילום המקור", onchange: () => { this.zoom = zoom.value; this.renderScanFrame(); } }, ...[["page-width", "התאמה לרוחב"], ["100", "100%"], ["150", "150%"], ["200", "200%"]].map(([v, t]) => h("option", { value: v, selected: this.zoom === v }, t)));
     if (target.kind !== "drive") tools.append(zoom); this.scan = h("div", { class: "sr-scan" });
     this.body.append(tools, h("p", { class: "sr-notice" }, sourceScanNotice(this.info, target)), this.scan);
@@ -1353,6 +1377,7 @@ const SourceReader = {
     this.refreshSave?.();
     const file = h("a", { class: "linkbtn sr-file", href: url, target: "_blank", rel: "noopener noreferrer" }, this.target.kind === "drive" ? "פתיחת המסמך" : "פתיחת קובץ הדף", icon("i-ext"));
     if (this.target.kind === "hebrewbooks" && sourceGateway()) return this.renderScanCanvas(file);
+    if (this.target.kind === "pdf") return this.renderPdfDocument(file, url);
     const status = h("p", { class: "sr-status", role: "status" }, this.target.kind === "drive" ? "אפשר לקרוא ולנווט באמצעות הכלים של מציג המסמך למטה." : "פותח את מציג המסמכים של הדפדפן…"), seq = this.scanSeq;
     const frame = h("iframe", { class: "sr-frame", src: url, title: this.target.kind === "hebrewbooks" ? "צילום המקור — דף " + this.page : "מסמך המקור", referrerpolicy: "no-referrer", onerror: () => { if (seq === this.scanSeq) status.textContent = "לא ניתן לפתוח את המציג. אפשר לנסות שוב או לפתוח את הקובץ."; } });
     this.scan.replaceChildren(status, frame, h("button", { class: "btn sm", type: "button", onclick: () => this.renderScanFrame() }, "טעינה מחדש"), file);
@@ -1395,6 +1420,70 @@ const SourceReader = {
       const retry = h("button", { type: "button", class: "btn", disabled: !!wait, onclick: () => this.renderScanFrame() }, "ניסיון נוסף");
       scan.replaceChildren(h("div", { class: "sr-empty", role: "status" }, h("h3", null, "צילום הדף לא נטען"), note, retry), file);
       if (wait) this.scanTimer = setTimeout(() => { if (seq === this.scanSeq && this.dialog && this.mode === "scan") { retry.disabled = false; note.textContent = "אפשר לנסות שוב כעת."; } }, wait * 1000);
+    } finally { clearTimeout(timeout); }
+  },
+  renderPdfFrame(file, url, viewer) {
+    const status = h("p", { class: "sr-status", role: "status" }, viewer ? "פותח את המסמך במציג של Google Drive…" : "פותח את מציג המסמכים של הדפדפן…"), seq = this.scanSeq;
+    const frame = h("iframe", { class: "sr-frame", src: viewer ? sourcePdfDriveViewer(url) : url, title: "מסמך המקור", referrerpolicy: "no-referrer", onerror: () => { if (seq === this.scanSeq) status.textContent = "לא ניתן לפתוח את המציג. אפשר לנסות שוב או לפתוח את הקובץ."; } });
+    const again = h("button", { class: "btn sm", type: "button", onclick: () => this.renderScanFrame() }, "טעינה מחדש");
+    const toggle = viewer
+      ? h("a", { class: "linkbtn sr-pdf-toggle", href: url, target: "_blank", rel: "noopener noreferrer" }, "פתיחה ישירה של ה־PDF", icon("i-ext"))
+      : sourcePdfInlineMissing() ? h("button", { class: "btn sm sr-pdf-toggle", type: "button", onclick: () => { this.pdfForceViewer = true; this.renderScanFrame(); } }, "הצגה במציג של Google Drive") : null;
+    if (viewer && this.page > 1) status.textContent = "פותח את המסמך במציג של Google Drive… המקור מפנה לעמוד " + this.page + " בקובץ; אפשר לעבור אליו בשדה ״דף״ של המציג.";
+    this.scan.replaceChildren(status, frame, h("div", { class: "sr-pdf-actions" }, again, toggle), file);
+    this.scanTimer = setTimeout(() => { if (seq === this.scanSeq && this.dialog) status.textContent = viewer ? "אם המסמך אינו מופיע (למשל קובץ גדול מדי למציג של Google Drive), אפשר לנסות טעינה מחדש או לפתוח את קובץ הדף ישירות." : "אם הדף אינו מופיע, אפשר לנסות טעינה מחדש או לפתוח את קובץ הדף. המציג תלוי בתמיכת הדפדפן."; }, 15000);
+  },
+  async renderPdfDocument(file, url) {
+    if (this.pdfPager) for (const part of this.pdfPager) part.hidden = true;
+    const clean = sourcePdfCleanUrl(this.target.url), cached = this.pdfDocs?.get(clean);
+    this.pdfDocPages = cached ? cached.numPages : 0;
+    if (!cached && (this.pdfNoCors?.has(clean) || this.pdfForceViewer)) return this.renderPdfFrame(file, url, !!this.pdfForceViewer || sourcePdfInlineMissing());
+    const scan = this.scan, seq = this.scanSeq, controller = new AbortController(); this.controller = controller;
+    const status = h("p", { class: "sr-status", role: "status" }, "טוען את מסמך המקור…"); scan.replaceChildren(status, file);
+    const current = () => seq === this.scanSeq && this.dialog && this.mode === "scan" && !controller.signal.aborted;
+    let timeout, doc = cached, stage = doc ? "render" : "fetch";
+    const deadline = new Promise((_, reject) => { timeout = setTimeout(() => { controller.abort(); reject(Error("timeout")); }, 60000); });
+    try {
+      const task = async () => {
+        if (!doc) {
+          const [lib, bytes] = await Promise.all([sourcePDFLibrary(), (async () => {
+            const response = await fetch(clean, { signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer", mode: "cors" });
+            if (!response.ok) throw Error("unavailable");
+            if (Number(response.headers.get("content-length")) > SOURCE_PDF_MAX_BYTES) throw Error("too large");
+            const bytes = new Uint8Array(await response.arrayBuffer());
+            if (bytes.length > SOURCE_PDF_MAX_BYTES || new TextDecoder().decode(bytes.slice(0, 1024)).indexOf("%PDF-") < 0) throw Error("invalid PDF");
+            return bytes;
+          })()]);
+          if (!current()) return;
+          stage = "render"; status.textContent = "מצייר את המסמך…";
+          const loading = lib.getDocument(sourcePDFOptions(bytes)); this.pdfLoading = loading;
+          doc = await loading.promise; this.pdfLoading = null; if (!current()) { doc.destroy?.().catch?.(() => {}); return; }
+          this.pdfDocs = this.pdfDocs || new Map();
+          if (this.pdfDocs.size >= 2) { const [k, old] = this.pdfDocs.entries().next().value; this.pdfDocs.delete(k); old.destroy?.().catch?.(() => {}); }
+          this.pdfDocs.set(clean, doc);
+        }
+        if (!current()) return;
+        this.pdfDocPages = doc.numPages;
+        if (this.page > doc.numPages) this.page = doc.numPages;
+        if (this.page < 1) this.page = 1;
+        const page = await doc.getPage(this.page); if (!current()) return;
+        const natural = page.getViewport({ scale: 1 }), width = Math.max(220, scan.clientWidth - 4), scale = this.zoom === "page-width" ? width / natural.width : Number(this.zoom) / 100;
+        const viewport = page.getViewport({ scale }), ratio = Math.min(devicePixelRatio || 1, 2, Math.sqrt(6000000 / (viewport.width * viewport.height)));
+        const canvas = h("canvas", { role: "img", "aria-label": "מסמך המקור, עמוד " + this.page + " מתוך " + doc.numPages });
+        canvas.width = Math.ceil(viewport.width * ratio); canvas.height = Math.ceil(viewport.height * ratio); canvas.style.width = Math.ceil(viewport.width) + "px"; canvas.style.height = Math.ceil(viewport.height) + "px";
+        const render = page.render({ canvas, canvasContext: canvas.getContext("2d"), viewport, transform: ratio === 1 ? null : [ratio, 0, 0, ratio, 0, 0] }); this.pdfRender = render;
+        await render.promise; if (!current()) return;
+        status.textContent = "עמוד " + this.page + " מתוך " + doc.numPages;
+        if (this.pdfPager) { for (const part of this.pdfPager) part.hidden = false; this.pdfPagerSync?.(); }
+        scan.replaceChildren(status, h("div", { class: "sr-canvas-wrap", tabindex: "0", "aria-label": "מסמך המקור — אפשר לגלול" }, canvas), file);
+      };
+      await Promise.race([task(), deadline]);
+    } catch (error) {
+      if (seq !== this.scanSeq || !this.dialog || this.mode !== "scan") return;
+      this.pdfRender?.cancel(); this.pdfLoading?.destroy().catch(() => {}); this.pdfLoading = null;
+      if (stage === "fetch") { (this.pdfNoCors = this.pdfNoCors || new Set()).add(clean); return this.renderPdfFrame(file, url, sourcePdfInlineMissing()); }
+      const note = h("p", null, "המסמך לא פוענח בשלמותו. אפשר לנסות שוב או לפתוח את הקובץ המקורי.");
+      scan.replaceChildren(h("div", { class: "sr-empty", role: "status" }, h("h3", null, "המסמך לא נטען"), note, h("button", { type: "button", class: "btn", onclick: () => this.renderScanFrame() }, "ניסיון נוסף")), file);
     } finally { clearTimeout(timeout); }
   },
   async renderLibrary() {
