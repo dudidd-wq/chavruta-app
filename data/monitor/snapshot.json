@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:28:46+00:00",
+ "generated_at": "2026-12-23T13:17:58+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-23T11:27:34+00:00",
+   "checked_at": "2026-12-23T13:16:46+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:34+00:00",
+   "checked_at": "2026-12-23T13:16:46+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-23T11:27:34+00:00",
+   "checked_at": "2026-12-23T13:16:46+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-23T11:27:34+00:00",
+   "checked_at": "2026-12-23T13:16:46+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:34+00:00",
+   "checked_at": "2026-12-23T13:16:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-23T11:27:34+00:00"
+   "last_success_at": "2026-12-23T13:16:46+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-23T11:27:35+00:00",
+   "checked_at": "2026-12-23T13:16:47+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:35+00:00",
+   "checked_at": "2026-12-23T13:16:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-23T11:27:35+00:00"
+   "last_success_at": "2026-12-23T13:16:47+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:36+00:00",
+   "checked_at": "2026-12-23T13:16:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-23T11:27:36+00:00"
+   "last_success_at": "2026-12-23T13:16:48+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:37+00:00",
+   "checked_at": "2026-12-23T13:16:49+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:27:37+00:00"
+   "last_success_at": "2026-12-23T13:16:49+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,18 +246,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:39+00:00",
+   "checked_at": "2026-12-23T13:16:51+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://heichalmenachemmonsey.org/?p=10210",
-     "title": "שיעור במאמר ד”ה באתי לגני תשכ”ז – הרב יוסף קליין (מתעדכן)",
-     "url": "https://heichalmenachemmonsey.org/bosi_lgani_5727/",
-     "date": "Tue, 22 Dec 2026 16:30:37 +0000",
-     "blurb": "לקראת יומא דהילולא של כ”ק אדמו”ר מוהריי”צ נ”ע ויום התחלת וקבלת הנשיאות ע”י כ”ק אדמו”ר זי”ע יו”ד שבט תש”י-תשי”א להורדת המאמר: מהדורה החדשה (ועד הנחות בלה”ק) לחצו כאן מהדורה הישנה (ועד להפצת שיחות) לחצו...",
-     "first_seen": "2026-12-23T11:27:39+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://heichalmenachemmonsey.org/?p=10210",
@@ -397,7 +388,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:27:39+00:00"
+   "last_success_at": "2026-12-23T13:16:51+00:00"
   },
   {
    "id": "hiskashrus",
@@ -411,7 +402,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:41+00:00",
+   "checked_at": "2026-12-23T13:16:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -501,7 +492,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:27:41+00:00"
+   "last_success_at": "2026-12-23T13:16:53+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -515,18 +506,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:42+00:00",
+   "checked_at": "2026-12-23T13:16:54+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "e9a4e07f-7e7c-47a2-b9db-1e2002486e9d",
-     "title": "(ד״ה באתי לגני תשכ״ז חלק א (סיכום פרקים א-ג",
-     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
-     "date": "Tue, 22 Dec 2026 04:00:00 -0500",
-     "blurb": "סיכום כללות המשך ההילולא עד סעיף י״ז. ביאור ענין עצם האור",
-     "first_seen": "2026-12-23T11:27:42+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "e9a4e07f-7e7c-47a2-b9db-1e2002486e9d",
@@ -802,7 +784,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-23T11:27:42+00:00"
+   "last_success_at": "2026-12-23T13:16:54+00:00"
   },
   {
    "id": "chabadzoom",
@@ -816,7 +798,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:45+00:00",
+   "checked_at": "2026-12-23T13:16:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1081,7 +1063,7 @@
     }
    ],
    "total": 572,
-   "last_success_at": "2026-12-23T11:27:45+00:00"
+   "last_success_at": "2026-12-23T13:16:56+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1095,7 +1077,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:46+00:00",
+   "checked_at": "2026-12-23T13:16:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1108,7 +1090,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-23T11:27:46+00:00"
+   "last_success_at": "2026-12-23T13:16:58+00:00"
   },
   {
    "id": "avita",
@@ -1122,7 +1104,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:48+00:00",
+   "checked_at": "2026-12-23T13:17:00+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1140,7 +1122,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:48+00:00",
+   "checked_at": "2026-12-23T13:17:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1162,7 +1144,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-23T11:27:48+00:00"
+   "last_success_at": "2026-12-23T13:17:00+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1176,7 +1158,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:50+00:00",
+   "checked_at": "2026-12-23T13:17:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1406,7 +1388,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:27:50+00:00"
+   "last_success_at": "2026-12-23T13:17:02+00:00"
   },
   {
    "id": "soulwords",
@@ -1420,7 +1402,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:51+00:00",
+   "checked_at": "2026-12-23T13:17:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1490,7 +1472,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-23T11:27:51+00:00"
+   "last_success_at": "2026-12-23T13:17:03+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1504,7 +1486,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:52+00:00",
+   "checked_at": "2026-12-23T13:17:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1685,7 +1667,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-23T11:27:52+00:00"
+   "last_success_at": "2026-12-23T13:17:04+00:00"
   },
   {
    "id": "pls",
@@ -1699,7 +1681,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:54+00:00",
+   "checked_at": "2026-12-23T13:17:06+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1961,7 +1943,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-23T11:27:54+00:00"
+   "last_success_at": "2026-12-23T13:17:06+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1975,7 +1957,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:55+00:00",
+   "checked_at": "2026-12-23T13:17:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2009,7 +1991,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-23T11:27:55+00:00"
+   "last_success_at": "2026-12-23T13:17:07+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -2023,7 +2005,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:56+00:00",
+   "checked_at": "2026-12-23T13:17:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2127,7 +2109,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-23T11:27:56+00:00"
+   "last_success_at": "2026-12-23T13:17:08+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2141,18 +2123,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:27:57+00:00",
+   "checked_at": "2026-12-23T13:17:10+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.theyeshiva.net/item/10068",
-     "title": "Your Darkness Has an Expiration Date: What Yaakov Revealed to Every Soul Before His Death - Women's Vayechi Class",
-     "url": "https://www.theyeshiva.net/item/10068",
-     "date": "Tue, 22 Dec 2026 09:30:00 -0500",
-     "blurb": "\"Throw Your Depression Into the Pacific Ocean:\" A Remarkable Encounter with the Lubavitcher Rebbe In his final moments, Jacob wished to reveal to his children the end of exile, but the Divine Presence departed from him. What would have been the benefit of revealing a date thousands of years into the future? Would it not have been utterly demoralizing? The Sfas Emes offers a revolutionary interpretation: Jacob did not necessarily wish to reveal when exile would end; he wished to reveal that exile itself has an end. He wanted every Jew to experience the truth that darkness has no independent existence, that concealment is merely a covering over an infinite Divine reality. The concealment has boundaries; the truth beneath it does not. Had this truth been fully revealed, exile could no longer function as exile. Instead, we were given the extraordinary opportunity to discover it through our own faith, struggle, and inner work. This insight has transformative implications for our emotional lives. The greatest tragedy of shame, depression, trauma, and insecurity is when we begin to experience them not as something we are struggling with, but as who we actually are. Our survival mechanisms become our perceived identity, and our wounds seem to define our entire existence. Jacob wanted to give us the ability to see clearly the boundaries of our darkness —to recognize that even our most overwhelming emotions do not encompass the entirety of our being. Beneath the layers of fear, shame, ",
-     "first_seen": "2026-12-23T11:27:57+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.theyeshiva.net/item/10068",
@@ -2524,7 +2497,7 @@
     }
    ],
    "total": 1584,
-   "last_success_at": "2026-12-23T11:27:57+00:00"
+   "last_success_at": "2026-12-23T13:17:10+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2538,18 +2511,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:01+00:00",
+   "checked_at": "2026-12-23T13:17:13+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "yt:video:Ob9gAHiG_h8",
-     "title": "Samach Vav Part 277: Arizal's reconciliation: Two levels in Keser -- ein sof and root of the sefiros",
-     "url": "https://www.youtube.com/watch?v=Ob9gAHiG_h8",
-     "date": "2026-12-23T03:53:17+00:00",
-     "blurb": "Samach Vav p. 220-221: Arizal reconciles the Ramak and the other Kabbalists: Two levels in the interface of Keser -- tachtonah she'b'Maitzil (lower level of the Emanator), which is ein sof, and shoresh ha'neetzalim (root of the emanations), which is part of the sefiros. This too needs explanation: How can true ein sof of Atzmus u'Mhus (tachtonah she'b'Maitzil) manifest in Keser, which according to the Ramak is only a reflection, not the core of actual ein sof? Aditionally: How can we apply levels of higher and lower (tachtonah, elyonah) in Atzmus?",
-     "first_seen": "2026-12-23T11:28:01+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "yt:video:Ob9gAHiG_h8",
@@ -3201,7 +3165,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-23T11:28:01+00:00"
+   "last_success_at": "2026-12-23T13:17:13+00:00"
   },
   {
    "id": "neirot",
@@ -3215,7 +3179,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:01+00:00",
+   "checked_at": "2026-12-23T13:17:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3285,7 +3249,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:28:01+00:00"
+   "last_success_at": "2026-12-23T13:17:13+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3299,18 +3263,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:03+00:00",
+   "checked_at": "2026-12-23T13:17:16+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "66738cfa-d94c-4ff4-a6ae-850955195b5a",
-     "title": "Basi Legani 5747 part 1/4 באתי לגני תשמ\"ז (סעיף א-ב)",
-     "url": "https://podcasters.spotify.com/pod/show/chassidus-explained/episodes/Basi-Legani-5747-part-14-------e3urp2n",
-     "date": "Wed, 23 Dec 2026 01:06:52 GMT",
-     "blurb": "Link to מאמר PDF⁠ Following the yearly cycle of באתי לגני, in this מאמר the רבי is explaining פרק י\"ז of the פריערדיקער רבי's מאמר, discussing the נמשל of the treasure - the אוצר - that is given over to the soldiers. In the beginning of the מאמר, as the רבי explains the formula of the beginning of the מאמר, we delve into the well-known סוגיא of משה - as the שביעי - bringing down the שכינה, and we see how the רבי explains it in this מאמר in connection to the \"ושכנתי בתוכם\" within each person. Unpacking this beautiful idea, we bring in the רבי's letters and שיחה in the days and weeks following י' שבט תשמ\"ז, where the רבי brings this concept of מקדש מעט into reality - bringing the שכינה למטה בארץ!",
-     "first_seen": "2026-12-23T11:28:03+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "66738cfa-d94c-4ff4-a6ae-850955195b5a",
@@ -3426,7 +3381,7 @@
     }
    ],
    "total": 143,
-   "last_success_at": "2026-12-23T11:28:03+00:00"
+   "last_success_at": "2026-12-23T13:17:16+00:00"
   },
   {
    "id": "melukat",
@@ -3440,7 +3395,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:04+00:00",
+   "checked_at": "2026-12-23T13:17:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3502,7 +3457,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-23T11:28:04+00:00"
+   "last_success_at": "2026-12-23T13:17:17+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3516,18 +3471,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:05+00:00",
+   "checked_at": "2026-12-23T13:17:18+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "21081b15-5df7-4866-a68e-892720f20d6e",
-     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 2",
-     "url": "https://share.transistor.fm/s/9416678c",
-     "date": "Tue, 22 Dec 2026 09:21:01 -0500",
-     "blurb": "This episode covers from Chapter 2 through Chapter 3. Gan Eden and Techiyas Hameisim.",
-     "first_seen": "2026-12-23T11:28:05+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "21081b15-5df7-4866-a68e-892720f20d6e",
@@ -4027,7 +3973,7 @@
     }
    ],
    "total": 397,
-   "last_success_at": "2026-12-23T11:28:05+00:00"
+   "last_success_at": "2026-12-23T13:17:18+00:00"
   },
   {
    "id": "wellsprings",
@@ -4041,7 +3987,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:07+00:00",
+   "checked_at": "2026-12-23T13:17:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4087,7 +4033,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-23T11:28:07+00:00"
+   "last_success_at": "2026-12-23T13:17:20+00:00"
   },
   {
    "id": "daily_sicha",
@@ -4101,18 +4047,9 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:07+00:00",
+   "checked_at": "2026-12-23T13:17:20+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "2026.12.23",
-     "title": "יום ד' פ' ויחי, י\"ג טבת, ה'תשפ\"ז",
-     "url": "",
-     "date": "Wed, 23 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן אמחז\"ל (עה\"פ במגילת אסתר \"ותלקח אסתר אל המלך אחשורוש החודש העשירי הוא חודש טבת\") שחודש טבת הוא \" ירח שהגוף נהנה מן הגוף \". ומבואר בחסידות שזה רומז שהגוף שלמטה (הגוף דישראל) נהנה מן הגוף דלמעלה (הקב\"ה). והיינו, אף שעיקר מציאותו של יהודי היא הנפש, אמנם ע\"י עבודתם (עבודת הגוף) של ישראל בשלימותה נתגלה שע\"י עבודת הגוף מגיעים לדרגא נעלית יותר מאשר ע\"י עבודת הנשמה! ועי\"ז מגיעים לדרגת ה\"גוף\" שלמע' שהיא דרגא נעלית יותר מהדרגא הנקראת \"נשמה\", ובאופן ש\"הגוף נהנה מן הגוף\"!. משיחת עשרה בטבת ה'תש\"נ ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=23-12-2026 Synopsis Our Sages taught (on the verse in Megillas Esther, “Esther was taken to King Achashverosh in the tenth month, which is the month of Teves”) that Teves is “ the month in which the body derives enjoyment from another body .” Chassidus explains that this alludes to the body below (the body of a Jew) deriving pleasure from the Body above (Hashem). Although a Jew’s primary existence is his soul, nevertheless, through the complete service of the Jewish people (the service of the body), it is revealed that the service of the body brings one to a higher level than the service of the soul. In this way, one reaches the level of the “Body” above, which is a higher level than the level called “soul,” and in such a way that “the body derives pleasure from the Body.” Excerpt from sichah of 10 Teves 5750 For a transcript in English of the Sicha: https://thedailysicha.com/?date=23-12-2026 לזכות רחל ברכה בת שושנה שתח",
-     "first_seen": "2026-12-23T11:28:07+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "2026.12.23",
@@ -4612,7 +4549,7 @@
     }
    ],
    "total": 1461,
-   "last_success_at": "2026-12-23T11:28:07+00:00"
+   "last_success_at": "2026-12-23T13:17:20+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4626,7 +4563,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:14+00:00",
+   "checked_at": "2026-12-23T13:17:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4639,7 +4576,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-23T11:28:14+00:00"
+   "last_success_at": "2026-12-23T13:17:27+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4653,7 +4590,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:15+00:00",
+   "checked_at": "2026-12-23T13:17:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4680,7 +4617,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-23T11:28:15+00:00"
+   "last_success_at": "2026-12-23T13:17:28+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4693,7 +4630,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:16+00:00",
+   "checked_at": "2026-12-23T13:17:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4710,7 +4647,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:16+00:00",
+   "checked_at": "2026-12-23T13:17:29+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4727,7 +4664,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:16+00:00",
+   "checked_at": "2026-12-23T13:17:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4754,7 +4691,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-23T11:28:16+00:00"
+   "last_success_at": "2026-12-23T13:17:29+00:00"
   },
   {
    "id": "lchaim",
@@ -4767,7 +4704,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:17+00:00",
+   "checked_at": "2026-12-23T13:17:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4878,7 +4815,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:28:17+00:00"
+   "last_success_at": "2026-12-23T13:17:30+00:00"
   },
   {
    "id": "one_point",
@@ -4891,7 +4828,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:18+00:00",
+   "checked_at": "2026-12-23T13:17:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4932,7 +4869,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:28:18+00:00"
+   "last_success_at": "2026-12-23T13:17:31+00:00"
   },
   {
    "id": "derher",
@@ -4945,7 +4882,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:19+00:00",
+   "checked_at": "2026-12-23T13:17:33+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4962,7 +4899,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:19+00:00",
+   "checked_at": "2026-12-23T13:17:33+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -4979,7 +4916,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:19+00:00",
+   "checked_at": "2026-12-23T13:17:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5104,7 +5041,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-23T11:28:19+00:00"
+   "last_success_at": "2026-12-23T13:17:33+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -5117,7 +5054,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:21+00:00",
+   "checked_at": "2026-12-23T13:17:35+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5134,26 +5071,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:21+00:00",
+   "checked_at": "2026-12-23T13:17:35+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://www.chabad.org/article.asp?aid=7744757",
-     "title": "Jewish News: BOOK REVIEW: In a New Volume, the Rebbe’s Letters Come Through in Their Original English By Motti Wilhelm",
-     "url": "https://www.chabad.org/article.asp?aid=7744757",
-     "date": "Sat, 19 Dec 2026 12:00:00 EST",
-     "blurb": "",
-     "first_seen": "2026-12-23T11:28:21+00:00"
-    },
-    {
-     "id": "https://www.chabad.org/article.asp?aid=7744285",
-     "title": "Jewish News: Inside the Chassidic Library That Became the Focus of a Holiday By Motti Wilhelm",
-     "url": "https://www.chabad.org/article.asp?aid=7744285",
-     "date": "Sat, 19 Dec 2026 12:00:00 EST",
-     "blurb": "",
-     "first_seen": "2026-12-23T11:28:21+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://www.chabad.org/article.asp?aid=7744757",
@@ -5245,7 +5165,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-23T11:28:21+00:00"
+   "last_success_at": "2026-12-23T13:17:35+00:00"
   },
   {
    "id": "anash",
@@ -5258,18 +5178,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:22+00:00",
+   "checked_at": "2026-12-23T13:17:36+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "https://anash.org/?p=1150564",
-     "title": "Montreal Boys Fascinated by Antique Seforim Exhibition",
-     "url": "https://anash.org/montreal-boys-fascinated-by-antique-seforim-exhibition/",
-     "date": "Tue, 22 Dec 2026 18:52:00 +0000",
-     "blurb": "Montreal talmidim celebrated forty years since the victory of Hei Teves with an interactive seforim fair, an exhibit of rare and antique seforim, and a scavenger hunt that brought the day’s message to life.",
-     "first_seen": "2026-12-23T11:28:22+00:00"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "https://anash.org/?p=1150564",
@@ -6385,7 +6296,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-23T11:28:22+00:00"
+   "last_success_at": "2026-12-23T13:17:36+00:00"
   },
   {
    "id": "collive",
@@ -6398,7 +6309,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:23+00:00",
+   "checked_at": "2026-12-23T13:17:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6415,7 +6326,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:23+00:00",
+   "checked_at": "2026-12-23T13:17:37+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6432,7 +6343,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:23+00:00",
+   "checked_at": "2026-12-23T13:17:37+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6550,7 +6461,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-23T11:28:23+00:00"
+   "last_success_at": "2026-12-23T13:17:37+00:00"
   },
   {
    "id": "abc770",
@@ -6563,7 +6474,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:25+00:00",
+   "checked_at": "2026-12-23T13:17:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6609,7 +6520,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-23T11:28:25+00:00"
+   "last_success_at": "2026-12-23T13:17:39+00:00"
   },
   {
    "id": "kehot",
@@ -6622,7 +6533,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-23T11:28:28+00:00",
+   "checked_at": "2026-12-23T13:17:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7788,7 +7699,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-23T11:28:28+00:00"
+   "last_success_at": "2026-12-23T13:17:41+00:00"
   }
  ],
  "browser_checks": {
