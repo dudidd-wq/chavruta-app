@@ -1092,16 +1092,82 @@ function sourcePDF(target, page = target?.page, zoom = "page-width") {
   if (target?.kind === "pdf") { const u = new URL(target.url); u.hash = `page=${Math.max(1, Number(page) || 1)}&toolbar=1&navpanes=0&zoom=${zoom}`; return u.href; }
   return "";
 }
-/* קובצי PDF ישירים (קה״ת, ספריית חב״ד ועוד): רוב השרתים אינם שולחים כותרות CORS, ודפדפני אנדרואיד
-   (וגם Chromium ללא תוסף PDF) אינם מציגים PDF בתוך iframe — לכן מנסים קודם לצייר ב־PDF.js,
-   ואם הקובץ חסום ל־CORS ובדפדפן אין תצוגת PDF מובנית, מציגים אותו במציג של Google Drive. */
+/* קובצי PDF ישירים (קה״ת, ספריית חב״ד, COL ועוד): רוב השרתים אינם שולחים כותרות CORS,
+   ודפדפני אנדרואיד (וגם Chromium ללא תוסף PDF) אינם מציגים PDF בתוך iframe — לכן קבצים משרתים
+   מורשים החסומים ל־CORS מוזרמים דרך שער המקורות (/v1/pdf) ב־PDF.js עם בקשות Range, ואחרת מנסים
+   טעינה ישירה ב־PDF.js; אם גם היא נכשלת, חוזרים למציג המובנה (בדסקטופ) או למציג של Google Drive. */
 const SOURCE_PDF_MAX_BYTES = 80 * 1024 * 1024;
+const SOURCE_PDF_RANGE_CHUNK = 262144;
+const SOURCE_PDF_PROXY_HOSTS = new Set([
+  "media.col.org.il",
+  "www.kehot.org",
+  "kehot.org",
+  "chabadpedia.co.il",
+  "torahprint.nyc3.cdn.digitaloceanspaces.com",
+  "dvarmalchus.com",
+  "neirot.com",
+  "www.lahak.org",
+  "www.soulwords.org",
+  "soulwords.org",
+  "shop.sie.org",
+  "chabad.info",
+  "media.chabad.info",
+  "w2.chabad.org",
+  "files.anash.org",
+  "www.hageula.com",
+  "beta.hebrewbooks.org"
+]);
+const SOURCE_PDF_CORS_BLOCKED_HOSTS = new Set([
+  "media.col.org.il",
+  "www.kehot.org",
+  "kehot.org",
+  "chabadpedia.co.il",
+  "torahprint.nyc3.cdn.digitaloceanspaces.com",
+  "dvarmalchus.com",
+  "neirot.com",
+  "www.lahak.org",
+  "www.soulwords.org",
+  "soulwords.org",
+  "chabad.info",
+  "media.chabad.info",
+  "w2.chabad.org",
+  "files.anash.org",
+  "www.hageula.com",
+  "beta.hebrewbooks.org"
+]);
 function sourcePdfInlineMissing() {
   if (navigator.pdfViewerEnabled === false) return true;
   if (navigator.pdfViewerEnabled === true) return false;
   return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 }
 function sourcePdfCleanUrl(url) { const u = new URL(url); u.hash = ""; return u.href; }
+function sourcePdfProxyUrl(url, gateway = sourceGateway()) {
+  if (!gateway || typeof url !== "string" || /[\x00-\x1f\x7f\\]/.test(url)) return "";
+  const rawMatch = url.match(/^https:\/\/[^/?#]+([^?#]*)/i);
+  if (!rawMatch) return "";
+  try {
+    const rawDecoded = decodeURIComponent(rawMatch[1]);
+    if (rawMatch[1].includes("..") || rawDecoded.includes("..") || /[\x00-\x1f\x7f\\]/.test(rawDecoded) || /%2e/i.test(rawDecoded)) return "";
+  } catch (_) { return ""; }
+  const u = sourceURL(url);
+  if (!u || u.port) return "";
+  const host = u.hostname.toLowerCase();
+  if (!SOURCE_PDF_PROXY_HOSTS.has(host)) return "";
+  try {
+    const decoded = decodeURIComponent(u.pathname);
+    if (!/\.pdf$/i.test(decoded) || decoded.includes("..") || /[\x00-\x1f\x7f\\]/.test(decoded)) return "";
+  } catch (_) { return ""; }
+  u.hash = "";
+  return gateway + "/v1/pdf?url=" + encodeURIComponent(u.href);
+}
+function sourcePdfKnownNoCors(url) {
+  const u = sourceURL(url);
+  return !!u && SOURCE_PDF_CORS_BLOCKED_HOSTS.has(u.hostname.toLowerCase());
+}
+function sourcePDFStreamOptions(url) {
+  const { data: _unused, ...base } = sourcePDFOptions(null);
+  return { ...base, url, rangeChunkSize: SOURCE_PDF_RANGE_CHUNK, disableAutoFetch: true, disableStream: true, withCredentials: false };
+}
 function sourcePdfDriveViewer(url) { return "https://drive.google.com/viewerng/viewer?embedded=true&hl=iw&url=" + encodeURIComponent(sourcePdfCleanUrl(url)); }
 function sourceSection(value) { return typeof value === "string" && /^[A-Za-z][\w-]{0,79}$/.test(value) ? value : null; }
 function sourceReaderMode(target) { return target?.kind === "sefaria" || (sourceGateway() && ["library", "maamarim", "mafteiach"].includes(target?.kind)) ? "text" : ["pdf", "hebrewbooks", "drive"].includes(target?.kind) ? "scan" : ["web", "maamarim", "mafteiach"].includes(target?.kind) ? "web" : "excerpt"; }
@@ -1438,35 +1504,71 @@ const SourceReader = {
     const clean = sourcePdfCleanUrl(this.target.url), cached = this.pdfDocs?.get(clean);
     this.pdfDocPages = cached ? cached.numPages : 0;
     if (!cached && (this.pdfNoCors?.has(clean) || this.pdfForceViewer)) return this.renderPdfFrame(file, url, !!this.pdfForceViewer || sourcePdfInlineMissing());
+    const proxied = cached ? "" : sourcePdfProxyUrl(clean);
+    const useProxyFirst = !cached && !!proxied && sourcePdfKnownNoCors(clean);
     const scan = this.scan, seq = this.scanSeq, controller = new AbortController(); this.controller = controller;
     const status = h("p", { class: "sr-status", role: "status" }, "טוען את מסמך המקור…"); scan.replaceChildren(status, file);
     const current = () => seq === this.scanSeq && this.dialog && this.mode === "scan" && !controller.signal.aborted;
-    let timeout, doc = cached, stage = doc ? "render" : "fetch";
-    const deadline = new Promise((_, reject) => { timeout = setTimeout(() => { controller.abort(); reject(Error("timeout")); }, 60000); });
+    let timeout, doc = cached, freshDoc = null, stage = doc ? "render" : (useProxyFirst ? "proxy" : "fetch");
+    const deadlineMs = proxied ? 120000 : 60000;
+    const deadline = new Promise((_, reject) => { timeout = setTimeout(() => { controller.abort(); this.pdfLoading?.destroy().catch(() => {}); reject(Error("timeout")); }, deadlineMs); });
+    const cachePdfDoc = loaded => {
+      this.pdfDocs = this.pdfDocs || new Map();
+      if (this.pdfDocs.size >= 2) { const [k, old] = this.pdfDocs.entries().next().value; this.pdfDocs.delete(k); old.destroy?.().catch?.(() => {}); }
+      this.pdfDocs.set(clean, loaded);
+    };
+    const openProxiedDoc = async lib => {
+      stage = "proxy"; status.textContent = "טוען את מסמך המקור…";
+      const loading = lib.getDocument(sourcePDFStreamOptions(proxied)); this.pdfLoading = loading;
+      const loaded = await loading.promise; this.pdfLoading = null;
+      if (!current()) { loaded.destroy?.().catch?.(() => {}); return null; }
+      return loaded;
+    };
     try {
       const task = async () => {
         if (!doc) {
-          const [lib, bytes] = await Promise.all([sourcePDFLibrary(), (async () => {
-            const response = await fetch(clean, { signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer", mode: "cors" });
-            if (!response.ok) throw Error("unavailable");
-            if (Number(response.headers.get("content-length")) > SOURCE_PDF_MAX_BYTES) throw Error("too large");
-            const bytes = new Uint8Array(await response.arrayBuffer());
-            if (bytes.length > SOURCE_PDF_MAX_BYTES || new TextDecoder().decode(bytes.slice(0, 1024)).indexOf("%PDF-") < 0) throw Error("invalid PDF");
-            return bytes;
-          })()]);
-          if (!current()) return;
-          stage = "render"; status.textContent = "מצייר את המסמך…";
-          const loading = lib.getDocument(sourcePDFOptions(bytes)); this.pdfLoading = loading;
-          doc = await loading.promise; this.pdfLoading = null; if (!current()) { doc.destroy?.().catch?.(() => {}); return; }
-          this.pdfDocs = this.pdfDocs || new Map();
-          if (this.pdfDocs.size >= 2) { const [k, old] = this.pdfDocs.entries().next().value; this.pdfDocs.delete(k); old.destroy?.().catch?.(() => {}); }
-          this.pdfDocs.set(clean, doc);
+          if (useProxyFirst) {
+            const lib = await sourcePDFLibrary();
+            if (!current()) return;
+            doc = await openProxiedDoc(lib);
+            if (!doc || !current()) return;
+            freshDoc = doc;
+          } else {
+            const libPromise = sourcePDFLibrary();
+            libPromise.catch(() => {});
+            let bytes = null;
+            try {
+              const response = await fetch(clean, { signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer", mode: "cors" });
+              if (!response.ok) throw Error("unavailable");
+              if (Number(response.headers.get("content-length")) > SOURCE_PDF_MAX_BYTES) throw Error("too large");
+              const buf = new Uint8Array(await response.arrayBuffer());
+              if (buf.length > SOURCE_PDF_MAX_BYTES || new TextDecoder().decode(buf.slice(0, 1024)).indexOf("%PDF-") < 0) throw Error("invalid PDF");
+              bytes = buf;
+            } catch (fetchErr) {
+              if (!current() || !proxied) throw fetchErr;
+            }
+            const lib = await libPromise;
+            if (!current()) return;
+            if (bytes) {
+              stage = "render"; status.textContent = "מצייר את המסמך…";
+              const loading = lib.getDocument(sourcePDFOptions(bytes)); this.pdfLoading = loading;
+              doc = await loading.promise; this.pdfLoading = null; if (!current()) { doc.destroy?.().catch?.(() => {}); return; }
+              cachePdfDoc(doc);
+            } else {
+              doc = await openProxiedDoc(lib);
+              if (!doc || !current()) return;
+              freshDoc = doc;
+            }
+          }
         }
         if (!current()) return;
         this.pdfDocPages = doc.numPages;
         if (this.page > doc.numPages) this.page = doc.numPages;
         if (this.page < 1) this.page = 1;
-        const page = await doc.getPage(this.page); if (!current()) return;
+        status.textContent = "מצייר את המסמך…";
+        const page = await doc.getPage(this.page); if (!current()) { if (freshDoc) freshDoc.destroy?.().catch?.(() => {}); return; }
+        if (freshDoc) { cachePdfDoc(freshDoc); freshDoc = null; }
+        stage = "render";
         const natural = page.getViewport({ scale: 1 }), width = Math.max(220, scan.clientWidth - 4), scale = this.zoom === "page-width" ? width / natural.width : Number(this.zoom) / 100;
         const viewport = page.getViewport({ scale }), ratio = Math.min(devicePixelRatio || 1, 2, Math.sqrt(6000000 / (viewport.width * viewport.height)));
         const canvas = h("canvas", { role: "img", "aria-label": "מסמך המקור, עמוד " + this.page + " מתוך " + doc.numPages });
@@ -1479,9 +1581,10 @@ const SourceReader = {
       };
       await Promise.race([task(), deadline]);
     } catch (error) {
+      if (freshDoc) { freshDoc.destroy?.().catch?.(() => {}); freshDoc = null; }
       if (seq !== this.scanSeq || !this.dialog || this.mode !== "scan") return;
       this.pdfRender?.cancel(); this.pdfLoading?.destroy().catch(() => {}); this.pdfLoading = null;
-      if (stage === "fetch") { (this.pdfNoCors = this.pdfNoCors || new Set()).add(clean); return this.renderPdfFrame(file, url, sourcePdfInlineMissing()); }
+      if (stage === "fetch" || stage === "proxy") { (this.pdfNoCors = this.pdfNoCors || new Set()).add(clean); return this.renderPdfFrame(file, url, sourcePdfInlineMissing()); }
       const note = h("p", null, "המסמך לא פוענח בשלמותו. אפשר לנסות שוב או לפתוח את הקובץ המקורי.");
       scan.replaceChildren(h("div", { class: "sr-empty", role: "status" }, h("h3", null, "המסמך לא נטען"), note, h("button", { type: "button", class: "btn", onclick: () => this.renderScanFrame() }, "ניסיון נוסף")), file);
     } finally { clearTimeout(timeout); }
