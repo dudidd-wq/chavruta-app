@@ -12,7 +12,6 @@ COL_JS = Path("/workspace/chavruta/work/col-pagemap-rerun-20261122/col-classify.
 COL_Q = Path("/workspace/chavruta/work/col-pagemap-rerun-20261122/queue-525.jsonl")
 
 sys.path.insert(0, "/workspace/chavruta/work/pr539")
-from chavruta.citations import parse_note  # noqa: E402
 
 _VAL = {c: v for c, v in zip("אבגדהוזחטיכלמנסעפצקרשת",
         [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400])}
@@ -206,7 +205,12 @@ def load_series_pages(slug: str, index_series, wanted: set):
     s = next(x for x in index_series if x["slug"] == slug)
     pages = {}
     for i in range(s["chunks"]):
-        d = parse_d(show(f"data/text/{slug}/c{i:03d}.js"))
+        try:
+            raw = show(f"data/text/{slug}/c{i:03d}.js")
+        except FileNotFoundError:
+            # A TOC-only checkout can still build the structural maps.
+            continue
+        d = parse_d(raw)
         for rec in d["p"]:
             pid = rec[0]
             if wanted is not None and pid not in wanted:
@@ -319,6 +323,8 @@ def cite_needles(citation: str):
 
 
 def main():
+    from chavruta.citations import parse_note
+
     print("Loading index + TOCs…")
     index = parse_d(show("data/text/index.js"))["series"]
     ls_toc = load_toc("likkutei-sichot")

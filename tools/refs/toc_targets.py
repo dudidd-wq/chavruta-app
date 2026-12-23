@@ -1,0 +1,325 @@
+"""Edition-aware lookups that require only the reader's TOCs."""
+
+from collections import defaultdict
+from pathlib import Path
+import json
+import re
+
+from common import APP, L
+from refparse import YEAR_TOKEN, dh_words, gem, normalize_quotes, num, volume_value, year_value
+
+
+def toc(slug):
+    return L(Path(APP) / "data" / "text" / slug / "toc.js")["n"]
+
+
+def kids(nodes, index):
+    row = nodes[index]
+    return row[2] if len(row) > 2 and isinstance(row[2], list) else ()
+
+
+def walk(nodes, index):
+    yield index
+    for child in kids(nodes, index):
+        yield from walk(nodes, child)
+
+
+def title(row):
+    return normalize_quotes(row[1] or "").strip(" \u200e\u200f")
+
+
+def one(items):
+    distinct = set(items)
+    return distinct.pop() if len(distinct) == 1 else None
+
+
+def years(text):
+    return tuple(filter(None, map(year_value, re.findall(YEAR_TOKEN, text))))
+
+
+def year_part(text):
+    match = re.search(YEAR_TOKEN, text)
+    if not match:
+        return None, None
+    suffix = re.match(r"\s+(ח\"[א-ו]|חלק\s+[א-ו]|[א-ו]'?(?=\s*-|$))", text[match.end():])
+    if suffix:
+        token = suffix[1]
+        part = volume_value(token) if token.startswith('ח') and token != 'ח' else num(token)
+    else:
+        part = None
+    return year_value(match[0]), part
+
+
+_DECIMAL_PAGE = re.compile(r"(?:עמ(?:וד|')\s*)?([0-9]{1,4})")
+_HEBREW_PAGE = re.compile(r"""[א-ת]{1,5}['"]?|[א-ת]{1,4}"[א-ת]""")
+_FRONT_MATTER = re.compile(r'^(?:דף השער|שער ומפתח|פתח דבר|מפתחות?|מבוא)(?:\s|$)')
+
+
+def page_number(text, hebrew=False):
+    match = _DECIMAL_PAGE.fullmatch(text)
+    if match:
+        return int(match[1])
+    return num(text) if hebrew and _HEBREW_PAGE.fullmatch(text) else None
+
+
+def printed_pages(nodes, index, hebrew=False, join_split_pages=False):
+    """Collect page labels. KeHot can split one printed page across adjacent headings."""
+    pages = defaultdict(list)
+    def leaves(i):
+        row = nodes[i]
+        if _FRONT_MATTER.match(title(row)):
+            return
+        if not isinstance(row[2], list):
+            yield row
+        for child in kids(nodes, i):
+            yield from leaves(child)
+
+    rows = list(leaves(index))
+    numbers = [page_number(title(row), hebrew) for row in rows]
+    previous = None
+    for pos, (row, pg) in enumerate(zip(rows, numbers)):
+        if pg is None and hebrew and 0 < pos < len(rows) - 1:
+            # The source sometimes swaps letters in a Hebrew page label.
+            # Require two consecutive print neighbors before using its sum.
+            text = title(row)
+            before, after = numbers[pos - 1], numbers[pos + 1]
+            if (before and after == before + 2 and _HEBREW_PAGE.fullmatch(text)
+                    and gem(text) == before + 1):
+                pg = before + 1
+        if pg and (pg != previous or not join_split_pages):
+            pages[pg].append(row[0])
+        previous = pg
+    return {pg: ids[0] for pg, ids in pages.items() if len(ids) == 1}
+
+
+# Leading/trailing printed folios in the OCR headers anchor each contiguous run.
+# Bounds are scan positions (inclusive). The offset is printed page minus scan.
+_SICHOT_RUNS = {
+    9380000000: ((23, 391, -12),),
+    9380010000: ((22, 372, -9),),
+    9380020000: ((11, 206, 361),),
+    9380030000: ((24, 412, -9),),
+    9380040000: ((11, 37, 395), (40, 320, 393), (324, 394, 396), (401, 466, 397)),
+    9380050000: ((23, 403, -12),),
+    9370000000: ((26, 475, -15),),
+    9370010000: ((14, 580, 450),),
+    9370020000: ((21, 338, -8), (349, 415, -17)),
+}
+
+
+def scan_printed_pages(nodes, index):
+    root = nodes[index][0]
+    scans = {nodes[i][0] - root: nodes[i] for i in kids(nodes, index)}
+    pages = defaultdict(set)
+    for start, end, offset in _SICHOT_RUNS.get(root, ()):
+        run = range(start, end + 1)
+        if any(scan not in scans for scan in run):
+            continue
+        anchors = []
+        for scan in run:
+            header = title(scans[scan])
+            page = scan + offset
+            if re.search(rf"^{page}\s+\D|\D\s+{page}$", header):
+                anchors.append(scan)
+        if len(anchors) < 5 or anchors[0] > start + 2 or anchors[-1] < end - 2:
+            continue
+        supported = set(anchors)
+        for left, right in zip(anchors, anchors[1:]):
+            if right - left <= 12:
+                supported.update(range(left + 1, right))
+        for scan in supported:
+            pages[scan + offset].add(scans[scan][0])
+    return {pg: hit for pg, ids in pages.items() if (hit := one(ids))}
+
+
+MAAMAR_BOOKS = (
+    "maamarei-rashab", "sefer-hamaamarim-rayatz", "sefer-hamaamarim-rayatz-col",
+    "torat-shmuel", "maamarim-melukatim", "sefer-hamaamarim-moadim",
+    "maamarei-admur-hazaken", "maamarei-admur-hazaken-col",
+    "maamarei-admur-haemtzai", "maamarei-admur-haemtzai-col",
+)
+_SICHOT_BOOKS = ("sefer-hasichot-rayatz", "sefer-hasichos-5747-5750", "sefer-hasichos-5751-5752")
+_HEBREW_PAGE_BOOKS = {
+    "torat-shmuel", "sefer-hamaamarim-rayatz", "maamarei-admur-hazaken",
+    "maamarei-admur-haemtzai",
+}
+_SERIES_TITLE = re.compile(r'^ספר המאמרים\s+(?:—\s*)?(.+?)(?:\s+(ח"[א-ו]|\([א-ו]\)))?$')
+
+
+def series_locus(series, part):
+    text = normalize_quotes(series or "")
+    match = re.fullmatch(r'(.+?)\s+(ח"[א-ו])', text)
+    if match:
+        parsed = volume_value(match[2])
+        if part and part != parsed:
+            return None, None
+        return match[1], parsed
+    return text.replace("מלוקטים", "מלוקט"), part
+
+
+class SeriesPages:
+    def __init__(self):
+        self.volumes = defaultdict(list)
+        for kind, slugs in (("shm", MAAMAR_BOOKS), ("sh", _SICHOT_BOOKS)):
+            for slug in slugs:
+                self._index_book(kind, slug)
+
+    def _index_book(self, kind, slug):
+        nodes = toc(slug)
+        for index in kids(nodes, 0):
+            name = title(nodes[index])
+            if "אידיש" in name or "הוספות" in name:
+                continue
+            if slug == "maamarei-rashab" and "תרס\"ו-ס\"ז" in name:
+                # This is a separate continuation that also has bare year citations.
+                continue
+            if slug == "sefer-hasichot-rayatz":
+                for child in kids(nodes, index):
+                    match = re.fullmatch(r"ספר השיחות\s+[-—]?\s*(" + YEAR_TOKEN + r")", title(nodes[child]))
+                    if match:
+                        pg = printed_pages(nodes, child, join_split_pages=True)
+                        self.volumes[kind, "", year_value(match[1])].append((None, slug, pg))
+                continue
+            year, part = year_part(name)
+            series = ""
+            if not year:
+                section = _SERIES_TITLE.fullmatch(name)
+                if section and slug in ("sefer-hamaamarim-rayatz-col", "sefer-hamaamarim-moadim"):
+                    series = section[1]
+                    if section[2]:
+                        marker = section[2].strip("()")
+                        part = volume_value(marker) if marker.startswith('ח"') else num(marker)
+                elif slug == "maamarim-melukatim":
+                    series, part = "מלוקט", volume_value(name)
+                else:
+                    continue
+            hebrew = slug in _HEBREW_PAGE_BOOKS
+            pages = (scan_printed_pages(nodes, index) if slug.startswith("sefer-hasichos-")
+                     else printed_pages(nodes, index, hebrew, join_split_pages=hebrew))
+            # A hyphen marks an inclusive year range. A comma lists specific years.
+            # A per-year subtree, when present, takes precedence over the collected volume.
+            listed = years(name)
+            if len(listed) == 2 and re.search(YEAR_TOKEN + r"\s*[-–—]\s*" + YEAR_TOKEN, name):
+                listed = range(listed[0], listed[1] + 1)
+            for y in listed or (None,):
+                sub = [child for child in kids(nodes, index)
+                       if kids(nodes, child) and year_value(title(nodes[child])) == y] if y else []
+                pg = printed_pages(nodes, sub[0], hebrew, join_split_pages=hebrew) if len(sub) == 1 else pages
+                self.volumes[kind, series, y].append((part, slug, pg))
+
+    def lookup(self, kind, year, page, part=None, series=None):
+        if not page or (not year and not series):
+            return None
+        series, part = series_locus(series, part)
+        candidates = self.volumes.get((kind, series, year), ())
+        if kind == "shm" and len({slug for _, slug, _ in candidates}) > 1:
+            # A shared year (such as the Rashab and Rayatz collections for
+            # 5680) does not identify an edition by the availability of a page.
+            return None
+        if part is not None:
+            exact = [entry for entry in candidates if entry[0] == part]
+            if exact:
+                candidates = exact
+            elif part == 1 and candidates and all(entry[0] is None for entry in candidates):
+                # Some first/only parts are catalogued by year alone.
+                candidates = list(candidates)
+            else:
+                return None
+        return one((slug, pages[page]) for _, slug, pages in candidates if page in pages)
+
+
+class ToratMenachemPages:
+    def __init__(self):
+        self.pages = defaultdict(list)
+        self.volumes = {}
+        self.parts = defaultdict(list)
+        slug = "torat-menachem-5742-5752"
+        nodes = toc(slug)
+        for i in kids(nodes, 0):
+            year, part = year_part(title(nodes[i]))
+            self.pages[year, part].append(printed_pages(nodes, i))
+        nodes = toc("torat-menachem")
+        for i in kids(nodes, 0):
+            name = title(nodes[i])
+            match = re.match(r"^\s*[-–]?\s*([א-ת]+)\s*[-–]\s*שנת", name)
+            if not match:
+                continue
+            volume = gem(match[1])
+            self.volumes[volume] = nodes[i][0]
+            part = re.search(r"חלק (ראשון|שני|שלישי|רביעי)", name)
+            if part:
+                self.parts[years(name)[0], ("ראשון", "שני", "שלישי", "רביעי").index(part[1]) + 1].append(volume)
+
+    def lookup(self, year, part, page):
+        return one(("torat-menachem-5742-5752", pages[page])
+                   for (y, p), groups in self.pages.items() if y == year and (part is None or p == part)
+                   for pages in groups if page in pages)
+
+    def early_volume(self, year, part):
+        return one(self.parts.get((year, part), ()))
+
+
+class DiburHamatchil:
+    """Index complete Hebrew words and keep all candidates until year filtering."""
+
+    def __init__(self):
+        self.exact = defaultdict(set)
+        self.prefixes = defaultdict(set)
+
+    def add(self, heading, year, target):
+        words = dh_words(heading)
+        if len(words) < 2 or not any(len(word) >= 3 for word in words):
+            return
+        self.exact[words].add((year, target))
+        for length in range(2, min(7, len(words))):
+            self.prefixes[words[:length]].add((year, target))
+
+    def lookup(self, heading, year):
+        words = dh_words(heading)
+        if len(words) < 2:
+            return None, 0
+        # A second exact heading in another edition stays ambiguous. Short
+        # phrases are accepted only as complete headings with a stated year.
+        exact_allowed = bool(year) or len(words) >= 3
+        prefixes_allowed = (bool(year) and len(words) >= 2) or len(words) >= 4
+        candidates = self.exact.get(words, set()) if exact_allowed else set()
+        prefixes = self.prefixes.get(words, set()) if prefixes_allowed else set()
+        candidates = {target for y, target in candidates | prefixes if year is None or y == year}
+        return one(candidates), len(candidates)
+
+
+def toc_dh():
+    index = DiburHamatchil()
+    slugs = (
+        "maamarei-rashab", "sefer-hamaamarim-rayatz", "torat-shmuel",
+        "maamarim-melukatim", "sefer-hamaamarim-moadim", "maamarei-admur-hazaken",
+        "maamarei-admur-haemtzai", "maamarei-tzemach-tzedek",
+    )
+    for slug in slugs:
+        nodes = toc(slug)
+        for volume in kids(nodes, 0):
+            yy = years(title(nodes[volume]))
+            year = one(yy)
+
+            def visit(i, y):
+                row = nodes[i]
+                name = title(row)
+                if re.fullmatch(YEAR_TOKEN, name):
+                    y = year_value(name)
+                # Only prose headings from structured editions. A dated header
+                # without an incipit cannot be searched as a maamar title.
+                if (slug not in ("sefer-hamaamarim-rayatz", "maamarim-melukatim")
+                        and not _FRONT_MATTER.match(name)
+                        and not name.startswith(("הוספ", "הנחות", "הקדמ", "ספר המאמרים"))
+                        and not re.match(r'^(?:בס"ד[.,]?\s*)?(?:יום|ליל|ש"פ|משיחת)\s', name)):
+                    children = kids(nodes, i)
+                    if children and not any(isinstance(nodes[j][2], list) for j in children):
+                        index.add(name, one(years(name)) or y, (slug, row[0]))
+                    elif not isinstance(row[2], list) and slug == "sefer-hamaamarim-moadim":
+                        index.add(name, one(years(name)) or y, (slug, row[0]))
+                for child in kids(nodes, i):
+                    visit(child, y)
+
+            for child in kids(nodes, volume):
+                visit(child, year)
+    return index

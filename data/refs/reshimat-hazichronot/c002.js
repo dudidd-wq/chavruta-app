@@ -1,0 +1,1 @@
+window.__D("refs/reshimat-hazichronot/c002",{"schema":1,"slug":"reshimat-hazichronot","chunk":"c002","n":1,"cols":["src_nid","src_unit","note_id","note_label","start","end","type","key","conf","method","status","t_slug","t_nid","t_unit","label","sefaria"],"keys":["igrot:?::p203"],"rows":[[9641000010,-1,"","",998,1014,13,0,1,3,1,-1,0,-1,"אגרות-קודש ע' רג",""]]});

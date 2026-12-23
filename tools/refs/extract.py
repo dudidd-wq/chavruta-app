@@ -1,12 +1,16 @@
 import sys, re, html as H, pickle, os, time, collections, json
-sys.path.insert(0,'/workspace/refs-extract'); sys.path.insert(0,'/workspace/news-20261130/chavruta')
 from common import *
 import refparse as P
-from chavruta import kabbalah as K
 import rv2
-from targets import Resolver
+from targets import Resolver, SOURCE, WORK
 
-OUT='/workspace/refs-extract/out'; os.makedirs(OUT,exist_ok=True)
+sys.path.insert(0, SOURCE)
+try:
+    from chavruta import kabbalah as K
+except ImportError:
+    K = None
+
+OUT=os.path.join(WORK, 'out')
 TAG=re.compile(r'<(/?)([a-zA-Z0-9]+)([^>]*)>|([^<]+)', re.S)
 HREF=re.compile(r'href="#/read/([a-z0-9-]+)/(\d+)"')
 CMAP=str.maketrans({'״':'"','׳':"'",'“':'"','”':'"','„':'"','‘':"'",'’':"'",'\u00ad':''})
@@ -55,6 +59,29 @@ def v2_end(t,loc,nxt):
     if nxt is not None: e=min(e,nxt)
     return max(e, st+len(loc.get('token','')))
 
+
+def resolve_classical(resolver, key):
+    """Keep legacy tree-unit targets and fill gaps using the edition maps."""
+    kind, *parts = key.split(':')
+    if kind == 'tm' and len(parts) == 3:
+        year, part, page = parts
+        if not year:
+            unit = resolver.tm_unit(int(part), int(page[1:]))
+            if unit is not None:
+                return None, unit
+        elif (volume := resolver.tm_pages.early_volume(int(year), int(part) if part else None)):
+            pg = int(page[1:])
+            entries = resolver.tm.get(volume, ())
+            if entries and entries[0][0] <= pg <= entries[-1][0]:
+                unit = resolver.tm_unit(volume, pg)
+                if unit is not None:
+                    return None, unit
+    node = resolver.resolve_key(key)
+    if not node and kind in ('sh', 'shm') and len(parts) == 3 and parts[0] and not parts[1]:
+        node = resolver._legacy_yearpage(kind, int(parts[0]), int(parts[2][1:]))
+    return node, None
+
+
 class Ex:
     def __init__(s):
         s.R=Resolver()
@@ -69,7 +96,7 @@ class Ex:
         if r.get('pages'): parts.append(f"p{r['pages'][0]}")
         if r.get('perek'): parts.append(str(r['perek']))
         return ':'.join(parts) if len(parts)>1 else None
-    def segment_refs(s,t,ctx,kind,src_rebbe,anchors=()):
+    def segment_refs(s,t,ctx,kind,src_rebbe,anchors=(),*,src_slug=None):
         """t: normalized plain text. Returns candidate refs (before overlap filtering)."""
         c=[]
         for slug,nid,a,b in anchors:
@@ -81,15 +108,25 @@ class Ex:
             res=[]
         starts=[r['start'] for r in res]
         for i,r in enumerate(res):
-            if r.get('status')=='no_locus': continue
-            key=s.v2key(r)
-            if not key: continue
             nxt=starts[i+1] if i+1<len(starts) else None
-            st='ok' if r.get('target_id') else r.get('status','unresolved')
-            c.append(dict(m='chassidus',type=BOOKTYPE.get(r['book'],'chassidus'),key=key,start=r['start'],end=v2_end(t,r,nxt),
-                          conf=3 if st=='ok' and not r.get('sham') else (2 if st=='ok' else 1),ts=r.get('slug') if r.get('target_id') else None,tn=r.get('target_id'),st=st))
+            end=v2_end(t,r,nxt)
+            key=s.v2key(r)
+            target = (r.get('slug'), r['target_id']) if r.get('target_id') else None
+            if not target and r['book']=='תניא':
+                target = s.R.chassidus.tanya_locus(t[r['start']+len(r['token']):end])
+            if not target and r['status']=='volume_only' and r['book']=='ליקוטי שיחות':
+                target = s.R.chassidus.ls_volume(r.get('vol'), r.get('window'))
+            if not target and key and r.get('status') != 'no_locus':
+                target = s.R.resolve_key(key)
+            if target:
+                key = f'node:{target[0]}:{target[1]}'
+            if not target and (not key or r.get('status')=='no_locus'):
+                continue
+            st='ok' if target else r.get('status','unresolved')
+            c.append(dict(m='chassidus',type=BOOKTYPE.get(r['book'],'chassidus'),key=key,start=r['start'],end=end,
+                          conf=3 if st=='ok' and not r.get('sham') else (2 if st=='ok' else 1),ts=target[0] if target else None,tn=target[1] if target else None,st=st))
         # Kabbalah (Zohar, Tikkunim, Etz Chaim, Pardes, Shelah, ...)
-        try: kr=K.find_refs(t)
+        try: kr=K.find_refs(t) if K else ()
         except Exception: kr=[]
         for r in kr:
             w=r['work']; uid=r.get('uid')
@@ -97,27 +134,28 @@ class Ex:
             cat=K.W.get(w,{}).get('cat','קבלה')
             typ='zohar' if w in ZOHAR_W else ('kabbalah' if cat=='קבלה' else 'other')
             key=uid or (f"{w}:{r['loc']}" if r.get('loc') else f"{w}:?")
-            nd=s.R.kab_node(uid) if uid else None
+            nd=s.R.kab_node(key)
             c.append(dict(m='kabbalah',type=typ,key=key,start=r['start'],end=r['end'],conf=3 if uid else 1,ts=nd[0] if nd else None,tn=nd[1] if nd else None,
                           st='ok' if nd else ('canonical' if uid else 'unresolved')))
         # classical + Chabad page-style refs
-        for r in P.parse_classical(t,src_rebbe):
-            ts=tn=tu=None; ex=r.get('extra') or {}
-            if r['type']=='igrot' and ex.get('letter'):
-                lv=int(r['key'].rsplit('letter',1)[1]) if 'letter' in r['key'] else None
-                nd=s.R.igrot_letter(ex['rebbe'],ex.get('vol'),lv)
-                if nd: ts,tn=nd
-            elif r['key'].startswith(('sh:','shm:')) and ex.get('year') and not ex.get('series'):
-                nd=s.R.yearpage(r['key'].split(':')[0],ex['year'],ex.get('page'))
-                if nd: ts,tn=nd
-            elif r['key'].startswith('tm:') and not ex.get('year'):
-                tu=s.R.tm_unit(ex.get('vol'),ex.get('page'))
+        for r in P.parse_classical(t,src_rebbe,src_slug=src_slug):
+            nd,tu=resolve_classical(s.R,r['key'])
+            ts,tn=nd or (None,None)
             c.append(dict(m='regex',type=r['type'],key=r['key'],start=r['start'],end=r['end'],conf=r['conf'],ts=ts,tn=tn,tu=tu,
                           st='ok' if (tn or tu is not None) else 'canonical'))
         for r in P.parse_dh(t):
             ex=r['extra']; tu,n=s.R.dh_lookup(ex['dh'],ex.get('year'))
-            c.append(dict(m='dh',type='maamar',key=r['key'],start=r['start'],end=r['end'],conf=(n if tu is not None else 1),tu=tu,
-                          st='ok' if tu is not None else ('ambiguous' if n>1 else 'unresolved'),nc=n))
+            nd = None
+            if tu is None:
+                tu, matches = s.R.dh_strict.lookup(ex['dh'],ex.get('year'))
+                n = max(n,matches)
+                if tu is None and matches == 0 and n <= 1:
+                    nd, matches = s.R.dh_node(ex['dh'],ex.get('year'))
+                    n = max(n,matches)
+            ts,tn = nd or (None,None)
+            resolved = tu is not None or tn is not None
+            c.append(dict(m='dh',type='maamar',key=r['key'],start=r['start'],end=r['end'],conf=2 if resolved and ex.get('year') else 1,tu=tu,ts=ts,tn=tn,
+                          st='ok' if resolved else ('ambiguous' if n>1 else 'unresolved'),nc=n))
         return c,ctx
     @staticmethod
     def pick(c):
@@ -150,7 +188,7 @@ class Ex:
                 t,anch=strip(str(nr[2]),True)
                 if not t.strip(): continue
                 stats['notes']+=1
-                cands,ctx=s.segment_refs(t,ctx,'note',src_rebbe,anch)
+                cands,ctx=s.segment_refs(t,ctx,'note',src_rebbe,anch,src_slug=slug)
                 nid_=str(nr[0]) if str(nr[0]) else f'#{ni}'
                 for r in s.pick(cands):
                     nl=str(nr[1])
@@ -166,29 +204,31 @@ class Ex:
             seen=[]
             for off,seg in segs:
                 stats['parens']+=1
-                cands,bctx=s.segment_refs(seg,bctx,'body',src_rebbe)
+                cands,bctx=s.segment_refs(seg,bctx,'body',src_rebbe,src_slug=slug)
                 for r in s.pick([x for x in cands if x['m']!='kabbalah']):
                     r['start']+=off; r['end']+=off
                     if r['m']=='chassidus' and r['conf']>2: r['conf']=2   # body text (incl. OCR): rule-resolved, not author-linked
                     r.update(src=nid,su=su,seg='',nl='',lbl=body[r['start']:r['end']][:60]); recs.append(r); seen.append((r['start'],r['end']))
             # Kabbalah refs anywhere in the body (they carry their own location, so no parentheses needed)
-            try: kr=K.find_refs(body)
+            try: kr=K.find_refs(body) if K else ()
             except Exception: kr=[]
             if kr:
-                cands,_=s.segment_refs('',None,'body',src_rebbe)  # no-op to keep interface
                 for r in kr:
                     if not r.get('uid') and not r.get('loc'): continue
                     if any(not (r['end']<=a or r['start']>=b) for a,b in seen): continue
                     w=r['work']; uid=r.get('uid'); cat=K.W.get(w,{}).get('cat','קבלה')
-                    nd2=s.R.kab_node(uid) if uid else None
+                    key=uid or (f"{w}:{r['loc']}" if r.get('loc') else f"{w}:?")
+                    nd2=s.R.kab_node(key)
                     recs.append(dict(m='kabbalah',type='zohar' if w in ZOHAR_W else ('kabbalah' if cat=='קבלה' else 'other'),
-                        key=uid or (f"{w}:{r['loc']}" if r.get('loc') else f"{w}:?"),start=r['start'],end=r['end'],conf=3 if uid else 1,
+                        key=key,start=r['start'],end=r['end'],conf=3 if uid else 1,
                         ts=nd2[0] if nd2 else None,tn=nd2[1] if nd2 else None,st='ok' if nd2 else ('canonical' if uid else 'unresolved'),
                         src=nid,su=su,seg='',nl='',lbl=body[r['start']:r['end']][:60]))
         for r in recs:
             if r.get('tn') and r.get('tu') is None: r['tu']=s.R.unit_of(r['tn'])
             if r.get('ts')==slug and r.get('tn')==r['src']: r['self']=1
-        pickle.dump((recs,dict(stats)),open(f'{OUT}/{slug}.pkl','wb'))
+        os.makedirs(OUT,exist_ok=True)
+        with open(f'{OUT}/{slug}.pkl','wb') as f:
+            pickle.dump((recs,dict(stats)),f)
         return slug,len(recs),dict(stats),round(time.time()-t0,1)
 
 _EX=None

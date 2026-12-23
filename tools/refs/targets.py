@@ -1,24 +1,97 @@
 """Resolve canonical keys to reader nodes (slug, nid) and tree units."""
-import re, json, pickle, collections, sys
-sys.path.insert(0,'/workspace/refs-extract'); sys.path.insert(0,'/workspace/news-20261130/chavruta')
-from common import *
-from refparse import gem, num, year_value
-from chavruta import kabbalah as K
+import collections
+import json
+import os
+import pickle
+import re
+import sys
 
-def toc(slug): return L(f'{APP}/data/text/{slug}/toc.js')['n']
-def kids(n,i): r=n[i]; return r[2] if len(r)>2 and isinstance(r[2],list) else []
+from common import paras
+from refparse import gem, letter_value, normalize_quotes, num, year_value
+from toc_targets import DiburHamatchil, SeriesPages, ToratMenachemPages, kids, one, title, toc, toc_dh
+from chassidus_toc import ChassidusToc
+from kabbalah_toc import KabbalahToc
+
+WORK = os.environ.get('CHAVRUTA_REFS_WORK', '/workspace/refs-extract')
+SOURCE = os.environ.get('CHAVRUTA_SOURCE', '/workspace/news-20261130/chavruta')
+
 def para_ids(slug): return [p[0] for _,p in paras(slug)]
 
-class Resolver:
-    def __init__(self):
-        self.nid2u, self.node = pickle.load(open('/workspace/refs-extract/nodemap.pkl','rb'))
-        self.T, self.units = pickle.load(open('/workspace/refs-extract/tree.pkl','rb'))
-        self._zohar(); self._shaar_perek('etz-chaim','ec'); self._shaar_perek('pardes-rimonim','pardes'); self._tz()
+class Targets:
+    """Reader destinations available without the extraction artifacts."""
+
+    def __init__(self, tree=None, units=None, node=None):
+        self.T = tree if tree is not None else {'genres': []}
+        self.units = units if units is not None else {}
+        self.node = node if node is not None else {}
+        self.zam, self.zsec = {}, {}
+        self._shaar_perek('etz-chaim','ec'); self._shaar_perek('pardes-rimonim','pardes'); self._tz()
         self._yearpage(); self._tm(); self._igrot(); self._dh()
         self._kab_extra()
+        self.series = SeriesPages()
+        self.tm_pages = ToratMenachemPages()
+        self.chassidus = ChassidusToc()
+        self.kabbalah = KabbalahToc()
+        self.dh_toc = toc_dh()
+
+    def resolve_key(self, key, label=None):
+        """Resolve an existing canonical key without assuming omitted context."""
+        kind, *parts = key.split(':')
+        try:
+            if kind in ('shm', 'sh', 'tm') and len(parts) in (3, 4):
+                *series, year, part, page = parts
+                if not re.fullmatch(r'p[1-9]\d*', page):
+                    return None
+                year, part, page = int(year) if year else None, int(part) if part else None, int(page[1:])
+                if kind == 'tm' and not series:
+                    return self.tm_pages.lookup(year, part, page)
+                return self.series.lookup(kind, year, page, part, series[0] if series else None)
+            if kind == 'igrot' and len(parts) == 3:
+                author, vol, locus = parts
+                volume = int(vol) if vol else None
+                if letter := re.fullmatch(r'letter([1-9]\d*)', locus):
+                    return self.igrot_letter(author, volume, int(letter[1]))
+                if page := re.fullmatch(r'p([1-9]\d*)', locus):
+                    return self.igrot_page(author, volume, int(page[1]))
+                return None
+            if kind == 'dh' and 1 <= len(parts) <= 2:
+                year = int(parts[1]) if len(parts) == 2 else None
+                return self.dh_node(parts[0], year)[0]
+            if kind == 'ls' and len(parts) == 2 and re.fullmatch(r'p[1-9]\d*', parts[1]):
+                return self.chassidus.ls_page(int(parts[0]), int(parts[1][1:]))
+            if kind == 'ls' and len(parts) == 1 and label:
+                match = re.match(r'^[ובלכמשה]{0,2}(?:לקו"ש|ליקוטי שיחות|לקוטי שיחות)(?![א-ת])',
+                                 normalize_quotes(label))
+                if match:
+                    return self.chassidus.ls_volume(int(parts[0]), label[match.end():])
+                return None
+            if kind == 'tanya':
+                if label:
+                    match = re.match(r'^[ובלכמשה]{0,2}תניא(?![א-ת])', normalize_quotes(label))
+                    if match:
+                        return self.chassidus.tanya_locus(label[match.end():])
+                return None
+            if kind in ('oht', 'lt', 'to', 'tc'):
+                volume = int(parts.pop(0)) if parts and parts[0].isdigit() else None
+                section = parts.pop(0) if parts and not re.fullmatch(r'(?:\d+,[1-4]|p\d+)', parts[0]) else None
+                if len(parts) != 1:
+                    return None
+                if kind == 'oht' and re.fullmatch(r'p\d+', parts[0]):
+                    return self.chassidus.oht_page(section, volume, int(parts[0][1:]))
+                if kind != 'oht' and (folio := re.fullmatch(r'(\d+),([1-4])', parts[0])):
+                    return self.chassidus.folio(kind, section, volume, int(folio[1]), int(folio[2]))
+                return None
+        except ValueError:
+            return None
+        return self.kab_node(key)
+
     # ---------- Kabbalah ----------
     def _zohar(self):
-        sh=json.load(open('/workspace/news-20261130/chavruta/data/tree/kabbalah/sefaria/shape_Zohar.json'))
+        sys.path.insert(0, SOURCE)
+        from chavruta import kabbalah as K
+
+        with open(f'{SOURCE}/data/tree/kabbalah/sefaria/shape_Zohar.json', encoding='utf-8') as f:
+            sh = json.load(f)
         ids=sorted(para_ids('zohar')); k=0; self.zsec={}
         for c in sh[0]['chapters']:
             par=c['title'].split(', ',1)[1]
@@ -54,26 +127,25 @@ class Resolver:
             if p[0]=='tz':
                 nid=self.map_tz.get(int(re.match(r'\d+',p[1]).group(0)))
                 return ('tikkunei-zohar',nid) if nid else None
-            if p[0]=='ec':
+            if p[0]=='ec' and len(p)==3:
                 nid=self.map_ec.get((int(p[1]),int(p[2]))); return ('etz-chaim',nid) if nid else None
-            if p[0]=='pardes':
+            if p[0]=='pardes' and len(p)==3:
                 nid=self.map_pardes.get((int(p[1]),int(p[2]))); return ('pardes-rimonim',nid) if nid else None
         except (ValueError,IndexError,AttributeError): return None
-        return self.kab_extra_node(p)
+        return self.kab_extra_node(p) or self.kabbalah.lookup(p)
     def _kab_extra(self):
         """Exact structural maps for kabbalah works on the site that kab_node did not cover.
 
         mikdash-melekh / ramaz-on-zohar: TOC leaves "דף X" per volume (daf level; the amud is not a node).
         sefer-yetzirah: one node per chapter. shaar-hagilgulim: node k is הקדמה k for k<=36 (37-40 are
         later additions, not mapped). sefer-habahir: node k is סימן k (1..200)."""
-        self.map_dafvol={}
         for wid,slug in (('mm','mikdash-melekh'),('ramaz','ramaz-on-zohar')):
             m={}
             try: n=toc(slug)
             except Exception: setattr(self,'map_'+wid,m); continue
             for vi in kids(n,0):
-                mv=re.match(r'^Volume\s+(\S+)$',(n[vi][1] or '').strip())
-                vol=gem(mv.group(1)) if mv else None
+                mv=re.fullmatch(r'(?:Volume|כרך)\s+(\S+)',title(n[vi]))
+                vol=num(mv.group(1)) if mv else None
                 if not vol: continue
                 for c in kids(n,vi):
                     leaves=[c] if not kids(n,c) else list(kids(n,c))
@@ -98,7 +170,7 @@ class Resolver:
     def kab_extra_node(self,p):
         try:
             if p[0] in ('mm','ramaz') and len(p)==3:
-                md=re.match(r'^(\d+)[ab]$',p[2])
+                md=re.fullmatch(r'(\d+)[abאב]',p[2])
                 if not md: return None
                 slug='mikdash-melekh' if p[0]=='mm' else 'ramaz-on-zohar'
                 nid=getattr(self,'map_'+p[0]).get((int(p[1]),int(md.group(1))))
@@ -135,7 +207,10 @@ class Resolver:
                     st.extend(kids(n,c))
                 if len(pages)>=5: vols.append((yy[0],yy[1],pages,r[1]))
             self.yp[slug]=vols
-    def yearpage(self,kind,y,pg):
+    def yearpage(self,kind,y,pg,part=None,series=None):
+        return self.series.lookup(kind,y,pg,part,series)
+
+    def _legacy_yearpage(self,kind,y,pg):
         if not y or not pg: return None
         if kind=='sh': slugs=['sefer-hasichot-rayatz'] if 5680<=y<=5711 else []
         else: slugs=['maamarei-rashab'] if 5643<=y<=5680 else (['sefer-hamaamarim-rayatz-col'] if 5680<y<=5711 else [])
@@ -168,22 +243,55 @@ class Resolver:
     # ---------- Igrot by letter ----------
     def _igrot(self):
         self.ig={}
+        self.ig_pages={}
+        self.ig_volumes=collections.defaultdict(set)
         for reb,slug in (('rebbe','igrot-rebbe'),('rayatz','igrot-rayatz'),('rashab','igrot-rashab'),('adhaz','igrot-admur-hazaken'),('mitteler','igrot-admur-haemtzai'),('tzemach-tzedek','igrot-tzemach-tzedek'),('maharash','igrot-maharash')):
-            n=toc(slug); m={}
-            for i,r in enumerate(n):
-                mv=re.match(r'^כרך\s+(\S+)$',r[1] or '')
-                vol=gem(mv.group(1)) if mv else None
+            n=toc(slug); m=collections.defaultdict(set)
+            for i in kids(n,0):
+                name = title(n[i])
+                mv=re.fullmatch(r'כרך\s+(\S+)',name)
+                vol=num(mv[1]) if mv else None
+                if vol is None and not name.startswith('אגרות-קודש אדמו"ר'):
+                    continue
+                self.ig_volumes[vol or 1].add(reb)
                 for c in kids(n,i):
-                    t=re.sub(r'^אגרת\s+','',(n[c][1] or '').strip().rstrip('*'))
-                    if "'" in t and not t.endswith("'"):
-                        a,b=t.split("'",1); v=(gem(a) or 0)*1000+(gem(b) or 0)
-                    else: v=gem(t)
-                    if v: m.setdefault((vol,v),n[c][0]); m.setdefault((None,v),n[c][0])
+                    t=title(n[c])
+                    if pg := re.fullmatch(r"(?:עמוד|עמ')\s*(\d+)",t):
+                        self.ig_pages.setdefault((reb,vol or 1,int(pg[1])),set()).add((slug,n[c][0]))
+                        continue
+                    if t.endswith('*'):
+                        continue
+                    v=letter_value(re.sub(r'^אגרת\s+','',t))
+                    # A lone thousands marker is confirmed by adjacent letters.
+                    neighbors=kids(n,i)
+                    if re.fullmatch(r"[א-ת]{1,2}'",t):
+                        pos=neighbors.index(c)
+                        if pos and pos+1<len(neighbors):
+                            before=letter_value(title(n[neighbors[pos-1]]))
+                            after=letter_value(title(n[neighbors[pos+1]]))
+                            if before and after and (before,after)==(v*1000-1,v*1000+1):
+                                v *= 1000
+                    if v:
+                        m[vol or 1,v].add(n[c][0])
+                        m[None,v].add(n[c][0])
             self.ig[reb]=(slug,m)
+
+    def _igrot_author(self,reb,vol):
+        if reb == '?' and vol:
+            return one(self.ig_volumes.get(vol, ()))
+        return reb if reb in self.ig else None
+
     def igrot_letter(self,reb,vol,letter):
-        if reb not in self.ig or not letter: return None
-        slug,m=self.ig[reb]; nid=m.get((vol,letter)) or (m.get((None,letter)) if reb=='rebbe' and not vol else None)
+        reb=self._igrot_author(reb,vol)
+        if not reb or not letter: return None
+        slug,m=self.ig[reb]; nid=one(m.get((vol,letter), ()))
         return (slug,nid) if nid else None
+
+    def igrot_page(self,reb,vol,page):
+        reb=self._igrot_author(reb,vol)
+        return one(self.ig_pages.get((reb,vol or 1,page), ())) if reb and (vol or reb in (
+            'adhaz','mitteler','tzemach-tzedek','maharash'
+        )) else None
     # ---------- ד"ה index ----------
     def _dh(self):
         from refparse import norm_dh
@@ -198,11 +306,15 @@ class Resolver:
             if len(w)<2: continue
             self.dh[' '.join(w[:3])].add(i)
         self.uyear={}
+        self.dh_strict = DiburHamatchil()
         for i,u in self.units.items():
             y=None
             for tok in re.findall(r"(?:ה')?[א-ת]{1,3}\"[א-ת]",(u[5] or '').replace('״','"')):
                 y=year_value(tok) or y
             self.uyear[i]=y
+            g=G[u[1]] if isinstance(u[1],int) and u[1]<len(G) else ''
+            if g in ('מאמר','תורה','הוספה','ביאור'):
+                self.dh_strict.add(u[2], y, i)
     def dh_lookup(self,nd,y):
         from refparse import norm_dh
         w=nd.split(); key=' '.join(w[:3])
@@ -223,6 +335,23 @@ class Resolver:
             return None,len(c)
         if len(c)==1: return next(iter(c)),1
         return None,len(c)
+
+    def dh_node(self,heading,year):
+        # Unstructured or missing editions limit the completeness of the TOC
+        # index. A year is required even for a unique TOC heading.
+        return self.dh_toc.lookup(heading,year) if year else (None,0)
     # ---------- node -> unit ----------
     def unit_of(self,nid):
         v=self.node.get(nid); return v[1] if v else None
+
+
+class Resolver(Targets):
+    """Production resolver with the existing tree-unit and Zohar indexes."""
+
+    def __init__(self):
+        with open(f'{WORK}/nodemap.pkl','rb') as f:
+            self.nid2u, node = pickle.load(f)
+        with open(f'{WORK}/tree.pkl','rb') as f:
+            tree, units = pickle.load(f)
+        super().__init__(tree,units,node)
+        self._zohar()

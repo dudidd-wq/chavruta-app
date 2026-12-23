@@ -1,14 +1,16 @@
 import json,glob,os,re
-APP='/workspace/news-20261130/chavruta-app'
+APP=os.environ.get('CHAVRUTA_APP','/workspace/news-20261130/chavruta-app')
 def L(p):
-    s=open(p,encoding='utf-8').read(); a=s.index('window.__D('); c=s.index(',',a)
+    with open(p,encoding='utf-8') as f:
+        s=f.read()
+    a=s.index('window.__D('); c=s.index(',',a)
     r=s[c+1:].rstrip().rstrip(';').rstrip()
     assert r.endswith(')'); return json.loads(r[:-1])
 def slugs():
     return sorted(d for d in os.listdir(APP+'/data/text') if os.path.isdir(APP+'/data/text/'+d))
 def chunks(slug):
     fs=sorted(glob.glob(f'{APP}/data/text/{slug}/*.js'))
-    return [f for f in fs if not f.endswith('/toc.js')]
+    return [f for f in fs if os.path.basename(f) != 'toc.js']
 def paras(slug):
     for f in chunks(slug):
         d=L(f)
