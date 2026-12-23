@@ -972,6 +972,26 @@
    "status": "pass",
    "v": "040114af9c"
   },
+  "reshimat-hazichronot": {
+   "metrics": {
+    "badfin": 0.003,
+    "badpages": 0.0925,
+    "dup": 0.0,
+    "junk": 0.0204,
+    "latin": 0.019,
+    "mojibake": 0.0,
+    "score": 0.2147,
+    "shortlines": 0.084,
+    "sub": 0.0053,
+    "unk": 0.0717
+   },
+   "reasons": [
+    "junk=0.020>=0.02",
+    "score=0.215>=0.15"
+   ],
+   "status": "fail",
+   "v": "72121bee17"
+  },
   "reshimot": {
    "metrics": {
     "badfin": 0.0,
