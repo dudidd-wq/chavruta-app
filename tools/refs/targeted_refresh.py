@@ -18,7 +18,7 @@ METHODS=['link','chassidus','kabbalah','regex','dh','ai','sefaria']
 STATUS=['ok','canonical','ambiguous','volume_only','missing','unresolved']
 COLS=['src_nid','src_unit','note_id','note_label','start','end','type','key','conf','method','status','t_slug','t_nid','t_unit','label','sefaria']
 NSH=64
-OUT='/workspace/refs-extract/out'
+OUT=os.path.join(os.environ.get('CHAVRUTA_REFS_WORK', '/workspace/refs-extract'), 'out')
 def L(p):
     s=open(p,encoding='utf-8').read(); a=s.index('window.__D('); c=s.index(',',a)
     r=s[c+1:].rstrip().rstrip(';').rstrip(); assert r.endswith(')'); return json.loads(r[:-1])
@@ -92,13 +92,51 @@ def summarize(rs):
         ct[TYPES[r[6]]]+=1
     return c,ct
 
+def backfill_round2(rows, targets):
+    """Add only reader destinations to the existing deterministic rows."""
+    from refparse import parse_classical
+
+    changed = set()
+    counts = collections.Counter()
+    for source, records in rows.items():
+        for _, row in records:
+            if row[10] not in (STATUS.index('canonical'), STATUS.index('missing'),
+                               STATUS.index('ambiguous'), STATUS.index('unresolved'),
+                               STATUS.index('volume_only')):
+                continue
+            if row[11] or row[12] or row[13] != -1 or row[15]:
+                continue
+            if row[9] in (METHODS.index('ai'), METHODS.index('sefaria')):
+                continue
+            key = row[7]
+            if key.startswith('igrot:?:'):
+                # An explicit author in the source label can refine a legacy key.
+                refined = {r['key'] for r in parse_classical(row[14], src_slug=source)
+                           if r['key'].startswith('igrot:') and r['key'].split(':')[2:] == key.split(':')[2:]}
+                if len(refined) == 1:
+                    key = refined.pop()
+            target = targets.resolve_key(key, row[14])
+            if not target or target == (source, row[0]):
+                continue
+            row[10] = STATUS.index('ok')
+            row[11], row[12] = target
+            unit = targets.unit_of(row[12])
+            if unit is not None:
+                row[13] = unit
+            changed.add(source)
+            counts[key.split(':', 1)[0]] += 1
+    return changed, counts
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--app',default='.'); ap.add_argument('--slug',nargs='*',default=[])
     ap.add_argument('--extra',nargs='*',default=[],help='jsonl rows: {"slug":..,"row":[16 cols, key/t_slug as strings]}')
     ap.add_argument('--check-noop',action='store_true'); ap.add_argument('--report',default='')
     ap.add_argument('--resolve-sa-admur',action='store_true',help='link canonical sa-admur: keys in all corpora to the digital Shulchan Aruch HaRav (sa_harav.py)')
+    ap.add_argument('--resolve-round2',action='store_true',help='add Round 2 TOC destinations to unresolved deterministic rows')
     a=ap.parse_args(); app=os.path.abspath(a.app)
+    if a.resolve_round2 and a.check_noop:
+        ap.error('--resolve-round2 modifies the reference layer and cannot be combined with --check-noop')
     idx,rows=load_layer(app)
     summ=json.load(open(f'{app}/data/references.summary.json',encoding='utf-8'))
     before=dict(summ['totals'])
@@ -126,6 +164,19 @@ def main():
                 r[10]=STATUS.index('ok'); r[11]=SASLUG; r[12]=tn; r[13]=nd[1] if nd and nd[1] is not None else -1
                 changed.add(s_); sa['resolved']+=1; sa['in_'+s_]+=1
         rep['sa_admur']=dict(sa)
+    if a.resolve_round2:
+        os.environ['CHAVRUTA_APP'] = app
+        from targets import Targets
+        from pathlib import Path
+
+        work = Path(os.environ.get('CHAVRUTA_REFS_WORK', '/workspace/refs-extract'))
+        node = None
+        if (work / 'nodemap.pkl').is_file():
+            with (work / 'nodemap.pkl').open('rb') as f:
+                _, node = pickle.load(f)
+        updated, counts = backfill_round2(rows, Targets(node=node))
+        changed.update(updated)
+        rep['round2'] = dict(counts)
     for s in changed: rows[s].sort(key=lambda t:t[0])
     rep['extra']=dict(extra)
     src=sorted(set(idx['src_slugs'])|set(rows)); tsl=list(idx['slugs'])

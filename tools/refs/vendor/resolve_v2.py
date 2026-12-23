@@ -7,7 +7,10 @@ from pathlib import Path
 
 sys.path.insert(0, "/workspace/chavruta/work/cite-corr-pilot-20261126")
 sys.path.insert(0, "/workspace/chavruta/work/pr539")
-import run_pilots as rp
+if __package__:
+    from . import run_pilots as rp
+else:
+    import run_pilots as rp
 
 OUT = Path("/workspace/chavruta/work/cite-corr-pilot-20261126/v2")
 PREV20 = Path("/workspace/chavruta/work/cite-corr-pilot-20261126/pilot-results.json")

@@ -1,6 +1,12 @@
 """Deterministic parsers for classical / Chabad citations (regex + abbreviation expansion).
 All offsets are into the normalized plain text (kabbalah.norm: ״→" ׳→' and collapsed whitespace)."""
 import re
+
+_QUOTES = str.maketrans({'״':'"', '׳':"'", '“':'"', '”':'"', '‘':"'", '’':"'", '־':'-'})
+
+def normalize_quotes(text):
+    return text.translate(_QUOTES)
+
 _GEM = {**{c: v for c, v in zip("אבגדהוזחטיכלמנסעפצקרשת",
         [1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100,200,300,400])}, "ך":20,"ם":40,"ן":50,"ף":80,"ץ":90}
 def gem(s):
@@ -95,19 +101,47 @@ SA_PART = {'או"ח':'Orach Chaim','אורח חיים':'Orach Chaim','יו"ד':'
 _SA_RX = re.compile(L + r"(?P<w>(?:[ובל]?(?:טושו\"ע|שו\"ע|שולחן ערוך|שלחן ערוך|טור)\s+)(?P<adm>(?:אדה\"ז|אדמו\"ר הזקן|רבנו הזקן|רבינו הזקן|הרב|רבינו|אדה\"ז)\s+)?)?(?P<part>או\"ח|יו\"ד|אה\"ע|חו\"מ|אורח חיים|יורה דעה|אבן העזר|חושן משפט)\s+(?:\(?\s*)?(?:ר?ס?סי'|סימן|סי\"|ר?סס\"|סס\")\s*(?P<si>" + N + r")" + R + r"(?:\s*,?\s*(?:ס\"|סעי'|סעיף)\s*(?P<se>" + N + r")" + R + r")?")
 
 # ---------------- Igrot ----------------
-REBBE_TOK = [("adhaz",r"אדה\"ז|אדמו\"ר הזקן|רבנו הזקן|רבינו הזקן"),("mitteler",r"אדהאמ\"צ|אדמו\"ר האמצעי|אדה\"א"),
- ("tzemach-tzedek",r"הצ\"צ|צ\"צ|הצמח צדק|צמח צדק|אדמו\"ר הצ\"צ"),("maharash",r"מהר\"ש|אדמו\"ר מהר\"ש"),
- ("rashab",r"מהורש\"ב|הרש\"ב|מהרש\"ב|אדמו\"ר מהורש\"ב|אדמו\"ר \(מהורש\"ב\) נ\"ע|נ\"ע"),("rayatz",r"מוהריי\"צ|מהוריי\"צ|הריי\"צ|ריי\"צ|אדמו\"ר מוהריי\"צ|כ\"ק מו\"ח אדמו\"ר|מו\"ח אדמו\"ר"),
- ("rebbe",r"כ\"ק אדמו\"ר(?: שליט\"א)?|כ\"ק אדמו\"ר מליובאוויטש|של הרבי|שלו")]
+REBBE_TOK = [
+    ("adhaz", r"אדה\"ז|הזקן|רבי?נו הזקן"),
+    ("mitteler", r"אדהאמ\"צ|האמצעי|אדה\"א"),
+    ("tzemach-tzedek", r"ה?צ\"צ|ה?צמח צדק"),
+    ("maharash", r"מ(?:ו?ה)ר\"ש"),
+    ("rashab", r"מ(?:ו?הו?)רש\"ב|ה?רש\"ב"),
+    ("rayatz", r"מ(?:ו?הו?)ריי\"צ|ה?ריי\"צ|(?:מו\"ח|חמי)\s+(?:כ\"ק\s+)?אדמו\"ר"),
+    ("rebbe", r"של הרבי|מליובאוויטש שליט\"א|שליט\"א"),
+    ("same-collection", r"שבספר זה|שבכרך זה"),
+    ("?", r"נ\"ע|זצ\"ל|זי\"ע|מליובאוויטש|שלו"),
+]
 _REB_RX = "|".join(f"(?P<r{i}>{rx})" for i,(_,rx) in enumerate(REBBE_TOK))
-VOL = r"(?:ח\"(?P<v1>[א-ת])|ח(?P<v2>[א-ת]\"[א-ת])|כרך\s+(?P<v3>" + N + r")|חלק\s+(?P<v4>" + N + r"))"
-PAGE = r"(?:ע'|עמ'|ע\"|עמוד|ס\"ע|ר\"ע|רע\"|סע\"|ע)\s*(?P<pg>" + N + r")" + R
-_IGR_RX = re.compile(L + PFX + r"(?P<b>אג\"ק|אגרות[ -]קודש|אגרות-קודש|אגרות קדש|אגה\"ק)(?P<reb>\s*\(?\s*(?:" + _REB_RX + r")\s*\)?)?\s*(?:\(?\s*" + VOL + r"\s*\)?)?\s*,?\s*(?:" + PAGE + r"|(?:אגרת|אגרות|אגר')\s*(?P<lt>" + N + r"(?:'" + N + r")?)" + R + r")")
+_PART = r'ח(?:"[א-ת]|[א-ת]"[א-ת])'
+VOL = r'(?P<vol>' + _PART + r'|(?:כרך|חלק)\s+' + N + r')' + R
+_LOC_SPACE = r"\s*[,:–—-]?\s*"
+_NUMBER_END = r"(?![א-ת0-9\"'])"
+_PAGE_NUM = r"(?:[א-ט]'\s*[א-ת]{1,4}\"?[א-ת]?|" + N + r")"
+PAGE = r"(?:עמוד|עמ['\"]|עמ(?=\s)|[סר]\"ע|[סר]ע['\"]|ע['\"]|ע(?=\s))\s*(?P<pg>" + _PAGE_NUM + r")" + _NUMBER_END
+_IGR_RX = re.compile(
+    L + PFX + r'(?P<b>אג"ק|איגרות[ -]קו?דש|אגרות[ -]קו?דש|אגה"ק)' + R +
+    r'(?P<reb>\s*\(?\s*(?:של\s+)?(?:כ"ק\s+)?(?:אדמו"ר\s+)?(?:\(\s*)?'
+    r'(?:' + _REB_RX + r'|אדמו"ר|כ"ק\s+אדמו"ר)' + R +
+    r'\s*\)?(?:\s+(?:נ"ע|זצ"ל|זי"ע|שליט"א))?\s*\)?)?' + _LOC_SPACE +
+    r'(?:\(?\s*' + VOL + r'\s*\)?)?' + _LOC_SPACE +
+    r'(?:(?:' + PAGE + r')|(?:אי?גרת|אי?גרות|אגר\')\s+(?P<lt>(?:[א-ת]{1,2}\'\s*)?' + N + r')' + _NUMBER_END + r')'
+)
 
 # ---------------- year + page books (Sefer HaSichos / Sefer HaMaamarim) and Torat Menachem ----------------
-YEAR = r"(?P<y>(?:ה')?(?:ת[א-ת]{0,2}\"[א-ת]|ש\"ת|תש\"[א-ת]|[א-ת]{1,3}\"[א-ת]))"
-_YP_RX = re.compile(L + PFX + r"(?P<b>סה\"ש|ספר השיחות|סה\"מ|ספר המאמרים|סהמ\"ש)\s*(?:-\s*)?(?P<extra>קונטרסים|קונטרסים ח\"[א-ד]|מלוקט ח\"[א-ו]|מלוקט|באתי לגני ח\"[אב]|תש\"ח ח\"[אב]|\(תורת שלום\)|תורת שלום|[א-ת]+ ח\"[אב])?\s*" + YEAR + r"?\s*(?:\(?" + VOL + r"\)?\s*)?,?\s*" + PAGE)
-_TM_RX = re.compile(L + PFX + r"(?P<b>תו\"מ|תורת מנחם)\s*(?:-\s*)?(?:התוועדויות\s*)?(?:" + YEAR + r"\s*)?(?:\(?" + VOL + r"\)?)\s*,?\s*" + PAGE)
+YEAR_TOKEN = r"(?<![א-ת])(?:ה')?[א-ת]{1,3}\"[א-ת](?![א-ת])"
+YEAR = r'(?P<y>(?!ח"[א-ת](?![א-ת]))' + YEAR_TOKEN + r")"
+_SERIES = (r"קונטרסים|מלוקטים?|באתי לגני|\(?תורת שלום\)?|"
+           r"בראשית|שמות|ויקרא|במדבר|דברים|פסח|שבועות|ימי הספירה|י\"ב-י\"ג תמוז|אב-אלול|ד' פרשיות")
+_YP_RX = re.compile(
+    L + PFX + r'(?P<b>סה"ש|ספר השיחות|סה"מ|ספר המאמרים|סהמ"ש)' + R + _LOC_SPACE +
+    r'(?:(?P<extra>' + _SERIES + r')' + R + r'\s*)?' +
+    r'(?:' + YEAR + r'\s*)?(?:\(?' + VOL + r'\)?\s*)?' + _LOC_SPACE + PAGE
+)
+_TM_RX = re.compile(
+    L + PFX + r'(?P<b>תו"מ|תורת מנחם)' + R + _LOC_SPACE +
+    r'(?:התוו?עדויות' + _LOC_SPACE + r')?(?:' + YEAR + r'\s*)?(?:\(?' + VOL + r'\)?)?' + _LOC_SPACE + PAGE
+)
 
 # ---------------- ד"ה ----------------
 _DH_RX = re.compile(r"(?<![א-ת])(?:[ובל]?ד\"ה|[ובל]?בד\"ה|[ובל]?לד\"ה|[ובל]?המאמר ד\"ה|[ובל]?מאמר ד\"ה|[ובל]?בהמאמר ד\"ה|[ובל]?בהמשך ד\"ה)\s+(?P<dh>[^,.;:()\[\]—–\-]{3,60}?)(?=\s*(?:[,.;:()\[\]—–]|\s-\s|$|\s+(?:ה')?(?:ת[א-ת]{0,2}\"[א-ת]|תש\"[א-ת]|ש\"ת)(?![א-ת])|\s+(?:בסה\"מ|סה\"מ|באוה\"ת|אוה\"ת|בתו\"א|תו\"א|בלקו\"ת|לקו\"ת|בתו\"ח|תו\"ח|במאמרי|מאמרי|ע'|עמ'|שם|ואילך|ובכ\"מ)(?![א-ת])))(?:\s*,?\s*(?P<y>(?:ה')?(?:ת[א-ת]{0,2}\"[א-ת]|תש\"[א-ת]|ש\"ת))(?![א-ת]))?")
@@ -117,21 +151,44 @@ def _which(m, prefix, n):
     for i in range(n):
         if m.group(f"{prefix}{i}"): return i
     return None
-def _vol(m):
-    for g in ("v1","v2","v3","v4"):
-        v=m.groupdict().get(g)
-        if v: return num(v)
-    return None
+def volume_value(token):
+    if not token:
+        return None
+    if " " in token:
+        return num(token.split()[-1])
+    return num(token[1:] if not token.startswith('ח"') else token[2:])
+
+def number_with_thousands(token):
+    token = normalize_quotes(token or "").strip()
+    match = re.fullmatch(r"([א-ט])'\s*(.+)", token)
+    if match:
+        remainder = num(match[2])
+        return gem(match[1]) * 1000 + remainder if remainder else None
+    return num(token)
+
+def letter_value(token):
+    """Parse continuous letter numbers with one- or two-letter thousands."""
+    token = normalize_quotes(token or "")
+    match = re.fullmatch(r"([א-ת]{1,2})'\s*(.+)", token)
+    if match:
+        thousands = num(match[1])
+        remainder = num(match[2])
+        return thousands * 1000 + remainder if thousands and remainder else None
+    return number_with_thousands(token)
+
 def year_value(tok):
     if not tok: return None
-    t=tok
+    t=normalize_quotes(tok)
     if t.startswith("ה'"): t=t[2:]
+    # The year 5670 is customarily written עת"ר, with reordered letters.
+    if t == 'עת"ר': return 5670
     v=gem(t)
     if v is None: return None
     return 5000+v if 500<=v<=800 else None
 
-def parse_classical(t, src_rebbe=None):
+def parse_classical(t, src_rebbe=None, *, src_slug=None):
     """Return list of dicts: type,key,start,end,conf,extra."""
+    t = normalize_quotes(t)
     out=[]
     # Tanakh
     for m in _TAN_RX.finditer(t):
@@ -220,16 +277,19 @@ def parse_classical(t, src_rebbe=None):
     for m in _IGR_RX.finditer(t):
         if m.group("b")=='אגה"ק': continue   # Tanya Iggeret HaKodesh: handled by the Chassidus resolver
         ri=_which(m,"r",len(REBBE_TOK)); reb=REBBE_TOK[ri][0] if ri is not None else None
-        vol=_vol(m); pg=num(m.group("pg")) if m.group("pg") else None; lt=m.group("lt")
+        vol=volume_value(m.group("vol")); pg=number_with_thousands(m.group("pg")); lt=m.group("lt")
         conf=3
+        if reb == "same-collection":
+            reb = {
+                "igrot-rebbe": "rebbe", "igrot-rayatz": "rayatz", "igrot-rashab": "rashab",
+                "igrot-admur-hazaken": "adhaz", "igrot-admur-haemtzai": "mitteler",
+                "igrot-tzemach-tzedek": "tzemach-tzedek", "igrot-maharash": "maharash",
+            }.get(src_slug)
         if reb is None:
-            reb=src_rebbe or "?"; conf=2
+            reb="?"; conf=2
         if pg is None and not lt: continue
         if lt:
-            ltv=None
-            if "'" in lt and not lt.endswith("'"):
-                a,b_=lt.split("'",1); ltv=(num(a) or 0)*1000+(num(b_) or 0)
-            else: ltv=num(lt)
+            ltv=letter_value(lt)
             if not ltv:
                 if pg is None: continue
                 lt=None
@@ -242,19 +302,18 @@ def parse_classical(t, src_rebbe=None):
     # Sefer HaSichos / Sefer HaMaamarim by year+page
     for m in _YP_RX.finditer(t):
         y=year_value(m.group("y")) if m.group("y") else None
-        pg=num(m.group("pg")); vol=_vol(m)
-        b=m.group("b"); kind="sichot" if "ש" in b.replace("ספר השיחות","ש").replace("סה\"ש","ש")[:1] or "שיחות" in b or b=='סה"ש' else "maamar"
-        kind="sichot" if b in ('סה"ש','ספר השיחות') else "maamar"
-        extra=(m.group("extra") or "").strip()
+        pg=number_with_thousands(m.group("pg")); vol=volume_value(m.group("vol"))
+        kind="sichot" if m.group("b") in ('סה"ש','ספר השיחות') else "maamar"
+        extra=(m.group("extra") or "").strip("()")
         if not y and not extra: continue
         if not pg: continue
         key=f"{'sh' if kind=='sichot' else 'shm'}:{extra or ''}{':' if extra else ''}{y or ''}:{vol or ''}:p{pg}"
         out.append(dict(type=kind,key=key,start=m.start("b"),end=m.end(),conf=3 if y else 2,extra={"year":y,"vol":vol,"page":pg,"series":extra or None}))
     for m in _TM_RX.finditer(t):
         y=year_value(m.group("y")) if m.group("y") else None
-        vol=_vol(m); pg=num(m.group("pg"))
-        if not pg or not vol: continue
-        key=f"tm:{y or ''}:{vol}:p{pg}"
+        vol=volume_value(m.group("vol")); pg=number_with_thousands(m.group("pg"))
+        if not pg or not (vol or y): continue
+        key=f"tm:{y or ''}:{vol or ''}:p{pg}"
         out.append(dict(type="sichot",key=key,start=m.start("b"),end=m.end(),conf=3,extra={"year":y,"vol":vol,"page":pg}))
     return out
 
@@ -267,7 +326,31 @@ def norm_dh(s):
     s=re.sub(r"\s+"," ",s).strip()
     return s
 
+_DH_LEAD = re.compile(
+    r'^(?:(?:\d+|[א-ת]{1,4})\)\s*|'
+    r'(?:בס"ד|ב"ה|ד"ה|מאמר(?: ד"ה)?|ר"ד)\s*[.,:]?\s+|'
+    r'ד\s+ה\s+)'
+)
+_DH_EVENT = re.compile(r'\s+(?:ד?ש"פ|דש פ|מוצאי שבת|ליל שבת|ליל יום)\s')
+_DH_SPELLING = {
+    "ענין": "עניין", "חלוק": "חילוק", "ואתחנו": "ואתחנן",
+}
+
+def dh_words(text):
+    text = normalize_quotes(text or "").strip()
+    text = re.sub(r"[\u0591-\u05c7]", "", text)
+    previous = None
+    while text != previous:
+        previous = text
+        text = _DH_LEAD.sub("", text)
+    text = _DH_EVENT.split(text, maxsplit=1)[0]
+    text = re.split(r"\s+[–—-]\s+", text, maxsplit=1)[0]
+    # Keep the normalized split-word spelling of existing dh keys so they
+    # use the same index as citations parsed from raw Hebrew typography.
+    return tuple(_DH_SPELLING.get(word, word) for word in norm_dh(text).split())
+
 def parse_dh(t):
+    t = normalize_quotes(t)
     out=[]
     for m in _DH_RX.finditer(t):
         before=t[max(0,m.start()-40):m.start()]
