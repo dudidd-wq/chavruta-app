@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "key": "e5235a7c7dadab05",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "It Stopped Being a Joke: One Library for Recorded Chassidus",
+  "url": "https://anash.org/it-stopped-being-a-joke-one-library-for-recorded-chassidus/",
+  "lang": "en",
+  "blurb": "\"When I started this project, I was half laughing at myself. Everyone has an AI-generated website now, and here I was making one more, for a problem that was mostly solved already. I built it, but I didn't take it very seriously. Here is how that changed, a source at a time.\"",
+  "medium": "news",
+  "first_seen": "2026-12-24T11:28:49+00:00"
+ },
+ {
+  "key": "3b312c0003661dfa",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "‘See You Soon, Grandfather’: The Rebbe’s Promise to a Chossid",
+  "url": "https://anash.org/see-you-soon-grandfather-the-rebbes-promise-to-a-chossid/",
+  "lang": "en",
+  "blurb": "13 Teves marks the yahrtzeit of Reb Moshe Vishedsky , also known as Reb Moishe Vitebsker, a Chossid whose life was defined by extraordinary mesiras nefesh and hiskashrus to the Rebbeim.",
+  "medium": "news",
+  "first_seen": "2026-12-24T11:28:49+00:00"
+ }
+]
