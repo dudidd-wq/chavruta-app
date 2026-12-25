@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:29:34+00:00",
+ "generated_at": "2026-12-25T11:31:49+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-24T11:27:59+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:27:59+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-24T11:27:59+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-24T11:27:59+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:27:59+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -109,7 +109,7 @@
     }
    ],
    "total": 133,
-   "last_success_at": "2026-12-24T11:27:59+00:00"
+   "last_success_at": "2026-12-25T11:30:31+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -122,7 +122,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-24T11:28:00+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -140,12 +140,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:00+00:00",
+   "checked_at": "2026-12-25T11:30:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-24T11:28:00+00:00"
+   "last_success_at": "2026-12-25T11:30:31+00:00"
   },
   {
    "id": "chassidut_org",
@@ -159,12 +159,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:01+00:00",
+   "checked_at": "2026-12-25T11:30:32+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-24T11:28:01+00:00"
+   "last_success_at": "2026-12-25T11:30:32+00:00"
   },
   {
    "id": "biurim",
@@ -178,7 +178,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:02+00:00",
+   "checked_at": "2026-12-25T11:30:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -232,7 +232,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:02+00:00"
+   "last_success_at": "2026-12-25T11:30:34+00:00"
   },
   {
    "id": "hm_monsey",
@@ -246,16 +246,15 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:04+00:00",
+   "checked_at": "2026-12-25T11:30:37+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://heichalmenachemmonsey.org/?p=10218",
-     "title": "תורה אור: ד”ה חכלילי עינים מיין  – הרב חיים שלום דייטש (י’ טבת תשפז)",
-     "url": "https://heichalmenachemmonsey.org/10_teves_5787/",
-     "date": "Sun, 20 Dec 2026 20:00:19 +0000",
-     "blurb": "תורה אור – מקץ, דף מז במסגרת שיעורו השבועי – בשידור חי – כל יום ראשון 2:15-1:15 אחה”צ להורדת המאמר לחצו כאן",
-     "first_seen": "2026-12-24T11:28:04+00:00"
+     "id": "https://heichalmenachemmonsey.org/?p=10221",
+     "title": "מאמר ד”ה ויגש אליו יהודה – הרב חיים שלום דייטש (ג’ טבת תשפ”ז)",
+     "url": "https://heichalmenachemmonsey.org/3_teves_5787/",
+     "date": "Sun, 13 Dec 2026 20:00:43 +0000",
+     "blurb": "תורה אור – ויגש, דף 86 במסגרת שיעורו השבועי – בשידור חי – כל יום ראשון 2:15-1:15 אחה”צ להורדת המאמר לחצו כאן"
     }
    ],
    "latest": [
@@ -285,7 +284,7 @@
     },
     {
      "id": "https://heichalmenachemmonsey.org/?p=10218",
-     "title": "תורה אור: ד”ה חכלילי עינים מיין  – הרב חיים שלום דייטש (י’ טבת תשפז)",
+     "title": "מאמר ד”ה חכלילי עינים מיין – הרב חיים שלום דייטש (י’ טבת תשפ”ז)",
      "url": "https://heichalmenachemmonsey.org/10_teves_5787/",
      "date": "Sun, 20 Dec 2026 20:00:19 +0000",
      "blurb": "תורה אור – מקץ, דף מז במסגרת שיעורו השבועי – בשידור חי – כל יום ראשון 2:15-1:15 אחה”צ להורדת המאמר לחצו כאן",
@@ -405,7 +404,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:04+00:00"
+   "last_success_at": "2026-12-25T11:30:37+00:00"
   },
   {
    "id": "hiskashrus",
@@ -419,7 +418,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:06+00:00",
+   "checked_at": "2026-12-25T11:30:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -509,7 +508,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:06+00:00"
+   "last_success_at": "2026-12-25T11:30:38+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -523,19 +522,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:07+00:00",
+   "checked_at": "2026-12-25T11:30:40+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "78aa08b7-44a8-4f5e-b4fa-edd1fc5e44b8",
-     "title": "מאמר ד\"ה ואל מי תדמיוני תרס\"ה - חלק ג",
+     "id": "471290f1-5872-4f2e-a998-329a64c86b74",
+     "title": "מאמר ד״ה באתי לגני תשכ״ז - עיונים א",
      "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
-     "date": "Wed, 23 Dec 2026 04:00:00 -0500",
-     "blurb": "אופן השתלשלות המדות מן השכל בחיצניות השכל ובפנימיות השכל",
-     "first_seen": "2026-12-24T11:28:07+00:00"
+     "date": "Thu, 24 Dec 2026 04:00:00 -0500",
+     "blurb": "ביאור ענין עצם האור",
+     "first_seen": "2026-12-25T11:30:40+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "471290f1-5872-4f2e-a998-329a64c86b74",
+     "title": "מאמר ד״ה באתי לגני תשכ״ז - עיונים א",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Thu, 24 Dec 2026 04:00:00 -0500",
+     "blurb": "ביאור ענין עצם האור",
+     "first_seen": "2026-12-25T11:30:40+00:00"
+    },
     {
      "id": "78aa08b7-44a8-4f5e-b4fa-edd1fc5e44b8",
      "title": "מאמר ד\"ה ואל מי תדמיוני תרס\"ה - חלק ג",
@@ -818,7 +825,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-24T11:28:07+00:00"
+   "last_success_at": "2026-12-25T11:30:40+00:00"
   },
   {
    "id": "chabadzoom",
@@ -832,7 +839,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:09+00:00",
+   "checked_at": "2026-12-25T11:30:44+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1097,7 +1104,7 @@
     }
    ],
    "total": 572,
-   "last_success_at": "2026-12-24T11:28:09+00:00"
+   "last_success_at": "2026-12-25T11:30:44+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1111,7 +1118,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:12+00:00",
+   "checked_at": "2026-12-25T11:30:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1124,7 +1131,7 @@
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-24T11:28:12+00:00"
+   "last_success_at": "2026-12-25T11:30:46+00:00"
   },
   {
    "id": "avita",
@@ -1138,7 +1145,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:14+00:00",
+   "checked_at": "2026-12-25T11:30:48+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1156,7 +1163,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:14+00:00",
+   "checked_at": "2026-12-25T11:30:48+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1178,7 +1185,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-24T11:28:14+00:00"
+   "last_success_at": "2026-12-25T11:30:48+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1192,7 +1199,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:17+00:00",
+   "checked_at": "2026-12-25T11:30:50+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1422,7 +1429,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:17+00:00"
+   "last_success_at": "2026-12-25T11:30:50+00:00"
   },
   {
    "id": "soulwords",
@@ -1436,7 +1443,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:18+00:00",
+   "checked_at": "2026-12-25T11:30:51+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1506,7 +1513,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-24T11:28:18+00:00"
+   "last_success_at": "2026-12-25T11:30:51+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1520,7 +1527,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:19+00:00",
+   "checked_at": "2026-12-25T11:30:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1701,7 +1708,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2026-12-24T11:28:19+00:00"
+   "last_success_at": "2026-12-25T11:30:53+00:00"
   },
   {
    "id": "pls",
@@ -1715,10 +1722,43 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:21+00:00",
+   "checked_at": "2026-12-25T11:30:54+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "d43cd060-48cf-4e7c-af5f-ab09b91beb2e",
+     "title": "Chelek 26, Chof-Chof-Daled Teves - Rabbi Yaakov Moshe Wolberg",
+     "url": "https://sichaindepth.captivate.fm",
+     "date": "Fri, 25 Dec 2026 01:50:00 -0500",
+     "blurb": "Chelek 26, Chof-Chof-Daled Teves - Rabbi Yaakov Moshe Wolberg",
+     "first_seen": "2026-12-25T11:30:54+00:00"
+    },
+    {
+     "id": "3d26b92c-0e6e-4af6-a837-0acbf05e10af",
+     "title": "Chelek 26, Shemos 3 - Rabbi Yaakov Moshe Wolberg",
+     "url": "https://sichaindepth.captivate.fm",
+     "date": "Fri, 25 Dec 2026 00:45:00 -0500",
+     "blurb": "Chelek 26, Shemos 3 - Rabbi Yaakov Moshe Wolberg",
+     "first_seen": "2026-12-25T11:30:54+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "d43cd060-48cf-4e7c-af5f-ab09b91beb2e",
+     "title": "Chelek 26, Chof-Chof-Daled Teves - Rabbi Yaakov Moshe Wolberg",
+     "url": "https://sichaindepth.captivate.fm",
+     "date": "Fri, 25 Dec 2026 01:50:00 -0500",
+     "blurb": "Chelek 26, Chof-Chof-Daled Teves - Rabbi Yaakov Moshe Wolberg",
+     "first_seen": "2026-12-25T11:30:54+00:00"
+    },
+    {
+     "id": "3d26b92c-0e6e-4af6-a837-0acbf05e10af",
+     "title": "Chelek 26, Shemos 3 - Rabbi Yaakov Moshe Wolberg",
+     "url": "https://sichaindepth.captivate.fm",
+     "date": "Fri, 25 Dec 2026 00:45:00 -0500",
+     "blurb": "Chelek 26, Shemos 3 - Rabbi Yaakov Moshe Wolberg",
+     "first_seen": "2026-12-25T11:30:54+00:00"
+    },
     {
      "id": "51aa45e1-2d2a-4423-bdd6-86d23d164ceb",
      "title": "Chelek 25, Vayechi 3 - Rabbi Yaakov Moshe Wolberg",
@@ -1977,7 +2017,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-24T11:28:21+00:00"
+   "last_success_at": "2026-12-25T11:30:54+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -1991,7 +2031,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:22+00:00",
+   "checked_at": "2026-12-25T11:30:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2025,7 +2065,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-24T11:28:22+00:00"
+   "last_success_at": "2026-12-25T11:30:58+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -2039,7 +2079,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:23+00:00",
+   "checked_at": "2026-12-25T11:30:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2143,7 +2183,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-24T11:28:23+00:00"
+   "last_success_at": "2026-12-25T11:30:59+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2157,19 +2197,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:25+00:00",
+   "checked_at": "2026-12-25T11:31:01+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://www.theyeshiva.net/item/10069",
-     "title": "The One Sentence That Changed My Judaism - Wednesday: Maamar Yafeh Sha'ah Achas #17",
-     "url": "https://www.theyeshiva.net/item/10069",
-     "date": "Wed, 23 Dec 2026 08:00:00 -0500",
-     "blurb": "What If You Have No Agenda? How to Inspire and Heal Our Generation What if the deepest purpose of Judaism is not to serve a G-d outside of ourselves, but to become aligned with our most authentic selves? In this revolutionary class, we explore the transformative paradigm of the Baal Shem Tov and the Alter Rebbe: beneath all our psychological layers, manufactured identities, personal agendas, and spiritual ambitions lies a soul that desires nothing but Hashem, because its very essence is inseparable from Him. The ultimate motivation for Torah and mitzvos is neither reward nor punishment, nor even spiritual fulfillment. It is the expression of who we truly are. This understanding also illuminates why so many young people today are no longer inspired by conventional religious incentives: their souls are yearning for something far more authentic. The class further explores the spiritual opportunity concealed within the painful collapse of a person's identity. When trauma, self-sabotage, and suffering expose the fragility of the false self, we are given the opportunity to release the stories and agendas that have concealed our essence. We can discover the serenity of ayin and bitul —the flame becoming subsumed within its source. We then return to Torah and mitzvos, not seeking something from Hashem, but expressing our essential oneness with Him. The Alter Rebbe's declaration, “I want only You,” becomes the most authentic expression of our own deepest identity. This is the seventee",
-     "first_seen": "2026-12-24T11:28:25+00:00"
+     "id": "https://www.theyeshiva.net/item/10070",
+     "title": "G-d Just Wants You to Be You: The Judaism You Never Knew - Thursday: Maamar Yafeh Sha'ah Achas #18",
+     "url": "https://www.theyeshiva.net/item/10070",
+     "date": "Thu, 24 Dec 2026 08:00:00 -0500",
+     "blurb": "This World Is an Incubator for Atzmus: How the Pain and Brokenness of the Ego Can Give Birth to Your Divine Essence What makes this imperfect, painful, and often bewildering world infinitely more precious than all the higher spiritual worlds? In the concluding teaching of the Mitteler Rebbe's maamar Yafeh Sha’ah Achas , we discover the distinction between experiencing Divine light and encountering Divine essence—Atzmus. In the higher worlds, the soul can experience infinitely greater levels of revelation, yet still retain its identity as a recipient of that revelation. In this world, however, the unraveling of the ego, the exposure of falsehood, and the willingness to encounter our deepest pain can dissolve the illusion of separateness itself. This world is an incubator for Atzmus. Even our experience of alienation can ultimately reveal that we were never existentially disconnected from Hashem. This is the extraordinary power of teshuvah: a single shift in consciousness can bring us beyond all levels of spiritual light to the very source of existence. This understanding radically transforms our relationship with Torah, mitzvos, and Shulchan Aruch. Hashem is not asking us to become somebody else, earn His approval, or acquire something external to ourselves. He is asking us to be fully aligned with who we already are. Beneath our wounds, insecurities, cravings for validation, and countless personal agendas lies a self that desires nothing but truth, purity, love, and Hashem Hi",
+     "first_seen": "2026-12-25T11:31:01+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10070",
+     "title": "G-d Just Wants You to Be You: The Judaism You Never Knew - Thursday: Maamar Yafeh Sha'ah Achas #18",
+     "url": "https://www.theyeshiva.net/item/10070",
+     "date": "Thu, 24 Dec 2026 08:00:00 -0500",
+     "blurb": "This World Is an Incubator for Atzmus: How the Pain and Brokenness of the Ego Can Give Birth to Your Divine Essence What makes this imperfect, painful, and often bewildering world infinitely more precious than all the higher spiritual worlds? In the concluding teaching of the Mitteler Rebbe's maamar Yafeh Sha’ah Achas , we discover the distinction between experiencing Divine light and encountering Divine essence—Atzmus. In the higher worlds, the soul can experience infinitely greater levels of revelation, yet still retain its identity as a recipient of that revelation. In this world, however, the unraveling of the ego, the exposure of falsehood, and the willingness to encounter our deepest pain can dissolve the illusion of separateness itself. This world is an incubator for Atzmus. Even our experience of alienation can ultimately reveal that we were never existentially disconnected from Hashem. This is the extraordinary power of teshuvah: a single shift in consciousness can bring us beyond all levels of spiritual light to the very source of existence. This understanding radically transforms our relationship with Torah, mitzvos, and Shulchan Aruch. Hashem is not asking us to become somebody else, earn His approval, or acquire something external to ourselves. He is asking us to be fully aligned with who we already are. Beneath our wounds, insecurities, cravings for validation, and countless personal agendas lies a self that desires nothing but truth, purity, love, and Hashem Hi",
+     "first_seen": "2026-12-25T11:31:01+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10069",
      "title": "The One Sentence That Changed My Judaism - Wednesday: Maamar Yafeh Sha'ah Achas #17",
@@ -2547,8 +2595,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1585,
-   "last_success_at": "2026-12-24T11:28:25+00:00"
+   "total": 1586,
+   "last_success_at": "2026-12-25T11:31:01+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2562,19 +2610,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:28+00:00",
+   "checked_at": "2026-12-25T11:31:04+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "yt:video:k61lnebCZSw",
-     "title": "Samach Vav Part 278:According to Arizal Tachtonah of Ein-Sof is not Atzmus and is higher than Ratzon",
-     "url": "https://www.youtube.com/watch?v=k61lnebCZSw",
-     "date": "2026-12-24T04:23:59+00:00",
-     "blurb": "Samach Vav p. 221: Similar to the disagreement about Keter and the Arizal's reconciliation, conflicting opinions exist about which level Ein-Sof refers to: The Ramak holds that Ein-Sof refers to the core Creator (Atzmus ha'Boreh). The Rameh contends that the Divine Will (Ratzon) is referred to as Ein-Sof, which is defined as the first cause (sibah) of all existing entities -- a term that cannot be applied to Atzmus. By stating that the \"lowest part (tachtonah) of Ein-Sof\" exists in Keter, the Arizal is in effect reconciling these two opinions: The Arizal clearly recognizes that there is an “entity” called Ein-Sof that is not Atzmus (because \"tachtonah\" of Ein-Sof cannot be referring to Atzmus, where there is no higher and lower), and that entity is higher than Ratzon.",
-     "first_seen": "2026-12-24T11:28:28+00:00"
+     "id": "yt:video:c1lzdXUC1-o",
+     "title": "Samach Vav Part 279: Why creation creates no change in G-d",
+     "url": "https://www.youtube.com/watch?v=c1lzdXUC1-o",
+     "date": "2026-12-25T04:25:05+00:00",
+     "blurb": "Samach Vav p. 221-222: To understand what Ein-Sof is, we need to understand what compelled the Ramak to say that Ein-Sof refers to Atzmus, and why the earlier Kabbalists hold that it refers to Keser. Their disagreement centers on how creation causes no change in G-d. Unlike the soul and its faculties, which manifest, are defined, and are impacted by the body, G-d does not manifest, is not defined, and is not affected in any way by creation, which originates from divine speech—a mere outer reflection, not the etzem at all.",
+     "first_seen": "2026-12-25T11:31:04+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "yt:video:c1lzdXUC1-o",
+     "title": "Samach Vav Part 279: Why creation creates no change in G-d",
+     "url": "https://www.youtube.com/watch?v=c1lzdXUC1-o",
+     "date": "2026-12-25T04:25:05+00:00",
+     "blurb": "Samach Vav p. 221-222: To understand what Ein-Sof is, we need to understand what compelled the Ramak to say that Ein-Sof refers to Atzmus, and why the earlier Kabbalists hold that it refers to Keser. Their disagreement centers on how creation causes no change in G-d. Unlike the soul and its faculties, which manifest, are defined, and are impacted by the body, G-d does not manifest, is not defined, and is not affected in any way by creation, which originates from divine speech—a mere outer reflection, not the etzem at all.",
+     "first_seen": "2026-12-25T11:31:04+00:00"
+    },
     {
      "id": "yt:video:k61lnebCZSw",
      "title": "Samach Vav Part 278:According to Arizal Tachtonah of Ein-Sof is not Atzmus and is higher than Ratzon",
@@ -3233,7 +3289,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-24T11:28:28+00:00"
+   "last_success_at": "2026-12-25T11:31:04+00:00"
   },
   {
    "id": "neirot",
@@ -3247,7 +3303,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:28+00:00",
+   "checked_at": "2026-12-25T11:31:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3317,7 +3373,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:28+00:00"
+   "last_success_at": "2026-12-25T11:31:05+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3331,7 +3387,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:31+00:00",
+   "checked_at": "2026-12-25T11:31:08+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3449,7 +3505,7 @@
     }
    ],
    "total": 143,
-   "last_success_at": "2026-12-24T11:28:31+00:00"
+   "last_success_at": "2026-12-25T11:31:08+00:00"
   },
   {
    "id": "melukat",
@@ -3463,7 +3519,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:32+00:00",
+   "checked_at": "2026-12-25T11:31:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3525,7 +3581,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-24T11:28:32+00:00"
+   "last_success_at": "2026-12-25T11:31:09+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3539,19 +3595,43 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:33+00:00",
+   "checked_at": "2026-12-25T11:31:10+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "33d86f91-2fe9-4f97-8d2c-d1108ac01bb4",
-     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 3",
-     "url": "https://share.transistor.fm/s/4b64c3dd",
-     "date": "Wed, 23 Dec 2026 09:24:20 -0500",
-     "blurb": "This episode covers Chapter 4. The efect of the imprint (faint trace that stayed in the tzimtzum), the reshimu on the Ohr Hamemale",
-     "first_seen": "2026-12-24T11:28:33+00:00"
+     "id": "83e8e0d7-72a1-405a-a26b-7ef8f6d7eff9",
+     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 5",
+     "url": "https://share.transistor.fm/s/c4697c02",
+     "date": "Fri, 25 Dec 2026 06:04:00 -0500",
+     "blurb": "This episode covers from Chapter 6 through the end of the Maamar . What's greater Torah or Mitzvohs?",
+     "first_seen": "2026-12-25T11:31:10+00:00"
+    },
+    {
+     "id": "657e15d5-b3f9-4095-932d-4564b8eb778d",
+     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 4",
+     "url": "https://share.transistor.fm/s/f23005b7",
+     "date": "Thu, 24 Dec 2026 09:30:20 -0500",
+     "blurb": "This episode covers Chapter 5. What is demanded in our Avodah?",
+     "first_seen": "2026-12-25T11:31:10+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "83e8e0d7-72a1-405a-a26b-7ef8f6d7eff9",
+     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 5",
+     "url": "https://share.transistor.fm/s/c4697c02",
+     "date": "Fri, 25 Dec 2026 06:04:00 -0500",
+     "blurb": "This episode covers from Chapter 6 through the end of the Maamar . What's greater Torah or Mitzvohs?",
+     "first_seen": "2026-12-25T11:31:10+00:00"
+    },
+    {
+     "id": "657e15d5-b3f9-4095-932d-4564b8eb778d",
+     "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 4",
+     "url": "https://share.transistor.fm/s/f23005b7",
+     "date": "Thu, 24 Dec 2026 09:30:20 -0500",
+     "blurb": "This episode covers Chapter 5. What is demanded in our Avodah?",
+     "first_seen": "2026-12-25T11:31:10+00:00"
+    },
     {
      "id": "33d86f91-2fe9-4f97-8d2c-d1108ac01bb4",
      "title": "Sh”p Va’eira, 25 Teves Mvh”ch SHvat, 5717, Toras Menachem, Vol. 18 – Episode 3",
@@ -4057,8 +4137,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 398,
-   "last_success_at": "2026-12-24T11:28:33+00:00"
+   "total": 400,
+   "last_success_at": "2026-12-25T11:31:10+00:00"
   },
   {
    "id": "wellsprings",
@@ -4072,7 +4152,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:34+00:00",
+   "checked_at": "2026-12-25T11:31:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4118,7 +4198,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-24T11:28:34+00:00"
+   "last_success_at": "2026-12-25T11:31:12+00:00"
   },
   {
    "id": "daily_sicha",
@@ -4132,19 +4212,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:35+00:00",
+   "checked_at": "2026-12-25T11:31:12+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "2026.12.24",
-     "title": "יום ה' פ' ויחי, י\"ד טבת, ה'תשפ\"ז",
+     "id": "2026.12.25",
+     "title": "יום ועש\"ק פ' ויחי, ט\"ו טבת, ה'תשפ\"ז",
      "url": "",
-     "date": "Thu, 24 Dec 2026 12:00:00 GMT",
-     "blurb": "התוכן התחלת חמישי דפ' ויחי היא \"גד גדוד יגודנו והוא יגוד עקב\" ומפרש\"י ש\"כולם לשון גדוד הם.. גדודים יגודו הימנו שיעברו הירדן יחד עם אחיהם למלחמה כל חלוץ עד שנכבשה הארץ. והוא יגוד עקב – כל גדודיו ישובו על עקבם לנחלתם בעבר הירדן ולא יפקד ממנו איש \"! וההוראה מזה לכאו\"א בנוגע לשליחותו לכבוש את \"ארץ כנען \", ארץ הלזו הגשמית, ולעשותה ארץ ישראל – לגלות את הטוב וקדושה שבכל דבר שבעולם: שיש לו את הברכה והנתינת-כח שע\"י שמצטרף עם עוד יהודים, \"גדוד\" שלם, ה\"ה ממלא את השליחות וחוזר בשלימות לעניניו. וזהו הקשר לסיום השיעור \" ולקדקד נזיר אחיו \" שנאמר על יוסף, ומפרש התרגום \"זהיר ביקרא דאחיו\", שהי' זהיר בכבוד אחיו ( שמכרו אותו)!: הצלחת \"כיבוש הארץ\" ברוחניות תלוי בהקדמה דאהבת ישראל , וכשיש ה\"כולנו כאחד\" פועלים ה\"ברכנו .. באור פניך\", עד שאפי' אלו שעברו על ציווי הראשון דעשה\"ד \"היו יוצאין ונוצחים\" מפני מעלת האחדות שהיתה בהם, ועאכו\"כ כש\"ועמך כולם צדיקים \" הם במצב של אחדות. משיחת יום ה' פ' ויחי, עשרה בטבת ה'תשמ\"ה ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=24-12-2026 Synopsis Chamishi of Parshas Vayechi begins, “Troops will march forth from Gad, and they will return on their tracks.” As Rashi explains, “Troops will go forth from him, who will cross the Jordan together with their brothers for war, every armed solder, until the land is conquered. And they will return on their tracks – all his troops will return on their tracks to their inheritance that they received across the Jordan, and not one man will be missing ”! The lesson is as follows: every Jew is tasked with “conquer",
-     "first_seen": "2026-12-24T11:28:35+00:00"
+     "date": "Fri, 25 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן תוכן הענין ד\" ויחי יעקב בארץ מצרים \" הוא, שגם ב\"ארץ מצרים \", מקום הגלות , הי' \" ויחי יעקב\", חיים אמיתיים עפ\"י תורה, ולא עוד, אלא שכל הירידה למצרים לא היתה אלא כדי שעי\"ז יהי' העילוי ש\"ויחי יעקב בארץ מצרים שבע עשרה שנה\" (בגימ' טו\"ב ) ‏–‏ מבחר שנותיו ! ומזה שענינו של יעקב הוא ש\"נשמתו. . כלולה מכל הנשמות שבישראל\", מובן, שענין זה שייך לכאו\"א מישראל: יהודי צריך לדעת שזה שה' הכניסו לגלות אינו אלא כדי שעי\"ז יבוא לעילוי הכי גדול, ומכיון שמדובר בעניני תומ\"צ אין דבר שיעכב א\"ז, אלא תיכף ומיד לאחרי הירידה (הסיבה) באה העלי' (המסובב) עוד ב גלות ‏–‏ \" ויחי יעקב בארץ מצרים \", ולא רק כדבר המונח ב\"תיבה נעולה\" וכו' אלא זה מתגלה ליהודי תיכף ומיד, ורק שהעולם אינו מוכשר עדיין שיתגלה הדבר, וע\"י העבודה בתומ\"צ מתגלה הדבר גם בעולם וכו'. ב' חלקים משיחת יום א' פ' ויחי, עשרה בטבת – יהפך לשמחה – ה'תשמ\"ו ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=25-12-2026 Synopsis “ Yaakov lived in the land of Egypt ” means that even in “the land of Egypt ,” a place of exile , “Yaakov lived ” a true life according to Torah. Moreover, the entire descent into Egypt was only in order that Yaakov achieve the best years of his life (“for seventeen years” – the numerical value of טוב ). Since Yaakov’s “soul…encompasses all the souls of the Jewish people,” it is understood that this applies to every Jew: a Jew must know that when Hashem places him in exile, it is only to bring him to the greatest heights. And since we are talking about Torah and mitzvos, nothing can obstruct this; rather, immed",
+     "first_seen": "2026-12-25T11:31:12+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "2026.12.25",
+     "title": "יום ועש\"ק פ' ויחי, ט\"ו טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 25 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן תוכן הענין ד\" ויחי יעקב בארץ מצרים \" הוא, שגם ב\"ארץ מצרים \", מקום הגלות , הי' \" ויחי יעקב\", חיים אמיתיים עפ\"י תורה, ולא עוד, אלא שכל הירידה למצרים לא היתה אלא כדי שעי\"ז יהי' העילוי ש\"ויחי יעקב בארץ מצרים שבע עשרה שנה\" (בגימ' טו\"ב ) ‏–‏ מבחר שנותיו ! ומזה שענינו של יעקב הוא ש\"נשמתו. . כלולה מכל הנשמות שבישראל\", מובן, שענין זה שייך לכאו\"א מישראל: יהודי צריך לדעת שזה שה' הכניסו לגלות אינו אלא כדי שעי\"ז יבוא לעילוי הכי גדול, ומכיון שמדובר בעניני תומ\"צ אין דבר שיעכב א\"ז, אלא תיכף ומיד לאחרי הירידה (הסיבה) באה העלי' (המסובב) עוד ב גלות ‏–‏ \" ויחי יעקב בארץ מצרים \", ולא רק כדבר המונח ב\"תיבה נעולה\" וכו' אלא זה מתגלה ליהודי תיכף ומיד, ורק שהעולם אינו מוכשר עדיין שיתגלה הדבר, וע\"י העבודה בתומ\"צ מתגלה הדבר גם בעולם וכו'. ב' חלקים משיחת יום א' פ' ויחי, עשרה בטבת – יהפך לשמחה – ה'תשמ\"ו ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=25-12-2026 Synopsis “ Yaakov lived in the land of Egypt ” means that even in “the land of Egypt ,” a place of exile , “Yaakov lived ” a true life according to Torah. Moreover, the entire descent into Egypt was only in order that Yaakov achieve the best years of his life (“for seventeen years” – the numerical value of טוב ). Since Yaakov’s “soul…encompasses all the souls of the Jewish people,” it is understood that this applies to every Jew: a Jew must know that when Hashem places him in exile, it is only to bring him to the greatest heights. And since we are talking about Torah and mitzvos, nothing can obstruct this; rather, immed",
+     "first_seen": "2026-12-25T11:31:12+00:00"
+    },
     {
      "id": "2026.12.24",
      "title": "יום ה' פ' ויחי, י\"ד טבת, ה'תשפ\"ז",
@@ -4650,8 +4738,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1462,
-   "last_success_at": "2026-12-24T11:28:35+00:00"
+   "total": 1463,
+   "last_success_at": "2026-12-25T11:31:12+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4665,7 +4753,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:40+00:00",
+   "checked_at": "2026-12-25T11:31:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4677,8 +4765,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 1,
-   "last_success_at": "2026-12-24T11:28:40+00:00"
+   "total": 5,
+   "last_success_at": "2026-12-25T11:31:18+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4692,7 +4780,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:40+00:00",
+   "checked_at": "2026-12-25T11:31:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4719,7 +4807,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-24T11:28:40+00:00"
+   "last_success_at": "2026-12-25T11:31:18+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4732,7 +4820,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:42+00:00",
+   "checked_at": "2026-12-25T11:31:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4749,7 +4837,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:42+00:00",
+   "checked_at": "2026-12-25T11:31:20+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4766,7 +4854,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:42+00:00",
+   "checked_at": "2026-12-25T11:31:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4793,7 +4881,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-24T11:28:42+00:00"
+   "last_success_at": "2026-12-25T11:31:20+00:00"
   },
   {
    "id": "lchaim",
@@ -4806,7 +4894,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:43+00:00",
+   "checked_at": "2026-12-25T11:31:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4917,7 +5005,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:43+00:00"
+   "last_success_at": "2026-12-25T11:31:21+00:00"
   },
   {
    "id": "one_point",
@@ -4930,7 +5018,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:44+00:00",
+   "checked_at": "2026-12-25T11:31:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4971,7 +5059,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:28:44+00:00"
+   "last_success_at": "2026-12-25T11:31:22+00:00"
   },
   {
    "id": "derher",
@@ -4984,7 +5072,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:46+00:00",
+   "checked_at": "2026-12-25T11:31:24+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5001,7 +5089,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:46+00:00",
+   "checked_at": "2026-12-25T11:31:24+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5018,7 +5106,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:46+00:00",
+   "checked_at": "2026-12-25T11:31:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5143,7 +5231,7 @@
     }
    ],
    "total": 3,
-   "last_success_at": "2026-12-24T11:28:46+00:00"
+   "last_success_at": "2026-12-25T11:31:24+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -5156,7 +5244,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:48+00:00",
+   "checked_at": "2026-12-25T11:31:26+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5173,7 +5261,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:48+00:00",
+   "checked_at": "2026-12-25T11:31:26+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5267,7 +5355,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-24T11:28:48+00:00"
+   "last_success_at": "2026-12-25T11:31:26+00:00"
   },
   {
    "id": "anash",
@@ -5280,27 +5368,59 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:49+00:00",
+   "checked_at": "2026-12-25T11:31:27+00:00",
    "status": "ok",
    "new": [
     {
-     "id": "https://anash.org/?p=1151127",
-     "title": "It Stopped Being a Joke: One Library for Recorded Chassidus",
-     "url": "https://anash.org/it-stopped-being-a-joke-one-library-for-recorded-chassidus/",
-     "date": "Wed, 23 Dec 2026 19:25:55 +0000",
-     "blurb": "\"When I started this project, I was half laughing at myself. Everyone has an AI-generated website now, and here I was making one more, for a problem that was mostly solved already. I built it, but I didn't take it very seriously. Here is how that changed, a source at a time.\"",
-     "first_seen": "2026-12-24T11:28:49+00:00"
+     "id": "https://anash.org/?p=1150869",
+     "title": "Rare Seforim Reveal More Than Their Owners Knew",
+     "url": "https://anash.org/rare-seforim-reveal-more-than-their-owners-knew/",
+     "date": "Fri, 25 Dec 2026 00:02:00 +0000",
+     "blurb": "At a Remsen Village event marking Hei Teves, rare antique seforim revealed fascinating stories hidden in their pages, from centuries-old printing to handwritten maamarim and seforim from the Holocaust and its aftermath, with some unexpected discoveries made during the presentation itself.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
     },
     {
-     "id": "https://anash.org/?p=1150899",
-     "title": "‘See You Soon, Grandfather’: The Rebbe’s Promise to a Chossid",
-     "url": "https://anash.org/see-you-soon-grandfather-the-rebbes-promise-to-a-chossid/",
-     "date": "Wed, 23 Dec 2026 15:19:00 +0000",
-     "blurb": "13 Teves marks the yahrtzeit of Reb Moshe Vishedsky , also known as Reb Moishe Vitebsker, a Chossid whose life was defined by extraordinary mesiras nefesh and hiskashrus to the Rebbeim.",
-     "first_seen": "2026-12-24T11:28:49+00:00"
+     "id": "https://anash.org/?p=1151451",
+     "title": "What the Rebbe Saw on a Crown Heights Street",
+     "url": "https://anash.org/what-the-rebbe-saw-on-a-crown-heights-street/",
+     "date": "Thu, 24 Dec 2026 19:29:00 +0000",
+     "blurb": "After a young girl fell outside her Crown Heights home, the Rebbe witnessed her mother rush to help. Hours later, on Rosh Hashanah night, he summoned her husband with a surprising message.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1151436",
+     "title": "Mazkir and Lawyer Recount Details of the Seforim Saga",
+     "url": "https://anash.org/mazkir-and-lawyer-recount-details-of-the-seforim-saga/",
+     "date": "Thu, 24 Dec 2026 17:55:00 +0000",
+     "blurb": "Forty years after Didan Notzach, two of the most closely involved individuals sat down in Ohel Nosson in Crown Heights to share their memories.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
     }
    ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1150869",
+     "title": "Rare Seforim Reveal More Than Their Owners Knew",
+     "url": "https://anash.org/rare-seforim-reveal-more-than-their-owners-knew/",
+     "date": "Fri, 25 Dec 2026 00:02:00 +0000",
+     "blurb": "At a Remsen Village event marking Hei Teves, rare antique seforim revealed fascinating stories hidden in their pages, from centuries-old printing to handwritten maamarim and seforim from the Holocaust and its aftermath, with some unexpected discoveries made during the presentation itself.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1151451",
+     "title": "What the Rebbe Saw on a Crown Heights Street",
+     "url": "https://anash.org/what-the-rebbe-saw-on-a-crown-heights-street/",
+     "date": "Thu, 24 Dec 2026 19:29:00 +0000",
+     "blurb": "After a young girl fell outside her Crown Heights home, the Rebbe witnessed her mother rush to help. Hours later, on Rosh Hashanah night, he summoned her husband with a surprising message.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1151436",
+     "title": "Mazkir and Lawyer Recount Details of the Seforim Saga",
+     "url": "https://anash.org/mazkir-and-lawyer-recount-details-of-the-seforim-saga/",
+     "date": "Thu, 24 Dec 2026 17:55:00 +0000",
+     "blurb": "Forty years after Didan Notzach, two of the most closely involved individuals sat down in Ohel Nosson in Crown Heights to share their memories.",
+     "first_seen": "2026-12-25T11:31:27+00:00"
+    },
     {
      "id": "https://anash.org/?p=1151127",
      "title": "It Stopped Being a Joke: One Library for Recorded Chassidus",
@@ -6431,7 +6551,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-24T11:28:49+00:00"
+   "last_success_at": "2026-12-25T11:31:27+00:00"
   },
   {
    "id": "collive",
@@ -6444,7 +6564,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:50+00:00",
+   "checked_at": "2026-12-25T11:31:28+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6461,7 +6581,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:50+00:00",
+   "checked_at": "2026-12-25T11:31:28+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6478,10 +6598,25 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:28:50+00:00",
-   "status": "error",
-   "new": [],
+   "checked_at": "2026-12-25T11:31:28+00:00",
+   "status": "ok",
+   "new": [
+    {
+     "id": "https://www.hageula.com/news/press/28430.htm",
+     "title": "להורדה: הקובץ השבועי של \"דברי משיח\"",
+     "url": "https://www.hageula.com/news/press/28430.htm",
+     "date": "",
+     "first_seen": "2026-12-25T11:31:28+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.hageula.com/news/press/28430.htm",
+     "title": "להורדה: הקובץ השבועי של \"דברי משיח\"",
+     "url": "https://www.hageula.com/news/press/28430.htm",
+     "date": "",
+     "first_seen": "2026-12-25T11:31:28+00:00"
+    },
     {
      "id": "https://www.hageula.com/news/press/28403.htm",
      "title": "ה' טבת ארבעים שנה: הצצה לספרים החדשים של \"קה\"ת\"",
@@ -6596,9 +6731,7 @@
     }
    ],
    "total": 17,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.hageula.com', port=443): Max retries exceeded with url: /news/press (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hage",
-   "last_success_at": "2026-12-23T13:17:37+00:00",
-   "retained": true
+   "last_success_at": "2026-12-25T11:31:28+00:00"
   },
   {
    "id": "abc770",
@@ -6611,7 +6744,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:29:16+00:00",
+   "checked_at": "2026-12-25T11:31:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6657,7 +6790,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-24T11:29:16+00:00"
+   "last_success_at": "2026-12-25T11:31:30+00:00"
   },
   {
    "id": "kehot",
@@ -6670,17 +6803,9 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-24T11:29:18+00:00",
+   "checked_at": "2026-12-25T11:31:33+00:00",
    "status": "ok",
-   "new": [
-    {
-     "id": "HO-SIPUM",
-     "title": "Sipur MeChadash - HaSipurim HaMukarim Shelo Hikarnu",
-     "url": "https://store.kehotonline.com/products.asp?dept=340",
-     "date": "",
-     "catalog_month": "2026-06"
-    }
-   ],
+   "new": [],
    "latest": [
     {
      "id": "EO-HIDDL1",
@@ -7844,7 +7969,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-24T11:29:18+00:00"
+   "last_success_at": "2026-12-25T11:31:33+00:00"
   }
  ],
  "browser_checks": {
