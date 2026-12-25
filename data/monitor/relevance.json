@@ -3267,5 +3267,41 @@
     "why": "כתבת ביקורת ספר ב־Chabad.org על הכרך The English Letters (סדרת המכתבים באנגלית של הרבי); כתבת סקירה חדשותית אינה פרסום מקור, ביאור או גיליון.",
     "source_url": "https://www.chabad.org/article.asp?aid=7744757",
     "checked_at": "2026-12-23T13:05:00+00:00"
+  },
+  "56adbec8733fb6e4": {
+    "cls": "מקור",
+    "why": "קובץ שבועי של דברי משיח (תשמ״ג — התוועדות ש״פ שמות כ״ג טבת מבה״ח שבט חלק ראשון, בתוספת פנינים מיחידות לגבירים ז׳ תשרי תנש״א בפרסום ראשון) להורדה ב־PDF.",
+    "source_url": "https://www.hageula.com/news/press/28430.htm",
+    "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "37a203873e7a0d22": {
+    "cls": "לא רלוונטי",
+    "why": "דיווח על אירוע לה׳ טבת ותצוגת ספרים עתיקים ברמסן וילג׳, לא פרסום כתוב של מאמר, שיחה או ביאור.",
+    "source_url": "https://anash.org/rare-seforim-reveal-more-than-their-owners-knew/",
+    "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "2bc60505a65a5caf": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת זיכרונות מסדרת Here's My Story (אסתר גולדמן), לא פרסום כתוב של מאמר, שיחה או ביאור.",
+    "source_url": "https://anash.org/what-the-rebbe-saw-on-a-crown-heights-street/",
+    "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "0a14b16f8852dc8b": {
+    "cls": "לא רלוונטי",
+    "why": "דיווח על שיחת זיכרונות ממשפט הספרים (הרב קרינסקי וסת׳ ווקסמן) לציון 40 שנה לה׳ טבת, לא פרסום כתוב של מאמר, שיחה או ביאור.",
+    "source_url": "https://anash.org/mazkir-and-lawyer-recount-details-of-the-seforim-saga/",
+    "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "e5235a7c7dadab05": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה על אתר מאגר של שיעורי חסידות מוקלטים (Chassidus Shiurim Archive) — שיעורים בעל־פה וכלים ומאגרים אינם נכנסים למדור.",
+    "source_url": "https://anash.org/it-stopped-being-a-joke-one-library-for-recorded-chassidus/",
+    "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "3b312c0003661dfa": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת זיכרונות וביוגרפיה ליארצייט י״ג טבת של ר׳ משה וישדסקי, לא פרסום כתוב של מאמר, שיחה או ביאור.",
+    "source_url": "https://anash.org/see-you-soon-grandfather-the-rebbes-promise-to-a-chossid/",
+    "checked_at": "2026-12-25T13:05:00+00:00"
   }
 }
