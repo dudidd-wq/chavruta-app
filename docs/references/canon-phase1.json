@@ -1,0 +1,1650 @@
+{
+ "schema": 1,
+ "phase1_types": [
+  "tanakh",
+  "shas",
+  "yerushalmi",
+  "mishna",
+  "rambam"
+ ],
+ "phase1_totals": {
+  "refs": 287393,
+  "internal_before": 0,
+  "internal_after": 285138,
+  "internal_after_pct": 99.22
+ },
+ "by_type": {
+  "tanakh": {
+   "refs": 162237,
+   "internal_before": 0,
+   "internal_after": 160937,
+   "internal_after_pct": 99.2,
+   "keys": 12730,
+   "keys_resolved": 11943,
+   "sefaria_column_rows": 24551,
+   "unresolved_reasons": {
+    "locus_not_in_chitas": 1300
+   }
+  },
+  "shas": {
+   "refs": 96116,
+   "internal_before": 0,
+   "internal_after": 96112,
+   "internal_after_pct": 100.0,
+   "keys": 4157,
+   "keys_resolved": 4154,
+   "sefaria_column_rows": 2125,
+   "unresolved_reasons": {
+    "locus_not_in_chitas": 4
+   }
+  },
+  "yerushalmi": {
+   "refs": 4775,
+   "internal_before": 0,
+   "internal_after": 4575,
+   "internal_after_pct": 95.81,
+   "keys": 630,
+   "keys_resolved": 547,
+   "sefaria_column_rows": 92,
+   "unresolved_reasons": {
+    "locus_not_in_chitas": 176,
+    "daf_amud_other_edition": 24
+   }
+  },
+  "mishna": {
+   "refs": 9133,
+   "internal_before": 0,
+   "internal_after": 9075,
+   "internal_after_pct": 99.36,
+   "keys": 945,
+   "keys_resolved": 910,
+   "sefaria_column_rows": 607,
+   "unresolved_reasons": {
+    "locus_not_in_chitas": 58
+   }
+  },
+  "rambam": {
+   "refs": 15132,
+   "internal_before": 0,
+   "internal_after": 14439,
+   "internal_after_pct": 95.42,
+   "keys": 4154,
+   "keys_resolved": 3573,
+   "sefaria_column_rows": 9186,
+   "unresolved_reasons": {
+    "unknown_title": 376,
+    "locus_not_in_chitas": 317
+   }
+  },
+  "midrash": {
+   "refs": 31729,
+   "internal_before": 0,
+   "internal_after": 0,
+   "internal_after_pct": 0.0,
+   "keys": 3377,
+   "keys_resolved": 0,
+   "sefaria_column_rows": 1234,
+   "unresolved_reasons": {}
+  },
+  "tosefta": {
+   "refs": 294,
+   "internal_before": 0,
+   "internal_after": 0,
+   "internal_after_pct": 0.0,
+   "keys": 150,
+   "keys_resolved": 0,
+   "sefaria_column_rows": 8,
+   "unresolved_reasons": {}
+  },
+  "halacha": {
+   "refs": 4486,
+   "internal_before": 1760,
+   "internal_after": 1760,
+   "internal_after_pct": 39.23,
+   "keys": 1601,
+   "keys_resolved": 0,
+   "sefaria_column_rows": 2152,
+   "unresolved_reasons": {}
+  }
+ },
+ "phase2_inventory": {
+  "midrash": [
+   [
+    "Bereshit Rabbah",
+    10057
+   ],
+   [
+    "Tanchuma",
+    4952
+   ],
+   [
+    "Shemot Rabbah",
+    4951
+   ],
+   [
+    "Devarim Rabbah",
+    3730
+   ],
+   [
+    "Vayikra Rabbah",
+    3061
+   ],
+   [
+    "Shir HaShirim Rabbah",
+    1450
+   ],
+   [
+    "Pirkei DeRabbi Eliezer",
+    1015
+   ],
+   [
+    "Kohelet Rabbah",
+    848
+   ],
+   [
+    "Eichah Rabbah",
+    384
+   ],
+   [
+    "Ruth Rabbah",
+    374
+   ],
+   [
+    "Esther Rabbah",
+    312
+   ],
+   [
+    "Bamidbar Rabbah",
+    190
+   ],
+   [
+    "Tanna DeVei Eliyahu",
+    68
+   ],
+   [
+    "Yalkut Shimoni on Torah",
+    49
+   ],
+   [
+    "Midrash Tehillim",
+    32
+   ],
+   [
+    "Yalkut Shimoni on Nach",
+    25
+   ],
+   [
+    "Eikhah Rabbah",
+    14
+   ],
+   [
+    "Midrash Mishlei",
+    13
+   ],
+   [
+    "Pesikta DeRav Kahana",
+    11
+   ],
+   [
+    "Tanna DeBei Eliyahu Rabbah",
+    11
+   ],
+   [
+    "Midrash Tanchuma, Beshalach",
+    11
+   ],
+   [
+    "Otzar Midrashim, The Garden of Eden; Gehinnom, The Book of Gehinnom",
+    7
+   ],
+   [
+    "Midrash Shmuel",
+    7
+   ],
+   [
+    "Otzar Midrashim, The Aleph Bet of ben Sira, The Alphabet of ben Sira, (alternative version)",
+    7
+   ],
+   [
+    "Midrash Tanchuma, Emor",
+    6
+   ],
+   [
+    "Midrash Tanchuma, Bereshit",
+    6
+   ],
+   [
+    "Midrash Tanchuma, Noach",
+    5
+   ],
+   [
+    "Midrash Tanchuma, Metzora",
+    5
+   ],
+   [
+    "Midrash Tanchuma, Vayeshev",
+    5
+   ],
+   [
+    "Pesikta Rabbati",
+    4
+   ],
+   [
+    "Midrash Tanchuma, Kedoshim",
+    4
+   ],
+   [
+    "Midrash Tanchuma, Shmini",
+    4
+   ],
+   [
+    "Otzar Midrashim, Sefer HaBahir (\"The Book of Brightness\")",
+    4
+   ],
+   [
+    "Midrash Tanchuma, Pekudei",
+    4
+   ],
+   [
+    "Midrash Tanchuma, Nasso",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Shemot",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Mishpatim",
+    3
+   ],
+   [
+    "Sifrei Devarim",
+    3
+   ],
+   [
+    "Mekhilta DeRabbi Yishmael, Tractate Vayehi Beshalach",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Ki Teitzei",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Nitzavim",
+    3
+   ],
+   [
+    "Sifra, Kedoshim, Chapter 9",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Tetzaveh",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Shoftim",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Ki Tisa",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Bo",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Sh'lach",
+    3
+   ],
+   [
+    "Sifrei Bamidbar",
+    3
+   ],
+   [
+    "Otzar Midrashim, Siphra",
+    3
+   ],
+   [
+    "Midrash Tanchuma, Vayishlach",
+    2
+   ],
+   [
+    "Midrash Aggadah, Genesis",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Vayakhel",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Balak",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Vayikra",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Vayera",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Chayei Sara",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Vayigash",
+    2
+   ],
+   [
+    "Seder Olam Rabbah",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Terumah",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Chukat",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Korach",
+    2
+   ],
+   [
+    "Otzar Midrashim, The Aleph Bet of ben Sira",
+    2
+   ],
+   [
+    "Otzar Midrashim, Shamchazai & Azael, Introduction",
+    2
+   ],
+   [
+    "Otzar Midrashim, Midrashim on King Solomon, Introduction",
+    2
+   ],
+   [
+    "Otzar Midrashim, Hekhalot, The Seven Palaces of Impurity",
+    2
+   ],
+   [
+    "Otzar Midrashim, Midrashim of Rabbi Eliezer, Book of the Ways of Life",
+    2
+   ],
+   [
+    "Midrash Tanchuma, Bechukotai",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Tazria",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Eikev",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Achrei Mot",
+    1
+   ],
+   [
+    "Mekhilta DeRabbi Shimon Ben Yochai",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Lech Lecha",
+    1
+   ],
+   [
+    "Midrash Tannaim on Deuteronomy",
+    1
+   ],
+   [
+    "Mishnat Rabbi Eliezer",
+    1
+   ],
+   [
+    "Otzar Midrashim, Midrash Gadol u'Gedolah",
+    1
+   ],
+   [
+    "Otzar Midrashim, Mechilta",
+    1
+   ],
+   [
+    "Otzar Midrashim, Sefer Yetzirah",
+    1
+   ],
+   [
+    "Midrash Lekach Tov, Genesis",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Bamidbar",
+    1
+   ],
+   [
+    "Sifra, Kedoshim, Chapter 12",
+    1
+   ],
+   [
+    "Sifra, Kedoshim, Section 1",
+    1
+   ],
+   [
+    "Mekhilta DeRabbi Yishmael, Tractate Bachodesh",
+    1
+   ],
+   [
+    "Sifra, Emor, Section 13",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Beha'alotcha",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Toldot",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Miketz",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Pinchas",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Matot",
+    1
+   ],
+   [
+    "Midrash Tanchuma, Ki Tavo",
+    1
+   ],
+   [
+    "Otzar Midrashim, Midrashim of Rabbi Akiba, The Small Letters and their Purposes",
+    1
+   ]
+  ],
+  "tosefta": [
+   [
+    "Sotah",
+    40
+   ],
+   [
+    "Berakhot",
+    39
+   ],
+   [
+    "Sanhedrin",
+    23
+   ],
+   [
+    "Negaim",
+    18
+   ],
+   [
+    "Pesachim",
+    17
+   ],
+   [
+    "Yadayim",
+    17
+   ],
+   [
+    "Bava Kamma",
+    13
+   ],
+   [
+    "Chagigah",
+    10
+   ],
+   [
+    "Shabbat",
+    10
+   ],
+   [
+    "Bava Metzia",
+    8
+   ],
+   [
+    "Yoma",
+    7
+   ],
+   [
+    "Zevachim",
+    7
+   ],
+   [
+    "Avodah Zarah",
+    7
+   ],
+   [
+    "Taanit",
+    6
+   ],
+   [
+    "Peah",
+    6
+   ],
+   [
+    "Makkot",
+    5
+   ],
+   [
+    "Menachot",
+    5
+   ],
+   [
+    "Eduyot",
+    5
+   ],
+   [
+    "Bikkurim",
+    4
+   ],
+   [
+    "Sukkah",
+    4
+   ],
+   [
+    "Terumot",
+    3
+   ],
+   [
+    "Rosh Hashanah",
+    3
+   ],
+   [
+    "Megillah",
+    3
+   ],
+   [
+    "Shekalim",
+    3
+   ],
+   [
+    "Parah",
+    3
+   ],
+   [
+    "Demai",
+    3
+   ],
+   [
+    "Makhshirin",
+    3
+   ],
+   [
+    "Challah",
+    2
+   ],
+   [
+    "Kiddushin",
+    2
+   ],
+   [
+    "Eruvin",
+    2
+   ],
+   [
+    "Yevamot",
+    2
+   ],
+   [
+    "Nedarim",
+    2
+   ],
+   [
+    "Tahorot",
+    2
+   ],
+   [
+    "Bava Batra",
+    1
+   ],
+   [
+    "Moed Katan",
+    1
+   ],
+   [
+    "Keritot",
+    1
+   ],
+   [
+    "Arakhin",
+    1
+   ],
+   [
+    "Kilayim",
+    1
+   ],
+   [
+    "Chullin",
+    1
+   ],
+   [
+    "Oktzin",
+    1
+   ],
+   [
+    "Beitzah",
+    1
+   ],
+   [
+    "Maasrot",
+    1
+   ],
+   [
+    "Sheviit",
+    1
+   ]
+  ],
+  "halacha": [
+   [
+    "sa:Orach Chaim",
+    1295
+   ],
+   [
+    "sa:Yoreh Deah",
+    920
+   ],
+   [
+    "sa:Choshen Mishpat",
+    236
+   ],
+   [
+    "sa:Even HaEzer",
+    209
+   ],
+   [
+    "sa-admur:תלמוד תורה",
+    12
+   ],
+   [
+    "sa-admur:ה\"ת",
+    9
+   ],
+   [
+    "sa-admur:תית",
+    8
+   ],
+   [
+    "sa-admur:Orach Chaim",
+    5
+   ],
+   [
+    "sa-admur:ה\"ה",
+    4
+   ],
+   [
+    "sa-admur:ת\" תל",
+    3
+   ],
+   [
+    "sa-admur:תפלה",
+    3
+   ],
+   [
+    "sa-admur:ח\"ת",
+    3
+   ],
+   [
+    "sa-admur:Yoreh Deah",
+    2
+   ],
+   [
+    "sa-admur:ת\"ת שלו",
+    2
+   ],
+   [
+    "sa-admur:תיית",
+    2
+   ],
+   [
+    "sa-admur:חית",
+    2
+   ],
+   [
+    "sa-admur:Choshen Mishpat",
+    1
+   ],
+   [
+    "sa-admur:מגילה וחנוכה",
+    1
+   ],
+   [
+    "sa-admur:ת\" ת",
+    1
+   ],
+   [
+    "sa-admur:ת\"ח",
+    1
+   ],
+   [
+    "sa-admur:תיח",
+    1
+   ],
+   [
+    "sa-admur:ת\"ת לכ\"ק",
+    1
+   ],
+   [
+    "sa-admur:ת\"ת ל",
+    1
+   ],
+   [
+    "sa-admur:ברכות הנהנין",
+    1
+   ],
+   [
+    "sa-admur:שבת",
+    1
+   ],
+   [
+    "sa-admur:ברכה\"נ",
+    1
+   ],
+   [
+    "sa-admur:ח\"ח",
+    1
+   ]
+  ]
+ },
+ "phase1_unknown_titles": {
+  "rambam": [
+   [
+    "נדה",
+    15
+   ],
+   [
+    "יסרה\"ת",
+    9
+   ],
+   [
+    "תו\"מ",
+    8
+   ],
+   [
+    "מלבים",
+    8
+   ],
+   [
+    "חשובה",
+    8
+   ],
+   [
+    "ת\"ת לאדמוה\"ז",
+    7
+   ],
+   [
+    "תית לאדהיז",
+    7
+   ],
+   [
+    "יםוה\"ת",
+    7
+   ],
+   [
+    "קידרה\"ח",
+    7
+   ],
+   [
+    "תשונה",
+    6
+   ],
+   [
+    "השובה",
+    6
+   ],
+   [
+    "שכת",
+    6
+   ],
+   [
+    "יר\"ט",
+    6
+   ],
+   [
+    "כיהב\"ח",
+    6
+   ],
+   [
+    "קדה\"ת",
+    5
+   ],
+   [
+    "יסוהית",
+    5
+   ],
+   [
+    "תשוכה",
+    5
+   ],
+   [
+    "תמידין ומוםפין",
+    4
+   ],
+   [
+    "עיז",
+    4
+   ],
+   [
+    "נדה לרמב\"ן",
+    4
+   ],
+   [
+    "כיהכ\"ח",
+    4
+   ],
+   [
+    "מ\"ע",
+    3
+   ],
+   [
+    "יוהכ\"פ",
+    3
+   ],
+   [
+    "ת\"ת לאדהיז",
+    3
+   ],
+   [
+    "סגהדריו",
+    3
+   ],
+   [
+    "גירושיו",
+    3
+   ],
+   [
+    "קירוה\"ח",
+    3
+   ],
+   [
+    "ביהכ\"ח",
+    3
+   ],
+   [
+    "עבודת יוהכ\"ם",
+    3
+   ],
+   [
+    "מעשה הקרכנות",
+    3
+   ],
+   [
+    "כרכות",
+    3
+   ],
+   [
+    "שמיטה ויוכל",
+    3
+   ],
+   [
+    "ביה\"ח",
+    2
+   ],
+   [
+    "תגיגה",
+    2
+   ],
+   [
+    "ים וה\"ת",
+    2
+   ],
+   [
+    "יסוה\"ח",
+    2
+   ],
+   [
+    "תית",
+    2
+   ],
+   [
+    "קידוהיח",
+    2
+   ],
+   [
+    "הגיגה",
+    2
+   ],
+   [
+    "ביהביח",
+    2
+   ],
+   [
+    "העניות",
+    2
+   ],
+   [
+    "דיעוח",
+    2
+   ],
+   [
+    "חעניוח",
+    2
+   ],
+   [
+    "ק\"ם",
+    2
+   ],
+   [
+    "ת'ת",
+    2
+   ],
+   [
+    "ריעות",
+    2
+   ],
+   [
+    "ביאת המקרש",
+    2
+   ],
+   [
+    "כלכים",
+    2
+   ],
+   [
+    "דעות ועיי' ג\"כ הל' תשובה",
+    1
+   ],
+   [
+    "ברמב\"ם הל' שופר",
+    1
+   ],
+   [
+    "כלי המקדש לפנ\"ז",
+    1
+   ],
+   [
+    "גיטין",
+    1
+   ],
+   [
+    "פ\"א",
+    1
+   ],
+   [
+    "תמידין שם ובפיה\"מ תמיד",
+    1
+   ],
+   [
+    "אסורב",
+    1
+   ],
+   [
+    "קה\"ח",
+    1
+   ],
+   [
+    "חור\"מ",
+    1
+   ],
+   [
+    "איסורם",
+    1
+   ],
+   [
+    "חרם",
+    1
+   ],
+   [
+    "מעהק",
+    1
+   ],
+   [
+    "ביהבח\"ב",
+    1
+   ],
+   [
+    "טומ\"צ",
+    1
+   ],
+   [
+    "ירו\"ט",
+    1
+   ],
+   [
+    "עבודת יוהכ\"פ שם לפנ\"ז",
+    1
+   ],
+   [
+    "ת\"ת לרבה\"ז",
+    1
+   ],
+   [
+    "ת\"ת לאה\"ז",
+    1
+   ],
+   [
+    "יפוה\"ת",
+    1
+   ],
+   [
+    "אי ס רב",
+    1
+   ],
+   [
+    "יסוהית ריש",
+    1
+   ],
+   [
+    "סומאת צרעת",
+    1
+   ],
+   [
+    "או ה\"חע\"פ",
+    1
+   ],
+   [
+    "תי תל אדה יז",
+    1
+   ],
+   [
+    "יסורי התורה",
+    1
+   ],
+   [
+    "ח שובה",
+    1
+   ],
+   [
+    "גירוקזין",
+    1
+   ],
+   [
+    "י סוה\"ה",
+    1
+   ],
+   [
+    "כה\"מ",
+    1
+   ],
+   [
+    "מלכים ריש וסוף",
+    1
+   ],
+   [
+    "קיש",
+    1
+   ],
+   [
+    "םנהדריו",
+    1
+   ],
+   [
+    "רוגח ושמירת נפש",
+    1
+   ],
+   [
+    "חית",
+    1
+   ],
+   [
+    "רוגח ושמירת גפש",
+    1
+   ],
+   [
+    "טומאת אוכליו",
+    1
+   ],
+   [
+    "טית",
+    1
+   ],
+   [
+    "ע\"ו",
+    1
+   ],
+   [
+    "שגגוח",
+    1
+   ],
+   [
+    "פנהדריו",
+    1
+   ],
+   [
+    "עיט",
+    1
+   ],
+   [
+    "תיח לאדהיז",
+    1
+   ],
+   [
+    "שלוחץ ושותפיו",
+    1
+   ],
+   [
+    "ניהביח",
+    1
+   ],
+   [
+    "ערכין וחרמיו",
+    1
+   ],
+   [
+    "יסוהיח",
+    1
+   ],
+   [
+    "לרש",
+    1
+   ],
+   [
+    "ביהכיח",
+    1
+   ],
+   [
+    "קדהיח",
+    1
+   ],
+   [
+    "שקליפ",
+    1
+   ],
+   [
+    "קיפ",
+    1
+   ],
+   [
+    "שמיטה רובל",
+    1
+   ],
+   [
+    "מסרים",
+    1
+   ],
+   [
+    "תמתין ומוספת",
+    1
+   ],
+   [
+    "רועח ושמירת נפש",
+    1
+   ],
+   [
+    "יפוהית",
+    1
+   ],
+   [
+    "יטוהית",
+    1
+   ],
+   [
+    "יסוודת",
+    1
+   ],
+   [
+    "מעהיק",
+    1
+   ],
+   [
+    "פסולי המוקדשיז",
+    1
+   ],
+   [
+    "פסוהימ",
+    1
+   ],
+   [
+    "נשיאת כפיס",
+    1
+   ],
+   [
+    "תמידיז ומוספין",
+    1
+   ],
+   [
+    "פדה אדומה",
+    1
+   ],
+   [
+    "גיגית",
+    1
+   ],
+   [
+    "מהרים",
+    1
+   ],
+   [
+    "סנהדריו",
+    1
+   ],
+   [
+    "תיה",
+    1
+   ],
+   [
+    "יםוהיח",
+    1
+   ],
+   [
+    "הפילין",
+    1
+   ],
+   [
+    "מלכיפ",
+    1
+   ],
+   [
+    "ביבית",
+    1
+   ],
+   [
+    "ח\"ח",
+    1
+   ],
+   [
+    "ת\"ח",
+    1
+   ],
+   [
+    "דעוה",
+    1
+   ],
+   [
+    "שקליס",
+    1
+   ],
+   [
+    "ידם",
+    1
+   ],
+   [
+    "מעשה הקרבנוח",
+    1
+   ],
+   [
+    "רוצח ושמידת גפש",
+    1
+   ],
+   [
+    "תמידיו ומוםפיו",
+    1
+   ],
+   [
+    "ש נ ת",
+    1
+   ],
+   [
+    "פםוה\"מ",
+    1
+   ],
+   [
+    "ניהנ\"ח",
+    1
+   ],
+   [
+    "נלאים",
+    1
+   ],
+   [
+    "פלכיט",
+    1
+   ],
+   [
+    "רועח ושמידת נפש",
+    1
+   ],
+   [
+    "ביהב'\"ח",
+    1
+   ],
+   [
+    "מלכיט",
+    1
+   ],
+   [
+    "שמיפה ויובל",
+    1
+   ],
+   [
+    "ר מ ח",
+    1
+   ],
+   [
+    "ת\"ת לרבינו",
+    1
+   ],
+   [
+    "יו\"ט שם והל' קדוש החדש",
+    1
+   ],
+   [
+    "אהלות",
+    1
+   ],
+   [
+    "נדה להרמב\"ן",
+    1
+   ],
+   [
+    "גנבה שם ובהל' גזלה",
+    1
+   ],
+   [
+    "נדה לרמב\"ם",
+    1
+   ],
+   [
+    "עבודת הקרבנות",
+    1
+   ],
+   [
+    "מלכים ראש וסוף",
+    1
+   ],
+   [
+    "יו\"ם",
+    1
+   ],
+   [
+    "שבוערת",
+    1
+   ],
+   [
+    "תמידיץ ומוספין",
+    1
+   ],
+   [
+    "מעשה הקרבבות",
+    1
+   ],
+   [
+    "פסולי המוקדשץ",
+    1
+   ],
+   [
+    "רעות",
+    1
+   ],
+   [
+    "שברעות",
+    1
+   ],
+   [
+    "שמיטה מובל",
+    1
+   ],
+   [
+    "טומאת צחנת",
+    1
+   ],
+   [
+    "תמידין ומוספיץ",
+    1
+   ],
+   [
+    "תמידין רמרספין",
+    1
+   ],
+   [
+    "פסולי המוקדשיץ",
+    1
+   ],
+   [
+    "תמידיץ ומוססיץ",
+    1
+   ],
+   [
+    "תמידיץ רמוספין",
+    1
+   ],
+   [
+    "טומאת ארכלין",
+    1
+   ],
+   [
+    "גזילה וגניבה",
+    1
+   ],
+   [
+    "נררים",
+    1
+   ],
+   [
+    "מלוה ולרה",
+    1
+   ],
+   [
+    "עכודת יוהכ\"פ",
+    1
+   ],
+   [
+    "ת\"ת לאדה'ז",
+    1
+   ],
+   [
+    "כדרים",
+    1
+   ],
+   [
+    "פסולי המדקדשין",
+    1
+   ],
+   [
+    "ערכין וחדמין",
+    1
+   ],
+   [
+    "מחוסרי כפדה",
+    1
+   ],
+   [
+    "כבורות",
+    1
+   ],
+   [
+    "ככורים",
+    1
+   ],
+   [
+    "שמיטה ריוכל",
+    1
+   ],
+   [
+    "ת\"ת לאר ה\"ז",
+    1
+   ],
+   [
+    "גירישץ",
+    1
+   ],
+   [
+    "עברים",
+    1
+   ],
+   [
+    "ת מידץ ומוספין",
+    1
+   ],
+   [
+    "כיאת המקדש",
+    1
+   ],
+   [
+    "תמידיץ דמוספין",
+    1
+   ],
+   [
+    "ת\"ת ל אהה\"ז",
+    1
+   ],
+   [
+    "ביאת\" המקדש",
+    1
+   ],
+   [
+    "סנהדרץ",
+    1
+   ],
+   [
+    "שלוחיץ ושותפין",
+    1
+   ],
+   [
+    "תמידין רמוספין",
+    1
+   ],
+   [
+    "איש רת",
+    1
+   ],
+   [
+    "דעו תם",
+    1
+   ],
+   [
+    "ש מיטה ויובל ב סו",
+    1
+   ],
+   [
+    "יום שוב",
+    1
+   ],
+   [
+    "טנהדרין",
+    1
+   ],
+   [
+    "שלוחץ ושותפין",
+    1
+   ],
+   [
+    "גירושץ",
+    1
+   ],
+   [
+    "ברה\"נ",
+    1
+   ],
+   [
+    "מלאכים",
+    1
+   ],
+   [
+    "ת'",
+    1
+   ],
+   [
+    "עבודה יוה\"כ",
+    1
+   ],
+   [
+    "גז\"א",
+    1
+   ],
+   [
+    "עה\"פ",
+    1
+   ],
+   [
+    "בדכות",
+    1
+   ],
+   [
+    "הרומות",
+    1
+   ],
+   [
+    "העניזה",
+    1
+   ],
+   [
+    "ה\"ה",
+    1
+   ],
+   [
+    "מה\"ע",
+    1
+   ],
+   [
+    "שובה",
+    1
+   ],
+   [
+    "תגינה",
+    1
+   ],
+   [
+    "ברכת הנהנין",
+    1
+   ],
+   [
+    "הרכין וחרמין",
+    1
+   ],
+   [
+    "ככרים",
+    1
+   ],
+   [
+    "מח\"ע",
+    1
+   ],
+   [
+    "פסולי המקדש",
+    1
+   ],
+   [
+    "ביהב\"ת",
+    1
+   ],
+   [
+    "מחנות עניים",
+    1
+   ],
+   [
+    "עבו\"ם",
+    1
+   ],
+   [
+    "ה\"ת",
+    1
+   ],
+   [
+    "כא\"ס",
+    1
+   ],
+   [
+    "מהנות עניים",
+    1
+   ],
+   [
+    "מהנוה עניים",
+    1
+   ],
+   [
+    "ביה הבחירה",
+    1
+   ],
+   [
+    "שמיטה ויובלוה",
+    1
+   ],
+   [
+    "ת\"ת לארה\"ז",
+    1
+   ],
+   [
+    "קרה\"ח",
+    1
+   ],
+   [
+    "מא\"כ",
+    1
+   ],
+   [
+    "מתנות",
+    1
+   ]
+  ]
+ }
+}

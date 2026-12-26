@@ -6,6 +6,7 @@ import pickle
 import re
 import sys
 
+from canon_targets import CanonTargets
 from common import paras
 from refparse import gem, letter_value, normalize_quotes, num, year_value
 from toc_targets import DiburHamatchil, SeriesPages, ToratMenachemPages, kids, one, title, toc, toc_dh
@@ -84,6 +85,12 @@ class Targets:
         except ValueError:
             return None
         return self.kab_node(key)
+
+    def canon_target(self, key):
+        """Phase 1: Tanakh / Bavli / Yerushalmi / Mishnah / Rambam key -> internal chitas-reader target or None."""
+        if getattr(self, '_canon', None) is None:
+            self._canon = CanonTargets()
+        return self._canon.resolve(key)
 
     # ---------- Kabbalah ----------
     def _zohar(self):
