@@ -3303,5 +3303,53 @@
     "why": "כתבת זיכרונות וביוגרפיה ליארצייט י״ג טבת של ר׳ משה וישדסקי, לא פרסום כתוב של מאמר, שיחה או ביאור.",
     "source_url": "https://anash.org/see-you-soon-grandfather-the-rebbes-promise-to-a-chossid/",
     "checked_at": "2026-12-25T13:05:00+00:00"
+  },
+  "f31562c5fe2d5b90": {
+    "cls": "כפול",
+    "why": "כותרת גנרית 'Download' של חוברת SIE Weekly · Shmos · Likkutei Sichos Volume 3 שזוהתה והוכנסה ב־browser_checks.json תחת המפתח 29a1c10306308aa7.",
+    "source_url": "https://drive.google.com/file/d/1sX8pdrOgya9KB_S_ev8Q2xjWB43HLcxA/view",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "3398e0c402927c1b": {
+    "cls": "כפול",
+    "why": "כותרת גנרית 'Download' של חוברת SIE Weekly · Shmos · Likkutei Sichos Volume 1 שזוהתה והוכנסה ב־browser_checks.json תחת המפתח 671563e008d69af3.",
+    "source_url": "https://drive.google.com/file/d/10ZkNXARlNbTBQQ5PI6jS57TJdRP4v4l8/view",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "29a1c10306308aa7": {
+    "cls": "מקור",
+    "why": "תרגום חדש לאנגלית של שיחת שמות מלקוטי שיחות חלק ג׳ (עמ׳ 843–852) במסגרת SIE Weekly; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/1sX8pdrOgya9KB_S_ev8Q2xjWB43HLcxA/view",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "671563e008d69af3": {
+    "cls": "מקור",
+    "why": "תרגום לאנגלית של שיחת שמות מלקוטי שיחות חלק א׳ (עמ׳ 111–119) במסגרת SIE Weekly; אומת בשער ה־PDF ובפתיחת הקובץ.",
+    "source_url": "https://drive.google.com/file/d/10ZkNXARlNbTBQQ5PI6jS57TJdRP4v4l8/view",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "b2a169673b848e6e": {
+    "cls": "לא רלוונטי",
+    "why": "דיווח על אירוע ה׳ טבת באנטוורפן (פאנל עם הרב שלום בער לוין על משפט הספרים), לא פרסום כתוב של מאמר, שיחה או ביאור. הדף חסום (Cloudflare); נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/antwerp-extends-hei-teves-with-the-rebbes-librarian/",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "2453add541976fb4": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת ביוגרפיה ליארצייט ט״ז טבת של הרב שמריהו נח שניאורסון מבאברויסק, לא פרסום כתוב של מאמר, שיחה או ביאור. הדף חסום (Cloudflare); נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/rebbe-shmaryohu-noach-schneersohn-of-bobruisk-ne/",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "15c9131e3a550389": {
+    "cls": "לא רלוונטי",
+    "why": "סיפור/זיכרונות על הוראת הרבי בעניין סרט על ר׳ יצחק קוגן, לא פרסום כתוב של מאמר, שיחה או ביאור. הדף חסום (Cloudflare); נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/what-the-rebbe-saw-that-the-shluchim-didnt/",
+    "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "f99f9c01f85d5893": {
+    "cls": "לא רלוונטי",
+    "why": "הודעה על קורס לימוד חדש (Lemaan Yilmedu) — שיעורים וקורסים אינם נכנסים למדור. הדף חסום (Cloudflare); נבדק לפי תיאור ה־RSS.",
+    "source_url": "https://anash.org/new-course-learn-all-the-foundations-of-chassidus/",
+    "checked_at": "2026-12-27T13:10:00+00:00"
   }
 }

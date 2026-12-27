@@ -8373,7 +8373,7 @@
    "last_attempt_at": "2026-11-04T06:53:04+00:00"
   },
   "sie_weekly": {
-   "checked_at": "2026-12-21T13:15:00+00:00",
+   "checked_at": "2026-12-27T13:10:00+00:00",
    "items": [
     {
      "title": "SIE Weekly · Noach · Likkutei Sichos Volume 3",
@@ -8504,9 +8504,29 @@
      "sections": [
       "whatsnew"
      ]
+    },
+    {
+     "title": "SIE Weekly · Shmos · Likkutei Sichos Volume 3",
+     "url": "https://drive.google.com/file/d/1sX8pdrOgya9KB_S_ev8Q2xjWB43HLcxA/view",
+     "lang": "en",
+     "first_seen": "2026-12-27T11:09:15+00:00",
+     "genre": "תרגום שיחה",
+     "sections": [
+      "whatsnew"
+     ]
+    },
+    {
+     "title": "SIE Weekly · Shmos · Likkutei Sichos Volume 1",
+     "url": "https://drive.google.com/file/d/10ZkNXARlNbTBQQ5PI6jS57TJdRP4v4l8/view",
+     "lang": "en",
+     "first_seen": "2026-12-27T11:09:15+00:00",
+     "genre": "תרגום שיחה",
+     "sections": [
+      "whatsnew"
+     ]
     }
    ],
-   "note": "נפתחה החוברת החדשה: ויגש (26 עמ׳, לקוטי שיחות חלק ג׳ עמ׳ 823–830, משיחת אחרון של פסח תשכ״א); שער ה־PDF מאמת את הפרטים."
+   "note": "נפתחו שתי חוברות שמות: חלק ג׳ (30 עמ׳, עמ׳ 843–852) וחלק א׳ (PDF עם פלייר, עמ׳ 111–119); שערי ה־PDF מאמתים את הפרטים."
   },
   "hiskashrus": {
    "checked_at": "2026-10-30T07:03:39+00:00",
