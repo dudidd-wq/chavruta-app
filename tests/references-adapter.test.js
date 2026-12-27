@@ -41,7 +41,7 @@ const rawChunk = {
 };
 const rows = R.parseChunk(rawChunk, idx);
 eq(rows.length, 7, "junk and bad key rows dropped");
-eq(rows[0], { srcNid: 3401310006, srcUnit: 2754, noteId: "e12", noteLabel: "12", type: "tanakh", key: "tanakh:Psalms:119:92", conf: 3, status: "canonical", tSlug: null, tNid: 0, label: "תהלים קיט, צב", sefaria: "" });
+eq(rows[0], { srcNid: 3401310006, srcUnit: 2754, noteId: "e12", noteLabel: "12", type: "tanakh", key: "tanakh:Psalms:119:92", conf: 3, status: "canonical", tSlug: null, tNid: 0, label: "תהלים קיט, צב", canon: "" });
 eq(rows[1].tSlug, "etz-chaim"); eq(rows[1].tNid, 9501500002); eq(rows[1].status, "ok");
 eq(R.parseChunk(null, idx), []); eq(R.parseChunk({ rows: "x" }, idx), []); eq(R.parseChunk(rawChunk, null), []);
 eq(R.parseChunk({ cols: ["a"], rows: [[1]] }, idx), [], "missing required columns");
@@ -49,67 +49,73 @@ eq(R.parseChunk({ cols: ["a"], rows: [[1]] }, idx), [], "missing required column
 // ---- outgoing items ----
 const out = R.outgoingItems(rows, new Set([3401310006, 3401310010]));
 eq(out.length, 6, "only displayed paragraphs");
-eq(out[0].url, "https://www.sefaria.org/Psalms.119.92?lang=he"); eq(out[0].target, null); eq(out[0].note, "12"); eq(out[0].type, "תנ״ך"); eq(out[0].kind, "note");
-eq(out[1].target, { series: "etz-chaim", id: "9501500002" }); eq(out[1].url, null); eq(out[1].kind, "marei-makom"); eq(out[1].note, "");
-eq(out[2].conf, 1); eq(out[2].url, "https://www.sefaria.org/Yoma.76a?lang=he");
-eq(out[3].url, null, "rambam: no external link"); eq(out[3].note, "1", "trailing ) stripped");
-eq(out[4].key, "ec:50:2"); eq(out[5].url, null, "tanchuma has no Sefaria mapping");
+for (const it of out) eq(it.url, null, "the references layer never links to an external site: " + it.key);
+eq(out[0].target, null); eq(out[0].href, undefined, "status canonical without a chitas target: plain text"); eq(out[0].note, "12"); eq(out[0].type, "תנ״ך"); eq(out[0].kind, "note");
+eq(out[1].target, { series: "etz-chaim", id: "9501500002" }); eq(out[1].kind, "marei-makom"); eq(out[1].note, "");
+eq(out[2].conf, 1);
+eq(out[3].note, "1", "trailing ) stripped");
+eq(out[4].key, "ec:50:2");
 eq(R.outgoingItems(null), []); eq(R.outgoingItems([null, {}, 5]).length, 0);
-// merge: same key from two paragraphs joins notes; ranking puts reader links first, then external, then text-only
+// merge: same key from two paragraphs joins notes; ranking puts reader links first, then text-only
 const merged = R.rankItems(R.mergeItems(R.outgoingItems(rows)));
 eq(merged.length, 6);
 eq(merged[0].target.series, "etz-chaim");
 eq(merged[1].label, "תהלים קיט, צב"); eq(merged[1].note, "12, 2", "same canonical key → one item, notes joined");
-assert.ok(merged[2].url && !merged[3].url && !merged[3].target);
+assert.ok(merged.slice(1).every(it => !it.url && !it.target && !it.href));
+eq(R.canonicalUrl, undefined, "no Sefaria URL builder is exported"); eq(R.sefariaUrl, undefined);
 
-// ---- canonical → Sefaria rules ----
-eq(R.canonicalUrl("tanakh:Psalms:119:92"), "https://www.sefaria.org/Psalms.119.92?lang=he");
-eq(R.canonicalUrl("tanakh:I Samuel:2:3"), "https://www.sefaria.org/I_Samuel.2.3?lang=he");
-eq(R.canonicalUrl("shas:Shabbat:21b"), "https://www.sefaria.org/Shabbat.21b?lang=he");
-eq(R.canonicalUrl("mishna:Avot:5:1"), "https://www.sefaria.org/Mishnah_Avot.5.1?lang=he");
-eq(R.canonicalUrl("yerushalmi:Berakhot:1:1"), "https://www.sefaria.org/Jerusalem_Talmud_Berakhot.1.1?lang=he");
-eq(R.canonicalUrl("tosefta:Negaim:6"), "https://www.sefaria.org/Tosefta_Negaim.6?lang=he");
-eq(R.canonicalUrl("midrash:Bereshit Rabbah:12:15"), "https://www.sefaria.org/Bereshit_Rabbah.12.15?lang=he");
-eq(R.canonicalUrl("zohar:3:288b"), "https://www.sefaria.org/Zohar.3.288b?lang=he");
-eq(R.canonicalUrl("sa:Yoreh Deah:84"), "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.84?lang=he");
-for (const bad of ["rambam:תשובה:3:4", "midrash:Tanchuma:1:2", "tanakh:Psalms", "tanakh:../x:1:1", "shas:Yoma:76", "sa-admur:Orach Chaim:242:2", "node:tanya:1", "", null, undefined, 5])
-  eq(R.canonicalUrl(bad), null, "no link for " + bad);
-assert.ok(!R.canonicalUrl("tanakh:Ps\"><script>:1:1"));
-
-// ---- sefaria column (rambam / sa-admur); key-based URLs stay first ----
-eq(R.sefariaUrl("Mishneh_Torah,_Repentance.3.4"), "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4?lang=he");
-eq(R.sefariaUrl("Shulchan_Arukh_HaRav,_Talmud_Torah.2.9"), "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Talmud_Torah.2.9?lang=he");
-eq(R.sefariaUrl("Shulchan_Arukh_HaRav,_Orach_Chaim.98"), "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Orach_Chaim.98?lang=he");
-eq(R.sefariaUrl("Shulchan_Arukh,_Yoreh_De'ah.240.9"), "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De'ah.240.9?lang=he");
-eq(R.sefariaUrl("Mishneh_Torah,_Leavened_and_Unleavened_Bread.7.4"), "https://www.sefaria.org/Mishneh_Torah,_Leavened_and_Unleavened_Bread.7.4?lang=he");
-eq(R.sefariaUrl("Mishneh_Torah,_Shofar,_Sukkah_and_Lulav.2.6"), "https://www.sefaria.org/Mishneh_Torah,_Shofar,_Sukkah_and_Lulav.2.6?lang=he");
-eq(R.sefariaUrl("Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.8"), "https://www.sefaria.org/Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.8?lang=he");
-for (const bad of ["", "   ", null, undefined, "rambam:תשובה:3:4", "../etc", "https://evil.test/x", "Mishneh Torah", "Mishneh_Torah,<script>", "foo/bar", "a?x=1", "a#frag", 5])
-  eq(R.sefariaUrl(bad), null, "reject " + bad);
+// ---- Phase 1 internal canonical targets: chunk `canon` list (aligned with keys) → chitas-reader library ----
+const CANON = { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" };
+eq(R.canonHref("chitas:torah/Genesis/1#1", CANON), "https://dudidd-wq.github.io/chitas-reader/#/lib/torah/Genesis/1");
+eq(R.canonHref("chitas:nach/I Samuel/2#3", CANON), "https://dudidd-wq.github.io/chitas-reader/#/lib/nach/I%20Samuel/2");
+eq(R.canonHref("chitas:tehillim/119#92"), "https://dudidd-wq.github.io/chitas-reader/#/lib/tehillim/119", "default base");
+eq(R.canonHref("chitas:bavli/Bava Batra/2a", CANON), "https://dudidd-wq.github.io/chitas-reader/#/lib/bavli/Bava%20Batra/2a");
+eq(R.canonHref("chitas:mishnah/Avot/5#1", CANON), "https://dudidd-wq.github.io/chitas-reader/#/lib/mishnah/Avot/5");
+eq(R.canonHref("chitas:yerushalmi/Berakhot/7#1:2", CANON), "https://dudidd-wq.github.io/chitas-reader/#/lib/yerushalmi/Berakhot/7");
+eq(R.canonHref("chitas:rambam/Second_Tithes_and_Fourth_Year_s_Fruit/1#1", CANON),
+  "https://dudidd-wq.github.io/chitas-reader/#/lib/rambam/Second_Tithes_and_Fourth_Year_s_Fruit/1");
+eq(R.canonHref("chitas:tehillim/1", { base: "https://www.sefaria.org/", route: "#/lib/{path}" }),
+  "https://dudidd-wq.github.io/chitas-reader/#/lib/tehillim/1", "a non-Chavruta base is never used");
+eq(R.canonHref("chitas:tehillim/1", { base: CANON.base, route: "javascript:{path}" }), CANON.base + "#/lib/tehillim/1", "bad route ignored");
+for (const bad of ["https://www.sefaria.org/Genesis.1.1", "chitas:../x", "chitas:torah", "chitas:Torah/Genesis/1", "chitas:torah/Gen<script>/1",
+  "chitas:torah/a/b/c", "tanakh:Genesis:1:1", "", null, undefined, 5])
+  eq(R.canonHref(bad, CANON), null, "reject " + bad);
 
 const COLS2 = COLS.concat("sefaria");
 const rawChunk2 = {
   schema: 1, slug: "tanya", chunk: "c000", cols: COLS2,
-  keys: ["rambam:תשובה:3:4", "sa-admur:תלמוד תורה:2:9", "sa:Orach Chaim:455", "node:etz-chaim:9501500002", "tanakh:Psalms:119:92"],
+  keys: ["rambam:תשובה:3:4", "sa-admur:תלמוד תורה:2:9", "tanakh:Psalms:119:92", "node:etz-chaim:9501500002", "shas:Yoma:76a", "tanakh:Genesis:1:40"],
+  canon: ["chitas:rambam/Repentance/3#4", "", "chitas:tehillim/119#92", "chitas:torah/Genesis/1#1", "javascript:alert(1)", ""],
   rows: [
-    [3401310010, 2758, "e1", "1", 5, 9, 8, 0, 3, 3, 1, -1, 0, -1, "רמב\"ם הל' תשובה פ\"ג ה\"ד", "Mishneh_Torah,_Repentance.3.4"],
+    [3401310010, 2758, "e1", "1", 5, 9, 8, 0, 3, 3, 0, -1, 0, -1, "רמב\"ם הל' תשובה פ\"ג ה\"ד", "Mishneh_Torah,_Repentance.3.4"],
     [3401310010, 2758, "e2", "2", 10, 20, 9, 1, 3, 3, 1, -1, 0, -1, "הל' ת\"ת לאדה\"ז פ\"ב ה\"ט", "Shulchan_Arukh_HaRav,_Talmud_Torah.2.9"],
-    [3401310010, 2758, "", "", 21, 30, 9, 2, 3, 3, 1, -1, 0, -1, "בשו\"ע או\"ח סי' תנ\"ה", "Shulchan_Arukh,_Orach_Chaim.455"],
-    [3401310006, 2754, "", "", 30, 40, 7, 3, 3, 2, 0, 0, 9501500002, -1, "בע\"ח", "Mishneh_Torah,_Repentance.3.4"],
-    [3401310010, 2758, "e3", "3", 40, 50, 0, 4, 3, 3, 1, -1, 0, -1, "תהלים קיט, צב", "javascript:alert(1)"],
-    [3401310010, 2758, "e4", "4", 50, 60, 8, 0, 2, 3, 1, -1, 0, -1, "רמב\"ם בלי נתיב", ""]
+    [3401310010, 2758, "e3", "3", 40, 50, 0, 2, 3, 3, 0, -1, 0, -1, "תהלים קיט, צב", ""],
+    [3401310006, 2754, "", "", 30, 40, 7, 3, 3, 2, 0, 0, 9501500002, -1, "בע\"ח", ""],
+    [3401310010, 2758, "e4", "4", 50, 60, 1, 4, 2, 3, 0, -1, 0, -1, "יומא עו.", ""],
+    [3401310010, 2758, "e5", "5", 60, 70, 0, 5, 2, 3, 1, -1, 0, -1, "בראשית א, מ", ""],
+    [3401310011, 2759, "e6", "6", 1, 9, 0, 2, 3, 3, 0, -1, 0, -1, "תהלים קיט, צב", ""],
+    [3401310011, 2759, "e7", "7", 10, 19, 8, 0, 3, 3, 1, -1, 0, -1, "רמב\"ם שם", ""]
   ]
 };
 const rows2 = R.parseChunk(rawChunk2, idx);
-eq(rows2[0].sefaria, "Mishneh_Torah,_Repentance.3.4");
-const out2 = R.outgoingItems(rows2, new Set([3401310010, 3401310006]));
-eq(out2[0].url, "https://www.sefaria.org/Mishneh_Torah,_Repentance.3.4?lang=he", "rambam from sefaria col");
-eq(out2[0].target, null);
-eq(out2[1].url, "https://www.sefaria.org/Shulchan_Arukh_HaRav,_Talmud_Torah.2.9?lang=he", "sa-admur from sefaria col");
-eq(out2[2].url, "https://www.sefaria.org/Shulchan_Arukh,_Orach_Chayim.455?lang=he", "sa: key mapping wins over sefaria col");
-eq(out2[3].target, { series: "etz-chaim", id: "9501500002" }); eq(out2[3].url, null, "internal reader link is not replaced by sefaria");
-eq(out2[4].url, "https://www.sefaria.org/Psalms.119.92?lang=he", "bad sefaria col ignored; key still maps");
-eq(out2[5].url, null, "rambam with empty sefaria col stays unlinkable");
+eq(rows2[0].canon, "chitas:rambam/Repentance/3#4"); eq(rows2[1].canon, ""); eq(rows2[4].canon, "", "non-chitas canon value dropped");
+eq(rows2[0].sefaria, undefined, "the sefaria column is not read");
+const out2 = R.outgoingItems(rows2, null, CANON);
+for (const it of out2) eq(it.url, null, "no external url: " + it.key);
+eq(out2[0].href, "https://dudidd-wq.github.io/chitas-reader/#/lib/rambam/Repentance/3", "rambam → chitas-reader");
+eq(out2[0].canon, "chitas:rambam/Repentance/3#4"); eq(out2[0].target, null);
+eq(out2[1].href, undefined, "sa-admur without chitas target: plain text, no Sefaria");
+eq(out2[2].href, "https://dudidd-wq.github.io/chitas-reader/#/lib/tehillim/119");
+eq(out2[3].target, { series: "etz-chaim", id: "9501500002" }); eq(out2[3].href, undefined, "reader node wins over a canon value");
+eq(out2[4].href, undefined, "invalid canon value → no link");
+eq(out2[5].href, undefined, "verse not in chitas: no target");
+eq(out2[6].href, "https://dudidd-wq.github.io/chitas-reader/#/lib/tehillim/119");
+eq(out2[7].href, undefined, "row status canonical (not applied) → no link even if the key has a canon value");
+const merged2 = R.rankItems(R.mergeItems(out2));
+eq(merged2.slice(0, 3).map(it => it.target ? "t" : it.canon), ["chitas:rambam/Repentance/3#4", "chitas:tehillim/119#92", "t"], "internal links first, stable");
+assert.ok(merged2.slice(3).every(it => !it.href && !it.target && !it.url));
+eq(merged2.find(it => it.canon === "chitas:tehillim/119#92").note, "3, 6", "same chitas target merges notes");
+eq(R.parseChunk({ ...rawChunk2, canon: "x" }, idx)[0].canon, "", "malformed canon list ignored");
 
 // ---- incoming (refs-in) ----
 const entries = [[2, 3401310008, 2756, "1269", 3, 10], [1, 4001381309, -1, "", 2, 11], [2, 3401310008, 2756, "7", 1, 10], [9, 1, 1, "", 3, 0], "junk", [0, 0, 0, "", 3, 0]];

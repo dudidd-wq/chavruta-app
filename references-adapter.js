@@ -118,68 +118,61 @@
       cols.forEach((c, i) => { ci[c] = i; });
       for (const c of ["src_nid", "type", "key", "status", "label"]) if (!(c in ci)) return out;
       const keys = Array.isArray(raw.keys) ? raw.keys : [];
+      const canon = Array.isArray(raw.canon) ? raw.canon : [];
       for (const r of raw.rows) {
         if (!Array.isArray(r)) continue;
         const key = keys[r[ci.key]];
         if (typeof key !== "string") continue;
-        const ts = r[ci.t_slug];
+        const ts = r[ci.t_slug], cid = canon[r[ci.key]];
         out.push({
           srcNid: r[ci.src_nid], srcUnit: r[ci.src_unit], noteId: str(r[ci.note_id]), noteLabel: str(r[ci.note_label]),
           type: idx.types[r[ci.type]] || "other", key, conf: r[ci.conf], status: idx.statuses[r[ci.status]] || "unresolved",
           tSlug: ts >= 0 ? (idx.slugs[ts] || null) : null, tNid: r[ci.t_nid] > 0 ? r[ci.t_nid] : 0, label: str(r[ci.label]),
-          sefaria: "sefaria" in ci ? str(r[ci.sefaria]) : ""
+          canon: typeof cid === "string" && cid.startsWith(CANON_PREFIX) ? cid : ""
         });
       }
     } catch (_) { /* partial result */ }
     return out;
   }
 
-  const SEFARIA = "https://www.sefaria.org/";
-  const SA_PART = { "Orach Chaim": "Orach Chayim", "Yoreh Deah": "Yoreh De'ah", "Even HaEzer": "Even HaEzer", "Choshen Mishpat": "Choshen Mishpat" };
-  const RABBAH_OK = /^[A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Rabbah$|^Pirkei DeRabbi Eliezer$/;
-  const NUMS = /^\d{1,4}(?::\d{1,4}){0,2}$/;
-  /** Packed `sefaria` path (English, e.g. Mishneh_Torah,_Repentance.3.4) → Sefaria URL, or null if empty/unsafe. */
-  const SEF_PATH = /^[A-Za-z][A-Za-z0-9_']*(?:,_[A-Za-z][A-Za-z0-9_']*)*(?:\.\d+[a-z]?(?:-\d+[a-z]?)?)*$/;
-  function sefariaUrl(ref) {
+  // ---------- Phase 1 internal canonical targets (tools/refs/canon_targets.py) ----------
+  // A resolved canonical row (Tanakh, Bavli, Yerushalmi, Mishnah, Rambam) carries chitas:<lib path>[#locus] in the chunk's
+  // `canon` list. It opens the chitas-reader library inside the Chavruta ecosystem (data/data-sources.json "canon");
+  // the references layer never produces a link to an external site.
+  const CANON_PREFIX = "chitas:";
+  const CANON_DEFAULT = { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" };
+  const CANON_PATH = /^[a-z]+(?:\/[A-Za-z0-9_' ,]+){1,2}$/;
+  const CANON_BASE = /^https:\/\/dudidd-wq\.github\.io\/[a-z0-9-]+\/$/;
+  /** chitas:<path>[#locus] → chitas-reader address, or null. cfg = data-sources.json "canon" ({base, route}); only Chavruta bases are accepted. */
+  function canonHref(id, cfg) {
     try {
-      const s = String(ref || "").trim();
-      if (!s || s.length > 200 || !SEF_PATH.test(s)) return null;
-      return SEFARIA + encodeURIComponent(s).replace(/%2C/g, ",") + "?lang=he";
+      if (typeof id !== "string" || !id.startsWith(CANON_PREFIX)) return null;
+      const path = id.slice(CANON_PREFIX.length).split("#", 1)[0];
+      if (!CANON_PATH.test(path) || /'{2}|\.\./.test(path)) return null;
+      const base = cfg && typeof cfg.base === "string" && CANON_BASE.test(cfg.base) ? cfg.base : CANON_DEFAULT.base;
+      const route = cfg && typeof cfg.route === "string" && /^#\/[a-z/]*\{path\}$/.test(cfg.route) ? cfg.route : CANON_DEFAULT.route;
+      return base + route.replace("{path}", encodeURIComponent(path).replace(/%2F/g, "/").replace(/%2C/g, ","));
     } catch (_) { return null; }
-  }
-  /** Canonical key → Sefaria URL, only for well-formed keys of types Sefaria hosts (null otherwise: rambam names are too irregular). */
-  function canonicalUrl(key) {
-    try {
-      const p = String(key).split(":"), kind = p[0], name = p[1] || "";
-      const rest = p.slice(2).join(":"), dots = rest.replace(/:/g, ".");
-      const go = (title, tail) => SEFARIA + encodeURIComponent(title.replace(/ /g, "_")).replace(/%2C/g, ",") + (tail ? "." + tail : "") + "?lang=he";
-      const book = /^[A-Za-z][A-Za-z' ]{0,40}$/.test(name);
-      if (kind === "tanakh" && book && NUMS.test(rest)) return go(name, dots);
-      if (kind === "shas" && book && /^\d{1,3}[ab]$/.test(rest)) return go(name, rest);
-      if (kind === "mishna" && book && NUMS.test(rest)) return go("Mishnah " + name, dots);
-      if (kind === "yerushalmi" && book && NUMS.test(rest)) return go("Jerusalem Talmud " + name, dots);
-      if (kind === "tosefta" && book && NUMS.test(rest)) return go("Tosefta " + name, dots);
-      if (kind === "midrash" && RABBAH_OK.test(name) && NUMS.test(rest)) return go(name, dots);
-      if (kind === "zohar" && /^\d$/.test(name) && /^\d{1,3}[ab]$/.test(rest)) return go("Zohar", name + "." + rest);
-      if (kind === "sa" && SA_PART[name] && /^\d{1,3}(?::\d{1,3})?$/.test(rest)) return go("Shulchan Arukh, " + SA_PART[name], dots);
-    } catch (_) { /* fall through */ }
-    return null;
   }
 
   const cnote = s => { const n = clean(s, 40).replace(/[\s).]+$/, ""); return n.startsWith("#") ? "" : n; };
-  /** Row objects of the displayed paragraphs → "mentions" items. Resolved rows (status ok) link to the reader; canonical ones to Sefaria. */
-  function outgoingItems(rows, nids) {
+  /**
+   * Row objects of the displayed paragraphs → "mentions" items. Resolved rows (status ok) link to the reader node, or — for
+   * Phase 1 canonical keys — to the chitas-reader library (item.href, item.canon). Nothing links to an external site.
+   * canonCfg = data-sources.json "canon" (optional).
+   */
+  function outgoingItems(rows, nids, canonCfg) {
     const out = [];
     for (const r of (Array.isArray(rows) ? rows : [])) {
       try {
         if (nids && !nids.has(r.srcNid)) continue;
         const target = r.status === "ok" && r.tSlug && r.tNid ? { series: r.tSlug, id: String(r.tNid) } : null;
-        // key-based URLs keep their existing form (tanakh, shas, sa:…); the sefaria column fills rambam / sa-admur.
-        const url = target ? null : (canonicalUrl(r.key) || sefariaUrl(r.sefaria));
+        const href = !target && r.status === "ok" && r.canon ? canonHref(r.canon, canonCfg) : null;
         const it = normalizeItem({
-          label: r.label || r.key, target, url, kind: r.noteId || r.noteLabel ? "note" : "marei-makom",
+          label: r.label || r.key, target, url: null, kind: r.noteId || r.noteLabel ? "note" : "marei-makom",
           note: r.noteId ? cnote(r.noteLabel) : "", conf: r.conf, type: TYPE_HE[r.type] || "", key: r.key
         });
+        if (it && href) { it.href = href; it.canon = r.canon; }
         if (it) out.push(it);
       } catch (_) { /* skip bad row */ }
     }
@@ -237,6 +230,7 @@
 
   function itemKey(it) {
     if (it.target) return "t:" + it.target.series + "/" + (it.target.id || "");
+    if (it.canon) return "c:" + it.canon;
     if (it.url) return "u:" + it.url;
     if (it.key) return "k:" + it.key;
     return "l:" + it.label;
@@ -250,7 +244,7 @@
       const k = itemKey(it), have = map.get(k);
       if (!have) { map.set(k, { ...it, notes: it.note ? [it.note] : [] }); continue; }
       if (it.note && !have.notes.includes(it.note)) have.notes.push(it.note);
-      for (const f of ["label", "url", "reason", "meta"]) if (!have[f] && it[f]) have[f] = it[f];
+      for (const f of ["label", "url", "href", "canon", "reason", "meta"]) if (!have[f] && it[f]) have[f] = it[f];
       if (have.score == null && it.score != null) have.score = it.score;
       if (it.conf && (!have.conf || it.conf > have.conf)) have.conf = it.conf;
       if (!have.type && it.type) have.type = it.type;
@@ -259,5 +253,5 @@
     return [...map.values()].map(it => { it.note = it.notes.join(", "); return it; });
   }
 
-  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonicalUrl, sefariaUrl, TYPE_HE };
+  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonHref, CANON_PREFIX, TYPE_HE };
 });

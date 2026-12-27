@@ -79,13 +79,59 @@ def from_pkl(app,slug,old):
     out.sort(key=lambda t:(t[0],))  # stable: chunk order, extraction order inside
     return out,st,c
 
+# ---------- Phase 1 internal canonical targets (canon_targets.py) ----------
+# A row whose key is a Phase 1 canonical key (tanakh/shas/mishna/yerushalmi/rambam) that resolves exactly in
+# the vendored chitas-reader index has an internal target chitas:<lib path>[#locus]. Such a row has status ok and
+# no reader node (t_slug/t_nid/t_unit empty); its target id sits in the chunk's `canon` list, aligned with `keys`.
+_CANON={'C':None,'cache':{}}
+def canon_id(key):
+    """canonical key -> chitas:<path>[#locus] or '' (cached)."""
+    cache=_CANON['cache']
+    if key not in cache:
+        if _CANON['C'] is None:
+            from canon_targets import CanonTargets
+            _CANON['C']=CanonTargets()
+        hit=_CANON['C'].resolve(key)
+        cache[key]=hit.id if hit else ''
+    return cache[key]
+def has_reader_target(r): return bool(r[11]) or bool(r[12]) or r[13]!=-1
+def is_canon(r): return r[10]==STATUS.index('ok') and not has_reader_target(r) and bool(canon_id(r[7]))
+
+def apply_canon(rows):
+    """Mark every row whose key resolves to an internal chitas target (and has no reader node) as ok.
+    Returns (changed corpora, Counter of upgraded rows by key type, Counter of previous statuses)."""
+    changed=set(); by_type=collections.Counter(); prev=collections.Counter()
+    for source,records in rows.items():
+        for _,r in records:
+            if r[10]==STATUS.index('ok') or has_reader_target(r) or not canon_id(r[7]):
+                continue
+            prev[STATUS[r[10]]]+=1
+            r[10]=STATUS.index('ok'); changed.add(source); by_type[r[7].split(':',1)[0]]+=1
+    return changed,by_type,prev
+
+def count_row(b,r):
+    """per-type / per-corpus resolution counters of one row"""
+    b['refs']+=1; b['st_'+STATUS[r[10]]]+=1
+    if r[13]!=-1: b['to_unit']+=1
+    if r[12]: b['to_node']+=1
+    canon=is_canon(r)
+    if canon: b['to_canon']+=1
+    if r[13]!=-1 or r[12] or canon: b['resolved']+=1
+
+def chunk_obj(s,ch,rs,SL):
+    loc={}; out=[]
+    for r in rs:
+        r=list(r); r[7]=loc.setdefault(r[7],len(loc)); r[11]=SL[r[11]] if r[11] else -1; out.append(r)
+    obj={'schema':1,'slug':s,'chunk':ch,'n':len(out),'cols':COLS,'keys':list(loc),'rows':out}
+    canon=[canon_id(k) for k in loc]
+    if any(canon): obj['canon']=canon
+    return obj
+
 def summarize(rs):
     c=collections.Counter(); ct=collections.Counter()
     for ch,r in rs:
-        st_=STATUS[r[10]]; c['refs']+=1; c['note' if r[2] else 'body']+=1; c['st_'+st_]+=1
-        if r[13]!=-1: c['to_unit']+=1
-        if r[12]: c['to_node']+=1
-        if r[13]!=-1 or r[12]: c['resolved']+=1
+        c['note' if r[2] else 'body']+=1
+        count_row(c,r)
         if r[9]==METHODS.index('ai'): c['ai']+=1
         if r[9]==METHODS.index('sefaria'): c['sefaria_links']+=1
         if r[15]: c['sefaria']+=1
@@ -134,9 +180,10 @@ def main():
     ap.add_argument('--check-noop',action='store_true'); ap.add_argument('--report',default='')
     ap.add_argument('--resolve-sa-admur',action='store_true',help='link canonical sa-admur: keys in all corpora to the digital Shulchan Aruch HaRav (sa_harav.py)')
     ap.add_argument('--resolve-round2',action='store_true',help='add Round 2 TOC destinations to unresolved deterministic rows')
+    ap.add_argument('--resolve-canon',action='store_true',help='Phase 1: mark rows whose canonical key resolves to an internal chitas-reader target (canon_targets.py) as ok')
     a=ap.parse_args(); app=os.path.abspath(a.app)
-    if a.resolve_round2 and a.check_noop:
-        ap.error('--resolve-round2 modifies the reference layer and cannot be combined with --check-noop')
+    if (a.resolve_round2 or a.resolve_canon) and a.check_noop:
+        ap.error('--resolve-round2 / --resolve-canon modify the reference layer and cannot be combined with --check-noop')
     idx,rows=load_layer(app)
     summ=json.load(open(f'{app}/data/references.summary.json',encoding='utf-8'))
     before=dict(summ['totals'])
@@ -177,6 +224,10 @@ def main():
         updated, counts = backfill_round2(rows, Targets(node=node))
         changed.update(updated)
         rep['round2'] = dict(counts)
+    if a.resolve_canon:
+        updated,counts,prev=apply_canon(rows)
+        changed.update(updated)
+        rep['canon']={'upgraded':sum(counts.values()),'by_type':dict(counts),'previous_status':dict(prev)}
     for s in changed: rows[s].sort(key=lambda t:t[0])
     rep['extra']=dict(extra)
     src=sorted(set(idx['src_slugs'])|set(rows)); tsl=list(idx['slugs'])
@@ -198,32 +249,22 @@ def main():
     for s in src:
         rs=rows[s]
         for ch,r in rs:
+            count_row(bytype[TYPES[r[6]]],r)
             if s not in changed:
-                b=bytype[TYPES[r[6]]]; b['refs']+=1; b['st_'+STATUS[r[10]]]+=1
-                if r[13]!=-1: b['to_unit']+=1
-                if r[12]: b['to_node']+=1
-                if r[13]!=-1 or r[12]: b['resolved']+=1
                 continue
             ent=[SL[s],r[0],r[1],r[2],r[8],r[6]]
             if r[13]!=-1: bk=f'u:{r[13]}'
             elif r[12]: bk=f'n:{r[11]}:{r[12]}'
-            else: bk=f'k:{r[7]}'
+            else: bk=f'k:{r[7]}'   # canonical rows (also chitas-resolved ones) stay keyed by their canonical key
             back.setdefault(bk,[]).append(ent)
             if r[13]!=-1 and r[12]: back.setdefault(f'n:{r[11]}:{r[12]}',[]).append(ent)
-            b=bytype[TYPES[r[6]]]; b['refs']+=1; b['st_'+STATUS[r[10]]]+=1
-            if r[13]!=-1: b['to_unit']+=1
-            if r[12]: b['to_node']+=1
-            if r[13]!=-1 or r[12]: b['resolved']+=1
         c,ct=summarize(rs); tot.update(c)
         if s in changed:
             by=collections.defaultdict(list)
             for ch,r in rs: by[ch].append(r)
             for f in glob.glob(f'{app}/data/refs/{s}/c*.js'): os.remove(f)
             for ch in sorted(by):
-                loc={}; out=[]
-                for r in by[ch]:
-                    r=list(r); r[7]=loc.setdefault(r[7],len(loc)); r[11]=SL[r[11]] if r[11] else -1; out.append(r)
-                W(f'{app}/data/refs/{s}/{ch}.js',f'refs/{s}/{ch}',{'schema':1,'slug':s,'chunk':ch,'n':len(out),'cols':COLS,'keys':list(loc),'rows':out})
+                W(f'{app}/data/refs/{s}/{ch}.js',f'refs/{s}/{ch}',chunk_obj(s,ch,by[ch],SL))
             chunks[s]=sorted(by)
             e=summ['corpora'].setdefault(s,{})
             keep={k:e[k] for k in ('notes_scanned','paras_scanned','parens_scanned') if k in e}
@@ -239,6 +280,7 @@ def main():
             diff_shards+=1
             if not a.check_noop: open(p,'w',encoding='utf-8').write(new)
     T=dict(tot); T['resolved_pct']=round(100*tot['resolved']/tot['refs'],1); T['to_unit_pct']=round(100*tot['to_unit']/tot['refs'],1); T['to_node_pct']=round(100*tot['to_node']/tot['refs'],1)
+    if tot['to_canon']: T['to_canon_pct']=round(100*tot['to_canon']/tot['refs'],1)
     if a.check_noop:
         print('noop check: shards differing',diff_shards,'totals equal',{k:v for k,v in T.items() if k!='sefaria_links'}=={k:v for k,v in before.items()},T); return
     bt={}
@@ -248,6 +290,9 @@ def main():
     summ['corpora']={s:summ['corpora'][s] for s in src if s in summ['corpora']}
     idx.update(chunks={s:chunks[s] for s in src if s in chunks},slugs=tsl,src_slugs=src,methods=METHODS,totals=T,generated=summ['generated'])
     idx['method_notes']={'sefaria':'paragraph-level source link from Sefaria `links` (Sefaria-hosted texts); start=end=0, label = Hebrew Sefaria ref, `sefaria` = target ref path'}
+    if tot['to_canon']:
+        idx['canon']={'id':'chitas:{path}[#locus]','field':'chunk `canon` list, aligned with `keys`; used for rows with status ok and no reader node',
+                      'types':['tanakh','shas','yerushalmi','mishna','rambam'],'source':'data/data-sources.json "canon"'}
     W(f'{app}/data/refs/index.js','refs/index',idx)
     json.dump(summ,open(f'{app}/data/references.summary.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     rep.update(before=before,after=T,backlink_keys=len(back),shards_changed=diff_shards)

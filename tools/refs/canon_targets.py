@@ -258,6 +258,6 @@ def canon_href(target_id, base, route='#/lib/{path}'):
     if not isinstance(target_id, str) or not target_id.startswith(PREFIX):
         return None
     path = target_id[len(PREFIX):].split('#', 1)[0]
-    if not re.fullmatch(r"[a-z]+(?:/[A-Za-z0-9' ,]+){1,2}", path):
+    if not re.fullmatch(r"[a-z]+(?:/[A-Za-z0-9_' ,]+){1,2}", path):   # rambam slugs use '_'
         return None
     return base + route.replace('{path}', quote(path, safe="/,'"))
