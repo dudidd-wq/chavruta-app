@@ -224,7 +224,8 @@
 
   /** Stable sort: reader-internal (or href) items first, then external links, then text-only. */
   function rankItems(items) {
-    const rank = it => (it.target || it.href ? 0 : it.url ? 1 : 2);
+    // in-site reader links first, then chitas-reader canon links (new tab), then external urls, then unlinked rows
+    const rank = it => (it.target || (it.href && !it.canon) ? 0 : it.canon && it.href ? 1 : it.url ? 2 : 3);
     return items.map((it, i) => [rank(it), i, it]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   }
 

@@ -112,7 +112,7 @@ eq(out2[5].href, undefined, "verse not in chitas: no target");
 eq(out2[6].href, "https://dudidd-wq.github.io/chitas-reader/#/lib/tehillim/119");
 eq(out2[7].href, undefined, "row status canonical (not applied) → no link even if the key has a canon value");
 const merged2 = R.rankItems(R.mergeItems(out2));
-eq(merged2.slice(0, 3).map(it => it.target ? "t" : it.canon), ["chitas:rambam/Repentance/3#4", "chitas:tehillim/119#92", "t"], "internal links first, stable");
+eq(merged2.slice(0, 3).map(it => it.target ? "t" : it.canon), ["t", "chitas:rambam/Repentance/3#4", "chitas:tehillim/119#92"], "in-site reader links first, then chitas-reader links, stable");
 assert.ok(merged2.slice(3).every(it => !it.href && !it.target && !it.url));
 eq(merged2.find(it => it.canon === "chitas:tehillim/119#92").note, "3, 6", "same chitas target merges notes");
 eq(R.parseChunk({ ...rawChunk2, canon: "x" }, idx)[0].canon, "", "malformed canon list ignored");
