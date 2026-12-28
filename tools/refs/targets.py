@@ -8,8 +8,8 @@ import sys
 
 from canon_targets import CanonTargets
 from common import paras
-from refparse import gem, letter_value, normalize_quotes, num, year_value
-from toc_targets import DiburHamatchil, SeriesPages, ToratMenachemPages, kids, one, title, toc, toc_dh
+from refparse import gem, igrot_headers, letter_value, normalize_quotes, num, year_value
+from toc_targets import DiburHamatchil, SeriesPages, SichotKodesh, ToratMenachemPages, kids, one, title, toc, toc_dh
 from chassidus_toc import ChassidusToc
 from kabbalah_toc import KabbalahToc
 
@@ -30,6 +30,7 @@ class Targets:
         self._yearpage(); self._tm(); self._igrot(); self._dh()
         self._kab_extra()
         self.series = SeriesPages()
+        self.sk = SichotKodesh()
         self.tm_pages = ToratMenachemPages()
         self.chassidus = ChassidusToc()
         self.kabbalah = KabbalahToc()
@@ -39,6 +40,8 @@ class Targets:
         """Resolve an existing canonical key without assuming omitted context."""
         kind, *parts = key.split(':')
         try:
+            if kind == 'sk' and len(parts) == 2 and parts[1]:
+                return self.sk.lookup(int(parts[0]), int(parts[1]), label)
             if kind in ('shm', 'sh', 'tm') and len(parts) in (3, 4):
                 *series, year, part, page = parts
                 if not re.fullmatch(r'p[1-9]\d*', page):
@@ -75,10 +78,19 @@ class Targets:
             if kind in ('oht', 'lt', 'to', 'tc'):
                 volume = int(parts.pop(0)) if parts and parts[0].isdigit() else None
                 section = parts.pop(0) if parts and not re.fullmatch(r'(?:\d+,[1-4]|p\d+)', parts[0]) else None
+                # The vendor sometimes reads סע"ב (end of side b) twice,
+                # as both a side and a second, spurious page locator.
+                if kind == 'oht' and len(parts) == 2 and label:
+                    side = re.search(r"""([א-ת]{1,5})\s*,\s*[סר]ע"([אב])(?:\s+ואילך)?\s*\)?\s*$""",
+                                     normalize_quotes(label))
+                    if side and parts == [f"{num(side[1])},{num(side[2])}", f"p{num(side[2])}"]:
+                        parts.pop()
                 if len(parts) != 1:
                     return None
                 if kind == 'oht' and re.fullmatch(r'p\d+', parts[0]):
                     return self.chassidus.oht_page(section, volume, int(parts[0][1:]))
+                if kind == 'oht' and (folio := re.fullmatch(r'(\d+),([12])', parts[0])):
+                    return self.chassidus.oht_folio(section, volume, int(folio[1]), int(folio[2]))
                 if kind != 'oht' and (folio := re.fullmatch(r'(\d+),([1-4])', parts[0])):
                     return self.chassidus.folio(kind, section, volume, int(folio[1]), int(folio[2]))
                 return None
@@ -251,6 +263,7 @@ class Targets:
     def _igrot(self):
         self.ig={}
         self.ig_pages={}
+        self.ig_ranges = {}
         self.ig_volumes=collections.defaultdict(set)
         for reb,slug in (('rebbe','igrot-rebbe'),('rayatz','igrot-rayatz'),('rashab','igrot-rashab'),('adhaz','igrot-admur-hazaken'),('mitteler','igrot-admur-haemtzai'),('tzemach-tzedek','igrot-tzemach-tzedek'),('maharash','igrot-maharash')):
             n=toc(slug); m=collections.defaultdict(set)
@@ -279,9 +292,39 @@ class Targets:
                             if before and after and (before,after)==(v*1000-1,v*1000+1):
                                 v *= 1000
                     if v:
+                        lo, hi = self.ig_ranges.get((reb, vol or 1), (v, v))
+                        self.ig_ranges[reb, vol or 1] = min(lo, v), max(hi, v)
                         m[vol or 1,v].add(n[c][0])
                         m[None,v].add(n[c][0])
             self.ig[reb]=(slug,m)
+            if reb in ('rayatz', 'rashab') and m:
+                self._igrot_printed(reb, slug, n)
+
+    def _igrot_printed(self, author, slug, nodes):
+        # A PDF scan index and a letter number are both independent of
+        # printed pagination. Require corroborating headers inside the same
+        # letter, bounded by nearby letters in the same volume.
+        headers = {p[0]: list(igrot_headers(p[1])) for _, p in paras(slug)}
+        for i in kids(nodes, 0):
+            match = re.fullmatch(r'כרך\s+(\S+)', title(nodes[i]))
+            if not match or not (vol := num(match[1])):
+                continue
+            ids = [nodes[j][0] for j in kids(nodes, i)]
+            markers = [headers.get(nid, ()) for nid in ids]
+            for pos, nid in enumerate(ids):
+                if len(markers[pos]) < 2:
+                    continue
+                earlier = reversed(markers[max(0, pos - 12):pos])
+                before = next((group[-1][1] for group in earlier if group), None)
+                after = next((group[0][1] for group in markers[pos + 1:pos + 13] if group), None)
+                for line, page in markers[pos]:
+                    if not before or not after or not before < page < after:
+                        continue
+                    # Require increasing page order and enough intervening
+                    # lines for body text, allowing up to two lost headers.
+                    if any(1 <= abs(page - pg) <= 3 and (line > j) == (page > pg)
+                           and 8 <= abs(line - j) <= 220 for j, pg in markers[pos]):
+                        self.ig_pages.setdefault((author, vol, page), set()).add((slug, nid))
 
     def _igrot_author(self,reb,vol):
         if reb == '?' and vol:
@@ -289,6 +332,15 @@ class Targets:
         return reb if reb in self.ig else None
 
     def igrot_letter(self,reb,vol,letter):
+        if reb == '?' and vol and letter and letter >= 1000:
+            # Continuous thousands numbering distinguishes several overlapping
+            # series. An in-range gap in another series is still ambiguous.
+            possible = []
+            for author in self.ig_volumes.get(vol, ()):
+                bounds = self.ig_ranges.get((author, vol))
+                if not bounds or bounds[0] <= letter <= bounds[1]:
+                    possible.append(author)
+            reb = one(possible)
         reb=self._igrot_author(reb,vol)
         if not reb or not letter: return None
         slug,m=self.ig[reb]; nid=one(m.get((vol,letter), ()))

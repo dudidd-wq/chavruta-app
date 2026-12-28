@@ -19,7 +19,7 @@ os.environ.setdefault("CHAVRUTA_APP", APP)
 
 from common import L
 from extract import Ex
-from refparse import parse_classical
+from refparse import igrot_headers, parse_classical
 from rv2 import R as RV2
 from targeted_refresh import METHODS, STATUS, backfill_round2
 from targets import Targets
@@ -311,6 +311,84 @@ class Round2TargetsTest(unittest.TestCase):
         self.check_target('dh:וכל העם רואים:5655', 'maamarei-rashab', 9100120039, 'וכל העם רואים')
         self.assertIsNone(self.targets.resolve_key('dh:וכל העם רואים:5646'))
 
+    def test_author_abbreviation_before_year_and_split_volume(self):
+        self.check_target('shm:5564::p106', 'maamarei-admur-hazaken-col', 9410051113, '106')
+        self.check_target('shm:5563:2:p500', 'maamarei-admur-hazaken-col', 9410031026, '500')
+        # In part I the TOC lists scan ordinals. The printed headers are offset.
+        self.check_target('shm:5563:1:p100', 'maamarei-admur-hazaken-col', 9410041106, '106')
+        self.check_target('shm:5563:1:p260', 'maamarei-admur-hazaken-col', 9410041264, '264')
+        for key in ('shm:5563:2:p100', 'shm:5563:1:p248', 'shm:5564::p1', 'shm:5564:2:p106'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_abbreviated_rashab_years_respect_dividers(self):
+        self.check_target('shm:5661::p191', 'maamarei-rashab', 9100291232, '191')
+        self.check_target('shm:5662::p229', 'maamarei-rashab', 9100291270, '229')
+        for key in ('shm:5662::p191', 'shm:5661::p229', 'shm:5662::p249', 'shm:5662::p223'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_dated_openings_require_year_and_matching_text(self):
+        for key, target in (
+            ('dh:באתי לגני:5710', ('sefer-hamaamarim-rayatz-col', 9430181115)),
+            ('dh:אחרי מות:5649', ('maamarei-rashab', 9100031002)),
+            ('dh:ענין הגשת יהודה ליוסף:5629', ('torat-shmuel', 2000570068)),
+        ):
+            self.assertEqual(self.targets.resolve_key(key), target)
+            self.assertIsNone(self.targets.resolve_key(key.rsplit(':', 1)[0]))
+        self.assertIsNone(self.targets.resolve_key('dh:אחרי מות:5646'))
+
+    def test_igrot_ocr_page_headers_are_not_letter_numbers(self):
+        text = 'א׳מד\n\nשפד\n\nא\n\nגרות ־ קודש ) א׳מד (\n\nמכתב'
+        self.assertEqual(list(igrot_headers(text)), [(1, 384)])
+        self.assertEqual(list(igrot_headers('שפד\nאגרות־קודש\nמכתב')), [])
+        self.assertEqual(list(igrot_headers('א׳מד\nשפד\nתוכן המכתב')), [])
+        self.check_target('igrot:rayatz:4:p384', 'igrot-rayatz', 9100401044, 'א׳מד')
+        self.check_target('igrot:rayatz:3:p326', 'igrot-rayatz', 9100300767, 'תשסז')
+        for key in ('igrot:?:4:p384', 'igrot:rayatz::p384', 'igrot:rebbe:4:p384',
+                    'igrot:rayatz:4:p380'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_igrot_continuous_number_disambiguates_only_outside_other_ranges(self):
+        self.check_target('igrot:?:5:letter1124', 'igrot-rashab', 9110501124, 'א׳קכד')
+        for key in ('igrot:?:5:letter1300', 'igrot:?::letter1124', 'igrot:rayatz:5:letter1124'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_ls_continuous_pagination_and_divider_gaps(self):
+        self.check_target('ls:2:p357', 'likkutei-sichot', 1300021082, 'עמ׳ 82')
+        self.check_target('ls:3:p782', 'likkutei-sichot', 1300031046, 'עמ׳ 46')
+        self.check_target('ls:3:p907', 'likkutei-sichot', 1300031169, 'עמ׳ 169')
+        self.check_target('ls:4:p1087', 'likkutei-sichot', 1300041089, 'עמ׳ 89')
+        self.check_target('ls:4:p1175', 'likkutei-sichot', 1300041175, 'עמ׳ 175')
+        for key in ('ls:3:p842', 'ls:3:p938', 'ls:4:p1174', 'ls:2:p356'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_explicit_sichot_volumes_only(self):
+        self.check_target('ls:11', 'likkutei-sichot', 1300110000, 'כרך יא', 'לקו"ש חי"א בתחלתו')
+        self.check_target('sk:5734:2', 'torat-menachem-sk-5734-5741', 9480020000, 'חלק ב׳',
+                          'שיחות קודש תשל״ד ח״ב')
+        for key, label in (('sk:5734:1', 'שיחות קודש תשל"ד ח"ב'),
+                           ('sk:5734:2', 'שיחות קודש תשל"ד ח"ב ע׳'),
+                           ('sk:5737:2', 'שיחות קודש תשל"ז ח"ב'),
+                           ('ls:11', 'לקו"ש חי"א ע׳')):
+            self.assertIsNone(self.targets.resolve_key(key, label))
+
+    def test_bereshit_folios_require_volume_section_and_side_agreement(self):
+        self.check_target('oht:בראשית:33,2', 'or-hatorah-hb', 8316500076, 'עמ׳ 76')
+        self.check_target('oht:ויחי:385,2', 'or-hatorah-hb', 8316270324, 'עמ׳ 324')
+        self.check_target('oht:6:בראשית:1026,2', 'or-hatorah-hb', 8316530020, 'עמ׳ 20')
+        self.check_target('oht:בראשית:4,2:p2', 'or-hatorah-hb', 8316500018, 'עמ׳ 18',
+                          'אוה"ת בראשית ד, סע"ב ואילך')
+        for key in ('oht:2:בראשית:33,2', 'oht:ויחי:33,2', 'oht:33,2', 'oht:בראשית:33,3',
+                    'oht:בראשית:4,2:p2', 'oht:6:בראשית:1080,1'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_named_kabbalah_loci_and_ambiguous_numbers(self):
+        self.check_target('pec:שער ר״ח חנוכה ופורים:6', 'pri-etz-chaim', 9512010229, 'פרק ו')
+        self.check_target('pec:שער הסליחות:8', 'pri-etz-chaim', 9512010153, 'פרק ח')
+        self.check_target('shaar_hakavanot:דרושי ראש השנה', 'shaar-hakavanot', 9515271044, 'פרק א')
+        self.check_target("shelah:מס' שבועות שלו", 'shenei-luchot-haberit', 9513013892, 'פסקה א')
+        for key in ('shaar_hakavanot:דרוש יב', 'pec:שער הסליחות:12', "shelah:מס' שבועות קצא"):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
     def test_backfill_is_idempotent_and_preserves_existing_links(self):
         def row(key, label, status='canonical', slug=None, node=0, unit=-1):
             return [42, -1, '1', '', 0, 5, 0, key, 3, METHODS.index('regex'),
@@ -498,6 +576,30 @@ class CanonTargetsTest(unittest.TestCase):
         self.assertEqual(rep['by_type']['yerushalmi']['unresolved_reasons'], {'daf_amud_other_edition': 1})
         self.assertEqual(rep['phase2_inventory']['midrash'], [['Tanchuma', 1]])
         self.assertEqual(rep['phase1_unknown_titles']['rambam'], [['ת"ת לאדה"ז', 1]])
+
+
+class Wave3PicksTest(unittest.TestCase):
+    def test_ai_picks_only_fill_unresolved_rows(self):
+        from targeted_refresh import apply_ai_picks
+        from apply_wave3 import resolve_pick
+
+        def row(status, key, t_slug=None, t_nid=0):
+            return [10, -1, '', '', 5, 9, 12, key, 1, METHODS.index('dh'), STATUS.index(status),
+                    t_slug, t_nid, -1, 'label', '']
+        rows = {'s': [('c000', row('ambiguous', 'dh:a')), ('c000', row('ok', 'tanakh:x')),
+                      ('c000', row('ok', 'dh:b', 'other', 7))]}
+        pick = lambda key: dict(slug='s', src=10, seg='', start=5, end=9, key=key, t_slug='t', t_nid=42, conf=3)
+        changed, counts = apply_ai_picks(rows, [pick('dh:a'), pick('tanakh:x'), pick('dh:b'), pick('dh:zz')])
+        self.assertEqual(changed, {'s'})
+        self.assertEqual((counts['applied'], counts['skipped_resolved'], counts['skipped_conflict'], counts['not_found']),
+                         (1, 2, 0, 1))
+        first, canon, reader = (r for _, r in rows['s'])
+        self.assertEqual(first[8:13], [3, METHODS.index('ai'), STATUS.index('ok'), 't', 42])
+        self.assertEqual(canon[10:13], [STATUS.index('ok'), None, 0])
+        self.assertEqual(reader[11:13], ['other', 7])
+        cands = {'n5': {}, 'n7': {}}
+        self.assertEqual([resolve_pick(p, cands) for p in ('n7', 1, '0', 'n9', 2, None, True)],
+                         ['n7', 'n7', 'n5', None, None, None, None])
 
 
 if __name__ == '__main__':

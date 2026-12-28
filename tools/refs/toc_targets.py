@@ -5,7 +5,7 @@ from pathlib import Path
 import json
 import re
 
-from common import APP, L
+from common import APP, L, paras
 from refparse import YEAR_TOKEN, dh_words, gem, normalize_quotes, num, volume_value, year_value
 
 
@@ -38,10 +38,11 @@ def years(text):
 
 
 def year_part(text):
-    match = re.search(YEAR_TOKEN, text)
+    # A publisher/author abbreviation can precede the actual year (אדה"ז).
+    match = next((m for m in re.finditer(YEAR_TOKEN, text) if year_value(m[0])), None)
     if not match:
         return None, None
-    suffix = re.match(r"\s+(ח\"[א-ו]|חלק\s+[א-ו]|[א-ו]'?(?=\s*-|$))", text[match.end():])
+    suffix = re.match(r"\s+(ח\"[א-ו]|חלק\s+[א-ו]|[א-ו]'?(?=\s*[-–—]|$))", text[match.end():])
     if suffix:
         token = suffix[1]
         part = volume_value(token) if token.startswith('ח') and token != 'ח' else num(token)
@@ -157,6 +158,37 @@ def series_locus(series, part):
     return text.replace("מלוקטים", "מלוקט"), part
 
 
+def _hazaken_pages(nodes, index, headers):
+    """COL mixes scan ordinals and printed pages, even within one volume."""
+    pages = defaultdict(set)
+    root = nodes[index][0]
+    for i in kids(nodes, index):
+        nid = nodes[i][0]
+        if match := re.match(r"<h4>([א-ת]+)</h4>", headers.get(nid, "")):
+            page = num(match[1])
+            if page and page == page_number(title(nodes[i])):
+                pages[page].add(nid)
+    if root == 9410040000:
+        # 5563 I lacks h4 labels in the body. The repeated Hebrew headers
+        # change offset twice. Never interpolate across those scan gaps.
+        ids = {nodes[i][0] for i in kids(nodes, index)}
+        for first, last, offset in ((10, 251, 6), (254, 383, 4), (386, 414, 2)):
+            anchors = []
+            for scan in range(first, last + 1):
+                text = re.sub("<[^>]+>", " ", headers.get(root + 1000 + scan, ""))
+                if ("ספר" in text or "מאמרי" in text) and any(
+                    num(word) == scan - offset for word in text.split()[:8]
+                ):
+                    anchors.append(scan)
+            for left, right in zip(anchors, anchors[1:]):
+                if right - left <= 6:
+                    for scan in range(left, right + 1):
+                        nid = root + 1000 + scan
+                        if nid in ids and headers.get(nid):
+                            pages[scan - offset].add(nid)
+    return {page: hit for page, ids in pages.items() if (hit := one(ids))}
+
+
 class SeriesPages:
     def __init__(self):
         self.volumes = defaultdict(list)
@@ -166,6 +198,8 @@ class SeriesPages:
 
     def _index_book(self, kind, slug):
         nodes = toc(slug)
+        if slug == "maamarei-admur-hazaken-col":
+            headers = {p[0]: p[1][:70] for _, p in paras(slug)}
         for index in kids(nodes, 0):
             name = title(nodes[index])
             if "אידיש" in name or "הוספות" in name:
@@ -194,8 +228,19 @@ class SeriesPages:
                 else:
                     continue
             hebrew = slug in _HEBREW_PAGE_BOOKS
-            pages = (scan_printed_pages(nodes, index) if slug.startswith("sefer-hasichos-")
-                     else printed_pages(nodes, index, hebrew, join_split_pages=hebrew))
+            if slug == "maamarei-admur-hazaken-col":
+                pages = _hazaken_pages(nodes, index, headers)
+            elif slug.startswith("sefer-hasichos-"):
+                pages = scan_printed_pages(nodes, index)
+            else:
+                pages = printed_pages(nodes, index, hebrew, join_split_pages=hebrew)
+            # The abbreviated years share one pagination. The year dividers
+            # are on pp. 159 and 223. The scan jumps to addenda after 248.
+            if slug == "maamarei-rashab" and name == 'ספר המאמרים תר"ס,ס"א,ס"ב':
+                for y, first, last in ((5661, 161, 222), (5662, 225, 248)):
+                    run = {p: pages.get(p) for p in range(first, last + 1)}
+                    if all(nid == 9100291041 + p for p, nid in run.items()):
+                        self.volumes[kind, "", y].append((None, slug, run))
             # A hyphen marks an inclusive year range. A comma lists specific years.
             # A per-year subtree, when present, takes precedence over the collected volume.
             listed = years(name)
@@ -226,6 +271,28 @@ class SeriesPages:
             else:
                 return None
         return one((slug, pages[page]) for _, slug, pages in candidates if page in pages)
+
+
+class SichotKodesh:
+    """Only explicit annual parts. Scan ordinals are not printed pages."""
+
+    def __init__(self):
+        self.parts = defaultdict(set)
+        for slug in ("torat-menachem-sk-5730-5733", "torat-menachem-sk-5734-5741"):
+            nodes = toc(slug)
+            for i in kids(nodes, 0):
+                year = year_value(title(nodes[i]))
+                for j in kids(nodes, i):
+                    part = re.search(r"""(?:^|\s)חלק ([א-ד])'$""", title(nodes[j]))
+                    if year and part and kids(nodes, j):
+                        self.parts[year, num(part[1])].add((slug, nodes[j][0]))
+
+    def lookup(self, year, part, label):
+        text = re.sub(r'\s*"\s*', '"', normalize_quotes(label or ""))
+        match = re.fullmatch(r'שיחות קודש\s+(' + YEAR_TOKEN + r')\s+ח"([א-ד])\s*[.,]?\s*', text)
+        if match and year_value(match[1]) == year and num(match[2]) == part:
+            return one(self.parts.get((year, part), ()))
+        return None
 
 
 class ToratMenachemPages:
@@ -288,15 +355,39 @@ class DiburHamatchil:
         return one(candidates), len(candidates)
 
 
+# Some volumes list only page numbers or an abbreviated verse. Verify
+# both the year-bearing ancestor and the opening text in this edition.
+# The 5710 scan misreads the nun of לגני as a second gimel.
+_DATED_OPENINGS = {
+    "maamarei-rashab": (5649, 9100031002, "אחרי מות", "אחרי מות שני בני אהרן"),
+    "torat-shmuel": (5629, 2000570068, "ענין הגשת יהודה ליוסף", "ענין הגשת יהודה ליוסף"),
+    "sefer-hamaamarim-rayatz-col": (5710, 9430181115, "באתי לגני", "באתי לגגי אחותי כלה"),
+}
+
+
+def _add_dated_opening(index, slug, nodes):
+    year, nid, heading, signature = _DATED_OPENINGS[slug]
+    if not any(one(years(title(nodes[i]))) == year and
+               any(nodes[j][0] == nid for j in walk(nodes, i)) for i in kids(nodes, 0)):
+        return
+    text = next((p[1] for _, p in paras(slug) if p[0] == nid), "")
+    if signature in text[:180]:
+        index.add(heading, year, (slug, nid))
+
+
 def toc_dh():
     index = DiburHamatchil()
     slugs = (
         "maamarei-rashab", "sefer-hamaamarim-rayatz", "torat-shmuel",
         "maamarim-melukatim", "sefer-hamaamarim-moadim", "maamarei-admur-hazaken",
-        "maamarei-admur-haemtzai", "maamarei-tzemach-tzedek",
+        "maamarei-admur-haemtzai", "maamarei-tzemach-tzedek", "sefer-hamaamarim-rayatz-col",
     )
     for slug in slugs:
         nodes = toc(slug)
+        if slug in _DATED_OPENINGS:
+            _add_dated_opening(index, slug, nodes)
+        if slug == "sefer-hamaamarim-rayatz-col":
+            continue  # flat page labels, no structural discourse headings
         for volume in kids(nodes, 0):
             yy = years(title(nodes[volume]))
             year = one(yy)

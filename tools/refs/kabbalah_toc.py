@@ -2,7 +2,8 @@
 
 import re
 
-from refparse import num
+from common import paras
+from refparse import normalize_quotes, num
 from toc_targets import kids, title, toc
 
 
@@ -28,7 +29,35 @@ _PEC_ALIASES = {
     "הקריאת שמע": "קריאת שמע", 'ק"ש': "קריאת שמע", "ק״ש": "קריאת שמע",
     "חג הפסח": "חג המצות", "פסח": "חג המצות", "יום הכיפורים": "יום הכפורים",
     "הסוכות": "חג הסוכות", "השבועות": "שבועות", "התפלין": "התפילין",
+    'ר"ח חנוכה ופורים': "ראש חודש חנוכה ופורים", "חג השבועות": "שבועות",
+    "מקרא קודש": "יום טוב", "הסליחות": "הוידוי", "קריאת שמע שעל המיטה": "קריאת שמע שעל המטה",
 }
+
+# This TOC groups by discourse number across topics. Verify the opening
+# words in the reader text, rather than counting children of a topic.
+_KAVANOT = {
+    "דרושי ציצית": (9515271001, "דרוש א' בענין הציצית"),
+    "דרושי תפילין": (9515271002, "דרוש א' בענין התפילין"),
+    "דרושי הקדיש": (9515271004, "סדר הקדיש"),
+    "דרושי כוונות קריאת שמע": (9515271009, 'כונת ק"ש'),
+    "דרושי העמידה": (9515271010, "ועתה נבאר דרושי העמידה"),
+    "דרושי חזרת העמידה": (9515271011, "דרושי חזרת העמידה"),
+    "דרושי ויעבור": (9515271012, "דרושי ויעבור"),
+    "דרושי קידוש ליל שבת": (9515271034, "דרוש א': בענין הקידוש"),
+    "דרושי הפסח": (9515271043, "דרוש א': בענין פסח ויציאת מצרים"),
+    "דרושי ראש השנה": (9515271044, "דרוש א': כולל בענין ר\"ה"),
+    "דרושי יום הכיפורים": (9515271045, "דרוש א': ליוה\"כ"),
+    "דרושי חג הסוכות": (9515271046, "דרושי חג הסוכות"),
+}
+
+
+def _kavanot():
+    slug = "shaar-hakavanot"
+    ids = {row[0] for row in toc(slug) if not isinstance(row[2], list)}
+    openings = {p[0]: " ".join(re.sub("<[^>]+>", " ", p[1][:180]).split())
+                for _, p in paras(slug)}
+    return {name: (slug, nid) for name, (nid, heading) in _KAVANOT.items()
+            if nid in ids and openings.get(nid, "").startswith(heading)}
 
 # Sefaria contents order. A named section lands at its first paragraph.
 _PESUKIM = (
@@ -90,7 +119,7 @@ class KabbalahToc:
     def __init__(self):
         self.pec = _chapters("pri-etz-chaim", _PEC)
         self.reshit = _chapters("reshit-chochmah", _RESHIT)
-        self.sections = {}
+        self.sections = {"shaar_hakavanot": _kavanot()}
         for key, slug, names, pattern in (
             ("shaar_hapesukim", "shaar-hapesukim", _PESUKIM, r"(?:paragraph|פסקה) א"),
             ("shaar_maamarei_razal", "shaar-maamarei-razal", _RAZAL, r"פסקה א"),
@@ -120,15 +149,35 @@ class KabbalahToc:
             _sections(slug, ["תולדות אדם, " + name for name in _SHELAH_TOLDOT], starts)
             if actual == starts else {}
         )
+        # Named treatises begin with the Ner Mitzvah run. Verify the
+        # paragraph resets through the following Torah Or or Musar run.
+        for tractate, start, following in (
+            ("חולין", 1994, 2121), ("שבת", 2259, 2421), ("פסחים", 2508, 2712),
+            ("שבועות", 2891, 3024), ("תענית", 3030, 3119), ("ראש השנה", 3130, 3207),
+            ("סוכה", 3766, 3867),
+        ):
+            resets = [i for i, row in enumerate(rows[start:following+1], start)
+                      if title(row) == "פסקה א"]
+            if resets == [start, following]:
+                key = f"עשרת הדברות, מסכת {tractate}, נר מצוה"
+                self.sections["shelah"][key] = slug, rows[start][0]
+        self.sections["shelah"].update(_sections(slug, ["שער האותיות, אות א' אמת ואמונה"], [1296]))
 
     def lookup(self, parts):
         kind, *locus = parts
         if len(locus) == 1 and kind in self.sections:
-            name = locus[0]
+            name = normalize_quotes(locus[0])
+            if kind == "shelah" and name == "תולדות אדם, בית ה' (ב)":
+                name = "תולדות אדם, בית השם ב"
+            if kind == "shelah" and (match := re.fullmatch(r"(?:מס'|מסכת) (.+) שלו", name)):
+                tractate = "ראש השנה" if match[1] == 'ר"ה' else match[1]
+                name = f"עשרת הדברות, מסכת {tractate}, נר מצוה"
+            if kind == "shaar_maamarei_rashbi" and name == "פירוש האדרא רבא קדישא":
+                name = "פירוש אדרא רבה"
             name = {"כי תבוא": "כי תבא", "אחרי": "אחרי מות", "בחוקותי": "בחקותי"}.get(name, name)
             return self.sections[kind].get(name)
         if len(locus) == 2 and kind in ("pec", "reshit_chochmah") and locus[0].startswith("שער "):
-            gate = locus[0][4:]
+            gate = normalize_quotes(locus[0][4:])
             chapter = num(locus[1])
             if kind == "pec":
                 return self.pec.get((_PEC_ALIASES.get(gate, gate), chapter))
