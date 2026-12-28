@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "key": "224ff338b1a422ca",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "The Rebbe’s Voice, Now Understood in Five Languages",
+  "url": "https://anash.org/the-rebbes-voice-now-understood-in-five-languages/",
+  "lang": "en",
+  "blurb": "In an exciting new development, The Daily Sicha, which brings listeners a short sicha of the Rebbe each day, has introduced translations in French, Russian and Spanish, making the daily recordings accessible to an even wider audience.",
+  "medium": "news",
+  "first_seen": "2026-12-28T13:03:53+00:00"
+ },
+ {
+  "key": "fe403d7aa0027c97",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "What Do You Do When Chassidus Doesn’t Seem to Work?",
+  "url": "https://anash.org/what-do-you-do-when-chassidus-doesnt-seem-to-work/",
+  "lang": "en",
+  "blurb": "In a candid conversation, Rabbi Meir Horowitz , mashpia in Mesivta of Coral Springs, takes us through his journey with Chassidus: excitement, disillusionment, and ultimately deep appreciation, after his mashpia introduced him to a life-changing approach to learning Chassidus.",
+  "medium": "news",
+  "first_seen": "2026-12-28T13:03:53+00:00"
+ },
+ {
+  "key": "7bb2afaafb42c7c6",
+  "source": "Dvar Malchus 770",
+  "source_id": "dvarmalchus770",
+  "title": "Shemos 5752: To Bring to the Days of Moshiach",
+  "url": "https://dvarmalchus770.org/2026/12/27/shemos-5752-to-bring-to-the-days-of-moshiach-3/",
+  "lang": "en",
+  "blurb": "This parsha, following the passing of Yaakov, Yosef, and the brothers, is the beginning of a new era in the history of Bnei Yisroel — the beginning of the Egyptian exile. “These are the names of Bnei Yisroel who came to Egypt” — the first exile. The midrash states that the reason for the subsequent redemption […]",
+  "medium": "text",
+  "first_seen": "2026-12-28T13:03:02+00:00"
+ },
+ {
+  "key": "f4407b4f149b1b54",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "HebrewBooks Unveils New AI-Powered Site With 60,000 Seforim",
+  "url": "https://anash.org/hebrewbooks-unveils-new-ai-powered-site-with-60000-seforim/",
+  "lang": "en",
+  "blurb": "HebrewBooks.org has unveiled a redesigned digital library with more than 60,000 seforim, advanced search tools, and a surprising story behind its development: the entire platform was rebuilt by a volunteer who had never written code.",
+  "medium": "news",
+  "first_seen": "2026-12-28T13:03:53+00:00"
+ }
+]
