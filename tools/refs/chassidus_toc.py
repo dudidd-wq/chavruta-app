@@ -10,6 +10,47 @@ from toc_targets import kids, one, page_number, printed_pages, title, toc, walk
 from vendor.resolve_v2 import CHUMASHIM, PARSHA_TO_SEFER
 
 _BOOKS = {"lt": "likkutei-torah", "to": "torah-or", "tc": "torat-chaim"}
+
+# In these volumes the TOC starts with scan numbers. The printed contents
+# pages and the corresponding section starts agree at both ends of each
+# run. Leave divider sheets and gaps between runs unmapped.
+# volume nid -> (scan count, first explicitly printed TOC page, runs)
+# Each run is (first scan, last scan, printed page minus scan).
+_LS_RUNS = {
+    1300020000: (471, 468, ((19, 74, 274), (82, 158, 275), (176, 191, 276))),
+    1300030000: (289, 994, ((11, 95, 736), (105, 199, 738), (201, 255, 738))),
+    1300040000: (431, 1252, ((21, 85, 998), (89, 161, 998), (175, 228, 1000), (246, 250, 1001))),
+}
+
+# Bereshit HB prints Hebrew folios on rectos, decimal page numbers
+# on versos. Runs bounded by matching headers, restricted to the
+# parsha ranges in the running titles. Volume 6 skips a scan.
+_BERESHIT_RUNS = {
+    8316500000: (463, 1, (
+        (11, 117, -10, "בראשית"), (119, 154, -10, "נח"), (167, 181, -10, "לך לך"),
+        (187, 221, -10, "וירא"), (223, 281, -10, "חיי שרה"), (282, 353, -10, "תולדות"),
+        (354, 463, -10, "ויצא"),
+    )),
+    8316270000: (491, 2, (
+        (8, 54, 446, "וישלח"), (59, 108, 446, "וישב"), (112, 230, 446, "חנוכה"),
+        (231, 250, 446, "מקץ"), (252, 258, 446, "ויגש"), (261, 398, 446, "ויחי"),
+    )),
+    8316530000: (269, 6, (
+        (8, 89, 2032, "בראשית"), (91, 108, 2032, "נח"), (109, 118, 2032, "לך לך"),
+        (131, 163, 2033, "וישב"), (164, 169, 2033, "מקץ"), (180, 194, 2033, "ויגש"),
+        (196, 265, 2033, "ויחי"),
+    )),
+}
+
+
+def _scan_run(nodes, children, base, start, end, offset):
+    rows = [nodes[i] for i in children[start - 1:end]]
+    if any(row[0] != base + scan or page_number(title(row)) != scan
+           for scan, row in enumerate(rows, start)):
+        return
+    for scan, row in enumerate(rows, start):
+        yield scan + offset, row[0]
+
 _PARSHA_ALIASES = {
     "בחוקותי": "בחקותי", "בחוקתי": "בחקותי", "ואתחנו": "ואתחנן",
     "תולדת": "תולדות", "לך": "לך לך", "כי תבא": "תבא", "כי תבוא": "תבא",
@@ -19,7 +60,7 @@ _PARSHA_ALIASES = {
 }
 _FOLIO = re.compile(r"(.+?)(?:\s*,\s*|\s+)([א-ד])")
 _VOLUME = re.compile(r'(.+?)\s*-?\s*כרך\s+(\S+)')
-_LS_VOLUME = re.compile(r"\s*[,(\-]?\s*" + VOL + r'\s*(?:בתחילתו)?\s*[,.;)]?\s*')
+_LS_VOLUME = re.compile(r"\s*[,(\-]?\s*" + VOL + r'\s*(?:בתחי?לתו)?\s*[,.;)]?\s*')
 _TANYA_PARTS = {
     "ליקוטי אמרים": r"(?:ל[יק]ק?וטי אמרים|ח\"א)",
     "שער היחוד והאמונה": r'(?:שער היח[יו]וד(?: והאמונה)?|שעה"י|ח"ב)',
@@ -53,6 +94,7 @@ class ChassidusToc:
         self.ls_volumes = {}
         self.tanya = {}
         self.oht = defaultdict(set)
+        self.oht_folios = defaultdict(set)
         self._build_folios()
         self._build_ls_tanya()
         self._build_oht()
@@ -124,6 +166,15 @@ class ChassidusToc:
             if not volume:
                 continue
             self.ls_volumes[volume] = nodes[i][0]
+            root = nodes[i][0]
+            if root in _LS_RUNS:
+                count, first_printed, runs = _LS_RUNS[root]
+                children = kids(nodes, i)
+                if (len(children) == count
+                        and page_number(title(nodes[children[runs[-1][1]]])) == first_printed):
+                    for start, end, offset in runs:
+                        for pg, nid in _scan_run(nodes, children, root + 1000, start, end, offset):
+                            self.ls[volume, pg].add(nid)
             for j in walk(nodes, i):
                 if not isinstance(nodes[j][2], list) and (page := page_number(title(nodes[j]))):
                     self.ls[volume, page].add(nodes[j][0])
@@ -166,6 +217,17 @@ class ChassidusToc:
     def _build_oht(self):
         slug = "or-hatorah-hb"
         nodes = toc(slug)
+        for i in kids(nodes, 0):
+            root = nodes[i][0]
+            if root not in _BERESHIT_RUNS:
+                continue
+            count, volume, runs = _BERESHIT_RUNS[root]
+            children = kids(nodes, i)
+            if len(children) != count or title(nodes[i]) != "בראשית - כרך " + "אבגדהו"[volume - 1]:
+                continue
+            for start, end, offset, section in runs:
+                for pg, nid in _scan_run(nodes, children, root, start, end, offset):
+                    self.oht_folios[pg].add((volume, section, nid))
         valid = {r[0] for r in nodes if not isinstance(r[2], list)}
         printed = json.loads(Path(__file__).with_name("vendor").joinpath("oht_printed_pages.json").read_text(encoding="utf-8"))
         for name, pages in printed.items():
@@ -186,6 +248,14 @@ class ChassidusToc:
                         sections[nodes[k][0]] = section
                 for pg, nid in printed_pages(nodes, i, hebrew=True, join_split_pages=True).items():
                     self.oht[pg].add((match[1].strip(" -"), num(match[2]), sections.get(nid), slug, nid))
+
+    def oht_folio(self, section, volume, folio, side):
+        if side not in (1, 2) or not section:
+            return None
+        section = parsha(section)
+        page = 2 * (folio - 1) + side
+        return one(("or-hatorah-hb", nid) for vol, actual, nid in self.oht_folios.get(page, ())
+                   if section in ("בראשית", actual) and volume in (None, vol))
 
     def oht_page(self, section, volume, page):
         section = parsha(section)

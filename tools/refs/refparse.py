@@ -176,6 +176,28 @@ def letter_value(token):
         return thousands * 1000 + remainder if thousands and remainder else None
     return number_with_thousands(token)
 
+
+_IGROT_HEADER = re.compile(
+    r"""אגרות-?קודש(?:\)[א-ת'"]+\()?|אדמו"רמוהר(?:יי"צ|ש"ב)נ"ע"""
+)
+
+
+def igrot_headers(text):
+    """Find printed page numbers beside running heads in the OCR editions.
+
+    The first line is the letter number. OCR may split a header over
+    several lines and put the page on either side of it.
+    """
+    lines = [''.join(line.split()) for line in normalize_quotes(text).splitlines() if line.strip()]
+    for i, line in enumerate(lines[1:], 1):
+        if not re.fullmatch('[א-ת]{2,4}', line) or not (page := num(line)):
+            continue
+        if any(_IGROT_HEADER.fullmatch(''.join(window))
+               for size in (1, 2, 3)
+               for window in (lines[max(1, i-size):i], lines[i+1:i+1+size])):
+            yield i, page
+
+
 def year_value(tok):
     if not tok: return None
     t=normalize_quotes(tok)

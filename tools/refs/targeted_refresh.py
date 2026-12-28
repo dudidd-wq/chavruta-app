@@ -173,6 +173,29 @@ def backfill_round2(rows, targets):
             counts[key.split(':', 1)[0]] += 1
     return changed, counts
 
+def apply_ai_picks(rows, picks):
+    """Apply pre-validated AI picks (apply_wave3.py output) to still-unresolved rows only.
+    A row that is already ok (incl. Phase 1 canon refs), has a reader target, a Sefaria path or an AI
+    resolution is never overwritten. Returns (changed corpora, Counter)."""
+    want={}
+    for p in picks:
+        want.setdefault((p['slug'],p['src'],p['seg'],p['start'],p['key']),[]).append(p)
+    changed=set(); c=collections.Counter()
+    for source,records in rows.items():
+        for _,r in records:
+            ps=want.get((source,r[0],r[2],r[4],r[7]))
+            if not ps: continue
+            if len(ps)!=1 or r[5]!=ps[0]['end']:
+                c['skipped_conflict']+=1; continue
+            if r[10]==STATUS.index('ok') or has_reader_target(r) or r[15] or r[9] in (METHODS.index('ai'),METHODS.index('sefaria')):
+                c['skipped_resolved']+=1; continue
+            p=ps[0]
+            r[8]=int(p['conf']); r[9]=METHODS.index('ai'); r[10]=STATUS.index('ok')
+            r[11]=p['t_slug']; r[12]=int(p['t_nid']); r[13]=-1
+            changed.add(source); c['applied']+=1
+    c['not_found']=len(picks)-c['applied']-c['skipped_conflict']-c['skipped_resolved']
+    return changed,c
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--app',default='.'); ap.add_argument('--slug',nargs='*',default=[])
@@ -181,9 +204,10 @@ def main():
     ap.add_argument('--resolve-sa-admur',action='store_true',help='link canonical sa-admur: keys in all corpora to the digital Shulchan Aruch HaRav (sa_harav.py)')
     ap.add_argument('--resolve-round2',action='store_true',help='add Round 2 TOC destinations to unresolved deterministic rows')
     ap.add_argument('--resolve-canon',action='store_true',help='Phase 1: mark rows whose canonical key resolves to an internal chitas-reader target (canon_targets.py) as ok')
+    ap.add_argument('--ai-picks',nargs='*',default=[],help='validated AI pick jsonl (apply_wave3.py --out); applied only to unresolved rows')
     a=ap.parse_args(); app=os.path.abspath(a.app)
-    if (a.resolve_round2 or a.resolve_canon) and a.check_noop:
-        ap.error('--resolve-round2 / --resolve-canon modify the reference layer and cannot be combined with --check-noop')
+    if (a.resolve_round2 or a.resolve_canon or a.ai_picks) and a.check_noop:
+        ap.error('--resolve-round2 / --resolve-canon / --ai-picks modify the reference layer and cannot be combined with --check-noop')
     idx,rows=load_layer(app)
     summ=json.load(open(f'{app}/data/references.summary.json',encoding='utf-8'))
     before=dict(summ['totals'])
@@ -228,6 +252,11 @@ def main():
         updated,counts,prev=apply_canon(rows)
         changed.update(updated)
         rep['canon']={'upgraded':sum(counts.values()),'by_type':dict(counts),'previous_status':dict(prev)}
+    if a.ai_picks:
+        picks=[json.loads(l) for f in a.ai_picks for l in open(f,encoding='utf-8') if l.strip()]
+        updated,counts=apply_ai_picks(rows,picks)
+        changed.update(updated)
+        rep['ai_picks']=dict(counts)
     for s in changed: rows[s].sort(key=lambda t:t[0])
     rep['extra']=dict(extra)
     src=sorted(set(idx['src_slugs'])|set(rows)); tsl=list(idx['slugs'])
