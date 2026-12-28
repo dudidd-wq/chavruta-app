@@ -42,6 +42,14 @@
       }
     ]
   },
+  "canon": {
+    "base": "https://dudidd-wq.github.io/chitas-reader/",
+    "route": "#/lib/{path}",
+    "id": "chitas:{path}[#locus]",
+    "index": "tools/refs/vendor/chitas_canon_index.json",
+    "types": ["tanakh", "shas", "yerushalmi", "mishna", "rambam"],
+    "note": "יעדים פנימיים למקורות הקנוניים (שלב 1): תנ״ך, בבלי, ירושלמי, משנה ורמב״ם בקורא חת״ת. אין קישורים חיצוניים."
+  },
   "refs": {
     "base": null,
     "note": "שכבת ההפניות עדיין בתוך chavruta-app (data/refs, data/refs-in)"

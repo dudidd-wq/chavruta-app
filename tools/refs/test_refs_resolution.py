@@ -329,6 +329,177 @@ class Round2TargetsTest(unittest.TestCase):
         self.assertEqual(backfill_round2(rows, self.targets), (set(), {}))
 
 
+class CanonTargetsTest(unittest.TestCase):
+    """Phase 1: canonical keys resolve to internal chitas-reader targets, exactly, with no external URL."""
+
+    @classmethod
+    def setUpClass(cls):
+        from canon_targets import CanonTargets
+        cls.C = CanonTargets()
+
+    def rid(self, key):
+        hit = self.C.resolve(key)
+        return hit.id if hit else None
+
+    def test_tanakh_torah_nach_tehillim(self):
+        self.assertEqual(self.rid('tanakh:Genesis:1:1'), 'chitas:torah/Genesis/1#1')
+        self.assertEqual(self.rid('tanakh:Deuteronomy:34:12'), 'chitas:torah/Deuteronomy/34#12')
+        self.assertEqual(self.rid('tanakh:I Samuel:2:3'), 'chitas:nach/I Samuel/2#3')
+        self.assertEqual(self.rid('tanakh:Song of Songs:1:2'), 'chitas:nach/Song of Songs/1#2')
+        self.assertEqual(self.rid('tanakh:Psalms:119:176'), 'chitas:tehillim/119#176')
+        self.assertEqual(self.rid('tanakh:Isaiah:40'), 'chitas:nach/Isaiah/40')
+
+    def test_tanakh_locus_must_exist(self):
+        for key in ('tanakh:Genesis:1:32', 'tanakh:Genesis:51:1', 'tanakh:Psalms:151:1', 'tanakh:Psalms:119:177',
+                    'tanakh:Judges:17:15', 'tanakh:Exodus:20:24', 'tanakh:Genesis:0:1', 'tanakh:Genesis:01:1',
+                    'tanakh:Genesis:1:1:1', 'tanakh:Genesis', 'tanakh:Genesis:', 'tanakh:Gen:1:1', 'tanakh:Genesis:1a:1'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_bavli_amud(self):
+        self.assertEqual(self.rid('shas:Yoma:76a'), 'chitas:bavli/Yoma/76a')
+        self.assertEqual(self.rid('shas:Bava Batra:2a'), 'chitas:bavli/Bava Batra/2a')
+        self.assertEqual(self.rid('shas:Berakhot:64a'), 'chitas:bavli/Berakhot/64a')
+        for key in ('shas:Berakhot:64b', 'shas:Berakhot:1a', 'shas:Yoma:76', 'shas:Yoma:76a:1', 'shas:Avot:2a', 'shas:Yoma'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_mishnah_chapter_and_mishnah(self):
+        self.assertEqual(self.rid('mishna:Avot:5:1'), 'chitas:mishnah/Avot/5#1')
+        self.assertEqual(self.rid('mishna:Avot:1'), 'chitas:mishnah/Avot/1')
+        self.assertEqual(self.rid("mishna:Ta'anit:1:1"), 'chitas:mishnah/Taanit/1#1')
+        self.assertEqual(self.rid('mishna:Avot:6:11'), 'chitas:mishnah/Avot/6#11')
+        for key in ('mishna:Avot:6:12', 'mishna:Avot:7', 'mishna:Rosh Hashanah:8:2', 'mishna:Avot:1:200', 'mishna:Nowhere:1:1'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_yerushalmi_halacha_to_page(self):
+        # page 7 is "1:1:36-2:8": halacha 1:2 begins there, not on page 8 where its "ref" starts
+        self.assertEqual(self.rid('yerushalmi:Berakhot:1:1'), 'chitas:yerushalmi/Berakhot/1#1:1')
+        self.assertEqual(self.rid('yerushalmi:Berakhot:1:2'), 'chitas:yerushalmi/Berakhot/7#1:2')
+        self.assertEqual(self.rid('yerushalmi:Berakhot:2'), 'chitas:yerushalmi/Berakhot/12#2')
+        self.assertEqual(self.rid('yerushalmi:Rosh Hashanah:1:3').split('#')[1], '1:3')
+
+    def test_yerushalmi_other_edition_not_guessed(self):
+        for key in ('yerushalmi:Shabbat:15:3',      # Vilna numbering; this edition's chapter 15 has 2 halachot
+                    'yerushalmi:Shekalim:6a', 'yerushalmi:Sanhedrin:10a',   # daf/amud of another printing
+                    'yerushalmi:Berakhot:12', 'yerushalmi:Zevachim:1:1', 'yerushalmi:Berakhot:1:0'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_rambam_names_abbreviations_and_bounds(self):
+        self.assertEqual(self.rid('rambam:תשובה:3:4'), 'chitas:rambam/Repentance/3#4')
+        self.assertEqual(self.rid('rambam:הלכות תשובה:3:4'), 'chitas:rambam/Repentance/3#4')
+        self.assertEqual(self.rid('rambam:מלכים:11'), 'chitas:rambam/Kings_and_Wars/11')
+        self.assertEqual(self.rid('rambam:יסוה"ת:1:1'), 'chitas:rambam/Foundations_of_the_Torah/1#1')
+        self.assertEqual(self.rid('rambam:יסוה״ת:1:1'), 'chitas:rambam/Foundations_of_the_Torah/1#1')
+        self.assertEqual(self.rid('rambam:דיעות:3'), 'chitas:rambam/Human_Dispositions/3')
+        self.assertEqual(self.rid('rambam:תפלה:1:1'), 'chitas:rambam/Prayer_and_the_Priestly_Blessing/1#1')
+        self.assertEqual(self.rid('rambam:גזלה ואבדה:1:1'), self.rid('rambam:גזילה ואבידה:1:1'))
+        self.assertEqual(self.rid('rambam:קידוה"ח:1:1'), 'chitas:rambam/Sanctification_of_the_New_Month/1#1')
+        self.assertEqual(self.rid('rambam:תשובה להרמב"ם:7:5'), 'chitas:rambam/Repentance/7#5')
+        self.assertEqual(self.rid('rambam:מעשר שני ונטע רבעי:1:1'),
+                         "chitas:rambam/Second_Tithes_and_Fourth_Year_s_Fruit/1#1")
+        self.assertIsNone(self.C.resolve('rambam:תשובה:3:15'))
+        self.assertIsNone(self.C.resolve('rambam:תשובה:11'))
+
+    def test_rambam_non_mishneh_torah_names_stay_unresolved(self):
+        for key in ('rambam:ת"ת לאדמוה"ז:1:1', 'rambam:ת"ת לאדה"ז:1', 'rambam:נדה לרמב"ן:1:1', 'rambam:נדה:1:1',
+                    'rambam:גיטין:1:1', 'rambam:יוהכ"פ:1:1', 'rambam:גירושיו:1:1', 'rambam:מ"ע:1'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_alias_table_is_unambiguous(self):
+        from canon_targets import RAMBAM_ALIASES, rambam_norm
+        self.assertEqual(self.C.collisions, {})
+        self.assertTrue(set(RAMBAM_ALIASES) <= set(self.C.ix['rambam']))
+        self.assertEqual(rambam_norm('הל\' תפילה'), rambam_norm('תפלה'))
+
+    def test_other_types_are_not_phase1(self):
+        for key in ('midrash:Bereshit Rabbah:1:4', 'tosefta:Sotah:4', 'sa:Orach Chaim:1', 'zohar:1:15a', '', None, 5, 'tanakh'):
+            self.assertIsNone(self.C.resolve(key), key)
+
+    def test_no_external_urls(self):
+        from canon_targets import canon_href
+        src = Path(HERE, 'canon_targets.py').read_text(encoding='utf-8').lower()
+        self.assertNotIn('sefaria.org', src)
+        self.assertNotIn('http', src)
+        for key in ('tanakh:Genesis:1:1', 'shas:Yoma:76a', 'mishna:Avot:5:1', 'yerushalmi:Peah:1:1', 'rambam:תשובה:3:4'):
+            hit = self.C.resolve(key)
+            self.assertTrue(hit.id.startswith('chitas:'), key)
+            self.assertNotIn('//', hit.id)
+        canon = json.loads(Path(APP, 'data', 'data-sources.json').read_text(encoding='utf-8'))['canon']
+        self.assertTrue(canon['base'].startswith('https://dudidd-wq.github.io/'))
+        self.assertEqual(canon_href('chitas:nach/I Samuel/2#3', canon['base'], canon['route']),
+                         'https://dudidd-wq.github.io/chitas-reader/#/lib/nach/I%20Samuel/2')
+        self.assertEqual(canon_href('chitas:rambam/Kings_and_Wars/11#4', canon['base'], canon['route']),
+                         'https://dudidd-wq.github.io/chitas-reader/#/lib/rambam/Kings_and_Wars/11')
+        self.assertIsNone(canon_href('https://www.sefaria.org/Genesis.1.1', canon['base']))
+        self.assertIsNone(canon_href('chitas:../x', canon['base']))
+
+    def test_apply_canon_on_packed_rows(self):
+        import targeted_refresh as TR
+        ok, can, amb = STATUS.index('ok'), STATUS.index('canonical'), STATUS.index('ambiguous')
+        row = lambda key, st, ts=None, tn=0, tu=-1: [1, -1, '', '', 0, 0, 0, key, 2, 3, st, ts, tn, tu, 'x', '']
+        rows = {'s': [('c000', row('tanakh:Genesis:1:1', can)), ('c000', row('tanakh:Genesis:1:40', can)),
+                      ('c000', row('rambam:תשובה:3:4', amb)), ('c000', row('rambam:ת"ת לאדה"ז:1', can)),
+                      ('c000', row('shas:Yoma:76a', ok, 'tanya', 3401310012, 5)),
+                      ('c001', row('midrash:Tanchuma:נשא:16', can))],
+                'u': [('c000', row('zohar:1:15a', can))]}
+        changed, by_type, prev = TR.apply_canon(rows)
+        self.assertEqual(changed, {'s'})
+        self.assertEqual(dict(by_type), {'tanakh': 1, 'rambam': 1})
+        self.assertEqual(dict(prev), {'canonical': 1, 'ambiguous': 1})
+        st = [r[10] for _, r in rows['s']]
+        self.assertEqual(st, [ok, can, ok, can, ok, can])
+        self.assertEqual(rows['s'][4][1][11:14], ['tanya', 3401310012, 5], 'reader node rows are untouched')
+        self.assertEqual(TR.apply_canon(rows)[0], set(), 'idempotent')
+        c, _ = TR.summarize(rows['s'])
+        self.assertEqual((c['refs'], c['to_canon'], c['to_node'], c['resolved'], c['st_ok']), (6, 2, 1, 3, 3))
+        SL = {'s': 0, 'tanya': 1}
+        obj = TR.chunk_obj('s', 'c000', [r for ch, r in rows['s'] if ch == 'c000'], SL)
+        self.assertEqual(obj['canon'], ['chitas:torah/Genesis/1#1', '', 'chitas:rambam/Repentance/3#4', '',
+                                        'chitas:bavli/Yoma/76a'])
+        self.assertEqual(len(obj['canon']), len(obj['keys']))
+        self.assertEqual(obj['rows'][4][11], 1)
+        self.assertNotIn('canon', TR.chunk_obj('s', 'c001', [rows['s'][5][1]], SL), 'no canon list without targets')
+        self.assertNotIn('http', json.dumps(obj))
+
+    def test_targets_delegates(self):
+        self.assertEqual(Targets.canon_target(Targets.__new__(Targets), 'shas:Yoma:76a').path, 'bavli/Yoma/76a')
+
+    def test_yerushalmi_page_index_builder(self):
+        from build_canon_index import yer_pages
+        refs = ['Jerusalem Talmud X 1:1:1-9', 'Jerusalem Talmud X 1:1:9-3:2', 'Jerusalem Talmud X 1:3:2-2:2:4',
+                'Jerusalem Talmud X 2:2:4-9']
+        with TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, 'gemara', 'yer', 'X'))
+            for i, ref in enumerate(refs, 1):
+                Path(tmp, 'gemara', 'yer', 'X', f'{i}.json').write_text(json.dumps({'ref': ref}), encoding='utf-8')
+            got = yer_pages(tmp, 'X', len(refs), set())
+        # 1:2 is inside page 2; chapter 2 halacha 1 is certain (page 3 ends in 2:2); 1:4+ is unknown
+        self.assertEqual(got, {'1:1': 1, '1:2': 2, '1:3': 2, '2:1': 3, '2:2': 3})
+
+    def test_dry_run_stats_on_a_small_layer(self):
+        import canon_stats
+        cols = ['src_nid', 'src_unit', 'note_id', 'note_label', 'start', 'end', 'type', 'key', 'conf', 'method',
+                'status', 't_slug', 't_nid', 't_unit', 'label', 'sefaria']
+        types = ['tanakh', 'shas', 'yerushalmi', 'mishna', 'tosefta', 'midrash', 'zohar', 'kabbalah', 'rambam', 'halacha']
+        keys = ['tanakh:Genesis:1:1', 'tanakh:Genesis:1:40', 'shas:Yoma:76a', 'rambam:תשובה:3:4', 'rambam:ת"ת לאדה"ז:1',
+                'midrash:Tanchuma:נשא:16', 'yerushalmi:Shekalim:6a']
+        row = lambda t, k: [1, -1, '', '', 0, 0, types.index(t), k, 2, 3, 1, -1, 0, -1, 'x', '']
+        rows = [row('tanakh', 0), row('tanakh', 0), row('tanakh', 1), row('shas', 2), row('rambam', 3), row('rambam', 4),
+                row('midrash', 5), row('yerushalmi', 6)]
+        with TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, 'data', 'refs', 's'))
+            idx = {'cols': cols, 'types': types, 'statuses': list(STATUS), 'src_slugs': ['s'], 'chunks': {'s': ['c000']}}
+            Path(tmp, 'data', 'refs', 'index.js').write_text(f'window.__D("refs/index",{json.dumps(idx)});\n', encoding='utf-8')
+            chunk = {'cols': cols, 'keys': keys, 'rows': rows}
+            Path(tmp, 'data', 'refs', 's', 'c000.js').write_text(f'window.__D("x",{json.dumps(chunk)});\n', encoding='utf-8')
+            rep = canon_stats.run(tmp, self.C)
+        self.assertEqual(rep['phase1_totals'], {'refs': 7, 'internal_before': 0, 'internal_after': 4, 'internal_after_pct': 57.14})
+        self.assertEqual(rep['by_type']['tanakh']['unresolved_reasons'], {'locus_not_in_chitas': 1})
+        self.assertEqual(rep['by_type']['rambam']['unresolved_reasons'], {'unknown_title': 1})
+        self.assertEqual(rep['by_type']['yerushalmi']['unresolved_reasons'], {'daf_amud_other_edition': 1})
+        self.assertEqual(rep['phase2_inventory']['midrash'], [['Tanchuma', 1]])
+        self.assertEqual(rep['phase1_unknown_titles']['rambam'], [['ת"ת לאדה"ז', 1]])
+
+
 if __name__ == '__main__':
     unittest.main()
 

@@ -115,7 +115,7 @@ function chunkFile(name) {
   return `data/${name}.js`;
 }
 /* ---- מפת הכתובות המרכזית (data/data-sources.json): שכבות כבדות במאגרים נפרדים ב־GitHub Pages ---- */
-const DS_FALLBACK = { nikud: "https://dudidd-wq.github.io/chavruta-nikud/", corr: "https://dudidd-wq.github.io/chavruta-corr/", text: "https://dudidd-wq.github.io/chavruta-text/" };
+const DS_FALLBACK = { nikud: "https://dudidd-wq.github.io/chavruta-nikud/", corr: "https://dudidd-wq.github.io/chavruta-corr/", text: "https://dudidd-wq.github.io/chavruta-text/", canon: { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" } };
 const DS = { promise: null, cfg: null, remoteText: new Map() };
 const dsSlash = u => String(u || "").replace(/\/?$/, "/");
 function dsLoad() {
@@ -8308,9 +8308,11 @@ async function ftLoadRefsLayer(t, pageNids, targetNid, docNid) {
     await Promise.all([...need].map(c => loadChunk("refs/" + t.slug + "/" + c).then(d => { for (const r of R.parseChunk(d, idx)) rows.push(r); }).catch(() => null)));
     rows.sort((a, b) => a.srcNid - b.srcNid);
     const mine = rows.filter(r => nids.has(r.srcNid));
-    res.out = R.outgoingItems(mine);
+    // יעדים קנוניים פנימיים (תנ״ך, בבלי, ירושלמי, משנה, רמב״ם) → ספריית קורא חת״ת לפי data/data-sources.json "canon"
+    const ds = await dsLoad().catch(() => null);
+    res.out = R.outgoingItems(mine, null, (ds && ds.canon) || DS_FALLBACK.canon);
     for (const it of res.out) {
-      if (it.target || it.url) continue;
+      if (it.target || it.url || it.href) continue;
       const w = (it.key || "").split(":")[0];
       if (FT_KAB_SLUG[w]) { const d = ftKabTarget({ work: w, ku: it.key }); if (d.packed) it.href = d.href; }
     }
@@ -8370,7 +8372,8 @@ function ftRefItem(it, hyp) {
   const label = it.label || sTitle || (it.target ? it.target.series : "") || ftRefHost(it.url) || "מקור";
   const noteTxt = it.note ? (it.note.includes(",") ? "הערות " : "הערה ") + it.note : "";
   const li = h("li", { class: "ft-src-item" });
-  if (href) li.append(h("a", { href }, label));
+  if (href && it.canon) li.append(h("a", { href, target: "_blank", rel: "noopener", "data-canon": it.canon }, label, h("span", { class: "ft-src-sr" }, " (בספריית קורא חת״ת, נפתח בלשונית חדשה)")));
+  else if (href) li.append(h("a", { href }, label));
   else if (it.url) {
     const host = ftRefHost(it.url);
     li.append(h("a", { href: it.url, target: "_blank", rel: "noopener noreferrer" }, label, h("span", { class: "ft-src-sr" }, " (אתר חיצוני" + (host ? " — " + host : "") + ", נפתח בלשונית חדשה)")), h("span", { class: "ft-src-ext", "aria-hidden": "true" }, " ↗"));
