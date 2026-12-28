@@ -3351,5 +3351,29 @@
     "why": "הודעה על קורס לימוד חדש (Lemaan Yilmedu) — שיעורים וקורסים אינם נכנסים למדור. הדף חסום (Cloudflare); נבדק לפי תיאור ה־RSS.",
     "source_url": "https://anash.org/new-course-learn-all-the-foundations-of-chassidus/",
     "checked_at": "2026-12-27T13:10:00+00:00"
+  },
+  "224ff338b1a422ca": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות ב־Anash.org על הוספת תרגומים לצרפתית, רוסית וספרדית להקלטות היומיות של The Daily Sicha; לא פרסום כתוב חדש. העמוד חסום ב־Cloudflare, סווג לפי תיאור ה־RSS (קטגוריה News).",
+    "source_url": "https://anash.org/the-rebbes-voice-now-understood-in-five-languages/",
+    "checked_at": "2026-12-28T13:15:00+00:00"
+  },
+  "fe403d7aa0027c97": {
+    "cls": "לא רלוונטי",
+    "why": "כתבה ב־Anash.org על שיחה מוקלטת עם משפיע על מסעו האישי עם לימוד חסידות; לא ביאור כתוב של מאמר, שיחה או מכתב מסוים. העמוד חסום ב־Cloudflare, סווג לפי תיאור ה־RSS (קטגוריה News).",
+    "source_url": "https://anash.org/what-do-you-do-when-chassidus-doesnt-seem-to-work/",
+    "checked_at": "2026-12-28T13:15:00+00:00"
+  },
+  "f4407b4f149b1b54": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות ב־Anash.org על השקת אתר HebrewBooks המחודש; כלי/מאגר וחדשות, לא פרסום כתוב של מקור או ביאור. העמוד חסום ב־Cloudflare, סווג לפי תיאור ה־RSS (קטגוריה News).",
+    "source_url": "https://anash.org/hebrewbooks-unveils-new-ai-powered-site-with-60000-seforim/",
+    "checked_at": "2026-12-28T13:15:00+00:00"
+  },
+  "7bb2afaafb42c7c6": {
+    "cls": "ביאור",
+    "why": "ביאור כתוב באנגלית (Dvar Malchus 770) לשיחת דבר מלכות ש״פ שמות תשנ״ב. העמוד נפתח דרך המחשב (האתר חוסם את השרת); פרסום שנתי חוזר של ביאור כתוב (הכתובת מסתיימת ב־3-), נכנס לפי הנוהג.",
+    "source_url": "https://dvarmalchus770.org/2026/12/27/shemos-5752-to-bring-to-the-days-of-moshiach-3/",
+    "checked_at": "2026-12-28T13:15:00+00:00"
   }
 }
