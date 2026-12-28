@@ -577,18 +577,18 @@
   "maamarei-admur-haemtzai-col": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.80, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.9816,
-    "order": 0.0949,
+    "complete": 0.9802,
+    "order": 0.0911,
     "samples": 20,
-    "word_err": 0.2,
+    "word_err": 0.1956,
     "words": 9006
    },
    "reasons": [
-    "word_err=0.200>0.05",
-    "order=0.095>0.08"
+    "word_err=0.196>0.05",
+    "order=0.091>0.08"
    ],
    "ref": "3064c661a8",
-   "v": "e1df20e318",
+   "v": "594b80b05d",
    "verdict": "would-be-scan",
    "worst": [
     "maamarei-admur-haemtzai-col__f0",
@@ -618,17 +618,17 @@
   "maamarei-admur-hazaken-col": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.81, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.9982,
-    "order": 0.0782,
+    "complete": 1.0,
+    "order": 0.0773,
     "samples": 20,
-    "word_err": 0.1788,
+    "word_err": 0.1785,
     "words": 8475
    },
    "reasons": [
-    "word_err=0.179>0.05"
+    "word_err=0.178>0.05"
    ],
    "ref": "6154a26b11",
-   "v": "1b2481a7d9",
+   "v": "0ce9da419c",
    "verdict": "would-be-scan",
    "worst": [
     "maamarei-admur-hazaken-col__1",
