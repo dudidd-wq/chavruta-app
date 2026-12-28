@@ -566,20 +566,20 @@
   },
   "maamarei-admur-haemtzai-col": {
    "metrics": {
-    "badfin": 0.0027,
+    "badfin": 0.0025,
     "badpages": 0.0025,
     "dup": 0.0,
     "junk": 0.018,
     "latin": 0.0149,
     "mojibake": 0.0,
-    "score": 0.1091,
+    "score": 0.1053,
     "shortlines": 0.5367,
-    "sub": 0.0074,
-    "unk": 0.0185
+    "sub": 0.0065,
+    "unk": 0.017
    },
    "reasons": [],
    "status": "pass",
-   "v": "e1df20e318"
+   "v": "594b80b05d"
   },
   "maamarei-admur-hazaken": {
    "metrics": {
@@ -600,20 +600,20 @@
   },
   "maamarei-admur-hazaken-col": {
    "metrics": {
-    "badfin": 0.0043,
+    "badfin": 0.004,
     "badpages": 0.005,
     "dup": 0.0,
     "junk": 0.0005,
     "latin": 0.0003,
     "mojibake": 0.0,
-    "score": 0.0552,
+    "score": 0.0505,
     "shortlines": 0.5346,
-    "sub": 0.0108,
-    "unk": 0.0209
+    "sub": 0.0096,
+    "unk": 0.0191
    },
    "reasons": [],
    "status": "pass",
-   "v": "1b2481a7d9"
+   "v": "0ce9da419c"
   },
   "maamarei-rashab": {
    "metrics": {
