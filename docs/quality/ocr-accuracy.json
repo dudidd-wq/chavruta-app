@@ -537,15 +537,15 @@
     "complete": 0.9852,
     "order": 0.092,
     "samples": 19,
-    "word_err": 0.1189,
+    "word_err": 0.1177,
     "words": 4338
    },
    "reasons": [
-    "word_err=0.119>0.05",
+    "word_err=0.118>0.05",
     "order=0.092>0.08"
    ],
    "ref": "27bdb486b1",
-   "v": "7c8bcfcc02",
+   "v": "799ad23d1e",
    "verdict": "would-be-scan",
    "worst": [
     "likutei-dibburim__f17",
@@ -639,17 +639,17 @@
   "maamarei-rashab": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.87, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.9882,
-    "order": 0.0138,
+    "complete": 0.9862,
+    "order": 0.0135,
     "samples": 20,
-    "word_err": 0.1122,
+    "word_err": 0.1028,
     "words": 8739
    },
    "reasons": [
-    "word_err=0.112>0.05"
+    "word_err=0.103>0.05"
    ],
    "ref": "acc4a3aadf",
-   "v": "60ba705f4d",
+   "v": "1204cfe647",
    "verdict": "would-be-scan",
    "worst": [
     "maamarei-rashab__f6",
@@ -814,19 +814,19 @@
   "or-torah-hb": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.84, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.6388,
-    "order": 0.3362,
+    "complete": 0.6184,
+    "order": 0.3233,
     "samples": 20,
-    "word_err": 0.4946,
+    "word_err": 0.5061,
     "words": 8038
    },
    "reasons": [
-    "word_err=0.495>0.05",
-    "order=0.336>0.08",
-    "complete=0.639<0.85"
+    "word_err=0.506>0.05",
+    "order=0.323>0.08",
+    "complete=0.618<0.85"
    ],
    "ref": "651d2358b8",
-   "v": "91cf33e5e7",
+   "v": "33a2ba52fb",
    "verdict": "would-be-scan",
    "worst": [
     "or-torah-hb__f12",
@@ -1006,17 +1006,17 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.79, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.963,
-    "order": 0.116,
+    "order": 0.1139,
     "samples": 20,
-    "word_err": 0.161,
+    "word_err": 0.1582,
     "words": 6676
    },
    "reasons": [
-    "word_err=0.161>0.05",
-    "order=0.116>0.08"
+    "word_err=0.158>0.05",
+    "order=0.114>0.08"
    ],
    "ref": "f98c82e51d",
-   "v": "17fe9f343c",
+   "v": "db97808595",
    "verdict": "would-be-scan",
    "worst": [
     "reshimot-col__f0",
@@ -1084,19 +1084,19 @@
   "sefer-haerchim": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.80, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.6574,
-    "order": 0.3634,
+    "complete": 0.671,
+    "order": 0.3711,
     "samples": 20,
-    "word_err": 0.3899,
+    "word_err": 0.3663,
     "words": 11951
    },
    "reasons": [
-    "word_err=0.390>0.05",
-    "order=0.363>0.08",
-    "complete=0.657<0.85"
+    "word_err=0.366>0.05",
+    "order=0.371>0.08",
+    "complete=0.671<0.85"
    ],
    "ref": "7d0a1b5693",
-   "v": "c23bf7b124",
+   "v": "5cb94d01de",
    "verdict": "would-be-scan",
    "worst": [
     "sefer-haerchim__f6",
@@ -1127,16 +1127,16 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.90, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9518,
-    "order": 0.0296,
+    "order": 0.0288,
     "samples": 19,
-    "word_err": 0.1321,
+    "word_err": 0.13,
     "words": 8105
    },
    "reasons": [
-    "word_err=0.132>0.05"
+    "word_err=0.130>0.05"
    ],
    "ref": "175ccf8d59",
-   "v": "69a102175b",
+   "v": "d93b28ff64",
    "verdict": "would-be-scan",
    "worst": [
     "sefer-hamaamarim-rayatz-col__f15",
@@ -1147,42 +1147,42 @@
   "sefer-hasichos-5747-5750": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.93, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.64,
-    "order": 0.2324,
+    "complete": 0.6361,
+    "order": 0.2337,
     "samples": 20,
-    "word_err": 0.4558,
+    "word_err": 0.4318,
     "words": 8333
    },
    "reasons": [
-    "word_err=0.456>0.05",
-    "order=0.232>0.08",
-    "complete=0.640<0.85"
+    "word_err=0.432>0.05",
+    "order=0.234>0.08",
+    "complete=0.636<0.85"
    ],
    "ref": "f7e825472b",
-   "v": "5e7909fd75",
+   "v": "efca362df6",
    "verdict": "would-be-scan",
    "worst": [
-    "sefer-hasichos-5747-5750__0",
     "sefer-hasichos-5747-5750__f10",
-    "sefer-hasichos-5747-5750__f5"
+    "sefer-hasichos-5747-5750__f5",
+    "sefer-hasichos-5747-5750__0"
    ]
   },
   "sefer-hasichos-5751-5752": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.89, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.6636,
-    "order": 0.196,
+    "complete": 0.6612,
+    "order": 0.198,
     "samples": 20,
-    "word_err": 0.4329,
+    "word_err": 0.4226,
     "words": 8618
    },
    "reasons": [
-    "word_err=0.433>0.05",
-    "order=0.196>0.08",
-    "complete=0.664<0.85"
+    "word_err=0.423>0.05",
+    "order=0.198>0.08",
+    "complete=0.661<0.85"
    ],
    "ref": "035cdd0894",
-   "v": "cf0cd5f4bc",
+   "v": "7e23ad625e",
    "verdict": "would-be-scan",
    "worst": [
     "sefer-hasichos-5751-5752__f3",
@@ -1477,16 +1477,16 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.59, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9963,
-    "order": 0.0244,
+    "order": 0.0239,
     "samples": 18,
-    "word_err": 0.1238,
+    "word_err": 0.119,
     "words": 8741
    },
    "reasons": [
-    "word_err=0.124>0.05"
+    "word_err=0.119>0.05"
    ],
    "ref": "fa416b378a",
-   "v": "31d0f06234",
+   "v": "030685c983",
    "verdict": "would-be-scan",
    "worst": [
     "sifrei-admur-haemtzai-col__f5",
@@ -1538,19 +1538,19 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.14, archaic: site wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9817,
-    "order": 0.0082,
+    "order": 0.0081,
     "samples": 19,
-    "word_err": 0.0073,
+    "word_err": 0.0096,
     "words": 6572
    },
    "reasons": [],
    "ref": "1273f843cd",
-   "v": "0fc39649c6",
+   "v": "68326d7766",
    "verdict": "text",
    "worst": [
     "tanya-mahadura-kama__1",
     "tanya-mahadura-kama__f18",
-    "tanya-mahadura-kama__f14"
+    "tanya-mahadura-kama__3"
    ]
   },
   "tomer-devorah": {
