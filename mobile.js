@@ -165,8 +165,7 @@
   }
   function adoptSources() {
     const det = document.querySelector("#view details.ft-sources");
-    if (!det) { restoreSources(); if (M.srcBtn) M.srcBtn.hidden = true; return; }
-    if (M.srcBtn) M.srcBtn.hidden = false;
+    if (!det) { if (M.details && !M.details.isConnected) restoreSources(); return; }
     if (det === M.details) return;
     restoreSources();
     M.details = det; M.slot = document.createComment("m-sources");
