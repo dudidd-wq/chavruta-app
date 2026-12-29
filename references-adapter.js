@@ -128,30 +128,46 @@
           srcNid: r[ci.src_nid], srcUnit: r[ci.src_unit], noteId: str(r[ci.note_id]), noteLabel: str(r[ci.note_label]),
           type: idx.types[r[ci.type]] || "other", key, conf: r[ci.conf], status: idx.statuses[r[ci.status]] || "unresolved",
           tSlug: ts >= 0 ? (idx.slugs[ts] || null) : null, tNid: r[ci.t_nid] > 0 ? r[ci.t_nid] : 0, label: str(r[ci.label]),
-          canon: typeof cid === "string" && cid.startsWith(CANON_PREFIX) ? cid : ""
+          canon: typeof cid === "string" && (cid.startsWith(CANON_PREFIX) || cid.startsWith(CANON2_PREFIX)) ? cid : ""
         });
       }
     } catch (_) { /* partial result */ }
     return out;
   }
 
-  // ---------- Phase 1 internal canonical targets (tools/refs/canon_targets.py) ----------
-  // A resolved canonical row (Tanakh, Bavli, Yerushalmi, Mishnah, Rambam) carries chitas:<lib path>[#locus] in the chunk's
-  // `canon` list. It opens the chitas-reader library inside the Chavruta ecosystem (data/data-sources.json "canon");
-  // the references layer never produces a link to an external site.
+  // ---------- Internal canonical targets (Phase 1 chitas-reader + Phase 2 chavruta-canon) ----------
+  // Phase 1 (Tanakh, Bavli, Yerushalmi, Mishnah, Rambam): chitas:<lib path>[#locus] -> chitas-reader library.
+  // Phase 2 (Midrash, Tosefta, Shulchan Aruch): canon:<slug>/<section>[#<seg>] -> in-app reader (#/canon/...).
+  // The references layer never produces a link to an external site.
   const CANON_PREFIX = "chitas:";
+  const CANON2_PREFIX = "canon:";
   const CANON_DEFAULT = { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" };
   const CANON_PATH = /^[a-z]+(?:\/[A-Za-z0-9_' ,]+){1,2}$/;
   const CANON_BASE = /^https:\/\/dudidd-wq\.github\.io\/[a-z0-9-]+\/$/;
-  /** chitas:<path>[#locus] → chitas-reader address, or null. cfg = data-sources.json "canon" ({base, route}); only Chavruta bases are accepted. */
+  const CANON2_SEG = /^[1-9]\d{0,3}$/;
+  const CANON2_PART = /^[A-Za-z0-9 '",;&()_-]+$/;
+  /** chitas:<path>[#locus] -> chitas-reader address, or canon:<slug>/<sec>[#<seg>] -> #/canon/... hash, else null. */
   function canonHref(id, cfg) {
     try {
-      if (typeof id !== "string" || !id.startsWith(CANON_PREFIX)) return null;
-      const path = id.slice(CANON_PREFIX.length).split("#", 1)[0];
-      if (!CANON_PATH.test(path) || /'{2}|\.\./.test(path)) return null;
-      const base = cfg && typeof cfg.base === "string" && CANON_BASE.test(cfg.base) ? cfg.base : CANON_DEFAULT.base;
-      const route = cfg && typeof cfg.route === "string" && /^#\/[a-z/]*\{path\}$/.test(cfg.route) ? cfg.route : CANON_DEFAULT.route;
-      return base + route.replace("{path}", encodeURIComponent(path).replace(/%2F/g, "/").replace(/%2C/g, ","));
+      if (typeof id !== "string") return null;
+      if (id.startsWith(CANON_PREFIX)) {
+        const path = id.slice(CANON_PREFIX.length).split("#", 1)[0];
+        if (!CANON_PATH.test(path) || /'{2}|\.\./.test(path)) return null;
+        const base = cfg && typeof cfg.base === "string" && CANON_BASE.test(cfg.base) ? cfg.base : CANON_DEFAULT.base;
+        const route = cfg && typeof cfg.route === "string" && /^#\/[a-z/]*\{path\}$/.test(cfg.route) ? cfg.route : CANON_DEFAULT.route;
+        return base + route.replace("{path}", encodeURIComponent(path).replace(/%2F/g, "/").replace(/%2C/g, ","));
+      }
+      if (id.startsWith(CANON2_PREFIX)) {
+        const raw = id.slice(CANON2_PREFIX.length), hi = raw.indexOf("#");
+        const path = hi >= 0 ? raw.slice(0, hi) : raw, seg = hi >= 0 ? raw.slice(hi + 1) : "";
+        if (seg && !CANON2_SEG.test(seg)) return null;
+        const parts = path.split("/");
+        if (parts.length < 2 || parts.length > 5 || !SLUG_RE.test(parts[0])) return null;
+        const secParts = parts.slice(1);
+        if (secParts.some(p => !p || /'{2}|\.\./.test(p) || !CANON2_PART.test(p))) return null;
+        return "#/canon/" + parts[0] + "/" + secParts.map(encodeURIComponent).join("/") + (seg ? "?seg=" + seg : "");
+      }
+      return null;
     } catch (_) { return null; }
   }
 
@@ -254,5 +270,5 @@
     return [...map.values()].map(it => { it.note = it.notes.join(", "); return it; });
   }
 
-  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonHref, CANON_PREFIX, TYPE_HE };
+  return { normalizeItem, mergeItems, rankItems, safeUrl, isScanUrl, textViewHref, itemKey, crc32, shardOf, chunkName, normalizeIndex, parseChunk, outgoingItems, incomingItems, backlinkKeys, shardPlan, canonHref, CANON_PREFIX, CANON2_PREFIX, TYPE_HE };
 });

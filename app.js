@@ -112,10 +112,11 @@ window.__D = (name, obj) => { D.chunks[name] = obj; D.loadedAt[name] = Date.now(
 function chunkFile(name) {
   if (name.startsWith("b:")) return `data/b-${name.slice(2)}.js`;
   if (name.startsWith("text/")) { const rb = dsRemoteTextBase(name.split("/")[1]); if (rb) return rb + "data/" + name + ".js"; }
+  if (name.startsWith("canon/")) return dsBase("canon2") + "data/" + name.slice(6) + ".js";
   return `data/${name}.js`;
 }
 /* ---- מפת הכתובות המרכזית (data/data-sources.json): שכבות כבדות במאגרים נפרדים ב־GitHub Pages ---- */
-const DS_FALLBACK = { nikud: "https://dudidd-wq.github.io/chavruta-nikud/", corr: "https://dudidd-wq.github.io/chavruta-corr/", text: "https://dudidd-wq.github.io/chavruta-text/", canon: { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" } };
+const DS_FALLBACK = { nikud: "https://dudidd-wq.github.io/chavruta-nikud/", corr: "https://dudidd-wq.github.io/chavruta-corr/", text: "https://dudidd-wq.github.io/chavruta-text/", canon: { base: "https://dudidd-wq.github.io/chitas-reader/", route: "#/lib/{path}" }, canon2: { base: "https://dudidd-wq.github.io/chavruta-canon/", route: "#/canon/{path}" } };
 const DS = { promise: null, cfg: null, remoteText: new Map() };
 const dsSlash = u => String(u || "").replace(/\/?$/, "/");
 function dsLoad() {
@@ -134,8 +135,9 @@ function dsLoad() {
 }
 function dsBase(kind) {
   const v = DS.cfg && DS.cfg[kind];
-  const b = typeof v === "string" ? v : v && v.base;
-  return dsSlash(b || DS_FALLBACK[kind]);
+  const fb = DS_FALLBACK[kind];
+  const b = (typeof v === "string" ? v : v && v.base) || (typeof fb === "string" ? fb : fb && fb.base);
+  return dsSlash(b);
 }
 /** בסיס כתובת לסדרת טקסט שיושבת במאגר chavruta-text, או null לסדרה מקומית */
 function dsRemoteTextBase(slug) { const r = slug && DS.remoteText.get(slug); return r ? r.base : null; }
@@ -145,7 +147,7 @@ function loadChunk(name) {
   if (D.loading[name]) return D.loading[name];
   const attempt = D.attempts[name] || 0; D.attempts[name] = attempt + 1;
   D.loading[name] = new Promise((res, rej) => {
-    if (/^text\/[^/]+\//.test(name) && !DS.cfg) { dsLoad().then(() => startChunkLoad(name, res, rej, attempt), () => startChunkLoad(name, res, rej, attempt)); return; }
+    if (/^(?:text|canon)\/[^/]+\//.test(name) && !DS.cfg) { dsLoad().then(() => startChunkLoad(name, res, rej, attempt), () => startChunkLoad(name, res, rej, attempt)); return; }
     startChunkLoad(name, res, rej, attempt);
   });
   return D.loading[name];
@@ -7381,6 +7383,133 @@ async function libraryEditions(main, q, ctx) {
   if (!ctx.keep) window.scrollTo(0, 0);
 }
 
+/* ---- קורא מקורות קנוניים (שלב 2 · chavruta-canon: מדרש, תוספתא ושולחן ערוך) ---- */
+const CANON2_CACHE = new Map();
+const CANON2_KIND_HE = { midrash: "מדרש", tosefta: "תוספתא", halacha: "שולחן ערוך" };
+async function canon2Json(rel) {
+  if (CANON2_CACHE.has(rel)) return CANON2_CACHE.get(rel);
+  await dsLoad().catch(() => null);
+  const url = dsBase("canon2") + rel;
+  const p = fetch(url).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  CANON2_CACHE.set(rel, p);
+  p.catch(() => CANON2_CACHE.delete(rel));
+  return p;
+}
+function canon2Gem(s) {
+  const n = Number(s);
+  return /^[1-9]\d{0,3}$/.test(String(s)) && typeof gem === "function" ? gem(n) : String(s);
+}
+function canon2SecLabel(work, path) {
+  const hp = work.he_parts || {};
+  if (path === "Petichta") return "פתיחתא";
+  const parts = path.split("/");
+  if (work.slug === "shir-hashirim-rabbah" && parts.length === 2) return "פרק " + canon2Gem(parts[0]) + " · פסוק " + canon2Gem(parts[1]);
+  if (parts.length === 1 && /^\d+$/.test(parts[0])) return (work.kind === "halacha" ? "סימן " : "פרק ") + canon2Gem(parts[0]);
+  const out = [];
+  for (let i = 0; i < parts.length; i++) {
+    const pfx = parts.slice(0, i + 1).join("/");
+    if (hp[pfx]) { out.push(hp[pfx]); continue; }
+    if (hp[parts[i]]) { out.push(hp[parts[i]]); continue; }
+    out.push(/^\d+$/.test(parts[i]) ? canon2Gem(parts[i]) : parts[i]);
+  }
+  return out.join(" · ");
+}
+function canon2Crumbs(work, secLabel) {
+  const parts = [h("a", { href: mkHash(["home"], {}, { nomode: true }) }, "חברותא"),
+    h("a", { href: mkHash(["read"]) }, "ספרייה"),
+    work ? h("a", { href: mkHash(["canon"]) }, "מקורות קנוניים") : "מקורות קנוניים"];
+  if (work) parts.push(secLabel ? h("a", { href: mkHash(["canon", work.slug]) }, work.heTitle || work.title) : (work.heTitle || work.title));
+  if (secLabel) parts.push(secLabel);
+  return h("nav", { class: "crumbs", "aria-label": "מיקום" }, ...parts.flatMap((x, k) => k ? [h("span", null, "›"), x] : [x]));
+}
+function canon2CreditEl(work) {
+  const bits = [work.credit || ((work.heTitle || work.title) + " (" + (work.license || "") + ")")];
+  return h("p", { class: "ft-credit" }, ...bits);
+}
+
+VIEWS.canon = async function (rest, q, ctx) {
+  const main = $("#view"); main.className = "main page ft"; main.textContent = "";
+  const wait = h("div", { class: "loading", role: "status" }, h("span", { class: "spin", "aria-hidden": "true" }), "טוען את המקור הקנוני…");
+  main.append(wait);
+  if (!rest[0]) {
+    let top;
+    try { top = await canon2Json("index.json"); } catch (e) { wait.remove(); return ftFail(main, "ספריית המקורות הקנוניים אינה זמינה כרגע", e); }
+    if (!ctx.alive()) return;
+    wait.remove();
+    document.title = "מקורות קנוניים · חברותא";
+    main.append(canon2Crumbs(null, null), h("h1", { class: "page-title" }, "מקורות קנוניים"),
+      h("p", { class: "lede" }, (top.works || []).length.toLocaleString("he") + " ספרים · מדרש, תוספתא ושולחן ערוך (מהדורות פתוחות)"));
+    for (const kind of ["midrash", "halacha", "tosefta"]) {
+      const list = (top.works || []).filter(w => w.kind === kind);
+      if (!list.length) continue;
+      main.append(h("section", { class: "ft-gen" },
+        h("header", { class: "ft-gen-h" }, h("h2", null, CANON2_KIND_HE[kind] || kind), h("p", null, list.length.toLocaleString("he") + " ספרים")),
+        h("ul", { class: "ft-list" }, ...list.map(w => h("li", null, h("a", { class: "ft-card", href: mkHash(["canon", w.slug]) },
+          h("b", null, w.heTitle || w.title), h("small", { class: "ft-pp" }, (w.sections || 0).toLocaleString("he") + " קטעים")))))));
+    }
+    window.scrollTo(0, 0);
+    return;
+  }
+  const slug = rest[0];
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) { wait.remove(); return ftFail(main, "מזהה ספר לא תקין"); }
+  let work;
+  try { work = await canon2Json("data/" + slug + "/index.json"); } catch (e) { wait.remove(); return ftFail(main, "הספר לא נמצא בספריית המקורות הקנוניים", e); }
+  if (!ctx.alive()) return;
+  const wTitle = work.heTitle || work.title || slug;
+  const secs = Array.isArray(work.sections) ? work.sections : [];
+  if (rest.length === 1) {
+    wait.remove();
+    document.title = wTitle + " · מקורות קנוניים · חברותא";
+    main.append(canon2Crumbs(work, null), h("h1", { class: "page-title" }, wTitle),
+      h("p", { class: "lede" }, (CANON2_KIND_HE[work.kind] || work.kind) + " · " + secs.length.toLocaleString("he") + " קטעים"),
+      h("ol", { class: "ft-toc-l" }, ...secs.map(([p]) => h("li", { class: "ft-leaf" },
+        h("a", { href: mkHash(["canon", slug, ...p.split("/")]) }, canon2SecLabel(work, p))))),
+      canon2CreditEl(work));
+    window.scrollTo(0, 0);
+    return;
+  }
+  let secPath = rest.slice(1).join("/");
+  let pos = secs.findIndex(x => x[0] === secPath);
+  if (pos < 0 && work.section_aliases && work.section_aliases[secPath]) {
+    secPath = work.section_aliases[secPath];
+    pos = secs.findIndex(x => x[0] === secPath);
+  }
+  if (pos < 0) { wait.remove(); return ftFail(main, "הקטע המבוקש לא נמצא בספר הזה"); }
+  const [, chunkIdx] = secs[pos];
+  const chunkName = "canon/" + slug + "/c" + String(chunkIdx).padStart(3, "0");
+  let chunk;
+  try { chunk = await loadChunk(chunkName); } catch (e) { wait.remove(); return ftFail(main, "לא ניתן לטעון את טקסט המקור", e); }
+  if (!ctx.alive()) return;
+  const found = (chunk && Array.isArray(chunk.s) ? chunk.s : []).find(x => x[0] === secPath);
+  const segs = found && Array.isArray(found[1]) ? found[1] : [];
+  const nonempty = segs.map((txt, idx) => [idx + 1, String(txt || "").trim()]).filter(([, t]) => t);
+  if (!nonempty.length) { wait.remove(); return ftFail(main, "הקטע ריק במהדורה הזו"); }
+  wait.remove();
+  const sLabel = canon2SecLabel(work, secPath);
+  document.title = sLabel + " · " + wTitle + " · חברותא";
+  const wantSeg = /^[1-9]\d{0,3}$/.test(q.get("seg") || "") ? Number(q.get("seg")) : 0;
+  const nav = () => h("nav", { class: "ft-docnav", "aria-label": "מעבר בין קטעים" },
+    pos > 0 ? h("a", { class: "btn", href: mkHash(["canon", slug, ...secs[pos - 1][0].split("/")]), rel: "prev" }, "→ ", trunc(canon2SecLabel(work, secs[pos - 1][0]), 36)) : h("span"),
+    h("a", { class: "btn ghost", href: mkHash(["canon", slug]) }, "תוכן"),
+    pos < secs.length - 1 ? h("a", { class: "btn", href: mkHash(["canon", slug, ...secs[pos + 1][0].split("/")]), rel: "next" }, trunc(canon2SecLabel(work, secs[pos + 1][0]), 36), " ←") : h("span"));
+  const tools = h("div", { class: "ft-tools" },
+    h("button", { type: "button", class: "btn sm", onclick: () => typeof openReadingPreferences === "function" && openReadingPreferences() }, icon("n-type"), "התאמת הקריאה"),
+    h("button", { type: "button", class: "btn sm", onclick: async () => { await copyText(absUrl(mkHash(["canon", slug, ...secPath.split("/")], wantSeg ? { seg: String(wantSeg) } : {}, { nomode: true }))); toast("הקישור הועתק"); } }, "העתקת קישור"));
+  const body = h("article", { class: "ft-body", lang: "he", dir: "rtl" });
+  let hitEl = null;
+  for (const [n, txt] of nonempty) {
+    const isHit = wantSeg === n;
+    const secEl = h("section", { class: "ft-page" + (isHit ? " ft-target" : ""), id: "ft-c-" + n, "data-seg": String(n) },
+      h("a", { class: "ft-pgmark", href: mkHash(["canon", slug, ...secPath.split("/")], { seg: String(n) }) }, canon2Gem(n)),
+      h("div", { class: "ft-text" }, h("p", null, txt)));
+    if (isHit) hitEl = secEl;
+    body.append(secEl);
+  }
+  const stage = h("div", { class: "ft-stage is-text" }, body);
+  main.append(canon2Crumbs(work, sLabel), h("header", { class: "ft-head" }, h("h1", { class: "page-title" }, wTitle + " · " + sLabel), h("p", { class: "lede" }, (CANON2_KIND_HE[work.kind] || work.kind) + " · " + nonempty.length.toLocaleString("he") + " קטעים"), tools), nav(), stage, nav(), canon2CreditEl(work));
+  if (hitEl) ftRevealPage(hitEl); else window.scrollTo(0, 0);
+};
+
 VIEWS.read = async function (rest, q, ctx) {
   const main = $("#view"); main.className = "main page ft"; main.textContent = "";
   await ftReady(); if (!ctx.alive()) return;
@@ -8372,7 +8501,8 @@ function ftRefItem(it, hyp) {
   const label = it.label || sTitle || (it.target ? it.target.series : "") || ftRefHost(it.url) || "מקור";
   const noteTxt = it.note ? (it.note.includes(",") ? "הערות " : "הערה ") + it.note : "";
   const li = h("li", { class: "ft-src-item" });
-  if (href && it.canon) li.append(h("a", { href, target: "_blank", rel: "noopener", "data-canon": it.canon }, label, h("span", { class: "ft-src-sr" }, " (בספריית קורא חת״ת, נפתח בלשונית חדשה)")));
+  if (href && it.canon && href.startsWith("#/")) li.append(h("a", { href, "data-canon": it.canon }, label, h("span", { class: "ft-src-sr" }, " (בספריית המקורות הקנוניים)")));
+  else if (href && it.canon) li.append(h("a", { href, target: "_blank", rel: "noopener", "data-canon": it.canon }, label, h("span", { class: "ft-src-sr" }, " (בספריית קורא חת״ת, נפתח בלשונית חדשה)")));
   else if (href) li.append(h("a", { href }, label));
   else if (it.url) {
     const host = ftRefHost(it.url);
