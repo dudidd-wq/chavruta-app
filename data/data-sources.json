@@ -50,6 +50,14 @@
     "types": ["tanakh", "shas", "yerushalmi", "mishna", "rambam"],
     "note": "יעדים פנימיים למקורות הקנוניים (שלב 1): תנ״ך, בבלי, ירושלמי, משנה ורמב״ם בקורא חת״ת. אין קישורים חיצוניים."
   },
+  "canon2": {
+    "base": "https://dudidd-wq.github.io/chavruta-canon/",
+    "route": "#/canon/{path}",
+    "id": "canon:{slug}/{section}[#seg]",
+    "index": "tools/refs/vendor/chavruta_canon_index.json",
+    "types": ["midrash", "tosefta", "halacha"],
+    "note": "יעדים פנימיים למקורות הקנוניים (שלב 2): מדרש, תוספתא ושולחן ערוך במאגר chavruta-canon (נפתחים בקורא חברותא). אין קישורים חיצוניים."
+  },
   "refs": {
     "base": null,
     "note": "שכבת ההפניות עדיין בתוך chavruta-app (data/refs, data/refs-in)"

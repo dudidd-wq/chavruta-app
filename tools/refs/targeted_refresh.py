@@ -79,34 +79,40 @@ def from_pkl(app,slug,old):
     out.sort(key=lambda t:(t[0],))  # stable: chunk order, extraction order inside
     return out,st,c
 
-# ---------- Phase 1 internal canonical targets (canon_targets.py) ----------
-# A row whose key is a Phase 1 canonical key (tanakh/shas/mishna/yerushalmi/rambam) that resolves exactly in
-# the vendored chitas-reader index has an internal target chitas:<lib path>[#locus]. Such a row has status ok and
-# no reader node (t_slug/t_nid/t_unit empty); its target id sits in the chunk's `canon` list, aligned with `keys`.
+# ---------- Internal canonical targets (Phase 1 chitas-reader + Phase 2 chavruta-canon) ----------
+# A row whose key resolves in canon_targets.py (Phase 1: tanakh/shas/mishna/yerushalmi/rambam -> chitas:...;
+# Phase 2: midrash/tosefta/sa -> canon:...) has status ok and no reader node (t_slug/t_nid/t_unit empty);
+# its target id sits in the chunk's `canon` list, aligned with `keys`.
 _CANON={'C':None,'cache':{}}
+def _canon_resolver():
+    if _CANON['C'] is None:
+        from canon_targets import CanonTargets
+        _CANON['C']=CanonTargets()
+    return _CANON['C']
 def canon_id(key):
-    """canonical key -> chitas:<path>[#locus] or '' (cached)."""
+    """canonical key -> chitas:<path>[#locus] | canon:<slug>/<sec>[#seg] | '' (cached)."""
     cache=_CANON['cache']
     if key not in cache:
-        if _CANON['C'] is None:
-            from canon_targets import CanonTargets
-            _CANON['C']=CanonTargets()
-        hit=_CANON['C'].resolve(key)
+        hit=_canon_resolver().resolve(key)
         cache[key]=hit.id if hit else ''
     return cache[key]
 def has_reader_target(r): return bool(r[11]) or bool(r[12]) or r[13]!=-1
 def is_canon(r): return r[10]==STATUS.index('ok') and not has_reader_target(r) and bool(canon_id(r[7]))
 
 def apply_canon(rows):
-    """Mark every row whose key resolves to an internal chitas target (and has no reader node) as ok.
-    Returns (changed corpora, Counter of upgraded rows by key type, Counter of previous statuses)."""
+    """Mark every eligible row whose key resolves to an internal canonical target (and has no reader node) as ok.
+    Never overwrites already resolved rows. Returns (changed corpora, Counter by type, Counter of previous statuses)."""
+    C=_canon_resolver()
     changed=set(); by_type=collections.Counter(); prev=collections.Counter()
     for source,records in rows.items():
         for _,r in records:
             if r[10]==STATUS.index('ok') or has_reader_target(r) or not canon_id(r[7]):
                 continue
+            if not C.row_eligible(r[7], METHODS[r[9]], r[14], r[15]):
+                continue
             prev[STATUS[r[10]]]+=1
-            r[10]=STATUS.index('ok'); changed.add(source); by_type[r[7].split(':',1)[0]]+=1
+            p=r[7].split(':',1)[0]
+            r[10]=STATUS.index('ok'); changed.add(source); by_type['halacha' if p=='sa' else p]+=1
     return changed,by_type,prev
 
 def count_row(b,r):
@@ -320,8 +326,10 @@ def main():
     idx.update(chunks={s:chunks[s] for s in src if s in chunks},slugs=tsl,src_slugs=src,methods=METHODS,totals=T,generated=summ['generated'])
     idx['method_notes']={'sefaria':'paragraph-level source link from Sefaria `links` (Sefaria-hosted texts); start=end=0, label = Hebrew Sefaria ref, `sefaria` = target ref path'}
     if tot['to_canon']:
-        idx['canon']={'id':'chitas:{path}[#locus]','field':'chunk `canon` list, aligned with `keys`; used for rows with status ok and no reader node',
-                      'types':['tanakh','shas','yerushalmi','mishna','rambam'],'source':'data/data-sources.json "canon"'}
+        idx['canon']={'id':'chitas:{path}[#locus] | canon:{slug}/{section}[#seg]',
+                      'field':'chunk `canon` list, aligned with `keys`; used for rows with status ok and no reader node',
+                      'types':['tanakh','shas','yerushalmi','mishna','rambam','midrash','tosefta','halacha'],
+                      'source':'data/data-sources.json "canon" & "canon2"'}
     W(f'{app}/data/refs/index.js','refs/index',idx)
     json.dump(summ,open(f'{app}/data/references.summary.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
     rep.update(before=before,after=T,backlink_keys=len(back),shards_changed=diff_shards)

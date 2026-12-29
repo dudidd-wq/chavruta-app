@@ -488,9 +488,67 @@ class CanonTargetsTest(unittest.TestCase):
         self.assertTrue(set(RAMBAM_ALIASES) <= set(self.C.ix['rambam']))
         self.assertEqual(rambam_norm('הל\' תפילה'), rambam_norm('תפלה'))
 
-    def test_other_types_are_not_phase1(self):
-        for key in ('midrash:Bereshit Rabbah:1:4', 'tosefta:Sotah:4', 'sa:Orach Chaim:1', 'zohar:1:15a', '', None, 5, 'tanakh'):
+    def test_other_types_not_in_canon(self):
+        for key in ('midrash:Kohelet Rabbah:1:4', 'midrash:Yalkut Shimoni on Torah:41:2', 'sa-admur:Orach Chaim:1:1',
+                    'zohar:1:15a', '', None, 5, 'tanakh'):
             self.assertIsNone(self.C.resolve(key), key)
+
+    def test_phase2_midrash_tosefta_halacha(self):
+        self.assertEqual(self.rid('midrash:Bereshit Rabbah:1:4'), 'canon:bereshit-rabbah/1#4')
+        self.assertEqual(self.rid('midrash:Shemot Rabbah:12:3'), 'canon:shemot-rabbah/12#3')
+        self.assertEqual(self.rid('midrash:Vayikra Rabbah:13:3'), 'canon:vayikra-rabbah/13#3')
+        self.assertEqual(self.rid('midrash:Devarim Rabbah:7:8'), 'canon:devarim-rabbah/7#8')
+        self.assertEqual(self.rid('midrash:Shir HaShirim Rabbah:1:4'), 'canon:shir-hashirim-rabbah/1/4')
+        self.assertEqual(self.rid('midrash:Shir HaShirim Rabbah:1'), 'canon:shir-hashirim-rabbah/1/1')
+        self.assertEqual(self.rid('midrash:Eichah Rabbah:1:51'), 'canon:eichah-rabbah/1#51')
+        self.assertEqual(self.rid('midrash:Eikhah Rabbah:1:33'), 'canon:eichah-rabbah/1#33')
+        self.assertEqual(self.rid('midrash:Ruth Rabbah:2:3'), 'canon:ruth-rabbah/2#3')
+        self.assertEqual(self.rid('midrash:Esther Rabbah:6:2'), 'canon:esther-rabbah/6#2')
+        self.assertEqual(self.rid('midrash:Tanchuma:נשא:16'), 'canon:midrash-tanchuma/Nasso/16')
+        self.assertEqual(self.rid('midrash:Tanchuma:בחוקותי:3'), 'canon:midrash-tanchuma/Bechukotai/3')
+        self.assertEqual(self.rid('midrash:Midrash Tanchuma, Beshalach:20:2'), 'canon:midrash-tanchuma/Beshalach/20#2')
+        self.assertEqual(self.rid('midrash:Pirkei DeRabbi Eliezer:3'), 'canon:pirkei-derabbi-eliezer/3')
+        self.assertEqual(self.rid('midrash:Midrash Tehillim:1:9'), 'canon:midrash-tehillim/1#9')
+        self.assertEqual(self.rid('midrash:Midrash Aggadah, Genesis:3:12'), 'canon:midrash-aggadah/Genesis/3/12')
+        self.assertEqual(self.rid('midrash:Midrash Tannaim on Deuteronomy:16:19'), 'canon:midrash-tannaim/16/19')
+        self.assertEqual(self.rid('midrash:Otzar Midrashim, Sefer HaBahir ("The Book of Brightness"):5'),
+                         'canon:otzar-midrashim/Sefer HaBahir ("The Book of Brightness")#5')
+        self.assertEqual(self.rid('tosefta:Sotah:4'), 'canon:tosefta-sotah/4')
+        self.assertEqual(self.rid('tosefta:Berakhot:1:1'), 'canon:tosefta-berakhot/1#1')
+        self.assertEqual(self.rid("tosefta:Ta'anit:1:1"), 'canon:tosefta-taanit/1#1')
+        self.assertEqual(self.rid('tosefta:Oktzin:1:4'), 'canon:tosefta-oktzin/1#4')
+        self.assertEqual(self.rid('sa:Orach Chaim:1:1'), 'canon:sa-orach-chaim/1#1')
+        self.assertEqual(self.rid('sa:Yoreh Deah:169'), 'canon:sa-yoreh-deah/168')
+        self.assertEqual(self.rid('sa:Choshen Mishpat:25:2'), 'canon:sa-choshen-mishpat/25#2')
+        self.assertEqual(self.rid('sa:Even HaEzer:2:7'), 'canon:sa-even-haezer/2#7')
+
+    def test_phase2_empty_sections_oob_and_ambiguous_stay_unresolved(self):
+        # Empty Wikisource chapters/slots, out-of-bounds chapters/seifim, contextual Tanchuma, combined siman seif
+        for key in (
+            'midrash:Bamidbar Rabbah:13:2',      # empty Wikisource slot inside chapter 13
+            'midrash:Bereshit Rabbah:62',        # chapter 62 empty on Wikisource
+            'midrash:Devarim Rabbah:13:6',       # Devarim Rabbah has only 11 chapters
+            'midrash:Esther Rabbah:9',           # chapter 9 empty on Wikisource
+            'midrash:Shir HaShirim Rabbah:1:65', # Sefaria 2-level continuous para, not ch:verse
+            'midrash:Tanchuma:פרשתנו:5',         # contextual parsha
+            'midrash:Tanchuma:שם:3',             # contextual
+            'midrash:Tanchuma:באבער יתרו:9',     # Tanchuma Buber edition
+            'sa:Orach Chaim:156:3',              # Mechaber siman 156 has only 1 seif
+            'sa:Yoreh Deah:1:100',               # misparsed ס"ק
+            'sa:Yoreh Deah:169:2',               # combined 168-169 alias applies only without seif
+            'sa:Even HaEzer:263',                # out of bounds
+            'tosefta:Negaim:99:1',
+        ):
+            self.assertIsNone(self.C.resolve(key), key)
+        # Row-level edition/ambiguity guards
+        self.assertFalse(self.C.row_eligible('midrash:Tanchuma:יתרו:9', 'regex', 'תנחומא (באבער) יתרו ט', ''))
+        self.assertTrue(self.C.row_eligible('midrash:Tanchuma:יתרו:9', 'regex', 'תנחומא יתרו ט', ''))
+        self.assertFalse(self.C.row_eligible('midrash:Tanna DeVei Eliyahu:19', 'regex', 'תנא דבי אליהו זוטא פי"ט', ''))
+        self.assertFalse(self.C.row_eligible('midrash:Tanna DeVei Eliyahu:19', 'regex', 'תדב"א פי"ט', ''))
+        self.assertTrue(self.C.row_eligible('midrash:Tanna DeVei Eliyahu:19', 'regex', 'תנא דבי אליהו רבה פי"ט', ''))
+        self.assertTrue(self.C.row_eligible('midrash:Tanna DeVei Eliyahu:27', 'regex', 'תדב"א פכ"ז', ''))
+        self.assertFalse(self.C.row_eligible('midrash:Shir HaShirim Rabbah:5:2', 'sefaria', 'שיר השירים רבה ה׳:ב׳', 'Shir_HaShirim_Rabbah.5.2'))
+        self.assertTrue(self.C.row_eligible('midrash:Shir HaShirim Rabbah:2:8', 'sefaria', 'שיר השירים רבה ב׳:ח׳:ב׳', 'Shir_HaShirim_Rabbah.2.8.2'))
 
     def test_no_external_urls(self):
         from canon_targets import canon_href
@@ -509,33 +567,42 @@ class CanonTargetsTest(unittest.TestCase):
                          'https://dudidd-wq.github.io/chitas-reader/#/lib/rambam/Kings_and_Wars/11')
         self.assertIsNone(canon_href('https://www.sefaria.org/Genesis.1.1', canon['base']))
         self.assertIsNone(canon_href('chitas:../x', canon['base']))
+        self.assertEqual(canon_href('canon:bereshit-rabbah/1#4', canon['base']), '#/canon/bereshit-rabbah/1?seg=4')
+        self.assertEqual(canon_href('canon:midrash-tanchuma/Ki Tisa/12', canon['base']), '#/canon/midrash-tanchuma/Ki%20Tisa/12')
+        self.assertIsNone(canon_href('canon:../x/1', canon['base']))
+        self.assertIsNone(canon_href('canon:bereshit-rabbah/1#0', canon['base']))
 
     def test_apply_canon_on_packed_rows(self):
         import targeted_refresh as TR
         ok, can, amb = STATUS.index('ok'), STATUS.index('canonical'), STATUS.index('ambiguous')
-        row = lambda key, st, ts=None, tn=0, tu=-1: [1, -1, '', '', 0, 0, 0, key, 2, 3, st, ts, tn, tu, 'x', '']
+        row = lambda key, st, ts=None, tn=0, tu=-1, lbl='x', m=3, sef='': [1, -1, '', '', 0, 0, 0, key, 2, m, st, ts, tn, tu, lbl, sef]
         rows = {'s': [('c000', row('tanakh:Genesis:1:1', can)), ('c000', row('tanakh:Genesis:1:40', can)),
                       ('c000', row('rambam:תשובה:3:4', amb)), ('c000', row('rambam:ת"ת לאדה"ז:1', can)),
                       ('c000', row('shas:Yoma:76a', ok, 'tanya', 3401310012, 5)),
-                      ('c001', row('midrash:Tanchuma:נשא:16', can))],
+                      ('c000', row('midrash:Tanchuma:נשא:16', can, lbl='תנחומא נשא טז')),
+                      ('c000', row('midrash:Tanchuma:נשא:16', can, lbl='תנחומא (באבער) נשא טז')),
+                      ('c000', row('midrash:Bamidbar Rabbah:13:2', can)),
+                      ('c000', row('sa:Orach Chaim:1:1', can)),
+                      ('c001', row('midrash:Kohelet Rabbah:1:4', can))],
                 'u': [('c000', row('zohar:1:15a', can))]}
         changed, by_type, prev = TR.apply_canon(rows)
         self.assertEqual(changed, {'s'})
-        self.assertEqual(dict(by_type), {'tanakh': 1, 'rambam': 1})
-        self.assertEqual(dict(prev), {'canonical': 1, 'ambiguous': 1})
+        self.assertEqual(dict(by_type), {'tanakh': 1, 'rambam': 1, 'midrash': 1, 'halacha': 1})
+        self.assertEqual(dict(prev), {'canonical': 3, 'ambiguous': 1})
         st = [r[10] for _, r in rows['s']]
-        self.assertEqual(st, [ok, can, ok, can, ok, can])
+        self.assertEqual(st, [ok, can, ok, can, ok, ok, can, can, ok, can])
         self.assertEqual(rows['s'][4][1][11:14], ['tanya', 3401310012, 5], 'reader node rows are untouched')
         self.assertEqual(TR.apply_canon(rows)[0], set(), 'idempotent')
         c, _ = TR.summarize(rows['s'])
-        self.assertEqual((c['refs'], c['to_canon'], c['to_node'], c['resolved'], c['st_ok']), (6, 2, 1, 3, 3))
+        self.assertEqual((c['refs'], c['to_canon'], c['to_node'], c['resolved'], c['st_ok']), (10, 4, 1, 5, 5))
         SL = {'s': 0, 'tanya': 1}
         obj = TR.chunk_obj('s', 'c000', [r for ch, r in rows['s'] if ch == 'c000'], SL)
         self.assertEqual(obj['canon'], ['chitas:torah/Genesis/1#1', '', 'chitas:rambam/Repentance/3#4', '',
-                                        'chitas:bavli/Yoma/76a'])
+                                        'chitas:bavli/Yoma/76a', 'canon:midrash-tanchuma/Nasso/16', '',
+                                        'canon:sa-orach-chaim/1#1'])
         self.assertEqual(len(obj['canon']), len(obj['keys']))
         self.assertEqual(obj['rows'][4][11], 1)
-        self.assertNotIn('canon', TR.chunk_obj('s', 'c001', [rows['s'][5][1]], SL), 'no canon list without targets')
+        self.assertNotIn('canon', TR.chunk_obj('s', 'c001', [rows['s'][9][1]], SL), 'no canon list without targets')
         self.assertNotIn('http', json.dumps(obj))
 
     def test_targets_delegates(self):

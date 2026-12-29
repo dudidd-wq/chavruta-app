@@ -117,6 +117,39 @@ assert.ok(merged2.slice(3).every(it => !it.href && !it.target && !it.url));
 eq(merged2.find(it => it.canon === "chitas:tehillim/119#92").note, "3, 6", "same chitas target merges notes");
 eq(R.parseChunk({ ...rawChunk2, canon: "x" }, idx)[0].canon, "", "malformed canon list ignored");
 
+// ---- Phase 2 internal canonical targets: canon:<slug>/<section>[#<seg>] -> in-app reader (#/canon/...) ----
+eq(R.canonHref("canon:bereshit-rabbah/1#4", CANON), "#/canon/bereshit-rabbah/1?seg=4");
+eq(R.canonHref("canon:shir-hashirim-rabbah/1/4", CANON), "#/canon/shir-hashirim-rabbah/1/4");
+eq(R.canonHref("canon:midrash-tanchuma/Ki Tisa/12", CANON), "#/canon/midrash-tanchuma/Ki%20Tisa/12");
+eq(R.canonHref('canon:otzar-midrashim/Sefer HaBahir ("The Book of Brightness")#5', CANON),
+  "#/canon/otzar-midrashim/Sefer%20HaBahir%20(%22The%20Book%20of%20Brightness%22)?seg=5");
+eq(R.canonHref("canon:sa-orach-chaim/1#1"), "#/canon/sa-orach-chaim/1?seg=1");
+for (const bad of ["canon:../x/1", "canon:bad_slug/1", "canon:bereshit-rabbah", "canon:bereshit-rabbah/1#0",
+  "canon:bereshit-rabbah/1#<script>", "canon:bereshit-rabbah/a/b/c/d/e"])
+  eq(R.canonHref(bad, CANON), null, "reject phase2 " + bad);
+
+const rawChunkP2 = {
+  schema: 1, slug: "tanya", chunk: "c000", cols: COLS2,
+  keys: ["midrash:Bereshit Rabbah:1:4", "midrash:Tanchuma:נשא:16", "node:etz-chaim:9501500002", "tanakh:Psalms:119:92", "midrash:Kohelet Rabbah:1:4"],
+  canon: ["canon:bereshit-rabbah/1#4", "canon:midrash-tanchuma/Nasso/16", "", "chitas:tehillim/119#92", ""],
+  rows: [
+    [3401310010, 2758, "e1", "1", 1, 5, 5, 0, 3, 3, 0, -1, 0, -1, "ב\"ר פ\"א, ד", ""],
+    [3401310010, 2758, "e2", "2", 6, 10, 5, 1, 2, 3, 1, -1, 0, -1, "תנחומא (באבער) נשא טז", ""], // canonical (skipped Buber) -> unlinked
+    [3401310010, 2758, "", "", 11, 15, 7, 2, 3, 2, 0, 0, 9501500002, -1, "בע\"ח", ""],
+    [3401310010, 2758, "e3", "3", 16, 20, 0, 3, 3, 3, 0, -1, 0, -1, "תהלים קיט, צב", ""],
+    [3401310010, 2758, "e4", "4", 21, 25, 5, 4, 2, 3, 1, -1, 0, -1, "קה\"ר פ\"א, ד", ""]
+  ]
+};
+const outP2 = R.outgoingItems(R.parseChunk(rawChunkP2, idx), null, CANON);
+for (const it of outP2) eq(it.url, null, "phase2 no external url: " + it.key);
+eq(outP2[0].href, "#/canon/bereshit-rabbah/1?seg=4"); eq(outP2[0].canon, "canon:bereshit-rabbah/1#4");
+eq(outP2[1].href, undefined, "skipped Buber row stays plain text even when key has canon entry");
+eq(outP2[4].href, undefined, "missing work stays plain text");
+const rankedP2 = R.rankItems(R.mergeItems(outP2));
+eq(rankedP2.slice(0, 3).map(it => it.target ? "t" : it.canon), ["t", "canon:bereshit-rabbah/1#4", "chitas:tehillim/119#92"],
+  "in-app reader links stay ranked before Phase 2 and Phase 1 canon links");
+eq(R.textViewHref("#/canon/bereshit-rabbah/1?seg=4"), "#/canon/bereshit-rabbah/1?seg=4", "textViewHref leaves #/canon/ untouched");
+
 // ---- incoming (refs-in) ----
 const entries = [[2, 3401310008, 2756, "1269", 3, 10], [1, 4001381309, -1, "", 2, 11], [2, 3401310008, 2756, "7", 1, 10], [9, 1, 1, "", 3, 0], "junk", [0, 0, 0, "", 3, 0]];
 const ins = R.incomingItems(entries, idx, s => ({ tanya: "תניא", "likkutei-torah": "לקוטי תורה" })[s] || "");

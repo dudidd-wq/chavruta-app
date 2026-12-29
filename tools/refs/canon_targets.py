@@ -22,13 +22,35 @@ from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 INDEX = os.path.join(HERE, 'vendor', 'chitas_canon_index.json')
+PHASE2_INDEX = os.path.join(HERE, 'vendor', 'chavruta_canon_index.json')
 PREFIX = 'chitas:'
+PHASE2_PREFIX = 'canon:'
 PHASE1_TYPES = ('tanakh', 'shas', 'yerushalmi', 'mishna', 'rambam')
+PHASE2_TYPES = ('midrash', 'tosefta', 'halacha')
 
 CanonTarget = namedtuple('CanonTarget', 'id path locus work')
 
 # Mishnah tractate spellings that differ from the chitas index.
 MISHNAH_ALIASES = {"Ta'anit": 'Taanit', 'Pirkei Avot': 'Avot'}
+
+# Tosefta tractate spelling variants in the refs layer.
+TOSEFTA_ALIASES = {"Ta'anit": 'Taanit', 'Oktsin': 'Oktzin'}
+
+# Standard unambiguous Hebrew parsha spellings for midrash:Tanchuma:<parsha>:<siman> beyond he_parts.
+# Contextual tokens (פרשתנו, שם, כאן) and Tanchuma Buber (באבער/בובער) are deliberately absent.
+TANCHUMA_HE_ALIASES = {
+    'בחוקותי': 'Bechukotai', 'בחקותי': 'Bechukotai', 'בחקתי': 'Bechukotai',
+    'חוקת': 'Chukat', 'פינחס': 'Pinchas', 'קורח': 'Korach',
+    'בהעלתך': "Beha'alotcha", 'בהעלותך': "Beha'alotcha",
+    'תשא': 'Ki Tisa', 'תצא': 'Ki Teitzei',
+    'תבוא': 'Ki Tavo', 'תבא': 'Ki Tavo', 'כי תבא': 'Ki Tavo',
+    'לך': 'Lech Lecha', 'אחרי': 'Achrei Mot',
+    'ברכה': "V'Zot HaBerachah", 'זאת הברכה': "V'Zot HaBerachah",
+    'ניצבים': 'Nitzavim', 'חיי שרה': 'Chayei Sara', 'חיי': 'Chayei Sara',
+    'וישלח': 'Vayishlach', 'ויצא': 'Vayetzei', 'תולדות': 'Toldot',
+    'שלח לך': "Sh'lach", 'נוח': 'Noach', 'נח': 'Noach',
+    'שמיני': 'Shmini', 'מיקץ': 'Miketz',
+}
 
 # Rambam: hilchot names as they appear in rambam:<name> keys -> chitas-reader rambam/index.json name.
 # Every chitas Hebrew title (without "הלכות") is added automatically; the list below holds the short
@@ -147,9 +169,9 @@ def _letters_only(s):
 
 
 class CanonTargets:
-    """Exact key -> internal chitas-reader target, from the vendored chitas structure index."""
+    """Exact key -> internal canonical target (Phase 1 chitas-reader, Phase 2 chavruta-canon)."""
 
-    def __init__(self, index=None):
+    def __init__(self, index=None, phase2_index=None):
         if index is None:
             with open(INDEX, encoding='utf-8') as f:
                 index = json.load(f)
@@ -173,10 +195,24 @@ class CanonTargets:
         unknown = set(RAMBAM_ALIASES) - set(index['rambam'])
         if unknown:
             raise ValueError(f'RAMBAM_ALIASES names not in the chitas index: {sorted(unknown)}')
+        if phase2_index is None and os.path.exists(PHASE2_INDEX):
+            with open(PHASE2_INDEX, encoding='utf-8') as f:
+                phase2_index = json.load(f)
+        self.p2 = phase2_index or {'works': {}}
+        self.p2_works = self.p2.get('works') or {}
+        self.p2_by_key = {}
+        for slug, w in self.p2_works.items():
+            kind = w['kind']
+            self.p2_by_key[(kind, w['refs_title'])] = (slug, '')
+            for al, pfx in (w.get('aliases') or {}).items():
+                self.p2_by_key[(kind, al)] = (slug, pfx)
+        tanch = self.p2_works.get('midrash-tanchuma') or {}
+        self.tanchuma_he = {he: en for en, he in (tanch.get('he_parts') or {}).items()}
+        self.tanchuma_he.update(TANCHUMA_HE_ALIASES)
 
     # ---------- public ----------
     def resolve(self, key):
-        """Canonical key -> CanonTarget, or None when the work is not Phase 1 or the locus does not exist."""
+        """Canonical key -> CanonTarget, or None when the work is unknown or the exact locus does not exist."""
         if not isinstance(key, str) or ':' not in key:
             return None
         kind, *parts = key.split(':')
@@ -184,7 +220,31 @@ class CanonTargets:
             return None
         fn = {'tanakh': self.tanakh, 'shas': self.bavli, 'mishna': self.mishnah,
               'yerushalmi': self.yerushalmi, 'rambam': self.rambam}.get(kind)
-        return fn(parts[0], parts[1:]) if fn else None
+        if fn:
+            return fn(parts[0], parts[1:])
+        p2 = {'midrash': self.midrash, 'tosefta': self.tosefta, 'sa': self.shulchan_aruch}.get(kind)
+        return p2(parts[0], parts[1:]) if p2 else None
+
+    @staticmethod
+    def row_eligible(key, method='', label='', sefaria=''):
+        """Row-level edition/numbering guard for Phase 2 keys whose key string alone can span editions."""
+        if not isinstance(key, str):
+            return False
+        lbl = str(label or '')
+        if key.startswith('midrash:Tanchuma:') and ('באבער' in lbl or 'בובער' in lbl):
+            return False   # Tanchuma Buber has different siman numbering from Warsaw/Torat Emet
+        if key.startswith('midrash:Tanna DeVei Eliyahu:'):
+            if 'זוטא' in lbl:
+                return False
+            parts = key.split(':')
+            ch = int(parts[2]) if len(parts) > 2 and parts[2].isdigit() else 0
+            if not ('רבה' in lbl or 'רבא' in lbl or ch > 25):
+                return False   # unqualified key mixes Rabbah and Zuta (1..25)
+        if key.startswith('midrash:Shir HaShirim Rabbah:') and method == 'sefaria':
+            # 2-level refs in Shir HaShirim Rabbah use continuous paragraph numbering, not ch:verse
+            if sefaria and re.fullmatch(r'Shir_HaShirim_Rabbah\.\d+\.\d+', str(sefaria)):
+                return False
+        return True
 
     def rambam_name(self, name):
         """Hebrew hilchot name from a key -> chitas name, or None."""
@@ -192,14 +252,96 @@ class CanonTargets:
 
     # ---------- per work ----------
     @staticmethod
-    def _ints(parts, most):
-        if not 1 <= len(parts) <= most or not all(re.fullmatch(r'[1-9]\d{0,3}', p) for p in parts):
+    def _ints(parts, most, least=1):
+        if not least <= len(parts) <= most or not all(re.fullmatch(r'[1-9]\d{0,3}', p) for p in parts):
             return None
         return [int(p) for p in parts]
 
     @staticmethod
-    def _target(path, locus, work):
-        return CanonTarget(PREFIX + path + (f'#{locus}' if locus else ''), path, locus or '', work)
+    def _target(path, locus, work, prefix=PREFIX):
+        return CanonTarget(prefix + path + (f'#{locus}' if locus else ''), path, locus or '', work)
+
+    @staticmethod
+    def _seg_exists(entry, seg):
+        """Verify 1-based segment exists and is nonempty in a Phase 2 section entry [chunk, spec]."""
+        spec = entry[1]
+        if isinstance(spec, int):
+            return 1 <= seg <= spec
+        n, empties = spec
+        return 1 <= seg <= n and seg not in empties
+
+    def _p2_target(self, slug, sec, seg, work):
+        w = self.p2_works.get(slug)
+        if not w or sec not in w['sections']:
+            return None
+        if seg is not None and not self._seg_exists(w['sections'][sec], seg):
+            return None
+        return self._target(f'{slug}/{sec}', str(seg) if seg is not None else '', work, prefix=PHASE2_PREFIX)
+
+    def shulchan_aruch(self, part, rest):
+        ref = self.p2_by_key.get(('halacha', f'sa:{part}'))
+        nums = self._ints(rest, 2)
+        if not ref or not nums:
+            return None
+        slug, _ = ref
+        w = self.p2_works[slug]
+        sec = str(nums[0])
+        if sec not in w['sections'] and len(nums) == 1:
+            sec = (w.get('section_aliases') or {}).get(sec, '')
+        return self._p2_target(slug, sec, nums[1] if len(nums) == 2 else None, 'halacha')
+
+    def tosefta(self, tractate, rest):
+        tractate = TOSEFTA_ALIASES.get(tractate, tractate)
+        ref = self.p2_by_key.get(('tosefta', tractate))
+        nums = self._ints(rest, 2)
+        if not ref or not nums:
+            return None
+        return self._p2_target(ref[0], str(nums[0]), nums[1] if len(nums) == 2 else None, 'tosefta')
+
+    def midrash(self, name, rest):
+        if name == 'Tanchuma':
+            if len(rest) != 2:
+                return None
+            en = self.tanchuma_he.get(rest[0])
+            nums = self._ints([rest[1]], 1)
+            if not en or not nums:
+                return None
+            return self._p2_target('midrash-tanchuma', f'{en}/{nums[0]}', None, 'midrash')
+        ref = self.p2_by_key.get(('midrash', name))
+        if not ref:
+            return None
+        slug, pfx = ref
+        if slug == 'shir-hashirim-rabbah':
+            nums = self._ints(rest, 3)
+            if not nums:
+                return None
+            if len(nums) == 1:
+                return self._p2_target(slug, f'{nums[0]}/1', None, 'midrash')
+            return self._p2_target(slug, f'{nums[0]}/{nums[1]}', nums[2] if len(nums) == 3 else None, 'midrash')
+        if slug == 'midrash-tanchuma' and pfx:
+            nums = self._ints(rest, 2)
+            if not nums:
+                return None
+            return self._p2_target(slug, f'{pfx}/{nums[0]}', nums[1] if len(nums) == 2 else None, 'midrash')
+        if slug == 'midrash-aggadah' and pfx:
+            nums = self._ints(rest, 3, least=2)
+            if not nums:
+                return None
+            return self._p2_target(slug, f'{pfx}/{nums[0]}/{nums[1]}', nums[2] if len(nums) == 3 else None, 'midrash')
+        if slug == 'midrash-tannaim':
+            nums = self._ints(rest, 3, least=2)
+            if not nums:
+                return None
+            return self._p2_target(slug, f'{nums[0]}/{nums[1]}', nums[2] if len(nums) == 3 else None, 'midrash')
+        if slug == 'otzar-midrashim' and pfx:
+            nums = self._ints(rest, 1)
+            if not nums:
+                return None
+            return self._p2_target(slug, pfx, nums[0], 'midrash')
+        nums = self._ints(rest, 2)
+        if not nums:
+            return None
+        return self._p2_target(slug, str(nums[0]), nums[1] if len(nums) == 2 else None, 'midrash')
 
     def tanakh(self, book, rest):
         b = self.ix['tanakh'].get(book)
@@ -252,12 +394,34 @@ class CanonTargets:
         return self._target(f"rambam/{m['slug']}/{p}", str(h) if h else '', 'rambam')
 
 
+_CANON2_SLUG = re.compile(r'^[a-z0-9][a-z0-9-]*$')
+_CANON2_SEG = re.compile(r'^[1-9]\d{0,3}$')
+_CANON2_PART = re.compile(r"""^[A-Za-z0-9 '",;&()_-]+$""")
+
+
 def canon_href(target_id, base, route='#/lib/{path}'):
-    """Internal chitas id -> address in the Chavruta ecosystem (base from data/data-sources.json "canon").
-    Only chitas: ids are accepted; the locus stays in the id (the reader opens the chapter)."""
-    if not isinstance(target_id, str) or not target_id.startswith(PREFIX):
+    """Internal canonical id -> address in the Chavruta ecosystem.
+    - chitas:<path>[#locus] -> chitas-reader library address (base from data-sources.json "canon").
+    - canon:<slug>/<section>[#<seg>] -> in-app canonical reader hash (#/canon/<slug>/<section>[?seg=<seg>]).
+    """
+    if not isinstance(target_id, str):
         return None
-    path = target_id[len(PREFIX):].split('#', 1)[0]
-    if not re.fullmatch(r"[a-z]+(?:/[A-Za-z0-9_' ,]+){1,2}", path):   # rambam slugs use '_'
-        return None
-    return base + route.replace('{path}', quote(path, safe="/,'"))
+    if target_id.startswith(PREFIX):
+        path = target_id[len(PREFIX):].split('#', 1)[0]
+        if not re.fullmatch(r"[a-z]+(?:/[A-Za-z0-9_' ,]+){1,2}", path):   # rambam slugs use '_'
+            return None
+        return base + route.replace('{path}', quote(path, safe="/,'"))
+    if target_id.startswith(PHASE2_PREFIX):
+        raw = target_id[len(PHASE2_PREFIX):]
+        path, _, locus = raw.partition('#')
+        if locus and not _CANON2_SEG.fullmatch(locus):
+            return None
+        parts = path.split('/')
+        if not (2 <= len(parts) <= 5) or not _CANON2_SLUG.fullmatch(parts[0]):
+            return None
+        sec_parts = parts[1:]
+        if any(not p or '..' in p or "''" in p or not _CANON2_PART.fullmatch(p) for p in sec_parts):
+            return None
+        enc = '/'.join(quote(p, safe='') for p in sec_parts)
+        return f'#/canon/{parts[0]}/{enc}' + (f'?seg={locus}' if locus else '')
+    return None
