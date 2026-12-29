@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "key": "511b413fac1d3569",
+  "source": "hageula.com — הוצאה לאור",
+  "source_id": "hageula",
+  "title": "ספר: שלוחי הרבי שליט״א מלך המשיח כובשים עולם",
+  "url": "https://www.hageula.com/news/press/28449.htm",
+  "lang": "he",
+  "blurb": "",
+  "medium": "news",
+  "first_seen": "2026-12-29T12:30:17+00:00"
+ },
+ {
+  "key": "3bd84a9e7a8ac2bd",
+  "source": "hageula.com — הוצאה לאור",
+  "source_id": "hageula",
+  "title": "להורדה: הקובץ השבועי של \"דברי משיח\"",
+  "url": "https://www.hageula.com/news/press/28447.htm",
+  "lang": "he",
+  "blurb": "",
+  "medium": "news",
+  "first_seen": "2026-12-29T12:30:17+00:00"
+ },
+ {
+  "key": "08da6031ce1198c5",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "New Tool Finds Seforim Missing From Rebbe’s Library",
+  "url": "https://anash.org/new-tool-finds-seforim-missing-from-rebbes-library/",
+  "lang": "en",
+  "blurb": "Forty years after the Rebbe's call to expand the library, a new online tool is making it easier for every chossid to take part by quickly checking whether a sefer is already in the collection.",
+  "medium": "news",
+  "first_seen": "2026-12-29T12:30:15+00:00"
+ },
+ {
+  "key": "fd7378db49203691",
+  "source": "הוצאת קה״ת (קונטרסים)",
+  "source_id": "kehot_kuntreisim",
+  "title": "באתי לגני – ה'שי\"ת",
+  "url": "https://www.kehot.org/Content/kuntreisim/12/28/2026/10-11-5710.pdf",
+  "lang": "he",
+  "blurb": "",
+  "medium": "text",
+  "first_seen": "2026-12-29T12:29:22+00:00"
+ }
+]
