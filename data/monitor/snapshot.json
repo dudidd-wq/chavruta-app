@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:14:26+00:00",
+ "generated_at": "2026-12-30T11:53:06+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -116,7 +116,7 @@
     }
    ],
    "total": 134,
-   "last_success_at": "2026-12-29T13:13:09+00:00"
+   "last_success_at": "2026-12-30T11:51:52+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -129,7 +129,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -147,12 +147,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:09+00:00",
+   "checked_at": "2026-12-30T11:51:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-29T13:13:09+00:00"
+   "last_success_at": "2026-12-30T11:51:52+00:00"
   },
   {
    "id": "chassidut_org",
@@ -166,12 +166,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:10+00:00",
+   "checked_at": "2026-12-30T11:51:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-29T13:13:10+00:00"
+   "last_success_at": "2026-12-30T11:51:54+00:00"
   },
   {
    "id": "biurim",
@@ -185,7 +185,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:12+00:00",
+   "checked_at": "2026-12-30T11:51:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -239,7 +239,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:12+00:00"
+   "last_success_at": "2026-12-30T11:51:55+00:00"
   },
   {
    "id": "hm_monsey",
@@ -253,7 +253,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:13+00:00",
+   "checked_at": "2026-12-30T11:51:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -403,7 +403,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:13+00:00"
+   "last_success_at": "2026-12-30T11:51:56+00:00"
   },
   {
    "id": "hiskashrus",
@@ -417,7 +417,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:15+00:00",
+   "checked_at": "2026-12-30T11:51:59+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -507,7 +507,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:15+00:00"
+   "last_success_at": "2026-12-30T11:51:59+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -521,10 +521,43 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:16+00:00",
+   "checked_at": "2026-12-30T11:52:00+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "bc0bfede-9f3b-4687-b12a-ad20aa3289d6",
+     "title": "ד״ה באתי לגני תשכ״ז עיונים חלק ב׳ - האוצר העליון",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Tue, 29 Dec 2026 08:15:00 -0500",
+     "blurb": "מהו אוצר העליון? ביאור המשך העניינים בהמאמר",
+     "first_seen": "2026-12-30T11:52:00+00:00"
+    },
+    {
+     "id": "9dbf1221-3ca5-4320-ab49-f7d547790d75",
+     "title": "מאמר ד\"ה ואל מי תדמיוני תרס\"ה - חלק ה",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Tue, 29 Dec 2026 04:00:00 -0500",
+     "blurb": "התחדשות מכוחות פנימיים ללבושים מחדו״מ",
+     "first_seen": "2026-12-30T11:52:00+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "bc0bfede-9f3b-4687-b12a-ad20aa3289d6",
+     "title": "ד״ה באתי לגני תשכ״ז עיונים חלק ב׳ - האוצר העליון",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Tue, 29 Dec 2026 08:15:00 -0500",
+     "blurb": "מהו אוצר העליון? ביאור המשך העניינים בהמאמר",
+     "first_seen": "2026-12-30T11:52:00+00:00"
+    },
+    {
+     "id": "9dbf1221-3ca5-4320-ab49-f7d547790d75",
+     "title": "מאמר ד\"ה ואל מי תדמיוני תרס\"ה - חלק ה",
+     "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
+     "date": "Tue, 29 Dec 2026 04:00:00 -0500",
+     "blurb": "התחדשות מכוחות פנימיים ללבושים מחדו״מ",
+     "first_seen": "2026-12-30T11:52:00+00:00"
+    },
     {
      "id": "b9e61f02-4050-4d70-b247-be0fab445c57",
      "title": "(מאמר ד״ה באתי לגני תשכ״ז חלק ב (סיכום סעיפים ד-ז",
@@ -543,7 +576,7 @@
     },
     {
      "id": "471290f1-5872-4f2e-a998-329a64c86b74",
-     "title": "מאמר ד״ה באתי לגני תשכ״ז - עיונים א",
+     "title": "מאמר ד״ה באתי לגני תשכ״ז - עיונים חלק א - עצם האור",
      "url": "https://rabbi_osher_farkash_maamarim.captivate.fm",
      "date": "Thu, 24 Dec 2026 04:00:00 -0500",
      "blurb": "ביאור ענין עצם האור",
@@ -831,7 +864,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-29T13:13:16+00:00"
+   "last_success_at": "2026-12-30T11:52:00+00:00"
   },
   {
    "id": "chabadzoom",
@@ -845,7 +878,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:20+00:00",
+   "checked_at": "2026-12-30T11:52:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1124,7 +1157,7 @@
     }
    ],
    "total": 573,
-   "last_success_at": "2026-12-29T13:13:20+00:00"
+   "last_success_at": "2026-12-30T11:52:02+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1138,7 +1171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:22+00:00",
+   "checked_at": "2026-12-30T11:52:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1146,12 +1179,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-28",
+     "date": "2026-12-30",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-29T13:13:22+00:00"
+   "last_success_at": "2026-12-30T11:52:04+00:00"
   },
   {
    "id": "avita",
@@ -1165,7 +1198,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:24+00:00",
+   "checked_at": "2026-12-30T11:52:07+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1183,7 +1216,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:24+00:00",
+   "checked_at": "2026-12-30T11:52:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1205,7 +1238,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-29T13:13:24+00:00"
+   "last_success_at": "2026-12-30T11:52:07+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1219,7 +1252,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:26+00:00",
+   "checked_at": "2026-12-30T11:52:09+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1457,7 +1490,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:26+00:00"
+   "last_success_at": "2026-12-30T11:52:09+00:00"
   },
   {
    "id": "soulwords",
@@ -1471,7 +1504,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:27+00:00",
+   "checked_at": "2026-12-30T11:52:10+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1541,7 +1574,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-29T13:13:27+00:00"
+   "last_success_at": "2026-12-30T11:52:10+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1555,7 +1588,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:29+00:00",
+   "checked_at": "2026-12-30T11:52:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1750,7 +1783,7 @@
     }
    ],
    "total": 128,
-   "last_success_at": "2026-12-29T13:13:29+00:00"
+   "last_success_at": "2026-12-30T11:52:11+00:00"
   },
   {
    "id": "pls",
@@ -1764,7 +1797,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:30+00:00",
+   "checked_at": "2026-12-30T11:52:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2042,7 +2075,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-29T13:13:30+00:00"
+   "last_success_at": "2026-12-30T11:52:13+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -2056,7 +2089,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:31+00:00",
+   "checked_at": "2026-12-30T11:52:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2090,7 +2123,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-29T13:13:31+00:00"
+   "last_success_at": "2026-12-30T11:52:14+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -2104,7 +2137,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:32+00:00",
+   "checked_at": "2026-12-30T11:52:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2215,7 +2248,7 @@
     }
    ],
    "total": 126,
-   "last_success_at": "2026-12-29T13:13:32+00:00"
+   "last_success_at": "2026-12-30T11:52:15+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2229,13 +2262,30 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:34+00:00",
+   "checked_at": "2026-12-30T11:52:17+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10074",
+     "title": "The Healing of Knowing that G-d Truly Sees and Understood Your Suffering - Women's Shemos Class",
+     "url": "https://www.theyeshiva.net/item/10074",
+     "date": "Tue, 29 Dec 2026 09:30:00 -0500",
+     "blurb": "Confronting the Lie: Redemption Begins when the Suffering is Seen Please note: The beginning of the class wasn't recorded. In this class, based on a series by Rabbi David Fohrman on Aleph Beta , we uncover the deeper meaning behind the three miraculous signs G-d gives Moses at the burning bush—turning a staff into a snake, turning his hand leprous, and turning Nile water into blood. These signs were not random displays of supernatural power, but a profound act of divine empathy . Each sign directly mirrors and exposes one of the \"three great lies\" Egypt used to justify and conceal its persecution of the Israelites in Exodus Chapter 1: Pharaoh’s political propaganda painting the Jewish people as a dangerous, venomous threat; the covert murder of newborn boys on the birthing stones disguised as natural stillbirths; and the mass drowning of infants in the Nile to wash away all trace of bloodshed. Through a close reading of the biblical text, we discover why the Israelites immediately believed Moses when he performed these signs. The people did not gain faith merely because they saw impressive wonders; they believed because the signs proved that G-d had witnessed every hidden injustice, every silent tear, and every covered-up crime committed against them. Ultimately, the class reveals how true redemption begins when suffering is seen, acknowledged, and brought out into the light. The class was presented on Tuesday, Parshas Shemos, 19 Terves, 5787, December 29, 2026. View Source S",
+     "first_seen": "2026-12-30T11:52:17+00:00"
+    }
+   ],
    "latest": [
     {
+     "id": "https://www.theyeshiva.net/item/10074",
+     "title": "The Healing of Knowing that G-d Truly Sees and Understood Your Suffering - Women's Shemos Class",
+     "url": "https://www.theyeshiva.net/item/10074",
+     "date": "Tue, 29 Dec 2026 09:30:00 -0500",
+     "blurb": "Confronting the Lie: Redemption Begins when the Suffering is Seen Please note: The beginning of the class wasn't recorded. In this class, based on a series by Rabbi David Fohrman on Aleph Beta , we uncover the deeper meaning behind the three miraculous signs G-d gives Moses at the burning bush—turning a staff into a snake, turning his hand leprous, and turning Nile water into blood. These signs were not random displays of supernatural power, but a profound act of divine empathy . Each sign directly mirrors and exposes one of the \"three great lies\" Egypt used to justify and conceal its persecution of the Israelites in Exodus Chapter 1: Pharaoh’s political propaganda painting the Jewish people as a dangerous, venomous threat; the covert murder of newborn boys on the birthing stones disguised as natural stillbirths; and the mass drowning of infants in the Nile to wash away all trace of bloodshed. Through a close reading of the biblical text, we discover why the Israelites immediately believed Moses when he performed these signs. The people did not gain faith merely because they saw impressive wonders; they believed because the signs proved that G-d had witnessed every hidden injustice, every silent tear, and every covered-up crime committed against them. Ultimately, the class reveals how true redemption begins when suffering is seen, acknowledged, and brought out into the light. The class was presented on Tuesday, Parshas Shemos, 19 Terves, 5787, December 29, 2026. View Source S",
+     "first_seen": "2026-12-30T11:52:17+00:00"
+    },
+    {
      "id": "https://www.theyeshiva.net/item/10073",
-     "title": "Review of Entire Maamar #1: The Tzaddik Is the Biggest Addict of All - Monday: Maamar Yafeh Sha'ah Achas #20",
+     "title": "The Tzaddik Is the Biggest Addict of All - Review Maamar Yafeh Sha'ah Achas - Part 1",
      "url": "https://www.theyeshiva.net/item/10073",
      "date": "Mon, 28 Dec 2026 08:00:00 -0500",
      "blurb": "The Addiction Beneath Addiction: Our Insatiable Longing to Experience Our Own Life Force This is the twentieth class in a series of classes on the Maamar (discourse) Yafeh Shaha Achas ( מאמר יפה שעה אחת ) by the Miteler Rebbe, published in Maamarei Admur Haemtzarei ( מאמרי אדמו\"ר האמצעי קונטריסים ). We covered the first half of the maamar. The class was presented by Rabbi YY Jacobson on Monday, Parshas Shemos, 18 Teves, 5787, December 28, 2026. View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10073",
@@ -2634,8 +2684,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1588,
-   "last_success_at": "2026-12-29T13:13:34+00:00"
+   "total": 1589,
+   "last_success_at": "2026-12-30T11:52:17+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2649,10 +2699,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:38+00:00",
+   "checked_at": "2026-12-30T11:52:20+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:Qmy4mPaweCI",
+     "title": "Samach Vav Part 283: Ohr is Ein-Sof not on its own, due to the koach ha'Ein-Sof in Atzmus",
+     "url": "https://www.youtube.com/watch?v=Qmy4mPaweCI",
+     "date": "2026-12-30T04:07:35+00:00",
+     "blurb": "Samach Vav p. 223-224: True Ein-Sof applies only to Atzmus, not to ohr or anything that emanates from it. However, since ohr is like its source (m'ayn ha'maor), it has the power of the source, including the power of metziyuso m'atzmuso, to create existence m'ayin l'yesh, which is only possible with the power of Ein-Sof in Atzmus reflected and transmitted through ohr -- the level of Sovev, which is beyond the physical and the spiritual (gashmius and ruchnius), and therefore can create the physical yesh (unlike memaleh, being finite spiritual energy, cannot create the physical).",
+     "first_seen": "2026-12-30T11:52:20+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:Qmy4mPaweCI",
+     "title": "Samach Vav Part 283: Ohr is Ein-Sof not on its own, due to the koach ha'Ein-Sof in Atzmus",
+     "url": "https://www.youtube.com/watch?v=Qmy4mPaweCI",
+     "date": "2026-12-30T04:07:35+00:00",
+     "blurb": "Samach Vav p. 223-224: True Ein-Sof applies only to Atzmus, not to ohr or anything that emanates from it. However, since ohr is like its source (m'ayn ha'maor), it has the power of the source, including the power of metziyuso m'atzmuso, to create existence m'ayin l'yesh, which is only possible with the power of Ein-Sof in Atzmus reflected and transmitted through ohr -- the level of Sovev, which is beyond the physical and the spiritual (gashmius and ruchnius), and therefore can create the physical yesh (unlike memaleh, being finite spiritual energy, cannot create the physical).",
+     "first_seen": "2026-12-30T11:52:20+00:00"
+    },
     {
      "id": "yt:video:CMR8_tV60RI",
      "title": "Samach Vav Part 282: Ein Sof negates all descriptions, shlilas ha'chiyuv v'shlilas ha'shlilah",
@@ -2674,7 +2741,7 @@
      "title": "Ep. 619: What Did the Rebbe Say to President Shazar When He Described the Cold Weather in New York?",
      "url": "https://www.youtube.com/watch?v=16OVxuoSLb0",
      "date": "2026-12-28T01:00:09+00:00",
-     "blurb": "",
+     "blurb": "Rabbi Jacobson will discuss the following topics: What should our focus be at this time of year? • What particular work do we need to do in the cold winter months? 07:00 • What did the Rebbe say to President Shazar when he complained about the freezing weather in New York? 02:50 • How did the Frierdiker Rebbe explain to R' Zalman Posner that a soul is compelled to descend into this dark, cold world, and how did he demonstrate it with his finger? 04:00 • How does Chassidus view the interplay of daylight and temperatures? 08:00 • Why did the Rebbe embrace the Rambam's writings so strongly? 12:52 • How do we apply the Rambam's yahrzeit on Chof Teves to our lives today? 16:00 • How should we prepare for Yud Shevat? 20:20 • What is a short summary of this year's corresponding chapter 17 of Basi L'Gani? 22:00 Shemos • What lessons do we learn from living with the times, through this week’s parsha? 29:00 • Is exile a good thing, since its purpose is to bring redemption? 32:55 • How did Moshe know that he was a Hebrew? 38:14 • Were Dasan and Aviram good people or bad? What lessons do we learn from living with the times, through this week’s parsha? 41:14 • Is exile a good thing, since its purpose is to bring redemption? 41:14 • How did Moshe know that he was a Hebrew? 41:14 • Were Dasan and Aviram good people or bad? 41:14 Current Events • How should we react to the recent Israeli elections? 43:13 Learning and living Chassidus • Where does the mind of the animal soul reside and what i",
      "first_seen": "2026-12-28T13:03:12+00:00"
     },
     {
@@ -3359,7 +3426,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-29T13:13:38+00:00"
+   "last_success_at": "2026-12-30T11:52:20+00:00"
   },
   {
    "id": "neirot",
@@ -3373,7 +3440,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:38+00:00",
+   "checked_at": "2026-12-30T11:52:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3443,7 +3510,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:38+00:00"
+   "last_success_at": "2026-12-30T11:52:21+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3457,7 +3524,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:44+00:00",
+   "checked_at": "2026-12-30T11:52:23+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3583,7 +3650,7 @@
     }
    ],
    "total": 144,
-   "last_success_at": "2026-12-29T13:13:44+00:00"
+   "last_success_at": "2026-12-30T11:52:23+00:00"
   },
   {
    "id": "melukat",
@@ -3597,7 +3664,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:45+00:00",
+   "checked_at": "2026-12-30T11:52:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3659,7 +3726,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-29T13:13:45+00:00"
+   "last_success_at": "2026-12-30T11:52:24+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3673,10 +3740,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:46+00:00",
+   "checked_at": "2026-12-30T11:52:25+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "460a14a5-eae7-4d7d-a625-6beff9b523ef",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 3",
+     "url": "https://share.transistor.fm/s/51cec11d",
+     "date": "Tue, 29 Dec 2026 09:25:58 -0500",
+     "blurb": "This episode covers from Chapter 2 through Chapter 3. Where is the Treasure????",
+     "first_seen": "2026-12-30T11:52:25+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "460a14a5-eae7-4d7d-a625-6beff9b523ef",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 3",
+     "url": "https://share.transistor.fm/s/51cec11d",
+     "date": "Tue, 29 Dec 2026 09:25:58 -0500",
+     "blurb": "This episode covers from Chapter 2 through Chapter 3. Where is the Treasure????",
+     "first_seen": "2026-12-30T11:52:25+00:00"
+    },
     {
      "id": "045ec922-cefc-4e3c-bd58-02726085a0ff",
      "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 2",
@@ -4214,8 +4298,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 402,
-   "last_success_at": "2026-12-29T13:13:46+00:00"
+   "total": 403,
+   "last_success_at": "2026-12-30T11:52:25+00:00"
   },
   {
    "id": "wellsprings",
@@ -4229,7 +4313,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:48+00:00",
+   "checked_at": "2026-12-30T11:52:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4275,7 +4359,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-29T13:13:48+00:00"
+   "last_success_at": "2026-12-30T11:52:27+00:00"
   },
   {
    "id": "daily_sicha",
@@ -4289,10 +4373,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:48+00:00",
+   "checked_at": "2026-12-30T11:52:27+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2026.12.30",
+     "title": "יום ד' פ' שמות, כ' טבת – יום ההילולא של הרמב\"ם, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 30 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] וכמו שהי' עם אדה\"ז , גם להרמב\"ם היתה תחלה התנגדות ורדיפות וכו' ואח\"כ כאשר נתברר הבסיס לכ\"ז נהי' מצב ש\"לא ירים איש את ידו ואת רגלו\" נגדו. וההוראה: לא להתפעל מהתנגדות, ואדרבה, כמו שראו אצל אדה\"ז והרמב\"ם שבמשך הזמן היא התהפכה להתקשרות מיוחדת לעניניהם. והסדר בזה אצל שניהם הי' שלא נכנסו לויכוחים ומלחמות. ועוד הוראה עיקרית : מ\"ש הרמב\"ם בריש ספר היד: \"יסוד היסודות ועמוד החכמות לידע שיש שם מצוי ראשון והוא ממציא כל הנמצא וכל הנמצאים מן שמים וארץ ומה שביניהם לא נמצאו אלא מאמיתת המצאו \"! ובמילא, כל דבר שמסתכלים עליו צריך להזכיר מיד את ה\" י סוד ה יסודות ו עמוד ה חכמות\" – ר\"ת הוי' , וכמ\"ש גם בריש שו\"ע תוכן הענין שצ\"ל \"שויתי הוי' לנגדי תמיד \", ואז מתבטל הענין ד\"נבוך\" והולכים בדרך ה', וכמ\"ש אדה\"ז ב\"שער\" של תניא שה\"דרך\" היא \"קרוב . . מאוד בפיך ובלבבך לעשותו\", ויש ע\"ז את ה\" בעזר ה' יתברך \"! משיחת אור ליום ד' פ' וארא, כ\"ד טבת ה'תשמ\"א ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=30-12-2026 Synopsis (Continued.) Like the Alter Rebbe , the Rambam also faced opposition and persecution, but when later his authority came to be undisputed. The lesson is not to be intimidated by opposition, as seen with the Alter Rebbe and the Rambam , where, to the contrary, the opposition ultimately transformed into a particular connection to what they stood for. And both followed the approach of avoiding arguments and fights. Another essential lesson is what the Rambam says at the beginning of Mishneh Torah: “The foundation of foundations and the pillar of wisdoms is to know ",
+     "first_seen": "2026-12-30T11:52:27+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2026.12.30",
+     "title": "יום ד' פ' שמות, כ' טבת – יום ההילולא של הרמב\"ם, ה'תשפ\"ז",
+     "url": "",
+     "date": "Wed, 30 Dec 2026 12:00:00 GMT",
+     "blurb": "התוכן [המשך] וכמו שהי' עם אדה\"ז , גם להרמב\"ם היתה תחלה התנגדות ורדיפות וכו' ואח\"כ כאשר נתברר הבסיס לכ\"ז נהי' מצב ש\"לא ירים איש את ידו ואת רגלו\" נגדו. וההוראה: לא להתפעל מהתנגדות, ואדרבה, כמו שראו אצל אדה\"ז והרמב\"ם שבמשך הזמן היא התהפכה להתקשרות מיוחדת לעניניהם. והסדר בזה אצל שניהם הי' שלא נכנסו לויכוחים ומלחמות. ועוד הוראה עיקרית : מ\"ש הרמב\"ם בריש ספר היד: \"יסוד היסודות ועמוד החכמות לידע שיש שם מצוי ראשון והוא ממציא כל הנמצא וכל הנמצאים מן שמים וארץ ומה שביניהם לא נמצאו אלא מאמיתת המצאו \"! ובמילא, כל דבר שמסתכלים עליו צריך להזכיר מיד את ה\" י סוד ה יסודות ו עמוד ה חכמות\" – ר\"ת הוי' , וכמ\"ש גם בריש שו\"ע תוכן הענין שצ\"ל \"שויתי הוי' לנגדי תמיד \", ואז מתבטל הענין ד\"נבוך\" והולכים בדרך ה', וכמ\"ש אדה\"ז ב\"שער\" של תניא שה\"דרך\" היא \"קרוב . . מאוד בפיך ובלבבך לעשותו\", ויש ע\"ז את ה\" בעזר ה' יתברך \"! משיחת אור ליום ד' פ' וארא, כ\"ד טבת ה'תשמ\"א ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=30-12-2026 Synopsis (Continued.) Like the Alter Rebbe , the Rambam also faced opposition and persecution, but when later his authority came to be undisputed. The lesson is not to be intimidated by opposition, as seen with the Alter Rebbe and the Rambam , where, to the contrary, the opposition ultimately transformed into a particular connection to what they stood for. And both followed the approach of avoiding arguments and fights. Another essential lesson is what the Rambam says at the beginning of Mishneh Torah: “The foundation of foundations and the pillar of wisdoms is to know ",
+     "first_seen": "2026-12-30T11:52:27+00:00"
+    },
     {
      "id": "2026.12.29",
      "title": "יום ג' פ' שמות, י\"ט טבת, ה'תשפ\"ז",
@@ -4830,8 +4931,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1466,
-   "last_success_at": "2026-12-29T13:13:48+00:00"
+   "total": 1467,
+   "last_success_at": "2026-12-30T11:52:27+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4845,7 +4946,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:55+00:00",
+   "checked_at": "2026-12-30T11:52:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4858,7 +4959,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2026-12-29T13:13:55+00:00"
+   "last_success_at": "2026-12-30T11:52:34+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4872,7 +4973,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:56+00:00",
+   "checked_at": "2026-12-30T11:52:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4899,7 +5000,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-29T13:13:56+00:00"
+   "last_success_at": "2026-12-30T11:52:34+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -4912,7 +5013,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:57+00:00",
+   "checked_at": "2026-12-30T11:52:35+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4929,7 +5030,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:57+00:00",
+   "checked_at": "2026-12-30T11:52:35+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -4946,7 +5047,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:57+00:00",
+   "checked_at": "2026-12-30T11:52:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4973,7 +5074,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-29T13:13:57+00:00"
+   "last_success_at": "2026-12-30T11:52:35+00:00"
   },
   {
    "id": "lchaim",
@@ -4986,10 +5087,25 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:13:59+00:00",
+   "checked_at": "2026-12-30T11:52:36+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "42526",
+     "title": "Shemos · 5787 · A weekly Chabad publication with Torah teachings from the Rebbe, feature stories, Q&A and a Torah-thoughts column.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1798563085349_xl94g_lchaim_1955.pdf",
+     "date": "2027-01-01T00:00:00.000Z",
+     "first_seen": "2026-12-30T11:52:36+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "42526",
+     "title": "Shemos · 5787 · A weekly Chabad publication with Torah teachings from the Rebbe, feature stories, Q&A and a Torah-thoughts column.",
+     "url": "https://torahprint.nyc3.cdn.digitaloceanspaces.com/pdfFiles/1798563085349_xl94g_lchaim_1955.pdf",
+     "date": "2027-01-01T00:00:00.000Z",
+     "first_seen": "2026-12-30T11:52:36+00:00"
+    },
     {
      "id": "41960",
      "title": "Vayigash · 5787 · Weekly Chabad-Lubavitch publication with Torah teachings, stories, and community features.",
@@ -5097,7 +5213,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:13:59+00:00"
+   "last_success_at": "2026-12-30T11:52:36+00:00"
   },
   {
    "id": "one_point",
@@ -5110,7 +5226,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:00+00:00",
+   "checked_at": "2026-12-30T11:52:38+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5151,7 +5267,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:14:00+00:00"
+   "last_success_at": "2026-12-30T11:52:38+00:00"
   },
   {
    "id": "derher",
@@ -5164,7 +5280,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:01+00:00",
+   "checked_at": "2026-12-30T11:52:39+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5181,7 +5297,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:01+00:00",
+   "checked_at": "2026-12-30T11:52:39+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5198,7 +5314,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:01+00:00",
+   "checked_at": "2026-12-30T11:52:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5337,7 +5453,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-29T13:14:01+00:00"
+   "last_success_at": "2026-12-30T11:52:39+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -5350,7 +5466,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:04+00:00",
+   "checked_at": "2026-12-30T11:52:41+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5367,7 +5483,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:04+00:00",
+   "checked_at": "2026-12-30T11:52:41+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5461,7 +5577,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-29T13:14:04+00:00"
+   "last_success_at": "2026-12-30T11:52:41+00:00"
   },
   {
    "id": "anash",
@@ -5474,7 +5590,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:05+00:00",
+   "checked_at": "2026-12-30T11:52:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6695,8 +6811,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 4,
-   "last_success_at": "2026-12-29T13:14:05+00:00"
+   "total": 1,
+   "last_success_at": "2026-12-30T11:52:42+00:00"
   },
   {
    "id": "collive",
@@ -6709,7 +6825,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:06+00:00",
+   "checked_at": "2026-12-30T11:52:43+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6726,7 +6842,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:06+00:00",
+   "checked_at": "2026-12-30T11:52:43+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6743,10 +6859,25 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:06+00:00",
+   "checked_at": "2026-12-30T11:52:43+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.hageula.com/news/press/28458.htm",
+     "title": "להורדה: מאמרי באתי לגני תשכ\"ז ותשמ\"ז - לשנה זו",
+     "url": "https://www.hageula.com/news/press/28458.htm",
+     "date": "",
+     "first_seen": "2026-12-30T11:52:43+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.hageula.com/news/press/28458.htm",
+     "title": "להורדה: מאמרי באתי לגני תשכ\"ז ותשמ\"ז - לשנה זו",
+     "url": "https://www.hageula.com/news/press/28458.htm",
+     "date": "",
+     "first_seen": "2026-12-30T11:52:43+00:00"
+    },
     {
      "id": "https://www.hageula.com/news/press/28449.htm",
      "title": "ספר: שלוחי הרבי שליט״א מלך המשיח כובשים עולם",
@@ -6882,7 +7013,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-29T13:14:06+00:00"
+   "last_success_at": "2026-12-30T11:52:43+00:00"
   },
   {
    "id": "abc770",
@@ -6895,7 +7026,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:08+00:00",
+   "checked_at": "2026-12-30T11:52:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -6941,7 +7072,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-29T13:14:08+00:00"
+   "last_success_at": "2026-12-30T11:52:45+00:00"
   },
   {
    "id": "kehot",
@@ -6954,7 +7085,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-29T13:14:11+00:00",
+   "checked_at": "2026-12-30T11:52:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -8120,7 +8251,7 @@
     }
    ],
    "total": 203,
-   "last_success_at": "2026-12-29T13:14:11+00:00"
+   "last_success_at": "2026-12-30T11:52:47+00:00"
   }
  ],
  "browser_checks": {
