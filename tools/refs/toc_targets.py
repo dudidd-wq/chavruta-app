@@ -200,6 +200,8 @@ class SeriesPages:
         nodes = toc(slug)
         if slug == "maamarei-admur-hazaken-col":
             headers = {p[0]: p[1][:70] for _, p in paras(slug)}
+        elif slug == "maamarei-rashab":
+            rashab_headers = {p[0]: p[1][:120] for _, p in paras(slug)}
         for index in kids(nodes, 0):
             name = title(nodes[index])
             if "אידיש" in name or "הוספות" in name:
@@ -234,6 +236,25 @@ class SeriesPages:
                 pages = scan_printed_pages(nodes, index)
             else:
                 pages = printed_pages(nodes, index, hebrew, join_split_pages=hebrew)
+                if slug == "maamarei-rashab":
+                    # Several Rashab volumes place body pages before the first recognized
+                    # heading under "שער ומפתח". Include only pages whose opening Hebrew
+                    # numeral matches the TOC page number and does not collide with main pages.
+                    for child in kids(nodes, index):
+                        if title(nodes[child]) != "שער ומפתח":
+                            continue
+                        extra = defaultdict(list)
+                        for leaf in kids(nodes, child):
+                            pn = page_number(title(nodes[leaf]))
+                            if not pn or pn in pages:
+                                continue
+                            txt = re.sub("<[^>]+>", " ", rashab_headers.get(nodes[leaf][0], "")).strip()
+                            first_tok = txt.split()[0] if txt.split() else ""
+                            if num(first_tok) == pn:
+                                extra[pn].append(nodes[leaf][0])
+                        for pn, ids in extra.items():
+                            if len(ids) == 1:
+                                pages[pn] = ids[0]
             # The abbreviated years share one pagination. The year dividers
             # are on pp. 159 and 223. The scan jumps to addenda after 248.
             if slug == "maamarei-rashab" and name == 'ספר המאמרים תר"ס,ס"א,ס"ב':
@@ -375,6 +396,18 @@ def _add_dated_opening(index, slug, nodes):
         index.add(heading, year, (slug, nid))
 
 
+def _opening_incipit(html_text):
+    """Extract the opening maamar incipit from HTML body text after the <h3> date heading."""
+    text = re.sub(r"<h[1-6][^>]*>.*?</h[1-6]>", " ", (html_text or "")[:900], flags=re.S | re.I)
+    text = re.sub(r"<sup[^>]*>.*?</sup>", "", text, flags=re.S | re.I)
+    text = normalize_quotes(re.sub(r"<[^>]+>", " ", text)).strip()
+    text = re.sub(r'^(?:[–—-]\s*(?:הנחה|מוגה|בלתי מוגה|הנחת הת\'|נוסח [א-ת]+)\s*[–—-]\s*)+', "", text)
+    text = re.sub(r'^(?:בס"ד|ב"ה)[.,:]?\s*', "", text)
+    text = re.split(r"[.,;:\[\]()]", text, maxsplit=1)[0].strip()
+    words = dh_words(text)
+    return " ".join(words[:7]) if len(words) >= 2 else ""
+
+
 def toc_dh():
     index = DiburHamatchil()
     slugs = (
@@ -388,6 +421,34 @@ def toc_dh():
             _add_dated_opening(index, slug, nodes)
         if slug == "sefer-hamaamarim-rayatz-col":
             continue  # flat page labels, no structural discourse headings
+        if slug == "maamarim-melukatim":
+            texts = {p[0]: p[1][:900] for _, p in paras(slug)}
+            for volume in kids(nodes, 0):
+                for child in kids(nodes, volume):
+                    yy = years(title(nodes[child]))
+                    if not yy:
+                        continue
+                    inc = _opening_incipit(texts.get(nodes[child][0], ""))
+                    if inc:
+                        index.add(inc, yy[-1], (slug, nodes[child][0]))
+            continue
+        if slug == "sefer-hamaamarim-rayatz":
+            texts = {p[0]: p[1][:900] for _, p in paras(slug)}
+            for volume in kids(nodes, 0):
+                vy = one(years(title(nodes[volume])))
+                for child in kids(nodes, volume):
+                    nm = title(nodes[child])
+                    cy = year_value(nm) if re.fullmatch(YEAR_TOKEN, nm) else None
+                    if cy:
+                        for disc in kids(nodes, child):
+                            ch = kids(nodes, disc)
+                            nid = nodes[ch[0]][0] if ch else nodes[disc][0]
+                            inc = _opening_incipit(texts.get(nid, ""))
+                            if inc:
+                                index.add(inc, cy, (slug, nodes[disc][0]))
+                    elif vy and not _FRONT_MATTER.match(nm):
+                        index.add(nm, vy, (slug, nodes[child][0]))
+            continue
         for volume in kids(nodes, 0):
             yy = years(title(nodes[volume]))
             year = one(yy)
@@ -399,8 +460,7 @@ def toc_dh():
                     y = year_value(name)
                 # Only prose headings from structured editions. A dated header
                 # without an incipit cannot be searched as a maamar title.
-                if (slug not in ("sefer-hamaamarim-rayatz", "maamarim-melukatim")
-                        and not _FRONT_MATTER.match(name)
+                if (not _FRONT_MATTER.match(name)
                         and not name.startswith(("הוספ", "הנחות", "הקדמ", "ספר המאמרים"))
                         and not re.match(r'^(?:בס"ד[.,]?\s*)?(?:יום|ליל|ש"פ|משיחת)\s', name)):
                     children = kids(nodes, i)
@@ -413,4 +473,16 @@ def toc_dh():
 
             for child in kids(nodes, volume):
                 visit(child, year)
+    # Explicit ד"ה discourse headings in Torat Menachem 5742-5752.
+    tm42 = toc("torat-menachem-5742-5752")
+    for volume in kids(tm42, 0):
+        vy = one(years(title(tm42[volume])))
+        if not vy:
+            continue
+        for child in kids(tm42, volume):
+            name = title(tm42[child])
+            if name.startswith(('ד"ה ', 'מאמר ד"ה ')):
+                ch = kids(tm42, child)
+                nid = tm42[ch[0]][0] if ch else tm42[child][0]
+                index.add(name, vy, ("torat-menachem-5742-5752", nid))
     return index

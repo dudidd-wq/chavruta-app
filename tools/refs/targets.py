@@ -7,11 +7,13 @@ import re
 import sys
 
 from canon_targets import CanonTargets
-from common import paras
+from common import APP, paras
 from refparse import gem, igrot_headers, letter_value, normalize_quotes, num, year_value
+from sa_harav import SAHarav, SLUG as SA_HARAV_SLUG
 from toc_targets import DiburHamatchil, SeriesPages, SichotKodesh, ToratMenachemPages, kids, one, title, toc, toc_dh
-from chassidus_toc import ChassidusToc
+from chassidus_toc import ChassidusToc, parsha
 from kabbalah_toc import KabbalahToc
+from vendor.resolve_v2 import PARSHA_TO_SEFER
 
 WORK = os.environ.get('CHAVRUTA_REFS_WORK', '/workspace/refs-extract')
 SOURCE = os.environ.get('CHAVRUTA_SOURCE', '/workspace/news-20261130/chavruta')
@@ -35,6 +37,7 @@ class Targets:
         self.chassidus = ChassidusToc()
         self.kabbalah = KabbalahToc()
         self.dh_toc = toc_dh()
+        self.sa_harav = SAHarav(APP)
 
     def resolve_key(self, key, label=None):
         """Resolve an existing canonical key without assuming omitted context."""
@@ -59,10 +62,17 @@ class Targets:
                     return self.igrot_page(author, volume, int(page[1]))
                 return None
             if kind == 'dh' and 1 <= len(parts) <= 2:
+                hd = parts[0]
                 year = int(parts[1]) if len(parts) == 2 else None
-                return self.dh_node(parts[0], year)[0]
-            if kind == 'ls' and len(parts) == 2 and re.fullmatch(r'p[1-9]\d*', parts[1]):
-                return self.chassidus.ls_page(int(parts[0]), int(parts[1][1:]))
+                if year is None and label:
+                    lbl = normalize_quotes(label)
+                    if 'עת"ר' in lbl and hd.endswith(' עת ר'):
+                        hd, year = hd[:-5].strip(), 5670
+                    elif 'עטר"ת' in lbl and hd.endswith(' עטר ת'):
+                        hd, year = hd[:-6].strip(), 5679
+                return self.dh_node(hd, year)[0]
+            if kind == 'ls' and len(parts) >= 2 and parts[0].isdigit() and re.fullmatch(r'p[1-9]\d*', parts[-1]):
+                return self.chassidus.ls_page(int(parts[0]), int(parts[-1][1:]))
             if kind == 'ls' and len(parts) == 1 and label:
                 match = re.match(r'^[ובלכמשה]{0,2}(?:לקו"ש|ליקוטי שיחות|לקוטי שיחות)(?![א-ת])',
                                  normalize_quotes(label))
@@ -73,18 +83,39 @@ class Targets:
                 if label:
                     match = re.match(r'^[ובלכמשה]{0,2}תניא(?![א-ת])', normalize_quotes(label))
                     if match:
-                        return self.chassidus.tanya_locus(label[match.end():])
+                        hit = self.chassidus.tanya_locus(label[match.end():])
+                        if hit:
+                            return hit
+                if len(parts) == 1 and (folio := re.fullmatch(r'(\d+),([12])', parts[0])):
+                    return self.chassidus.tanya_folio(int(folio[1]), int(folio[2]))
                 return None
+            if kind == 'sa-admur' and len(parts) >= 2:
+                sa_key = key
+                if parts[0] in ('ת"ת שלו', 'ת"ת', 'תלמוד תורה שלו'):
+                    sa_key = 'sa-admur:תלמוד תורה:' + ':'.join(parts[1:])
+                tn = self.sa_harav.resolve(sa_key)
+                return (SA_HARAV_SLUG, tn) if tn else None
             if kind in ('oht', 'lt', 'to', 'tc'):
                 volume = int(parts.pop(0)) if parts and parts[0].isdigit() else None
                 section = parts.pop(0) if parts and not re.fullmatch(r'(?:\d+,[1-4]|p\d+)', parts[0]) else None
-                # The vendor sometimes reads סע"ב (end of side b) twice,
-                # as both a side and a second, spurious page locator.
-                if kind == 'oht' and len(parts) == 2 and label:
-                    side = re.search(r"""([א-ת]{1,5})\s*,\s*[סר]ע"([אב])(?:\s+ואילך)?\s*\)?\s*$""",
-                                     normalize_quotes(label))
-                    if side and parts == [f"{num(side[1])},{num(side[2])}", f"p{num(side[2])}"]:
-                        parts.pop()
+                # The vendor sometimes reads סע"ב (end of side b) or a Bereshit folio twice,
+                # or appends a trailing page number from a nearby citation.
+                if kind == 'oht' and len(parts) == 2:
+                    norm_lbl = normalize_quotes(label or '')
+                    fm = re.fullmatch(r'(\d+),([12])', parts[0])
+                    pm = re.fullmatch(r'p(\d+)', parts[1])
+                    if fm and pm:
+                        f_num, s_num = int(fm[1]), int(fm[2])
+                        side = re.search(r"""([א-ת]{1,5})\s*,\s*[סר]ע"([אב])(?:\s+ואילך)?\s*\)?\s*$""", norm_lbl)
+                        sec_p = parsha(section) if section else ''
+                        is_ber = sec_p == 'בראשית' or PARSHA_TO_SEFER.get(sec_p) == 'בראשית' or sec_p == 'חנוכה'
+                        if side and parts == [f"{num(side[1])},{num(side[2])}", f"p{num(side[2])}"]:
+                            parts.pop()
+                        elif is_ber and any(
+                            num(m[1]) == f_num and num(m[2]) == s_num
+                            for m in re.finditer(r'([א-ת]{1,5})\s*,\s*(?:[סר]?ע")?([אב])(?![א-ת])', norm_lbl)
+                        ):
+                            parts.pop()
                 if len(parts) != 1:
                     return None
                 if kind == 'oht' and re.fullmatch(r'p\d+', parts[0]):
@@ -96,7 +127,7 @@ class Targets:
                 return None
         except ValueError:
             return None
-        return self.kab_node(key)
+        return self.kab_node(key, label=label)
 
     def canon_target(self, key):
         """Phase 1: Tanakh / Bavli / Yerushalmi / Mishnah / Rambam key -> internal chitas-reader target or None."""
@@ -133,7 +164,7 @@ class Targets:
         for r in n:
             mt=re.match(r'^דף\s+(\S+)$',r[1] or '')
             if mt and len(r)>2 and isinstance(r[2],list): self.map_tz[gem(mt.group(1))]=r[0]
-    def kab_node(self,uid):
+    def kab_node(self,uid,label=None):
         p=uid.split(':')
         try:
             if p[0]=='zohar':
@@ -151,7 +182,7 @@ class Targets:
             if p[0]=='pardes' and len(p)==3:
                 nid=self.map_pardes.get((int(p[1]),int(p[2]))); return ('pardes-rimonim',nid) if nid else None
         except (ValueError,IndexError,AttributeError): return None
-        return self.kab_extra_node(p) or self.kabbalah.lookup(p)
+        return self.kab_extra_node(p) or self.kabbalah.lookup(p, label)
     def _kab_extra(self):
         """Exact structural maps for kabbalah works on the site that kab_node did not cover.
 
