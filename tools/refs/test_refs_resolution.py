@@ -261,18 +261,20 @@ class Round2TargetsTest(unittest.TestCase):
     def test_kabbalah_structural_starts_and_unmapped_editions(self):
         self.check_target('shaar_hapesukim:ויחי', 'shaar-hapesukim', 9516010605, 'paragraph א')
         self.check_target('shaar_maamarei_rashbi:פירוש ספרא דצניעותא', 'shaar-maamarei-rashbi', 9517010262, 'פרק א')
+        self.check_target('shaar_maamarei_rashbi:ויחי', 'shaar-maamarei-rashbi', 9517010189, 'פסקה א')
         self.check_target('shaar_maamarei_razal:פרקי אבות', 'shaar-maamarei-razal', 9518010079, 'פסקה א')
         self.check_target('shelah:תולדות אדם, שער הגדול', 'shenei-luchot-haberit', 9513010627, 'פסקה א')
         for key in ('shelah:דף סט, א', 'zh:34ג', 'ec:שער הכללים פ8',
-                    'shaar_hakavanot:דרוש ט', 'shaar_maamarei_rashbi:ויחי', 'ramaz:2:220b', 'mm:3:286b'):
+                    'shaar_hakavanot:דרוש ט', 'shaar_maamarei_rashbi:וישב', 'ramaz:2:220b', 'mm:3:286b'):
             with self.subTest(key=key):
                 self.assertIsNone(self.targets.resolve_key(key))
 
     def test_or_hatorah_printed_aliases_and_conflicts(self):
         self.check_target('oht:בשלח:p531', 'or-hatorah-hb', 8316520187, 'עמ׳ 187')
         self.check_target('oht:בלק:p997', 'or-hatorah', 1801390435, 'תתקצז')
-        for key in ('oht:145,2', 'oht:וישלח:231,2:p49', 'oht:סוכות:p1756', 'oht:1:p531',
-                    'oht:1:בשלח:p531', 'oht:ואתחנן:p65'):
+        self.check_target('oht:סוכות:p1756', 'or-hatorah-hb', 8316610127, 'עמ׳ 127')
+        for key in ('oht:145,2', 'oht:וישלח:231,2:p49', 'oht:סוכות:p1775', 'oht:שמע"צ:p1756',
+                    'oht:1:p531', 'oht:1:בשלח:p531', 'oht:ואתחנן:p65'):
             self.assertIsNone(self.targets.resolve_key(key))
 
     def test_exact_folios_respect_sections_and_volumes(self):
@@ -643,6 +645,90 @@ class CanonTargetsTest(unittest.TestCase):
         self.assertEqual(rep['by_type']['yerushalmi']['unresolved_reasons'], {'daf_amud_other_edition': 1})
         self.assertEqual(rep['phase2_inventory']['midrash'], [['Tanchuma', 1]])
         self.assertEqual(rep['phase1_unknown_titles']['rambam'], [['ת"ת לאדה"ז', 1]])
+
+
+class Round4TargetsTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.targets = Targets()
+
+    def check_target(self, key, slug, nid, toc_title, label=None):
+        self.assertEqual(self.targets.resolve_key(key, label), (slug, nid))
+        self.assertEqual(next(row[1] for row in toc(slug) if row[0] == nid), toc_title)
+
+    def test_tanya_kuntres_acharon_incipits_and_folios(self):
+        self.check_target('tanya:155,1', 'tanya', 3401310119, 'ד', 'תניא) ד"ה להבין מ"ש בפע"ח (קנה, א)')
+        self.check_target('tanya:157,2', 'tanya', 3401310119, 'ד', 'תניא')
+        self.check_target('tanya:6', 'tanya', 3401310094, 'פרק יא', 'תניא אגה"ק סי"א')
+        self.assertIsNone(self.targets.resolve_key('tanya:150,1', 'תניא'))
+        self.assertIsNone(self.targets.resolve_key('tanya:159,2', 'תניא'))
+
+    def test_tanya_bare_siman_is_not_iggeret_hakodesh(self):
+        # "ספר תניא סי' טז" in Shulchan Aruch HaRav notes is Sefer HaTanya (Rabbati), a halachic work.
+        self.assertIsNone(self.targets.resolve_key('tanya:צו', 'תניא סי\' ט"ז, ובב"י ד"ה מצוה, שהוא במכילתא פ\' בא'))
+        self.assertIsNone(self.targets.resolve_key('tanya:צו', 'תניא ס"ט'))
+
+    def test_dh_reordered_year_from_label_only(self):
+        self.check_target('dh:וזאת התרומה עת ר', 'maamarei-rashab', 9100270022, 'וזאת התרומה כו׳',
+                          'ד"ה וזאת התרומה עת"ר')
+        self.assertIsNone(self.targets.resolve_key('dh:וזאת התרומה עת ר'))
+
+    def test_dated_maamar_incipits(self):
+        self.assertEqual(self.targets.resolve_key('dh:זה היום:5744'), ('torat-menachem-5742-5752', 9200101049))
+        self.assertEqual(self.targets.resolve_key('dh:זה היום:5741'), ('maamarim-melukatim', 1500360006))
+
+    def test_or_hatorah_festival_page_ranges(self):
+        self.check_target('oht:שבועות:p85', 'or-hatorah', 1800430214, 'פה')
+        self.check_target('oht:דרושים לר"ה:p1382', 'or-hatorah-hb', 8316620201, 'עמ׳ 201')
+        self.check_target('oht:חנוכה:920,2:p2', 'or-hatorah-hb', 8316480178, 'עמ׳ 178', 'אוה"ת חנוכה תתקכ ,סע"ב')
+        for key in ('oht:שבועות:p300', 'oht:דרושים לר"ה:p1700', 'oht:חנוכה:920,2:p2'):
+            self.assertIsNone(self.targets.resolve_key(key), key)
+
+    def test_kabbalah_named_sections_need_label_context(self):
+        self.check_target('shaar_hakavanot:דרוש א', 'shaar-hakavanot', 9515271026, 'פרק א', 'שער הכוונות ענין קבלת')
+        self.assertIsNone(self.targets.resolve_key('shaar_hakavanot:דרוש א', 'שער הכוונות'))
+        self.check_target('shelah:תושב"כ פ\' תבוא', 'shenei-luchot-haberit', 9513019162, 'פסקה א')
+        self.assertIsNone(self.targets.resolve_key('shelah:תושב"כ פ\' תבוא', 'של"ה פרשתנו'))
+        self.assertEqual(self.targets.resolve_key('shaar_maamarei_rashbi:יתרו'),
+                         ('shaar-maamarei-rashbi', 9517010216))
+
+    def test_rashab_and_ls_printed_pages(self):
+        self.assertEqual(self.targets.resolve_key('shm:5666::p61'), ('maamarei-rashab', 9100251069))
+        self.check_target('ls:4:עקב:p1051', 'likkutei-sichot', 1300041053, 'עמ׳ 53')
+
+    def test_devarim_rabbah_reassigned_only_with_bamidbar_text(self):
+        import targeted_refresh as TR
+        ok, can = STATUS.index('ok'), STATUS.index('canonical')
+        body = 'ראה במדב"ר פי"ח, כא. וגם דב"ר פי"ח, כא. ובמדב"ר פי"ג, ו. וראה במדב"ר פי"ט, ג.'
+        def row(nid, needle, key, st=can):
+            i = body.index(needle)
+            return [nid, -1, '', '', i, i + len(needle), TYPES_MIDRASH, key, 3, METHODS.index('regex'), st,
+                    None, 0, -1, needle, '']
+        TYPES_MIDRASH = TR.TYPES.index('midrash')
+        with TemporaryDirectory() as app:
+            d = Path(app, 'data', 'text', 'src')
+            d.mkdir(parents=True)
+            d.joinpath('c000.js').write_text(
+                'window.__D("text/src/c000",' + json.dumps({'p': [[7, body]]}, ensure_ascii=False) + ');\n',
+                encoding='utf-8')
+            rows = {'src': [
+                ('c000', row(7, 'דב"ר פי"ח, כא', 'midrash:Devarim Rabbah:18:21')),      # within במדב"ר
+                ('c000', row(7, 'דב"ר פי"ח, כא. ו', 'midrash:Devarim Rabbah:18:21')),   # placeholder, fixed below
+                ('c000', row(7, 'דב"ר פי"ג, ו', 'midrash:Devarim Rabbah:13:6')),         # BR 13:6 empty on Wikisource
+                ('c000', row(7, 'דב"ר פי"ט, ג', 'midrash:Devarim Rabbah:19:3', ok)),    # already resolved
+            ]}
+            plain = rows['src'][1][1]
+            i = body.index('וגם דב"ר') + 4
+            plain[4], plain[5], plain[14] = i, i + len('דב"ר פי"ח, כא'), 'דב"ר פי"ח, כא'
+            changed, stats = TR.fix_devarim_rabbah(app, rows)
+        first, bare, empty, done = (r for _, r in rows['src'])
+        self.assertEqual(changed, {'src'})
+        self.assertEqual(stats['reassigned'], 1)
+        self.assertEqual((first[7], first[10], first[14]), ('midrash:Bamidbar Rabbah:18:21', ok, 'במדב"ר פי"ח, כא'))
+        self.assertEqual(body[first[4]:first[5]], 'במדב"ר פי"ח, כא')
+        self.assertEqual((bare[7], bare[10]), ('midrash:Devarim Rabbah:18:21', can), 'plain דב"ר is not reassigned')
+        self.assertEqual((empty[7], empty[10]), ('midrash:Devarim Rabbah:13:6', can), 'empty target stays unresolved')
+        self.assertEqual(done[7], 'midrash:Devarim Rabbah:19:3', 'resolved rows are never touched')
 
 
 class Wave3PicksTest(unittest.TestCase):

@@ -16,8 +16,10 @@ def gem(s):
     if not s or any(c not in G for c in s): return None
     return sum(G[c] for c in s)
 def L(p):
-    s=open(p,encoding='utf-8').read(); a=s.index('window.__D('); c=s.index(',',a)
-    r=s[c+1:].rstrip().rstrip(';').rstrip(); return json.loads(r[:-1])
+    with open(p, encoding='utf-8') as f:
+        s = f.read()
+    a = s.index('window.__D('); c = s.index(',', a)
+    r = s[c+1:].rstrip().rstrip(';').rstrip(); return json.loads(r[:-1])
 class SAHarav:
     def __init__(self,app=APP_DEFAULT):
         n=L(f'{app}/data/text/{SLUG}/toc.js')['n']; self.n=n

@@ -231,8 +231,8 @@ class CanonTargets:
         if not isinstance(key, str):
             return False
         lbl = str(label or '')
-        if key.startswith('midrash:Tanchuma:') and ('באבער' in lbl or 'בובער' in lbl):
-            return False   # Tanchuma Buber has different siman numbering from Warsaw/Torat Emet
+        if key.startswith('midrash:Tanchuma:') and ('באבער' in lbl or 'בובער' in lbl or 'בובר' in lbl or 'הקדום' in lbl):
+            return False   # Tanchuma Buber / HaKadum has different siman numbering from Warsaw/Torat Emet
         if key.startswith('midrash:Tanna DeVei Eliyahu:'):
             if 'זוטא' in lbl:
                 return False
@@ -302,7 +302,12 @@ class CanonTargets:
         if name == 'Tanchuma':
             if len(rest) != 2:
                 return None
-            en = self.tanchuma_he.get(rest[0])
+            par = rest[0].strip()
+            if 'באבער' in par or 'בובער' in par or 'בובר' in par or 'הקדום' in par:
+                return None
+            par = re.sub(r"^(?:פרשת|פ')\s+", '', par)
+            par = re.sub(r"\s+(?:אות|סימן|סוף|ריש)$", '', par)
+            en = self.tanchuma_he.get(par)
             nums = self._ints([rest[1]], 1)
             if not en or not nums:
                 return None

@@ -144,6 +144,95 @@ def summarize(rs):
         ct[TYPES[r[6]]]+=1
     return c,ct
 
+def fix_devarim_rabbah(app, rows):
+    """Reassign unresolved Devarim Rabbah ch > 11 rows misparsed from במדב"ר to Bamidbar Rabbah.
+    Only reassigns when the exact source text clearly supports Bamidbar Rabbah AND the target
+    passage in chavruta-canon exists and is nonempty. Never overwrites resolved rows."""
+    from extract import strip
+
+    C = _canon_resolver()
+    needed = collections.defaultdict(set)
+    candidates = []
+    for source, records in rows.items():
+        for ch, r in records:
+            if r[10] == STATUS.index('ok') or has_reader_target(r) or r[15]:
+                continue
+            if r[9] in (METHODS.index('ai'), METHODS.index('sefaria')):
+                continue
+            if not r[7].startswith('midrash:Devarim Rabbah:'):
+                continue
+            parts = r[7].split(':')
+            if len(parts) < 3 or not parts[2].isdigit() or int(parts[2]) <= 11:
+                continue
+            bm_key = 'midrash:Bamidbar Rabbah:' + ':'.join(parts[2:])
+            if not C.resolve(bm_key):
+                continue   # target passage missing or empty in chavruta-canon
+            needed[source].add(r[0])
+            candidates.append((source, r, bm_key))
+    if not candidates:
+        return set(), collections.Counter()
+
+    para_map = {}
+    for source, nids in needed.items():
+        for f in sorted(glob.glob(f'{app}/data/text/{source}/c*.js')):
+            for p in L(f).get('p', []):
+                if p[0] in nids:
+                    para_map[(source, p[0])] = p
+
+    changed = set()
+    stats = collections.Counter()
+    for source, r, bm_key in candidates:
+        p = para_map.get((source, r[0]))
+        if not p:
+            stats['skipped_no_source_text'] += 1
+            continue
+        note_id = r[2]
+        if note_id:
+            notes = p[2] if len(p) > 2 and isinstance(p[2], list) else []
+            nt = None
+            if note_id.startswith('#') and note_id[1:].isdigit():
+                ni = int(note_id[1:])
+                if ni < len(notes) and isinstance(notes[ni], (list, tuple)) and len(notes[ni]) >= 3:
+                    nt = notes[ni][2]
+            else:
+                for nr in notes:
+                    if isinstance(nr, (list, tuple)) and len(nr) >= 3 and str(nr[0]) == note_id:
+                        nt = nr[2]
+                        break
+            if nt is None:
+                stats['skipped_no_note'] += 1
+                continue
+            plain, _ = strip(str(nt), True)
+        else:
+            plain, _ = strip(str(p[1] if len(p) > 1 else ''))
+
+        st, en = r[4], r[5]
+        pre = plain[max(0, st - 4):st]
+        mid = plain[st:en]
+        new_st = None
+        if pre.endswith('במ') and mid.startswith('דב"ר'):
+            new_st = st - 2
+            stats['reassigned_bm_prefix'] += 1
+        elif pre.endswith('ב מ') and mid.startswith('דב"ר'):
+            new_st = st - 3
+            stats['reassigned_bm_space'] += 1
+        elif 'במדב"ר' in (pre + mid):
+            idx_bm = (pre + mid).find('במדב"ר')
+            new_st = max(0, st - 4) + idx_bm
+            stats['reassigned_bm_span'] += 1
+        else:
+            stats['skipped_unsupported_text'] += 1
+            continue
+
+        r[4] = new_st
+        r[7] = bm_key
+        r[14] = plain[new_st:en][:60]
+        r[10] = STATUS.index('ok')
+        changed.add(source)
+        stats['reassigned'] += 1
+    return changed, stats
+
+
 def backfill_round2(rows, targets):
     """Add only reader destinations to the existing deterministic rows."""
     from refparse import parse_classical
@@ -210,10 +299,11 @@ def main():
     ap.add_argument('--resolve-sa-admur',action='store_true',help='link canonical sa-admur: keys in all corpora to the digital Shulchan Aruch HaRav (sa_harav.py)')
     ap.add_argument('--resolve-round2',action='store_true',help='add Round 2 TOC destinations to unresolved deterministic rows')
     ap.add_argument('--resolve-canon',action='store_true',help='Phase 1: mark rows whose canonical key resolves to an internal chitas-reader target (canon_targets.py) as ok')
+    ap.add_argument('--resolve-round4',action='store_true',help='Round 4: reassign verified Devarim Rabbah>11 -> Bamidbar Rabbah, backfill deterministic targets, and apply canon')
     ap.add_argument('--ai-picks',nargs='*',default=[],help='validated AI pick jsonl (apply_wave3.py --out); applied only to unresolved rows')
     a=ap.parse_args(); app=os.path.abspath(a.app)
-    if (a.resolve_round2 or a.resolve_canon or a.ai_picks) and a.check_noop:
-        ap.error('--resolve-round2 / --resolve-canon / --ai-picks modify the reference layer and cannot be combined with --check-noop')
+    if (a.resolve_round2 or a.resolve_canon or a.resolve_round4 or a.ai_picks) and a.check_noop:
+        ap.error('--resolve-round2 / --resolve-canon / --resolve-round4 / --ai-picks modify the reference layer and cannot be combined with --check-noop')
     idx,rows=load_layer(app)
     summ=json.load(open(f'{app}/data/references.summary.json',encoding='utf-8'))
     before=dict(summ['totals'])
@@ -241,6 +331,25 @@ def main():
                 r[10]=STATUS.index('ok'); r[11]=SASLUG; r[12]=tn; r[13]=nd[1] if nd and nd[1] is not None else -1
                 changed.add(s_); sa['resolved']+=1; sa['in_'+s_]+=1
         rep['sa_admur']=dict(sa)
+    if a.resolve_round4:
+        os.environ['CHAVRUTA_APP'] = app
+        upd_dr, dr_stats = fix_devarim_rabbah(app, rows)
+        changed.update(upd_dr)
+        rep['devarim_rabbah_fix'] = dict(dr_stats)
+        from targets import Targets
+        from pathlib import Path
+
+        work = Path(os.environ.get('CHAVRUTA_REFS_WORK', '/workspace/refs-extract'))
+        node = None
+        if (work / 'nodemap.pkl').is_file():
+            with (work / 'nodemap.pkl').open('rb') as f:
+                _, node = pickle.load(f)
+        upd_r2, r2_counts = backfill_round2(rows, Targets(node=node))
+        changed.update(upd_r2)
+        rep['round4_deterministic'] = dict(r2_counts)
+        upd_c, c_counts, c_prev = apply_canon(rows)
+        changed.update(upd_c)
+        rep['round4_canon'] = {'upgraded': sum(c_counts.values()), 'by_type': dict(c_counts), 'previous_status': dict(c_prev)}
     if a.resolve_round2:
         os.environ['CHAVRUTA_APP'] = app
         from targets import Targets
@@ -317,7 +426,7 @@ def main():
     T=dict(tot); T['resolved_pct']=round(100*tot['resolved']/tot['refs'],1); T['to_unit_pct']=round(100*tot['to_unit']/tot['refs'],1); T['to_node_pct']=round(100*tot['to_node']/tot['refs'],1)
     if tot['to_canon']: T['to_canon_pct']=round(100*tot['to_canon']/tot['refs'],1)
     if a.check_noop:
-        print('noop check: shards differing',diff_shards,'totals equal',{k:v for k,v in T.items() if k!='sefaria_links'}=={k:v for k,v in before.items()},T); return
+        print('noop check: shards differing',diff_shards,'totals equal',{k:v for k,v in T.items() if k!='sefaria_links'}=={k:v for k,v in before.items() if k!='sefaria_links'},T); return
     bt={}
     for t,b in bytype.items():
         bb=dict(b); bb['resolved_pct']=round(100*b['resolved']/b['refs'],1); bb['to_unit_pct']=round(100*b['to_unit']/b['refs'],1); bt[t]=bb
