@@ -1655,12 +1655,12 @@
     "complete": 0.9971,
     "order": 0.0072,
     "samples": 19,
-    "word_err": 0.0093,
+    "word_err": 0.0092,
     "words": 7648
    },
    "reasons": [],
    "ref": "508718f5cd",
-   "v": "b4148120b9",
+   "v": "f9faf82e14",
    "verdict": "text",
    "worst": [
     "torat-menachem-sk-5734-5741__f16",
