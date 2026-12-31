@@ -1737,14 +1737,14 @@
     "junk": 0.0002,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.015,
+    "score": 0.0149,
     "shortlines": 0.2697,
     "sub": 0.001,
-    "unk": 0.0112
+    "unk": 0.0111
    },
    "reasons": [],
    "status": "pass",
-   "v": "4468ce2276"
+   "v": "63ec96d8f7"
   },
   "torat-menachem-sk-5718-5729": {
    "metrics": {
@@ -1761,7 +1761,7 @@
    },
    "reasons": [],
    "status": "pass",
-   "v": "0f70235326"
+   "v": "eda48d5d7d"
   },
   "torat-menachem-sk-5730-5733": {
    "metrics": {
@@ -1778,7 +1778,7 @@
    },
    "reasons": [],
    "status": "pass",
-   "v": "364932959d"
+   "v": "9c04461aac"
   },
   "torat-menachem-sk-5734-5741": {
    "metrics": {
@@ -1788,14 +1788,14 @@
     "junk": 0.0004,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0195,
+    "score": 0.0194,
     "shortlines": 0.0437,
     "sub": 0.0023,
     "unk": 0.013
    },
    "reasons": [],
    "status": "pass",
-   "v": "b4148120b9"
+   "v": "f9faf82e14"
   },
   "torat-menachem-sk-5748-5751": {
    "metrics": {
