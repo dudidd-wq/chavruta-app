@@ -3406,5 +3406,35 @@
     "why": "קונטרס חדש להורדה (אוצר החסידים) של מאמרי באתי לגני תשכ״ז ותשמ״ז של הרבי, לקראת יו״ד שבט תשפ״ז; הדפסה שנתית של מאמרים כתובים נכנסת כמקור. נבדק בדף ובקובץ ה־PDF.",
     "source_url": "https://www.hageula.com/news/press/28458.htm",
     "checked_at": "2026-12-30T13:04:36+00:00"
+  },
+  "e792152530cf72c0": {
+    "cls": "מקור",
+    "why": "קונטרס חדש ובמרכזו מאמר של אדמו״ר הזקן (ד״ה להבין מה שאמר שמואל לישראל) עם הערות ומראי מקומות, ולקט מתורתו. פרסום כתוב חדש של מאמר אדמו״ר — נכנס כמקור. נבדק בדף.",
+    "source_url": "https://www.hageula.com/news/press/28465.htm",
+    "checked_at": "2026-12-31T13:05:44+00:00"
+  },
+  "3ffdd456244a24b5": {
+    "cls": "לא רלוונטי",
+    "why": "פלטפורמת לימוד עם שיעורי שמע ווידאו על מאמרי באתי לגני — שיעורים והקלטות, לא פרסום כתוב.",
+    "source_url": "https://anash.org/new-platform-brings-basi-lgani-shiurim-into-the-text/",
+    "checked_at": "2026-12-31T13:05:44+00:00"
+  },
+  "06a54a8263652445": {
+    "cls": "לא רלוונטי",
+    "why": "מאמר דעה על תרגום חסידות ובינה מלאכותית; אינו מבאר מאמר, שיחה או מכתב מסוים.",
+    "source_url": "https://anash.org/why-translating-chassidus-takes-a-chossid-not-an-ai/",
+    "checked_at": "2026-12-31T13:05:44+00:00"
+  },
+  "eb6dab4bb9a0a99e": {
+    "cls": "לא רלוונטי",
+    "why": "כתבת חדשות על תרומת ספרים לספריית הרבי בה׳ טבת.",
+    "source_url": "https://anash.org/his-hei-teves-shopping-was-for-the-rebbes-library/",
+    "checked_at": "2026-12-31T13:05:44+00:00"
+  },
+  "c1d6e8802d7d9a72": {
+    "cls": "לא רלוונטי",
+    "why": "שאלה ותשובה הלכתית (ישיבה ליד ספרים); לא מקור, ביאור או גיליון.",
+    "source_url": "https://anash.org/sitting-on-a-bench-with-seforim/",
+    "checked_at": "2026-12-31T13:05:44+00:00"
   }
 }
