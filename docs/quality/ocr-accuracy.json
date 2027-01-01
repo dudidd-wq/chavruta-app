@@ -756,16 +756,16 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.82, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9883,
-    "order": 0.0255,
+    "order": 0.0254,
     "samples": 20,
-    "word_err": 0.0947,
+    "word_err": 0.0937,
     "words": 8859
    },
    "reasons": [
-    "word_err=0.095>0.05"
+    "word_err=0.094>0.05"
    ],
    "ref": "9a091ce93d",
-   "v": "e59baf5d0d",
+   "v": "0bfb35e267",
    "verdict": "would-be-scan",
    "worst": [
     "or-hatorah-hb__f11",
