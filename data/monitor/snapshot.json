@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:15:31+00:00",
+ "generated_at": "2027-01-01T12:48:24+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:11+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:11+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:11+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -116,7 +116,7 @@
     }
    ],
    "total": 134,
-   "last_success_at": "2026-12-31T13:14:15+00:00"
+   "last_success_at": "2027-01-01T12:47:11+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -129,7 +129,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:12+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -147,12 +147,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:15+00:00",
+   "checked_at": "2027-01-01T12:47:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2026-12-31T13:14:15+00:00"
+   "last_success_at": "2027-01-01T12:47:12+00:00"
   },
   {
    "id": "chassidut_org",
@@ -166,12 +166,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:17+00:00",
+   "checked_at": "2027-01-01T12:47:13+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2026-12-31T13:14:17+00:00"
+   "last_success_at": "2027-01-01T12:47:13+00:00"
   },
   {
    "id": "biurim",
@@ -185,7 +185,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:18+00:00",
+   "checked_at": "2027-01-01T12:47:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -239,7 +239,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:18+00:00"
+   "last_success_at": "2027-01-01T12:47:14+00:00"
   },
   {
    "id": "hm_monsey",
@@ -253,7 +253,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:20+00:00",
+   "checked_at": "2027-01-01T12:47:16+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -411,7 +411,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:20+00:00"
+   "last_success_at": "2027-01-01T12:47:16+00:00"
   },
   {
    "id": "hiskashrus",
@@ -425,7 +425,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:21+00:00",
+   "checked_at": "2027-01-01T12:47:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -522,7 +522,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:21+00:00"
+   "last_success_at": "2027-01-01T12:47:18+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -536,7 +536,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:23+00:00",
+   "checked_at": "2027-01-01T12:47:19+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -862,7 +862,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2026-12-31T13:14:23+00:00"
+   "last_success_at": "2027-01-01T12:47:19+00:00"
   },
   {
    "id": "chabadzoom",
@@ -876,7 +876,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:27+00:00",
+   "checked_at": "2027-01-01T12:47:21+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1155,7 +1155,7 @@
     }
    ],
    "total": 573,
-   "last_success_at": "2026-12-31T13:14:27+00:00"
+   "last_success_at": "2027-01-01T12:47:21+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1169,7 +1169,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:28+00:00",
+   "checked_at": "2027-01-01T12:47:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1177,12 +1177,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-30",
+     "date": "2026-12-28",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2026-12-31T13:14:28+00:00"
+   "last_success_at": "2027-01-01T12:47:24+00:00"
   },
   {
    "id": "avita",
@@ -1196,7 +1196,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:30+00:00",
+   "checked_at": "2027-01-01T12:47:26+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1214,7 +1214,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:30+00:00",
+   "checked_at": "2027-01-01T12:47:26+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1236,7 +1236,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-31T13:14:30+00:00"
+   "last_success_at": "2027-01-01T12:47:26+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1250,7 +1250,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:33+00:00",
+   "checked_at": "2027-01-01T12:47:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1488,7 +1488,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:33+00:00"
+   "last_success_at": "2027-01-01T12:47:28+00:00"
   },
   {
    "id": "soulwords",
@@ -1502,7 +1502,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:34+00:00",
+   "checked_at": "2027-01-01T12:47:29+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1572,7 +1572,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-31T13:14:34+00:00"
+   "last_success_at": "2027-01-01T12:47:29+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1586,8 +1586,8 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:35+00:00",
-   "status": "ok",
+   "checked_at": "2027-01-01T12:47:30+00:00",
+   "status": "error",
    "new": [],
    "latest": [
     {
@@ -1781,7 +1781,9 @@
     }
    ],
    "total": 128,
-   "last_success_at": "2026-12-31T13:14:35+00:00"
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://shop.sie.org/pages/weekly",
+   "last_success_at": "2026-12-31T13:14:35+00:00",
+   "retained": true
   },
   {
    "id": "pls",
@@ -1795,7 +1797,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:36+00:00",
+   "checked_at": "2027-01-01T12:47:31+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2073,7 +2075,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2026-12-31T13:14:36+00:00"
+   "last_success_at": "2027-01-01T12:47:31+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -2087,10 +2089,25 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:38+00:00",
+   "checked_at": "2027-01-01T12:47:33+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "content:35f50b357db90494",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chayenu.org/chayenu-section/likkutei-sichos",
+     "date": "",
+     "first_seen": "2027-01-01T12:47:33+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "content:35f50b357db90494",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://chayenu.org/chayenu-section/likkutei-sichos",
+     "date": "",
+     "first_seen": "2027-01-01T12:47:33+00:00"
+    },
     {
      "id": "content:da39a3ee5e6b4b0d",
      "title": "עדכון בתוכן הדף",
@@ -2121,7 +2138,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2026-12-31T13:14:38+00:00"
+   "last_success_at": "2027-01-01T12:47:33+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -2135,16 +2152,31 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:39+00:00",
+   "checked_at": "2027-01-01T12:47:34+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://theweeklysicha.org/episode/tws-shemos-87",
+     "title": "tws shemos 87",
+     "url": "https://theweeklysicha.org/episode/tws-shemos-87",
+     "date": "2026-12-31T21:00:01.475Z",
+     "first_seen": "2027-01-01T12:47:34+00:00"
+    }
+   ],
    "latest": [
     {
      "id": "https://theweeklysicha.org/episode/tws-vayechi-87",
      "title": "tws vayechi 87",
      "url": "https://theweeklysicha.org/episode/tws-vayechi-87",
-     "date": "2026-12-28T13:00:13.466Z",
+     "date": "2026-12-31T21:00:18.458Z",
      "first_seen": "2026-12-26T10:58:22+00:00"
+    },
+    {
+     "id": "https://theweeklysicha.org/episode/tws-shemos-87",
+     "title": "tws shemos 87",
+     "url": "https://theweeklysicha.org/episode/tws-shemos-87",
+     "date": "2026-12-31T21:00:01.475Z",
+     "first_seen": "2027-01-01T12:47:34+00:00"
     },
     {
      "id": "https://theweeklysicha.org/episode/tws-vayigash-87",
@@ -2245,8 +2277,8 @@
      "first_seen": "2026-10-18T04:51:53+00:00"
     }
    ],
-   "total": 126,
-   "last_success_at": "2026-12-31T13:14:39+00:00"
+   "total": 127,
+   "last_success_at": "2027-01-01T12:47:34+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2260,16 +2292,16 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:40+00:00",
+   "checked_at": "2027-01-01T12:47:36+00:00",
    "status": "ok",
    "new": [],
    "latest": [
     {
      "id": "https://www.theyeshiva.net/item/10075",
-     "title": "When death becomes life and you discover the only “I” that ever existed - Review Maamar Yafeh Sha'ah Achas - Part 2",
+     "title": "When Death Becomes Life and You Discover the Only “I” that Ever Existed - Review Maamar Yafeh Sha'ah Achas - Part 2",
      "url": "https://www.theyeshiva.net/item/10075",
      "date": "Wed, 30 Dec 2026 08:00:00 -0500",
-     "blurb": "The End of All Stories View Source Sheets: https://portal.theyeshiva.net/api/source-sheets/10075",
+     "blurb": "The End of All Stories: : Beyond All the Fabricated Identities Lies the Self That Wants Nothing but \"You Alone\" The Mitteler Rebbe describes two radically different levels of Gehenna, corresponding to two levels of Gan Eden. In the first, the soul is already in paradise but cannot experience it because it remains enslaved to counterfeit pleasures and alien desires. In the second, the entire fabricated identity has become the source of suffering and must unravel. Correspondingly, the first level of Gan Eden is the experience of Divine light, whereas the second transcends the very pursuit of spiritual fulfillment. Yet this is not an exercise in depriving yourself of what you genuinely want. It is the discovery of what you have always genuinely wanted. You think you are driven by reward because you do not know who you really are. Your soul, in its essence, is inseparable from Hashem, and Hashem does not need an incentive to be Himself. When every fabricated identity melts away—the “I” that wants money, validation, pleasure, and even spiritual reward—one “I” remains: the “I” that is homesick, the “I” that wants nothing but G-d Himself. This is the profound meaning of the Alter Rebbe's declaration, “I want only You.” But the ultimate purpose is not to dissolve into infinity; it is to embody infinity within finite existence. Torah and mitzvos allow us to bring the uncontainable essence of G-d into the body, the animal soul, and the physical world. How can a finite vessel contain an",
      "first_seen": "2026-12-31T12:18:37+00:00"
     },
     {
@@ -2682,7 +2714,7 @@
     }
    ],
    "total": 1590,
-   "last_success_at": "2026-12-31T13:14:40+00:00"
+   "last_success_at": "2027-01-01T12:47:36+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2696,16 +2728,33 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:43+00:00",
+   "checked_at": "2027-01-01T12:47:39+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:9Zo1YdJnfYQ",
+     "title": "Samach Vav Part 285: Creation is through ohr ein-sof because ohr is m'ayn ha'maor (unlike ratzon)",
+     "url": "https://www.youtube.com/watch?v=9Zo1YdJnfYQ",
+     "date": "2027-01-01T04:38:42+00:00",
+     "blurb": "Samach Vav p. 224-225: According to the early Kabbalists Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created (Creation, therefore, happens) through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him (cannot be attributed to anything that comes from Atzmus; it applies only to Atzmus). The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
+     "first_seen": "2027-01-01T12:47:39+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:9Zo1YdJnfYQ",
+     "title": "Samach Vav Part 285: Creation is through ohr ein-sof because ohr is m'ayn ha'maor (unlike ratzon)",
+     "url": "https://www.youtube.com/watch?v=9Zo1YdJnfYQ",
+     "date": "2027-01-01T04:38:42+00:00",
+     "blurb": "Samach Vav p. 224-225: According to the early Kabbalists Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created (Creation, therefore, happens) through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him (cannot be attributed to anything that comes from Atzmus; it applies only to Atzmus). The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
+     "first_seen": "2027-01-01T12:47:39+00:00"
+    },
     {
      "id": "yt:video:UQmotzi3AB8",
      "title": "Samach Vav Part 284: The opinion that Ein-Sof is Keser addresses the question of divine immutability",
      "url": "https://www.youtube.com/watch?v=UQmotzi3AB8",
      "date": "2026-12-31T03:56:40+00:00",
-     "blurb": "Samach Vav p. 224: For this reason, the Ramak refuses to apply the term Ein Sof to anything that results from or emanates from G-d, whether ohr in general or the specific lights of emanation, sovev and memaleh. True Ein Sof applies only to Atzmus itself. The early Kabbalists felt compelled to call Keter or Ratzon \"Ein Sof\" in order to resolve a difficulty. Creation can come about only through the power of Ein Sof, for \"He alone has the power and abikity to bring something (yesh) out of absolute nothingness (ayin)\". How, then, can G-d remain unchanged (\"I, Havayah, have not changed\") by the creation of countless, vast worlds? Their answer is that the creative process, the Divine energy that brings the worlds into being and gives them life, is indeed carried out with the power of Ein Sof, yet it causes no hitpa'alus (being affected) in Atzmus ha'Boreh, the Essence of the Creator. This is because creation comes through Ratzon or Keter, which, in their view, is itself Ein Sof.",
+     "blurb": "Samach Vav p. 224: For this reason, the Ramak refuses to apply the term Ein Sof to anything that results from or emanates from G-d, whether ohr in general or the specific lights of emanation, sovev and memaleh. True Ein Sof applies only to Atzmus itself. The early Kabbalists felt compelled to call Keter or Ratzon \"Ein Sof\" to resolve a difficulty. Creation can come about only through the power of Ein Sof, for \"He alone has the power and ability to bring something (yesh) out of absolute nothingness (ayin)\". How, then, can G-d remain unchanged (\"I, Havayah, have not changed\") by creating countless, vast worlds? Their answer is that the creative process, the Divine energy that brings the worlds into being and gives them life, is indeed carried out with the power of Ein Sof, yet it causes no hitpa'alus (being affected) in Atzmus ha'Boreh, the Essence of the Creator. This is because creation comes through Ratzon or Keter, which they view as itself Ein Sof.",
      "first_seen": "2026-12-31T12:18:41+00:00"
     },
     {
@@ -3422,7 +3471,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2026-12-31T13:14:43+00:00"
+   "last_success_at": "2027-01-01T12:47:39+00:00"
   },
   {
    "id": "neirot",
@@ -3436,7 +3485,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:43+00:00",
+   "checked_at": "2027-01-01T12:47:39+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3506,7 +3555,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:43+00:00"
+   "last_success_at": "2027-01-01T12:47:39+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3520,7 +3569,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:45+00:00",
+   "checked_at": "2027-01-01T12:47:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3646,7 +3695,7 @@
     }
    ],
    "total": 144,
-   "last_success_at": "2026-12-31T13:14:45+00:00"
+   "last_success_at": "2027-01-01T12:47:43+00:00"
   },
   {
    "id": "melukat",
@@ -3660,7 +3709,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:47+00:00",
+   "checked_at": "2027-01-01T12:47:45+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3722,7 +3771,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2026-12-31T13:14:47+00:00"
+   "last_success_at": "2027-01-01T12:47:45+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3736,10 +3785,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:48+00:00",
+   "checked_at": "2027-01-01T12:47:46+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "b5119c6f-5e09-4316-9242-69626545f891",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 5",
+     "url": "https://share.transistor.fm/s/07ff509f",
+     "date": "Thu, 31 Dec 2026 09:26:55 -0500",
+     "blurb": "This episode covers from Chapter 6 through Chapter 7. The nature of the good, is to do good to others.",
+     "first_seen": "2027-01-01T12:47:46+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "b5119c6f-5e09-4316-9242-69626545f891",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 5",
+     "url": "https://share.transistor.fm/s/07ff509f",
+     "date": "Thu, 31 Dec 2026 09:26:55 -0500",
+     "blurb": "This episode covers from Chapter 6 through Chapter 7. The nature of the good, is to do good to others.",
+     "first_seen": "2027-01-01T12:47:46+00:00"
+    },
     {
      "id": "da0c4d62-7899-445e-aa2a-ae8ae6752e86",
      "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 4",
@@ -4293,8 +4359,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 404,
-   "last_success_at": "2026-12-31T13:14:48+00:00"
+   "total": 405,
+   "last_success_at": "2027-01-01T12:47:46+00:00"
   },
   {
    "id": "wellsprings",
@@ -4308,7 +4374,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:49+00:00",
+   "checked_at": "2027-01-01T12:47:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4354,7 +4420,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2026-12-31T13:14:49+00:00"
+   "last_success_at": "2027-01-01T12:47:47+00:00"
   },
   {
    "id": "daily_sicha",
@@ -4368,10 +4434,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:50+00:00",
+   "checked_at": "2027-01-01T12:47:48+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "2027.1.1",
+     "title": "יום ועש\"ק פ' שמות, כ\"ב טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 01 Jan 2027 12:00:00 GMT",
+     "blurb": "התוכן במשנה אחרונה דפ\"ג דמגילה איתא \" ר\"א אומר אין מפטירין בהודע את ירושלים \" (פרק מסויים ביחזקאל המדבר אודות ענינים בלתי רצויים בנוגע לירושלים), מפני כבודם של אנשי ירושלים (רע\"ב). ואיתא בגמ': \"מעשה באדם אחד שהי' קורא למעלה מר\"א הודע את ירושלים את תועבתי', אמר לו: עד שאתה בודק בתועבות ירושלים צא ובדוק בתועבת אמך. בדקו ומצאו בו שמץ פסול\". ובכל זאת מובא בפירוש המשניות שאין הלכה כר\"א, ועוד: הרמב\"ם פוסק ב\"סדר תפלות כל השנה\" שבפ' \" ואלה שמות \" – מפטירין ב\"הודע את ירושלים\"! וי\"ל הביאור: מצינו בגמ' בכ\"מ שר\"א הי' מוכיח את דבריו עפ\"י נסים , \"שמים יוכיחו\" וכיו\"ב, כבנדו\"ד . וכמו ששם אין הלכה כר\"א כי \"התורה לא בשמים היא\" עד\"ז בעניננו. והתועלת באמירת הפטורה זו דוקא י\"ל כי כוונת אמירתה היא שעי\"ז יבואו לתיקון ענינים הבלתי רצויים ע\"י עבודת התשובה – אתהפכא , ועי\"ז באים לבנין ביהמ\"ק השלישי. וזה מרמז שגם התכלית דגלות מצרים שמסופר בפ' שמות היא הדבר טוב שבא עי\"ז. משיחת אדר\"ח אלול ה'תשמ\"ב ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=01-01-2027 Synopsis Masechta Megillah in Mishnayos concludes: “Rabbi Eliezer says: One may not read the passage ‘Make known to Yerushalayim (a chapter in Yechezkel speaking derogatively of Yerushalyim)’ as a hafotorah,” and Bartenura explain that it is to preserve the honor of the inhabitants of Yerushalayim. The Gemara states: “There was a person who was reading ‘Make known to Yerushalayim her abominations’ [for the haftorah] in the presence of Rabbi Eliezer. He said: Before you examine the abominations of Yerushalayim, go and examine the ab",
+     "first_seen": "2027-01-01T12:47:48+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "2027.1.1",
+     "title": "יום ועש\"ק פ' שמות, כ\"ב טבת, ה'תשפ\"ז",
+     "url": "",
+     "date": "Fri, 01 Jan 2027 12:00:00 GMT",
+     "blurb": "התוכן במשנה אחרונה דפ\"ג דמגילה איתא \" ר\"א אומר אין מפטירין בהודע את ירושלים \" (פרק מסויים ביחזקאל המדבר אודות ענינים בלתי רצויים בנוגע לירושלים), מפני כבודם של אנשי ירושלים (רע\"ב). ואיתא בגמ': \"מעשה באדם אחד שהי' קורא למעלה מר\"א הודע את ירושלים את תועבתי', אמר לו: עד שאתה בודק בתועבות ירושלים צא ובדוק בתועבת אמך. בדקו ומצאו בו שמץ פסול\". ובכל זאת מובא בפירוש המשניות שאין הלכה כר\"א, ועוד: הרמב\"ם פוסק ב\"סדר תפלות כל השנה\" שבפ' \" ואלה שמות \" – מפטירין ב\"הודע את ירושלים\"! וי\"ל הביאור: מצינו בגמ' בכ\"מ שר\"א הי' מוכיח את דבריו עפ\"י נסים , \"שמים יוכיחו\" וכיו\"ב, כבנדו\"ד . וכמו ששם אין הלכה כר\"א כי \"התורה לא בשמים היא\" עד\"ז בעניננו. והתועלת באמירת הפטורה זו דוקא י\"ל כי כוונת אמירתה היא שעי\"ז יבואו לתיקון ענינים הבלתי רצויים ע\"י עבודת התשובה – אתהפכא , ועי\"ז באים לבנין ביהמ\"ק השלישי. וזה מרמז שגם התכלית דגלות מצרים שמסופר בפ' שמות היא הדבר טוב שבא עי\"ז. משיחת אדר\"ח אלול ה'תשמ\"ב ל\"הנחה פרטית\" או התרגום ללה\"ק של השיחה: https://thedailysicha.com/?date=01-01-2027 Synopsis Masechta Megillah in Mishnayos concludes: “Rabbi Eliezer says: One may not read the passage ‘Make known to Yerushalayim (a chapter in Yechezkel speaking derogatively of Yerushalyim)’ as a hafotorah,” and Bartenura explain that it is to preserve the honor of the inhabitants of Yerushalayim. The Gemara states: “There was a person who was reading ‘Make known to Yerushalayim her abominations’ [for the haftorah] in the presence of Rabbi Eliezer. He said: Before you examine the abominations of Yerushalayim, go and examine the ab",
+     "first_seen": "2027-01-01T12:47:48+00:00"
+    },
     {
      "id": "2026.12.31",
      "title": "יום ה' פ' שמות, כ\"א טבת, ה'תשפ\"ז",
@@ -4925,8 +5008,8 @@
      "first_seen": "2026-10-18T04:52:06+00:00"
     }
    ],
-   "total": 1468,
-   "last_success_at": "2026-12-31T13:14:50+00:00"
+   "total": 1469,
+   "last_success_at": "2027-01-01T12:47:48+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4940,7 +5023,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:56+00:00",
+   "checked_at": "2027-01-01T12:47:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4952,8 +5035,8 @@
      "first_seen": "2026-10-24T08:52:39+00:00"
     }
    ],
-   "total": 5,
-   "last_success_at": "2026-12-31T13:14:56+00:00"
+   "total": 1,
+   "last_success_at": "2027-01-01T12:47:53+00:00"
   },
   {
    "id": "simplychassidus",
@@ -4967,7 +5050,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:56+00:00",
+   "checked_at": "2027-01-01T12:47:53+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4994,7 +5077,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-31T13:14:56+00:00"
+   "last_success_at": "2027-01-01T12:47:53+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -5007,7 +5090,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:57+00:00",
+   "checked_at": "2027-01-01T12:47:55+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5024,7 +5107,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:57+00:00",
+   "checked_at": "2027-01-01T12:47:55+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5041,7 +5124,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:57+00:00",
+   "checked_at": "2027-01-01T12:47:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5068,7 +5151,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2026-12-31T13:14:57+00:00"
+   "last_success_at": "2027-01-01T12:47:55+00:00"
   },
   {
    "id": "lchaim",
@@ -5081,7 +5164,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:14:58+00:00",
+   "checked_at": "2027-01-01T12:47:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5199,7 +5282,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:14:58+00:00"
+   "last_success_at": "2027-01-01T12:47:56+00:00"
   },
   {
    "id": "one_point",
@@ -5212,7 +5295,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:03+00:00",
+   "checked_at": "2027-01-01T12:47:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5253,7 +5336,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:15:03+00:00"
+   "last_success_at": "2027-01-01T12:47:57+00:00"
   },
   {
    "id": "derher",
@@ -5266,7 +5349,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:04+00:00",
+   "checked_at": "2027-01-01T12:47:58+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5283,7 +5366,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:04+00:00",
+   "checked_at": "2027-01-01T12:47:58+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5300,7 +5383,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:04+00:00",
+   "checked_at": "2027-01-01T12:47:58+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5439,7 +5522,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2026-12-31T13:15:04+00:00"
+   "last_success_at": "2027-01-01T12:47:58+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -5452,7 +5535,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:06+00:00",
+   "checked_at": "2027-01-01T12:48:01+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5469,7 +5552,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:06+00:00",
+   "checked_at": "2027-01-01T12:48:01+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5563,7 +5646,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2026-12-31T13:15:06+00:00"
+   "last_success_at": "2027-01-01T12:48:01+00:00"
   },
   {
    "id": "anash",
@@ -5576,10 +5659,91 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:08+00:00",
+   "checked_at": "2027-01-01T12:48:02+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1154288",
+     "title": "Otzer HaChassidus Relaunches With 12,000 Shiurim",
+     "url": "https://anash.org/otzer-hachassidus-relaunches-with-12000-shiurim/",
+     "date": "Fri, 01 Jan 2027 00:49:22 +0000",
+     "blurb": "Otzer HaChassidus has launched a completely redesigned website with over 12,000 shiurim in Chassidus, on-screen texts, daily learning, complete series and tools to help listeners find the right shiur.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1153922",
+     "title": "Watch: Canadian TV Films the Rebbe and Crown Heights",
+     "url": "https://anash.org/watch-canadian-tv-films-the-rebbe-and-crown-heights/",
+     "date": "Thu, 31 Dec 2026 21:13:26 +0000",
+     "blurb": "Rare color footage filmed by a Canadian television crew in Teves 5752 offers a fascinating glimpse into the Rebbe’s daily routine, life in Crown Heights, and the atmosphere among Chassidim during those extraordinary years.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1153874",
+     "title": "New Kovetz Unlocks the Depths of Basi Legani 5727",
+     "url": "https://anash.org/new-kovetz-unlocks-the-depths-of-basi-legani-5727/",
+     "date": "Thu, 31 Dec 2026 17:44:00 +0000",
+     "blurb": "A new 60-page kovetz by Rabbi Moshe Gourarie of Pomona offers detailed explanations of the Rebbe’s challenging Basi Legani maamar of 5727, based on 27 shiurim delivered at his shul.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1154008",
+     "title": "The Night the Rebbe Summoned Me to His Home",
+     "url": "https://anash.org/the-night-the-rebbe-summoned-me-to-his-home/",
+     "date": "Thu, 31 Dec 2026 16:45:00 +0000",
+     "blurb": "When Rabbi Shmuel Butman was summoned to the Rebbe’s home after a Siyum HaRambam, the Rebbe gave him a new assignment with a seemingly impossible deadline. A week before it was due, he received a one-word note.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1150851",
+     "title": "Gaaguim Releases Niggun of the Tzemach Tzedek’s Chassidim",
+     "url": "https://anash.org/gaaguim-releases-niggun-of-the-tzemach-tzedeks-chassidim/",
+     "date": "Thu, 31 Dec 2026 14:02:00 +0000",
+     "blurb": "Machon Gaaguim has released a new rendition of a niggun attributed to the Tzemach Tzedek or his chassidim, which was sung at the Rebbe’s farbrengen marking a century since the Tzemach Tzedek’s histalkus.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1154288",
+     "title": "Otzer HaChassidus Relaunches With 12,000 Shiurim",
+     "url": "https://anash.org/otzer-hachassidus-relaunches-with-12000-shiurim/",
+     "date": "Fri, 01 Jan 2027 00:49:22 +0000",
+     "blurb": "Otzer HaChassidus has launched a completely redesigned website with over 12,000 shiurim in Chassidus, on-screen texts, daily learning, complete series and tools to help listeners find the right shiur.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1153922",
+     "title": "Watch: Canadian TV Films the Rebbe and Crown Heights",
+     "url": "https://anash.org/watch-canadian-tv-films-the-rebbe-and-crown-heights/",
+     "date": "Thu, 31 Dec 2026 21:13:26 +0000",
+     "blurb": "Rare color footage filmed by a Canadian television crew in Teves 5752 offers a fascinating glimpse into the Rebbe’s daily routine, life in Crown Heights, and the atmosphere among Chassidim during those extraordinary years.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1153874",
+     "title": "New Kovetz Unlocks the Depths of Basi Legani 5727",
+     "url": "https://anash.org/new-kovetz-unlocks-the-depths-of-basi-legani-5727/",
+     "date": "Thu, 31 Dec 2026 17:44:00 +0000",
+     "blurb": "A new 60-page kovetz by Rabbi Moshe Gourarie of Pomona offers detailed explanations of the Rebbe’s challenging Basi Legani maamar of 5727, based on 27 shiurim delivered at his shul.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1154008",
+     "title": "The Night the Rebbe Summoned Me to His Home",
+     "url": "https://anash.org/the-night-the-rebbe-summoned-me-to-his-home/",
+     "date": "Thu, 31 Dec 2026 16:45:00 +0000",
+     "blurb": "When Rabbi Shmuel Butman was summoned to the Rebbe’s home after a Siyum HaRambam, the Rebbe gave him a new assignment with a seemingly impossible deadline. A week before it was due, he received a one-word note.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1150851",
+     "title": "Gaaguim Releases Niggun of the Tzemach Tzedek’s Chassidim",
+     "url": "https://anash.org/gaaguim-releases-niggun-of-the-tzemach-tzedeks-chassidim/",
+     "date": "Thu, 31 Dec 2026 14:02:00 +0000",
+     "blurb": "Machon Gaaguim has released a new rendition of a niggun attributed to the Tzemach Tzedek or his chassidim, which was sung at the Rebbe’s farbrengen marking a century since the Tzemach Tzedek’s histalkus.",
+     "first_seen": "2027-01-01T12:48:02+00:00"
+    },
     {
      "id": "https://anash.org/?p=1153843",
      "title": "New Platform Brings Basi L’Gani Shiurim Into the Text",
@@ -6829,8 +6993,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 4,
-   "last_success_at": "2026-12-31T13:15:08+00:00"
+   "total": 9,
+   "last_success_at": "2027-01-01T12:48:02+00:00"
   },
   {
    "id": "collive",
@@ -6843,7 +7007,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:09+00:00",
+   "checked_at": "2027-01-01T12:48:03+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6860,7 +7024,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:09+00:00",
+   "checked_at": "2027-01-01T12:48:03+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6877,7 +7041,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:09+00:00",
+   "checked_at": "2027-01-01T12:48:03+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7030,7 +7194,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2026-12-31T13:15:09+00:00"
+   "last_success_at": "2027-01-01T12:48:03+00:00"
   },
   {
    "id": "abc770",
@@ -7043,7 +7207,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:10+00:00",
+   "checked_at": "2027-01-01T12:48:05+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7089,7 +7253,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2026-12-31T13:15:10+00:00"
+   "last_success_at": "2027-01-01T12:48:05+00:00"
   },
   {
    "id": "kehot",
@@ -7102,10 +7266,163 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2026-12-31T13:15:13+00:00",
+   "checked_at": "2027-01-01T12:48:08+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "HAR-SHULOMTT",
+     "title": "Shulchan Oruch HaMevoar Hilchos Talmud Torah",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "EJ-SEVEG",
+     "title": "Seven Generations - A Portrait of the Chabad Rebbes",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "EFR-LUBA.SB",
+     "title": "Lubavitcher Rabbi's Memoirs, 2 Volume Set",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "YFR-LUBA.SB",
+     "title": "Lubavitcher Rebben's Zichronos - 2 Volume Set (Yiddish)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "EP-CHIT.M",
+     "title": "Daily Studies in Chitas Hebrew / English Edition Compact Size",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HRE-OTSAM.S",
+     "title": "Otsar HaMelech Al HaRambam",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "EL-JEWILC",
+     "title": "Jewish Life Cycle -120 Points of Halachah (Wilhelm)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "EL-MIZM",
+     "title": "Mizmor LeDovid - Halachos & Chabad Minhagim Enhancing the Observance of Shabbos",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HL-HAMEB",
+     "title": "HaMetzuyanim BaHalachah (Bistritzky)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-ALPA1",
+     "title": "Al Parashat Drachim #1 Likkutei Amarim 1-25 (Sofer)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-ALPA2",
+     "title": "Al Parashat Drachim #2 Likkutei Amarim 26-53 (Sofer)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-DORS",
+     "title": "Dorshei Yichudcha - Shaar HaYichud VehaEmunah (Sofer)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-HITVJ1",
+     "title": "Hitvaadut - Harav Yosef Yitzchak Jacobson #1",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-HITVJ2",
+     "title": "Hitvaadut - Harav Yosef Yitzchak Jacobson #2",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HO-LAAL",
+     "title": "Laalot BeSulam HaTefilah (Brod)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "HRE-TESHLC",
+     "title": "Teshuvot LeShe'elot HaChayim",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "ERE-LIVIWP",
+     "title": "Living with the Parshah",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "EAR-CHASP",
+     "title": "The Chassidishe Parshah (Goldstein)",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
+    {
+     "id": "S-WHYG",
+     "title": "Why God Why? (¿Por qué, Dios, por qué?) Spanish",
+     "url": "https://store.kehotonline.com/products.asp?dept=447",
+     "date": "",
+     "catalog_month": "2027-01",
+     "first_seen": "2027-01-01T12:48:08+00:00"
+    },
     {
      "id": "EO-HIDDL1",
      "title": "The Hidden Light #1 (Bereishit - Shemot)",
@@ -7257,6 +7574,14 @@
      "date": "",
      "catalog_month": "2026-12",
      "first_seen": "2026-12-14T20:50:44+00:00"
+    },
+    {
+     "id": "HAR-SHULOMTT",
+     "title": "Shulchan Oruch HaMevoar Hilchos Talmud Torah",
+     "url": "https://store.kehotonline.com/products.asp?dept=346",
+     "date": "",
+     "catalog_month": "2026-12",
+     "first_seen": "2027-01-01T12:48:08+00:00"
     },
     {
      "id": "EO-CHANCL",
@@ -8267,8 +8592,8 @@
      "first_seen": "2026-10-22T05:10:35+00:00"
     }
    ],
-   "total": 203,
-   "last_success_at": "2026-12-31T13:15:13+00:00"
+   "total": 204,
+   "last_success_at": "2027-01-01T12:48:08+00:00"
   }
  ],
  "browser_checks": {
