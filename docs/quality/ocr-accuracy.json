@@ -1710,14 +1710,14 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.12, archaic: site wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 0.9867,
-    "order": 0.0104,
+    "order": 0.0102,
     "samples": 20,
-    "word_err": 0.0016,
+    "word_err": 0.0018,
     "words": 5576
    },
    "reasons": [],
    "ref": "096a007997",
-   "v": "370edadf3a",
+   "v": "242d48f75e",
    "verdict": "text",
    "worst": [
     "tzavaat-harivash__f18",
