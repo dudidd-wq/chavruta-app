@@ -980,9 +980,9 @@
     "junk": 0.0204,
     "latin": 0.019,
     "mojibake": 0.0,
-    "score": 0.2147,
+    "score": 0.2148,
     "shortlines": 0.084,
-    "sub": 0.0053,
+    "sub": 0.0054,
     "unk": 0.0717
    },
    "reasons": [
@@ -990,7 +990,7 @@
     "score=0.215>=0.15"
    ],
    "status": "pass",
-   "v": "72121bee17"
+   "v": "323a3c1374"
   },
   "reshimot": {
    "metrics": {
