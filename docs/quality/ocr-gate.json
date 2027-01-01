@@ -674,10 +674,10 @@
     "junk": 0.0002,
     "latin": 0.0002,
     "mojibake": 0.0,
-    "score": 0.0166,
+    "score": 0.0165,
     "shortlines": 0.05,
     "sub": 0.0026,
-    "unk": 0.0108
+    "unk": 0.0107
    },
    "reasons": [],
    "status": "pass",
