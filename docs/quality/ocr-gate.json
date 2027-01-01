@@ -1579,19 +1579,19 @@
   "sifrei-rabbi-levi-yitzchak": {
    "metrics": {
     "badfin": 0.0012,
-    "badpages": 0.015,
+    "badpages": 0.0125,
     "dup": 0.0,
     "junk": 0.0022,
     "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.0638,
+    "score": 0.0623,
     "shortlines": 0.1828,
-    "sub": 0.009,
-    "unk": 0.0281
+    "sub": 0.0089,
+    "unk": 0.028
    },
    "reasons": [],
    "status": "pass",
-   "v": "245b9be0cb"
+   "v": "0915396081"
   },
   "tanya": {
    "metrics": {
