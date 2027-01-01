@@ -8,14 +8,14 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0436,
+    "score": 0.0437,
     "shortlines": 0.0237,
     "sub": 0.0069,
     "unk": 0.0272
    },
    "reasons": [],
    "status": "pass",
-   "v": "72be77cb8c"
+   "v": "25813c4f56"
   },
   "benaos-deshe": {
    "metrics": {
