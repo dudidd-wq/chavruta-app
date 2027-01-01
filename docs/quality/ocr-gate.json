@@ -844,14 +844,14 @@
     "junk": 0.0005,
     "latin": 0.0001,
     "mojibake": 0.0,
-    "score": 0.0122,
+    "score": 0.0121,
     "shortlines": 0.0855,
     "sub": 0.002,
     "unk": 0.0064
    },
    "reasons": [],
    "status": "pass",
-   "v": "a9d061ddd9"
+   "v": "67ee12a5ca"
   },
   "pirush-hamilot": {
    "metrics": {
