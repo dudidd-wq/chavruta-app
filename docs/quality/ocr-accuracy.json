@@ -1498,16 +1498,16 @@
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.81, transcription wins when both valid); built 2026-12-05",
    "metrics": {
     "complete": 1.0,
-    "order": 0.0182,
+    "order": 0.0177,
     "samples": 19,
-    "word_err": 0.0923,
+    "word_err": 0.0855,
     "words": 8951
    },
    "reasons": [
-    "word_err=0.092>0.05"
+    "word_err=0.086>0.05"
    ],
    "ref": "58d6f91a73",
-   "v": "71da31cb2c",
+   "v": "245b9be0cb",
    "verdict": "would-be-scan",
    "worst": [
     "sifrei-rabbi-levi-yitzchak__f1",
