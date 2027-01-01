@@ -1714,20 +1714,20 @@
   },
   "torat-menachem-5742-5752": {
    "metrics": {
-    "badfin": 0.0037,
+    "badfin": 0.0036,
     "badpages": 0.0,
     "dup": 0.0025,
     "junk": 0.0053,
     "latin": 0.0024,
     "mojibake": 0.0,
-    "score": 0.0613,
+    "score": 0.0574,
     "shortlines": 0.5388,
-    "sub": 0.0058,
-    "unk": 0.024
+    "sub": 0.0046,
+    "unk": 0.0224
    },
    "reasons": [],
    "status": "pass",
-   "v": "86358a1f7f"
+   "v": "81fad9e8ff"
   },
   "torat-menachem-sk-5710-5717": {
    "metrics": {

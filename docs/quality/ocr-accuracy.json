@@ -1631,17 +1631,17 @@
   "torat-menachem-5742-5752": {
    "method": "claude-sonnet transcription of scan halves + lexicon arbitration (p_site=0.94, transcription wins when both valid); built 2026-12-05",
    "metrics": {
-    "complete": 0.9245,
-    "order": 0.0518,
+    "complete": 0.9244,
+    "order": 0.0515,
     "samples": 20,
-    "word_err": 0.132,
+    "word_err": 0.13,
     "words": 6941
    },
    "reasons": [
-    "word_err=0.132>0.05"
+    "word_err=0.130>0.05"
    ],
    "ref": "cc7428d643",
-   "v": "86358a1f7f",
+   "v": "81fad9e8ff",
    "verdict": "would-be-scan",
    "worst": [
     "torat-menachem-5742-5752__f7",
