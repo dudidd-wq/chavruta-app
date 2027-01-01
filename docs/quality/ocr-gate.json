@@ -45,14 +45,14 @@
     "junk": 0.0,
     "latin": 0.0,
     "mojibake": 0.0,
-    "score": 0.0432,
+    "score": 0.0434,
     "shortlines": 0.0358,
-    "sub": 0.0074,
-    "unk": 0.0257
+    "sub": 0.0075,
+    "unk": 0.0258
    },
    "reasons": [],
    "status": "pass",
-   "v": "46c2573f39"
+   "v": "721663c909"
   },
   "derech-mitzvotecha": {
    "metrics": {
