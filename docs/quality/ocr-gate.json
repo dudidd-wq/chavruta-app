@@ -1584,14 +1584,14 @@
     "junk": 0.0022,
     "latin": 0.0011,
     "mojibake": 0.0,
-    "score": 0.0693,
+    "score": 0.0638,
     "shortlines": 0.1828,
-    "sub": 0.0102,
-    "unk": 0.0311
+    "sub": 0.009,
+    "unk": 0.0281
    },
    "reasons": [],
    "status": "pass",
-   "v": "71da31cb2c"
+   "v": "245b9be0cb"
   },
   "tanya": {
    "metrics": {
