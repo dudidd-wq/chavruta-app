@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:17:08+00:00",
+ "generated_at": "2027-01-02T11:29:23+00:00",
  "sources": [
   {
    "id": "chabadlibrary",
@@ -12,7 +12,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -30,7 +30,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -47,7 +47,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -64,7 +64,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -82,7 +82,7 @@
     "primary",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -116,7 +116,7 @@
     }
    ],
    "total": 134,
-   "last_success_at": "2027-01-01T13:15:58+00:00"
+   "last_success_at": "2027-01-02T11:28:12+00:00"
   },
   {
    "id": "chabadlibrarybooks",
@@ -129,7 +129,7 @@
    "sections": [
     "primary"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -147,12 +147,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:15:58+00:00",
+   "checked_at": "2027-01-02T11:28:12+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 1501,
-   "last_success_at": "2027-01-01T13:15:58+00:00"
+   "last_success_at": "2027-01-02T11:28:12+00:00"
   },
   {
    "id": "chassidut_org",
@@ -166,12 +166,12 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:15:59+00:00",
+   "checked_at": "2027-01-02T11:28:14+00:00",
    "status": "ok",
    "new": [],
    "latest": [],
    "total": 4,
-   "last_success_at": "2027-01-01T13:15:59+00:00"
+   "last_success_at": "2027-01-02T11:28:14+00:00"
   },
   {
    "id": "biurim",
@@ -185,7 +185,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:01+00:00",
+   "checked_at": "2027-01-02T11:28:15+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -239,7 +239,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:01+00:00"
+   "last_success_at": "2027-01-02T11:28:15+00:00"
   },
   {
    "id": "hm_monsey",
@@ -253,7 +253,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:02+00:00",
+   "checked_at": "2027-01-02T11:28:17+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -411,7 +411,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:02+00:00"
+   "last_success_at": "2027-01-02T11:28:17+00:00"
   },
   {
    "id": "hiskashrus",
@@ -425,7 +425,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:04+00:00",
+   "checked_at": "2027-01-02T11:28:18+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -522,7 +522,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:04+00:00"
+   "last_success_at": "2027-01-02T11:28:18+00:00"
   },
   {
    "id": "lichyot_chassidus",
@@ -536,7 +536,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:05+00:00",
+   "checked_at": "2027-01-02T11:28:20+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -862,7 +862,7 @@
     }
    ],
    "total": 1000,
-   "last_success_at": "2027-01-01T13:16:05+00:00"
+   "last_success_at": "2027-01-02T11:28:20+00:00"
   },
   {
    "id": "chabadzoom",
@@ -876,7 +876,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:08+00:00",
+   "checked_at": "2027-01-02T11:28:22+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1155,7 +1155,7 @@
     }
    ],
    "total": 573,
-   "last_success_at": "2027-01-01T13:16:08+00:00"
+   "last_success_at": "2027-01-02T11:28:22+00:00"
   },
   {
    "id": "kovtzimdrive",
@@ -1169,7 +1169,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:09+00:00",
+   "checked_at": "2027-01-02T11:28:24+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1177,12 +1177,12 @@
      "id": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
      "title": "bochurim build database of thousands of ‘he’aros’",
      "url": "https://www.kovtzimdrive.com/posts/bochurim-build-database-of-thousands-of-%E2%80%98he%E2%80%99aros%E2%80%99",
-     "date": "2026-12-30",
+     "date": "2026-12-28",
      "first_seen": "2026-10-20T07:59:38+00:00"
     }
    ],
    "total": 1,
-   "last_success_at": "2027-01-01T13:16:09+00:00"
+   "last_success_at": "2027-01-02T11:28:24+00:00"
   },
   {
    "id": "avita",
@@ -1196,7 +1196,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:11+00:00",
+   "checked_at": "2027-01-02T11:28:27+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -1214,7 +1214,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:11+00:00",
+   "checked_at": "2027-01-02T11:28:27+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1236,7 +1236,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2027-01-01T13:16:11+00:00"
+   "last_success_at": "2027-01-02T11:28:27+00:00"
   },
   {
    "id": "dvarmalchus770",
@@ -1250,7 +1250,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:13+00:00",
+   "checked_at": "2027-01-02T11:28:28+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1488,7 +1488,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:13+00:00"
+   "last_success_at": "2027-01-02T11:28:28+00:00"
   },
   {
    "id": "soulwords",
@@ -1502,7 +1502,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:14+00:00",
+   "checked_at": "2027-01-02T11:28:30+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -1572,7 +1572,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2027-01-01T13:16:14+00:00"
+   "last_success_at": "2027-01-02T11:28:30+00:00"
   },
   {
    "id": "sie_weekly",
@@ -1586,10 +1586,39 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:16+00:00",
-   "status": "error",
-   "new": [],
+   "checked_at": "2027-01-02T11:28:31+00:00",
+   "status": "ok",
+   "new": [
+    {
+     "id": "content:bd852e4940aa40fb",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://shop.sie.org/pages/weekly",
+     "date": "",
+     "first_seen": "2027-01-02T11:28:31+00:00"
+    },
+    {
+     "id": "https://drive.google.com/file/d/1qVoSIK9CIGJYgQyTNrCIxKfGo5StHSMo/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/1qVoSIK9CIGJYgQyTNrCIxKfGo5StHSMo/view",
+     "date": "",
+     "first_seen": "2027-01-02T11:28:31+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "content:bd852e4940aa40fb",
+     "title": "עדכון בתוכן הדף",
+     "url": "https://shop.sie.org/pages/weekly",
+     "date": "",
+     "first_seen": "2027-01-02T11:28:31+00:00"
+    },
+    {
+     "id": "https://drive.google.com/file/d/1qVoSIK9CIGJYgQyTNrCIxKfGo5StHSMo/view",
+     "title": "Download",
+     "url": "https://drive.google.com/file/d/1qVoSIK9CIGJYgQyTNrCIxKfGo5StHSMo/view",
+     "date": "",
+     "first_seen": "2027-01-02T11:28:31+00:00"
+    },
     {
      "id": "https://drive.google.com/file/d/10ZkNXARlNbTBQQ5PI6jS57TJdRP4v4l8/view",
      "title": "Download",
@@ -1780,10 +1809,8 @@
      "first_seen": "2026-10-18T04:51:48+00:00"
     }
    ],
-   "total": 128,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://shop.sie.org/pages/weekly",
-   "last_success_at": "2026-12-31T13:14:35+00:00",
-   "retained": true
+   "total": 129,
+   "last_success_at": "2027-01-02T11:28:31+00:00"
   },
   {
    "id": "pls",
@@ -1797,7 +1824,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:17+00:00",
+   "checked_at": "2027-01-02T11:28:33+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2075,7 +2102,7 @@
     }
    ],
    "total": 200,
-   "last_success_at": "2027-01-01T13:16:17+00:00"
+   "last_success_at": "2027-01-02T11:28:33+00:00"
   },
   {
    "id": "chayenu_ls",
@@ -2089,7 +2116,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:18+00:00",
+   "checked_at": "2027-01-02T11:28:34+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2130,7 +2157,7 @@
     }
    ],
    "total": 2,
-   "last_success_at": "2027-01-01T13:16:18+00:00"
+   "last_success_at": "2027-01-02T11:28:34+00:00"
   },
   {
    "id": "weekly_sicha",
@@ -2144,7 +2171,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:20+00:00",
+   "checked_at": "2027-01-02T11:28:35+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -2152,14 +2179,14 @@
      "id": "https://theweeklysicha.org/episode/tws-vayechi-87",
      "title": "tws vayechi 87",
      "url": "https://theweeklysicha.org/episode/tws-vayechi-87",
-     "date": "2026-12-31T21:00:18.458Z",
+     "date": "2027-01-02T09:00:27.726Z",
      "first_seen": "2026-12-26T10:58:22+00:00"
     },
     {
      "id": "https://theweeklysicha.org/episode/tws-shemos-87",
      "title": "tws shemos 87",
      "url": "https://theweeklysicha.org/episode/tws-shemos-87",
-     "date": "2026-12-31T21:00:01.475Z",
+     "date": "2027-01-02T09:00:09.595Z",
      "first_seen": "2027-01-01T12:47:34+00:00"
     },
     {
@@ -2262,7 +2289,7 @@
     }
    ],
    "total": 127,
-   "last_success_at": "2027-01-01T13:16:20+00:00"
+   "last_success_at": "2027-01-02T11:28:35+00:00"
   },
   {
    "id": "theyeshiva",
@@ -2276,10 +2303,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:21+00:00",
+   "checked_at": "2027-01-02T11:28:37+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://www.theyeshiva.net/item/10076",
+     "title": "The End of Band-Aid Judaism: Are You Ready to Confront the Core Wound? - Friday: Basi Legani 5727 #1",
+     "url": "https://www.theyeshiva.net/item/10076",
+     "date": "Fri, 1 Jan 2027 08:00:00 -0500",
+     "blurb": "Why Hashem Is Revealing His Deepest Treasures to a Generation Fighting for the Soul of Existence The opening class explores the historical background of the Basi LeGani maamarim, their centrality to the Rebbe’s leadership, and the profoundly moving sicha of 3 Shvat 5752 (1992), in which the Rebbe discussed the speech impediments of Moshe and the Frierdiker Rebbe, just weeks before his own stroke. The maamar distinguishes between two types of warfare: a war fought to acquire territory, wealth, or power, and an existential war in which the very survival of the king and his kingdom is at stake. In the latter, the king releases even his most precious and concealed treasures—treasures that were never intended for exposure. Similarly, when the very purpose of creation is threatened, Hashem reveals the deepest treasures of divinity through the Baal Shem Tov, the Alter Rebbe, and the subsequent generations of Chassidus. These are truths that transcend the very framework of revelation, language, definition, and consciousness. The unprecedented trauma, darkness, dissociation, and alienation experienced by our generations cannot be addressed through inspiration alone. An existential crisis requires an existential response: radical connection, radical intimacy, and the discovery of how deeply our existence is rooted in Hashem's very essence. This requires confronting the primordial wound of tzimtzum—the experience of separation that gives birth to the illusion of an independent self. The",
+     "first_seen": "2027-01-02T11:28:37+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://www.theyeshiva.net/item/10076",
+     "title": "The End of Band-Aid Judaism: Are You Ready to Confront the Core Wound? - Friday: Basi Legani 5727 #1",
+     "url": "https://www.theyeshiva.net/item/10076",
+     "date": "Fri, 1 Jan 2027 08:00:00 -0500",
+     "blurb": "Why Hashem Is Revealing His Deepest Treasures to a Generation Fighting for the Soul of Existence The opening class explores the historical background of the Basi LeGani maamarim, their centrality to the Rebbe’s leadership, and the profoundly moving sicha of 3 Shvat 5752 (1992), in which the Rebbe discussed the speech impediments of Moshe and the Frierdiker Rebbe, just weeks before his own stroke. The maamar distinguishes between two types of warfare: a war fought to acquire territory, wealth, or power, and an existential war in which the very survival of the king and his kingdom is at stake. In the latter, the king releases even his most precious and concealed treasures—treasures that were never intended for exposure. Similarly, when the very purpose of creation is threatened, Hashem reveals the deepest treasures of divinity through the Baal Shem Tov, the Alter Rebbe, and the subsequent generations of Chassidus. These are truths that transcend the very framework of revelation, language, definition, and consciousness. The unprecedented trauma, darkness, dissociation, and alienation experienced by our generations cannot be addressed through inspiration alone. An existential crisis requires an existential response: radical connection, radical intimacy, and the discovery of how deeply our existence is rooted in Hashem's very essence. This requires confronting the primordial wound of tzimtzum—the experience of separation that gives birth to the illusion of an independent self. The",
+     "first_seen": "2027-01-02T11:28:37+00:00"
+    },
     {
      "id": "https://www.theyeshiva.net/item/10075",
      "title": "When Death Becomes Life and You Discover the Only “I” that Ever Existed - Review Maamar Yafeh Sha'ah Achas - Part 2",
@@ -2697,8 +2741,8 @@
      "first_seen": "2026-10-20T07:59:51+00:00"
     }
    ],
-   "total": 1590,
-   "last_success_at": "2027-01-01T13:16:21+00:00"
+   "total": 1591,
+   "last_success_at": "2027-01-02T11:28:37+00:00"
   },
   {
    "id": "chassidus_applied",
@@ -2712,16 +2756,49 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:24+00:00",
+   "checked_at": "2027-01-02T11:28:40+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "yt:video:o0lhQ8GDaUg",
+     "title": "Samach Vav Part 286:",
+     "url": "https://www.youtube.com/watch?v=o0lhQ8GDaUg",
+     "date": "2027-01-02T05:34:57+00:00",
+     "blurb": "Samach Vav p. 225: According to the early Kabbalists, Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him. The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
+     "first_seen": "2027-01-02T11:28:40+00:00"
+    },
+    {
+     "id": "yt:video:Jaes2tAtYIk",
+     "title": "24 Teves: Chapter 37.11: Why Tzedakah Hastens the Redemption; The Power of Torah",
+     "url": "https://www.youtube.com/watch?v=Jaes2tAtYIk",
+     "date": "2027-01-01T16:26:51+00:00",
+     "blurb": "24 Teves: Chapter 37.11: Why Tzedakah Hastens the Redemption; The Power of Torah The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman Gold",
+     "first_seen": "2027-01-02T11:28:40+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "yt:video:o0lhQ8GDaUg",
+     "title": "Samach Vav Part 286:",
+     "url": "https://www.youtube.com/watch?v=o0lhQ8GDaUg",
+     "date": "2027-01-02T05:34:57+00:00",
+     "blurb": "Samach Vav p. 225: According to the early Kabbalists, Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him. The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
+     "first_seen": "2027-01-02T11:28:40+00:00"
+    },
+    {
+     "id": "yt:video:Jaes2tAtYIk",
+     "title": "24 Teves: Chapter 37.11: Why Tzedakah Hastens the Redemption; The Power of Torah",
+     "url": "https://www.youtube.com/watch?v=Jaes2tAtYIk",
+     "date": "2027-01-01T16:26:51+00:00",
+     "blurb": "24 Teves: Chapter 37.11: Why Tzedakah Hastens the Redemption; The Power of Torah The Tanya Applied radio show is broadcast every Saturday night, 10–10:30PM ET on WSNR 620 AM – Metro NY area WJPR 1640 AM — Highland Park and Edison, NJ Online: www.talklinenetwork.com By phone: Listen Line: 641-741-0389 Many of us may be familiar with some of the central ideas in Tanya – including the battle of the two souls; what defines man and makes us tick; how we can control our temptations; how we can become more loving; what we can do to curb and harness our vices, like anger, jealousy, and depression; the formula for growth; how we can develop a healthy relationship with G-d; and why we are here. In this 30-minute program, you will learn how these ideas can be applied to your life today. You will discover secrets to a successful life that will transform you and your relationships. Rabbi Simon Jacobson is the best-selling author of Toward a Meaningful Life, and he is the creator of the acclaimed and popular MyLife: Chassidus Applied series, which has empowered and transformed hundreds of thousands through Torah and Chassidus. Now, Rabbi Jacobson brings his vast scholarship and years of experience to Tanya. Please join Rabbi Simon Jacobson for this exhilarating journey into your psyche and soul. You will come away with life-changing practical guidance and direction, addressing all the issues and challenges you face in life. For more info: www.chassidusapplied.com/tanya Music by Zalman Gold",
+     "first_seen": "2027-01-02T11:28:40+00:00"
+    },
     {
      "id": "yt:video:9Zo1YdJnfYQ",
      "title": "Samach Vav Part 285: Creation is through ohr ein-sof because ohr is m'ayn ha'maor (unlike ratzon)",
      "url": "https://www.youtube.com/watch?v=9Zo1YdJnfYQ",
      "date": "2027-01-01T04:38:42+00:00",
-     "blurb": "Samach Vav p. 224-225: According to the early Kabbalists Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created (Creation, therefore, happens) through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him (cannot be attributed to anything that comes from Atzmus; it applies only to Atzmus). The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
+     "blurb": "Samach Vav p. 224-225: According to the early Kabbalists, Ratzon or Keser is inherently Ein-Sof (mamash m'tzad atzmo), because they interpret \"His Name\" (\"before creation there was only Him and His Name Alone\") as referring to Ratzon, and even though it is an effect of Atzmus, it is thus Kadmon k'Kadmuso (since there was no time that Ratzon did not exist). Existence is therefore created through the Ein-Sof power of Ratzon (leaving Atzmus unaffected by creation). The Ramak disagrees, and correctly contends that Kadmus can be attributed only to Atzmus, not to anything that comes from Him. The Alter Rebbe's position is that existence is created through ohr, not because it has any kadmus, but because ohr is like the maor (ohr m'ayn ha'maor). This is what the Alter Rebbe is mechadesh that ohr is called Ein-Sof not m'tzad atzmo but because it is m'ayn ha'maor, and that is the level of \"his Name\" (Shemo), unlike the other Kabbalists who say that Shemo is Ratzon, Ein-Sof m'tzad atzmo. In ohr, there is a level that is Kadmon k'Kadmuso (ohr that is encompassed in Atzmus), but that is a state where ohr has no existence at all (and thus the question of the Ramak does not apply), as explained later.",
      "first_seen": "2027-01-01T12:47:39+00:00"
     },
     {
@@ -3446,7 +3523,7 @@
     }
    ],
    "total": 15,
-   "last_success_at": "2027-01-01T13:16:24+00:00"
+   "last_success_at": "2027-01-02T11:28:40+00:00"
   },
   {
    "id": "neirot",
@@ -3460,7 +3537,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:24+00:00",
+   "checked_at": "2027-01-02T11:28:40+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3530,7 +3607,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:24+00:00"
+   "last_success_at": "2027-01-02T11:28:40+00:00"
   },
   {
    "id": "chassidus_explained",
@@ -3544,7 +3621,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:27+00:00",
+   "checked_at": "2027-01-02T11:28:42+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3670,7 +3747,7 @@
     }
    ],
    "total": 144,
-   "last_success_at": "2027-01-01T13:16:27+00:00"
+   "last_success_at": "2027-01-02T11:28:42+00:00"
   },
   {
    "id": "melukat",
@@ -3684,7 +3761,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:28+00:00",
+   "checked_at": "2027-01-02T11:28:43+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -3746,7 +3823,7 @@
     }
    ],
    "total": 168,
-   "last_success_at": "2027-01-01T13:16:28+00:00"
+   "last_success_at": "2027-01-02T11:28:43+00:00"
   },
   {
    "id": "daily_maamar",
@@ -3760,10 +3837,27 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:29+00:00",
+   "checked_at": "2027-01-02T11:28:45+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "f80bed24-b0d4-46e1-a322-9bfb7654091d",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 6",
+     "url": "https://share.transistor.fm/s/cbcc76e1",
+     "date": "Fri, 01 Jan 2027 09:25:12 -0500",
+     "blurb": "This episode covers Chapter 8. Fear of Hashem's punishment is rooted in our connection to Hashem.",
+     "first_seen": "2027-01-02T11:28:45+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "f80bed24-b0d4-46e1-a322-9bfb7654091d",
+     "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 6",
+     "url": "https://share.transistor.fm/s/cbcc76e1",
+     "date": "Fri, 01 Jan 2027 09:25:12 -0500",
+     "blurb": "This episode covers Chapter 8. Fear of Hashem's punishment is rooted in our connection to Hashem.",
+     "first_seen": "2027-01-02T11:28:45+00:00"
+    },
     {
      "id": "b5119c6f-5e09-4316-9242-69626545f891",
      "title": "Basi L’Gani Ois 17 – Yud Shvat (Maamar Beis) , 5727, Toras Menachem, Vol. 49 – Episode 5",
@@ -4325,8 +4419,8 @@
      "first_seen": "2026-10-18T04:52:03+00:00"
     }
    ],
-   "total": 405,
-   "last_success_at": "2027-01-01T13:16:29+00:00"
+   "total": 406,
+   "last_success_at": "2027-01-02T11:28:45+00:00"
   },
   {
    "id": "wellsprings",
@@ -4340,7 +4434,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:31+00:00",
+   "checked_at": "2027-01-02T11:28:46+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4386,7 +4480,7 @@
     }
    ],
    "total": 125,
-   "last_success_at": "2027-01-01T13:16:31+00:00"
+   "last_success_at": "2027-01-02T11:28:46+00:00"
   },
   {
    "id": "daily_sicha",
@@ -4400,7 +4494,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:32+00:00",
+   "checked_at": "2027-01-02T11:28:47+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4966,7 +5060,7 @@
     }
    ],
    "total": 1469,
-   "last_success_at": "2027-01-01T13:16:32+00:00"
+   "last_success_at": "2027-01-02T11:28:47+00:00"
   },
   {
    "id": "learnchassidus",
@@ -4980,7 +5074,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:36+00:00",
+   "checked_at": "2027-01-02T11:28:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -4993,7 +5087,7 @@
     }
    ],
    "total": 5,
-   "last_success_at": "2027-01-01T13:16:36+00:00"
+   "last_success_at": "2027-01-02T11:28:52+00:00"
   },
   {
    "id": "simplychassidus",
@@ -5007,7 +5101,7 @@
     "trigger",
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:37+00:00",
+   "checked_at": "2027-01-02T11:28:52+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5034,7 +5128,7 @@
     }
    ],
    "total": 4,
-   "last_success_at": "2027-01-01T13:16:37+00:00"
+   "last_success_at": "2027-01-02T11:28:52+00:00"
   },
   {
    "id": "alonei_chabad",
@@ -5047,7 +5141,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:38+00:00",
+   "checked_at": "2027-01-02T11:28:54+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5064,7 +5158,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:38+00:00",
+   "checked_at": "2027-01-02T11:28:54+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5081,7 +5175,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:38+00:00",
+   "checked_at": "2027-01-02T11:28:54+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5108,7 +5202,7 @@
     }
    ],
    "total": 303,
-   "last_success_at": "2027-01-01T13:16:38+00:00"
+   "last_success_at": "2027-01-02T11:28:54+00:00"
   },
   {
    "id": "lchaim",
@@ -5121,7 +5215,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:39+00:00",
+   "checked_at": "2027-01-02T11:28:55+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5239,7 +5333,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:39+00:00"
+   "last_success_at": "2027-01-02T11:28:55+00:00"
   },
   {
    "id": "one_point",
@@ -5252,7 +5346,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:40+00:00",
+   "checked_at": "2027-01-02T11:28:56+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5293,7 +5387,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:40+00:00"
+   "last_success_at": "2027-01-02T11:28:56+00:00"
   },
   {
    "id": "derher",
@@ -5306,7 +5400,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:41+00:00",
+   "checked_at": "2027-01-02T11:28:57+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -5323,7 +5417,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:41+00:00",
+   "checked_at": "2027-01-02T11:28:57+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5340,7 +5434,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:41+00:00",
+   "checked_at": "2027-01-02T11:28:57+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5478,8 +5572,8 @@
      "first_seen": "2026-10-18T04:52:19+00:00"
     }
    ],
-   "total": 4,
-   "last_success_at": "2027-01-01T13:16:41+00:00"
+   "total": 3,
+   "last_success_at": "2027-01-02T11:28:57+00:00"
   },
   {
    "id": "maynotecha_inst",
@@ -5492,7 +5586,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:43+00:00",
+   "checked_at": "2027-01-02T11:29:00+00:00",
    "status": "manual",
    "new": [],
    "latest": [],
@@ -5509,7 +5603,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:43+00:00",
+   "checked_at": "2027-01-02T11:29:00+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -5603,7 +5697,7 @@
     }
    ],
    "total": 0,
-   "last_success_at": "2027-01-01T13:16:43+00:00"
+   "last_success_at": "2027-01-02T11:29:00+00:00"
   },
   {
    "id": "anash",
@@ -5616,10 +5710,43 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:44+00:00",
+   "checked_at": "2027-01-02T11:29:01+00:00",
    "status": "ok",
-   "new": [],
+   "new": [
+    {
+     "id": "https://anash.org/?p=1153562",
+     "title": "The Winnipeg Rov Who Urged the Rebbe to Accept the Nesius",
+     "url": "https://anash.org/the-winnipeg-rov-who-urged-the-rebbe-to-accept-the-nesius/",
+     "date": "Fri, 01 Jan 2027 18:45:00 +0000",
+     "blurb": "22 Teves marks the yahrtzeit of Rabbi Yeshaya Horowitz , the gaon from Tzfas who led Yiddishkeit in Western Canada for over thirty years, knew Tanya by heart, and urged the Rebbe to accept the nesius.",
+     "first_seen": "2027-01-02T11:29:01+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1154373",
+     "title": "‘We Didn’t Make a Move Without the Rebbe’",
+     "url": "https://anash.org/we-didnt-move-without-the-rebbe/",
+     "date": "Fri, 01 Jan 2027 14:06:00 +0000",
+     "blurb": "In a podcast interview, Mrs. Mashi Lipskar , shlucha to South Africa together with her husband, Rabbi Mendel Lipskar , shares memories of growing up out of town, the guidance the Rebbe gave her at each stage of life, and building Lubavitch in southern Africa.",
+     "first_seen": "2027-01-02T11:29:01+00:00"
+    }
+   ],
    "latest": [
+    {
+     "id": "https://anash.org/?p=1153562",
+     "title": "The Winnipeg Rov Who Urged the Rebbe to Accept the Nesius",
+     "url": "https://anash.org/the-winnipeg-rov-who-urged-the-rebbe-to-accept-the-nesius/",
+     "date": "Fri, 01 Jan 2027 18:45:00 +0000",
+     "blurb": "22 Teves marks the yahrtzeit of Rabbi Yeshaya Horowitz , the gaon from Tzfas who led Yiddishkeit in Western Canada for over thirty years, knew Tanya by heart, and urged the Rebbe to accept the nesius.",
+     "first_seen": "2027-01-02T11:29:01+00:00"
+    },
+    {
+     "id": "https://anash.org/?p=1154373",
+     "title": "‘We Didn’t Make a Move Without the Rebbe’",
+     "url": "https://anash.org/we-didnt-move-without-the-rebbe/",
+     "date": "Fri, 01 Jan 2027 14:06:00 +0000",
+     "blurb": "In a podcast interview, Mrs. Mashi Lipskar , shlucha to South Africa together with her husband, Rabbi Mendel Lipskar , shares memories of growing up out of town, the guidance the Rebbe gave her at each stage of life, and building Lubavitch in southern Africa.",
+     "first_seen": "2027-01-02T11:29:01+00:00"
+    },
     {
      "id": "https://anash.org/?p=1154288",
      "title": "Otzer HaChassidus Relaunches With 12,000 Shiurim",
@@ -6909,8 +7036,8 @@
      "first_seen": "2026-10-18T04:52:22+00:00"
     }
    ],
-   "total": 9,
-   "last_success_at": "2027-01-01T13:16:44+00:00"
+   "total": 11,
+   "last_success_at": "2027-01-02T11:29:01+00:00"
   },
   {
    "id": "collive",
@@ -6923,7 +7050,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:46+00:00",
+   "checked_at": "2027-01-02T11:29:02+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6940,7 +7067,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:46+00:00",
+   "checked_at": "2027-01-02T11:29:02+00:00",
    "status": "browser",
    "new": [],
    "latest": [],
@@ -6957,7 +7084,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:46+00:00",
+   "checked_at": "2027-01-02T11:29:02+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7110,7 +7237,7 @@
     }
    ],
    "total": 17,
-   "last_success_at": "2027-01-01T13:16:46+00:00"
+   "last_success_at": "2027-01-02T11:29:02+00:00"
   },
   {
    "id": "abc770",
@@ -7123,7 +7250,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:47+00:00",
+   "checked_at": "2027-01-02T11:29:04+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -7169,7 +7296,7 @@
     }
    ],
    "total": 10,
-   "last_success_at": "2027-01-01T13:16:47+00:00"
+   "last_success_at": "2027-01-02T11:29:04+00:00"
   },
   {
    "id": "kehot",
@@ -7182,7 +7309,7 @@
    "sections": [
     "whatsnew"
    ],
-   "checked_at": "2027-01-01T13:16:50+00:00",
+   "checked_at": "2027-01-02T11:29:07+00:00",
    "status": "ok",
    "new": [],
    "latest": [
@@ -8500,7 +8627,7 @@
     }
    ],
    "total": 204,
-   "last_success_at": "2027-01-01T13:16:50+00:00"
+   "last_success_at": "2027-01-02T11:29:07+00:00"
   }
  ],
  "browser_checks": {

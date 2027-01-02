@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "key": "e511833e74f74612",
+  "source": "SIE Weekly",
+  "source_id": "sie_weekly",
+  "title": "Download",
+  "url": "https://drive.google.com/file/d/1qVoSIK9CIGJYgQyTNrCIxKfGo5StHSMo/view",
+  "lang": "en",
+  "blurb": "",
+  "medium": "bulletin",
+  "first_seen": "2027-01-02T11:28:31+00:00"
+ },
+ {
+  "key": "c64abec97c6d9cce",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "The Winnipeg Rov Who Urged the Rebbe to Accept the Nesius",
+  "url": "https://anash.org/the-winnipeg-rov-who-urged-the-rebbe-to-accept-the-nesius/",
+  "lang": "en",
+  "blurb": "22 Teves marks the yahrtzeit of Rabbi Yeshaya Horowitz , the gaon from Tzfas who led Yiddishkeit in Western Canada for over thirty years, knew Tanya by heart, and urged the Rebbe to accept the nesius.",
+  "medium": "news",
+  "first_seen": "2027-01-02T11:29:01+00:00"
+ },
+ {
+  "key": "d2b7e82a0f594553",
+  "source": "Anash.org",
+  "source_id": "anash",
+  "title": "‘We Didn’t Make a Move Without the Rebbe’",
+  "url": "https://anash.org/we-didnt-move-without-the-rebbe/",
+  "lang": "en",
+  "blurb": "In a podcast interview, Mrs. Mashi Lipskar , shlucha to South Africa together with her husband, Rabbi Mendel Lipskar , shares memories of growing up out of town, the guidance the Rebbe gave her at each stage of life, and building Lubavitch in southern Africa.",
+  "medium": "news",
+  "first_seen": "2027-01-02T11:29:01+00:00"
+ }
+]
