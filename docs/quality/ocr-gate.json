@@ -1720,14 +1720,14 @@
     "junk": 0.0053,
     "latin": 0.0024,
     "mojibake": 0.0,
-    "score": 0.0574,
+    "score": 0.0573,
     "shortlines": 0.5388,
     "sub": 0.0046,
     "unk": 0.0224
    },
    "reasons": [],
    "status": "pass",
-   "v": "81fad9e8ff"
+   "v": "771cecb551"
   },
   "torat-menachem-sk-5710-5717": {
    "metrics": {
